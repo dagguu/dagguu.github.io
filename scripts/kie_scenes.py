@@ -42,8 +42,10 @@ MOVE = {"slowin": SLOWIN, "crash": SLOWIN,
         "dolly": "handheld footage of a person walking slowly forward deep into the space at chest height, a tiny natural hand sway and slight walking bob, soft parallax as near objects pass by, no sudden zoom, not a stabilized cinematic move",
         "reveal": "a slow, majestic aerial reveal: the camera starts low and close behind foreground trees, water or rooftops and rises smoothly upward and slightly backward at a constant speed, uncovering the whole building in its full setting (mountains, sea, forest or fields around it) so the viewer gasps at the view; the entire property is visible and centered by the end, one continuous move, no sudden zoom",  # 2026-11-03 시온님: 첫 장면 = 건물 전체 드론샷, 우와~ 감탄·어딘지 궁금하게
         "orbit": "handheld footage of a person slowly walking a short arc around the main subject from left to right at chest height, a tiny natural hand sway, background sliding behind it with soft parallax, not a stabilized cinematic move"}
+XMAS_V = " Keep any Christmas decorations in the image exactly as they are; the fairy lights and tree lights may twinkle softly, nothing else is added."  # 2026-11-29 시온님: 12월 한 달 크리스마스 느낌
 def gimbal(tm, mv=None):
     g = GIMBAL.replace(" {TONE}", LOOK.get(tm or globals().get("LOOK0") or "day", LOOK["day"]))
+    if datetime.datetime.now(datetime.timezone(datetime.timedelta(hours=9))).month == 12: g += XMAS_V
     if mv in MOVE: g = re.sub(r"a slow, gentle camera drift \([^)]*\)", MOVE[mv], g)
     return g
 TAIL = " No people. Keep the original architecture, rooms and view exactly unchanged. Natural handheld motion, natural light, no text."

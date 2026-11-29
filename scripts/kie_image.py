@@ -61,6 +61,7 @@ HUMAN = " Person rules (always): she stands, small in the frame and well away fr
 OUTFIT = " Outfit (always): the woman wears a long flowing white skirt (ankle-length) with a warm winter top or coat (the coat stays short enough to show the skirt); keep this white long skirt clearly visible."  # 2026-10-26 시온님: 여자는 항상 흰색 긴 치마
 WINTER = " Winter scene: fresh natural white snow lies on the ground, roofs, trees and mountains wherever the outdoors is visible, including through windows; bare or snow-covered trees, no green leaves and no autumn leaves. Buildings, rooms and furniture stay exactly the same; no snow indoors. Pools and hot baths stay liquid and steaming, never frozen or covered with snow. The snow looks real and even, like a real winter photo."  # 2026-11-03 시온님 "내일부터 겨울이니까 눈 내린 겨울 느낌으로"
 TONE = " Color and light (winter tone): clear bright winter day - a vivid deep-blue sky with a few small white clouds wherever sky is visible, bright direct sunlight, crisp clean colors, bright clean whites indoors with daylight through the windows; not dark, hazy, golden-hour or gloomy, keep the real place unchanged." + WINTER
+XMAS = " Christmas mood (December): add a few tasteful, realistic Christmas decorations that look like the host put them up - warm white fairy string lights, a small decorated Christmas tree with warm lights in a corner of the room or on the terrace, a green wreath with a red ribbon on the door or wall, a few red and gold ornaments or candles on a table. Keep it subtle and cozy (not cluttered, no inflatable or cartoon decorations, no Santa costumes, no text or signs). Decorations only sit on existing surfaces; the building, rooms, furniture, windows and view stay exactly the same."  # 2026-11-29 시온님 "12월 한달동안 크리스마스 느낌나게"
 TONE_T = {  # 하루 흐름 장면용 (기본 day = TONE)
     "sunset": " Color and light (winter tone): late-afternoon sunset - warm orange and pink sky glow over the snowy hills, soft low sunlight, warm lights starting to glow inside, gentle steam over warm water; still bright and clear, not dark or murky, keep the real place unchanged." + WINTER,
     "night": " Color and light (winter tone): early night (blue hour) - deep navy sky with a few stars, warm yellow lights glowing from windows and lanterns, soft reflections on water, gentle steam; clean and clear, details still visible, not pitch-black or noisy, keep the real place unchanged." + WINTER,
@@ -85,6 +86,7 @@ def body(prompt, src, tm="day", n=0):
         prompt += WHO[w]
         if w in REF: refs.append(REF[w])
     if "winter tone" not in prompt: prompt = prompt + TONE_T.get(tm, TONE) + SNAP
+    if TODAY[5:7] == "12" and "Christmas" not in prompt: prompt = prompt + XMAS
     if "9:16" not in prompt: prompt = prompt + SIZE
     if "nano-banana-edit" in a.model:
         return {"model": a.model, "input": {"prompt": prompt, "image_urls": [src] + refs, "output_format": "jpeg", "image_size": "9:16"}}
