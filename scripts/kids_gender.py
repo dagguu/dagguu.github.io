@@ -13,7 +13,7 @@ CID = "JzTmuiBPItGvZ6KG8g3aPC"
 H = {"X-Cafe24-Client-Id": CID}
 GIRL_WORDS = re.compile(r"원피스|스커트|치마|프릴|레이스|블라우스|드레스|공주|리본|러플|티어드|발레|헤어핀|헤어밴드|머리끈|타이즈")
 SHOE_WORDS = re.compile(r"슈즈|구두|부츠(?!컷)|플랫|메리제인|어그|털신|로퍼|슬립온|운동화|장화|실내화|샌들|스니커즈")  # 2026-11-29 시온님 "남아에는 남아 스타일만, 신발(구두·플랫슈즈·어그부츠)은 빼줘" → 신발은 여아 쪽(남아에서 뺌)
-def is_shoe(n): return bool(SHOE_WORDS.search(n)) and not re.search(r"맨투맨|티셔츠|TEE|팬츠|바지|후드|세트|양말|삭스", n, re.I)
+def is_shoe(n): return bool(SHOE_WORDS.search(n)) and not re.search(r"맨투맨|티셔츠|TEE|팬츠|바지|후드|세트|양말", n, re.I)
 BOY_WORDS = re.compile(r"남아전용|보이즈|BOY", re.I)
 
 def get(url):
