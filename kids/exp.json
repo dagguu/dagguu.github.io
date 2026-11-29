@@ -2,6 +2,20 @@
  "note": "다꾸키즈 자체 체험단 목록. kidfit.js expPage 가 /product/coffee.html?t=exp(&id=) 에서 그림. q = 카페24 상품 검색어(상품 사진·링크 자동). start/end 가 빈 값이면 상시 모집(2026-11-15 시온님). no = 카페24 상품번호(있으면 q 대신 씀).",
  "items": [
   {
+   "id": "con-magic-socks",
+   "brand": "콘",
+   "title": "콘 요술양말 체험단",
+   "q": "콘 요술양말",
+   "n": 10,
+   "start": "",
+   "end": "",
+   "ann": "",
+   "ch": "인스타그램 피드",
+   "tags": "#콘요술양말 #아기양말 #아동양말 #콘양말",
+   "no": 806,
+   "img": "https://ecimg.cafe24img.com/pg3599b80335735046/dagguu/web/product/big/20261122/b0b555c5fc553955148125e109463e9f.jpg"
+  },
+  {
    "id": "riveon-glove",
    "brand": "바닐라버니",
    "title": "바닐라버니 리브온장갑 체험단",
@@ -154,20 +168,6 @@
    "tags": "#벙어리장갑 #아기장갑 #아동장갑",
    "no": 2407,
    "img": "https://ecimg.cafe24img.com/pg3599b80335735046/dagguu/web/product/big/20261115/2da46d2b85ba4d6b3d52fd1e527f88f9.jpg"
-  },
-  {
-   "id": "con-magic-socks",
-   "brand": "콘",
-   "title": "콘 요술양말 체험단",
-   "q": "콘 요술양말",
-   "n": 10,
-   "start": "",
-   "end": "",
-   "ann": "",
-   "ch": "인스타그램 피드",
-   "tags": "#콘요술양말 #아기양말 #아동양말 #콘양말",
-   "no": 806,
-   "img": "https://ecimg.cafe24img.com/pg3599b80335735046/dagguu/web/product/big/20261122/b0b555c5fc553955148125e109463e9f.jpg"
   },
   {
    "id": "coffee",
