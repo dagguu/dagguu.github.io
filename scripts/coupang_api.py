@@ -150,6 +150,21 @@ def main():
             d["kidsCp"] = kc; d["kidsCpAt"] = datetime.now(KST).strftime("%Y-%m-%d"); changed = True
             print("유아동 패션", {k: len(v) for k, v in kc.items()})
 
+    if "rank" in sys.argv[1:]:  # 특가 탭 '엄마들 장바구니' 테마(2026-12-01 시온님, 키즈노트 장바구니 랭킹 참고): 블록·침구·과일 등 베스트에 없는 테마만 공식 검색 API 로
+        import urllib.parse
+        KW = ["레고 클래식", "자석블록", "아기 이불", "유아 매트리스", "감귤", "딸기", "비엔나 소시지", "유아 김"]
+        rc = dict(d.get("rankCp") or {}); got = 0
+        for q in KW:
+            try:
+                r = call("GET", BASE + "/products/search", "keyword=" + urllib.parse.quote(q) + "&limit=10&subId=dagguu") or {}
+                rc[q] = [{"name": i.get("productName"), "price": won(i.get("productPrice")), "img": i.get("productImage"), "u": i.get("productUrl"),
+                          "rocket": bool(i.get("isRocket"))} for i in (r.get("productData") or []) if i.get("productUrl")][:10]; got += 1
+            except Exception as e:
+                print("장바구니 테마 검색 실패:", q, e); break
+        if got:
+            d["rankCp"] = rc; d["rankCpAt"] = datetime.now(KST).strftime("%Y-%m-%d"); changed = True
+            print("장바구니 테마", {k: len(v) for k, v in rc.items()})
+
     if "deeplink" in sys.argv[1:] or len(sys.argv) == 1:
         for k, x in (d.get("links") or {}).items():  # 사이트 버튼용 쿠팡 링크 (예: 골드박스)
             if isinstance(x, dict) and x.get("cpUrl") and not x.get("u"):

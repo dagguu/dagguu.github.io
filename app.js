@@ -1011,9 +1011,9 @@ function rankInit(){ var el=document.querySelector("[data-rank]"); if(!el) retur
   fetch(BASE+"rank.json?v="+Date.now().toString(36).slice(0,-4),{cache:"no-cache"}).then(function(r){ return r.json(); }).then(function(j){ RANK=j; rankPaint(); }).catch(function(){ el.remove(); }); }
 function rankPaint(){ var el=document.querySelector("[data-rank]"); if(!el||!RANK) return; var T=RANK.themes||[]; if(!T.length){ el.remove(); return; }
   var t=T.filter(function(x){ return x.k===RANK_K; })[0]||T[0]; RANK_K=t.k; var list=t.items.slice(0,RANK_ALL?10:5);
-  el.innerHTML='<div class="rkhd"><h2>엄마들 장바구니 · 선물 추천</h2><p>오늘 뭐 살지 고민될 때 테마별로 골라 보세요</p></div>'+
+  el.innerHTML='<div class="rkhd"><h2>또래 엄마들은 뭘 살까?<br><em>엄마들 장바구니 랭킹</em></h2><p>쿠팡 베스트·검색 순서로 테마별로 골라 봤어요</p></div>'+
     '<div class="rktabs">'+T.map(function(x){ return '<button class="'+(x.k===t.k?'on':'')+'" data-rtab="'+x.k+'">'+esc(x.tab)+'</button>'; }).join("")+'</div>'+
-    '<div class="rkcard"><span class="rksrc">'+esc(t.src)+'</span><h3>'+t.em+' '+esc(t.h)+'</h3><ol class="rklist">'+
+    '<div class="rkcard"><span class="rksrc">'+esc(t.src)+'</span><h3>'+(t.pre!==undefined?esc(t.h)+'<br>'+(t.pre?esc(t.pre)+' ':'')+'<em>'+esc(t.hl)+'</em>':(t.em||'')+' '+esc(t.h))+'</h3><ol class="rklist">'+
     list.map(function(x,i){ return '<li><a '+ext(safeUrl(x.u))+' data-rk="'+t.k+'"><b class="rkn">'+(i+1)+'</b><span class="rkim"><img src="'+esc(x.img)+'" alt="" loading="lazy"></span><span class="rktx"><span class="rknm">'+esc(x.n)+'</span><b class="rkp">'+esc(x.p)+'</b>'+(x.r?'<i class="rkr">로켓배송</i>':'')+'</span></a></li>'; }).join("")+'</ol>'+
     (t.items.length>5?'<button class="rkmore" data-rmore>'+(RANK_ALL?'접기 ︿':'\''+esc(t.tab)+'\' 더보기 ›')+'</button>':'')+
     (t.more?'<a class="rkpage" href="'+esc(t.more)+'">생활꿀템 글로 보기 ›</a>':'')+
@@ -2491,7 +2491,9 @@ function wxSection(){
     (T.wx?'':'')+'<p class="wxsrc">'+(w&&w.src?'날씨 정보: '+esc(w.src)+' · ':'')+'쿠팡 검색 결과</p>'+'</section>';
 }
 function dealsView(){
-  var h=slideBanners(false,dealSlides())+'<div class="pg"><h1>오늘의 특가 🔥</h1>'+dealSearch()+topDealsHtml()+groceryDeal()+wxSection()+recentDeals();
+  /* 엄마들 장바구니 랭킹(2026-12-01 시온님 "특가페이지에 이런거 넣어줘", 키즈노트 장바구니 랭킹 참고) — rank.json, 구매 건수·보는 사람 수·순위 변동은 실제 데이터가 없어 넣지 않음 */
+  setTimeout(rankInit,0);
+  var h=slideBanners(false,dealSlides())+'<div class="pg"><h1>오늘의 특가 🔥</h1>'+dealSearch()+topDealsHtml()+'<section class="rksec" data-rank></section>'+groceryDeal()+wxSection()+recentDeals();
   h+=goldSec();
   h+=cpBanner();
   if(ADS.length){
