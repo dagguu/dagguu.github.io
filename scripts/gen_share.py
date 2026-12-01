@@ -178,7 +178,7 @@ def shell_app(title, desc, canon, body, img="", robots="index,follow", ld=None, 
 <meta name="theme-color" content="#ffffff">
 <link rel="icon" href="/icons/icon-192.png">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
-<link rel="stylesheet" href="/style.css"><link rel="stylesheet" href="/simple.css">
+<link rel="stylesheet" href="/style.css"><link rel="stylesheet" href="/simple.css?v=446">
 <style>{APPX}</style>{lds}
 </head><body>
 <div class="disclose">이 사이트는 쿠팡 파트너스, 토스쇼핑 쉐어링크, 여기어때, 마이리얼트립, 트립닷컴 등 제휴 활동의 일환으로 일정액의 수수료를 제공받을 수 있습니다.</div>
@@ -186,7 +186,7 @@ def shell_app(title, desc, canon, body, img="", robots="index,follow", ld=None, 
 <header class="appbar"><span class="abl"><a class="backbtn" href="/" aria-label="홈으로">{BACK}</a><a class="logo" href="/"><img src="/icons/icon-192.png" alt="" width="30" height="30" style="border-radius:8px"><b class="wm">다꾸체험단</b></a></span><span class="hbtns"><a class="iconbtn" href="/#/list" aria-label="체험단 검색">{SRCH}</a></span></header>
 <main class="view">{body}
 <p class="sfoot">다꾸체험단은 여러 체험단 사이트의 모집 정보를 모아 보여 주는 서비스로, 각 체험단 사이트와 무관해요. 신청·선정·진행은 해당 사이트에서 이뤄져요.<br>다꾸체험단 (www.dagguu.com) · 운영 플랜비 · 대표 김정은 · 사업자등록번호 381-53-01054 · <a href="/ad-notice.html">광고 및 콘텐츠 표시 안내</a></p></main>
-</div>{APPJS}<script src="/apgo.js?v=14" defer></script></body></html>
+</div>{APPJS}<script src="/apgo.js?v=15" defer></script></body></html>
 '''
 
 def crumbs(parts):
@@ -284,7 +284,7 @@ for it in items:
         fr = [(k, em, lab) for k, em, lab in (("p", "👥", "인원 추가"), ("b", "🍖", "바베큐"), ("f", "🔥", "불멍"), ("w", "♨️", "온수·수영장"), ("j", "🛁", "자쿠지·스파"), ("d", "🐶", "반려동물")) if it["fee"].get(k)]
         if fr: fee = '<div class="feebox"><b class="fbt">추가 요금 안내</b><dl>' + "".join(f'<dt>{em} {lab}</dt><dd>{e(it["fee"][k])}</dd>' for k, em, lab in fr) + '</dl><small>모집 글에 적힌 내용이에요. 요금은 바뀔 수 있으니 예약할 때 숙소에 꼭 확인하세요.</small></div>'
     ai = (f'<div class="aisum"><span class="aisl">✦ AI 요약</span><p>{e(it["sum"])}</p><small>숙소·제품 소개 자료를 바탕으로 AI가 정리했어요. 정확한 정보는 판매 페이지에서 확인해 주세요.</small></div>') if (it.get("sum") or "").strip() else ""
-    plab = "숙소 사진 보기" if cat == "stay" else ("입장권 가격 보기" if cat == "etc" else "제품 상세 보기")
+    plab = "쿠팡 검색 결과 보기" if (not it.get("infUrl") and re.search(r"coupang\.com/(np|tp)/search", it.get("cpUrl") or "")) else "숙소 사진 보기" if cat == "stay" else ("입장권 가격 보기" if cat == "etc" else "제품 상세 보기")
     src = it.get("source") or "체험단 사이트"
     HEART = '<svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 20s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.6-7 10-7 10Z"/></svg>'
     SEND = '<svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 3 10.2 13.8M21 3l-6.6 18-4.2-7.2L3 9.6Z"/></svg>'
@@ -298,7 +298,7 @@ for it in items:
     else: body += f'<div class="dclosed"><b>모집이 끝난 체험단이에요</b><span>같은 {"숙소" if cat == "stay" else "제품"}가 다시 모집하면 다꾸 앱에서 알림으로 알려드려요.</span></div>'
     body += f'<div class="dbar"><a class="fv dbfav" href="/#/item?id={e(iid)}" aria-label="다꾸 앱에서 찜하기">{HEART}</a>'
     if view: body += f'<a class="dbl" href="{e(view)}" target="_blank" rel="sponsored nofollow noopener">{plab}</a>'
-    if op and apply_: body += f'<a class="b pri dbp" href="{e(apply_)}" target="_blank" rel="nofollow noopener" data-ap="1" data-id="{e(iid)}" data-src="{e(src)}" data-cat="{e(cat)}" data-view="{e(view or "")}" data-img="{e(img or "")}" data-pb="{"1" if "payback" in pay else "0"}" data-name="{e(name)}" data-price="{int(it.get("cpPrice") or 0) or ""}" data-rocket="{"1" if it.get("rocket") else "0"}"{apl_attr(it)}>신청하기</a>'
+    if op and apply_: body += f'<a class="b pri dbp" href="{e(apply_)}" target="_blank" rel="nofollow noopener" data-ap="1" data-id="{e(iid)}" data-src="{e(src)}" data-cat="{e(cat)}" data-view="{e(view or "")}" data-img="{e(img or "")}" data-pb="{"1" if "payback" in pay else "0"}" data-name="{e(name)}" data-price="{int(it.get("cpPrice") or 0) or ""}" data-rocket="{"1" if it.get("rocket") else "0"}" data-srch="{"1" if (not it.get("infUrl") and re.search(r"coupang\.com/(np|tp)/search", it.get("cpUrl") or "")) else "0"}"{apl_attr(it)}>신청하기</a>'
     elif not op: body += f'<a class="b pri dbp" href="/#/item?id={e(iid)}">🔔 재모집 알림받기</a>'
     body += '</div>'
     sim = [x for x in open_items if x["id"] != iid and (x.get("cat") or "stay") == cat and (cat != "stay" or (sg and sigun(x) == sg) or x.get("region") == it.get("region"))]

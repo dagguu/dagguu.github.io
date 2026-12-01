@@ -58,12 +58,13 @@
   function popup(a){
     var d=a.dataset, url=a.getAttribute("href"), src=d.src||"체험단", cat=d.cat||"stay";
     var t=cat==="stay"?"객실 사진 더 보기":(cat==="etc"?"입장권 가격 보기":"제품 상세 보기"), pr=+d.price||0, R=' href="'+esc(d.view)+'" target="_blank" rel="sponsored nofollow noopener"';
-    var cp=d.view?'<a class="apcard" data-m="cp"'+R+'>'+(d.img?'<span class="apci"><i class="apad">AD</i><img src="'+esc(d.img)+'" alt="" referrerpolicy="no-referrer"></span>':'')+'<span class="apcn">'+esc(d.name||"")+'</span>'+(pr?'<span class="apcp"><b>'+pr.toLocaleString("ko-KR")+'원</b>'+(d.rocket==="1"?'<i class="aprk">로켓배송</i>':'')+'<small>쿠팡 판매가 · 등록할 때 가격이라 지금은 다를 수 있어요</small></span>':'')+'</a><a class="b wide apgo" data-m="cp"'+R+'>'+t+' ↗</a>':'';
+    var W=d.srch==="1"?["쿠팡에서 <b>같은 이름으로 검색한 결과</b>예요.","같은 "+(cat==="stay"?"숙소":"상품")+"인지, 지금 얼마인지 확인해 보세요.","쿠팡에서 검색 결과 확인하기"]:cat==="stay"?["같은 숙소가 쿠팡트래블에서 <b>지금 얼마에</b> 예약되는지,","객실 사진은 어떤지 먼저 확인해 보세요.","쿠팡에서 실제 가격·객실 확인하기"]:cat==="etc"?["같은 입장권이 쿠팡에서 <b>지금 얼마에</b> 팔리는지,","이용 조건은 어떤지 먼저 확인해 보세요.","쿠팡에서 실제 가격·입장권 확인하기"]:["같은 상품이 쿠팡에서 <b>지금 얼마에</b> 팔리는지,","실제 상품 구성은 어떤지 먼저 확인해 보세요.","쿠팡에서 실제 가격·상품 확인하기"];
+    var cp=d.view?'<div class="apw"><h3>🛒 신청 전에 잠깐!</h3><p>'+W[0]+'<br>'+W[1]+'</p><div class="apwbox">쿠팡에서 확인하고 <b>창을 닫으면</b><br>이 체험단 화면으로 돌아와요.</div><p class="apwad">📢 광고 안내 · 이 버튼은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.</p><a class="b wide apgo apwgo" data-m="cp"'+R+'>'+W[2]+' →</a></div>':'';  /* 2026-12-02 시온님 모아드 '잠깐!' 창처럼(app.js apWait 와 같이) */
     var w=document.createElement("div"); w.className="modal applym"; w.setAttribute("role","dialog"); w.setAttribute("aria-modal","true");
     w.innerHTML='<div class="sheet apsheet"><button class="mx" data-m="x" aria-label="닫기">✕</button>'+
 
       cp+(d.apl?d.apl.split(";;").map(function(x){ var p=x.split("|"); return '<a class="b pri wide apch" data-m="go" href="'+esc(p.slice(1).join("|"))+'">'+esc(p[0])+' 체험단 신청 ↗</a>'; }).join(""):'<a class="b pri wide" data-m="go" href="'+esc(url)+'">'+esc(src)+'에서 신청하기 ↗</a>')+
-      '<button class="b sec wide" data-m="x" style="margin-top:8px">닫기</button></div>';
+      (d.view?'<p class="apwx">창 바깥을 누르면 닫혀요</p>':'<button class="b sec wide" data-m="x" style="margin-top:8px">닫기</button>')+'</div>';
     function close(){ w.remove(); }
     w.addEventListener("click",function(e){
       if(e.target===w) return close();

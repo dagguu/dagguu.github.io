@@ -305,6 +305,7 @@ function thumb(it,cls){
 /* 상세 페이지·가격보기 (2026-10-18 시온님 요청): 사진·이름은 사이트 상세 페이지로, 쿠팡은 "가격보기 ↗ 광고" 작은 링크로만. 페이백·구매평 체험단은 쿠팡 링크 없음(파트너스 운영정책 2.2 회색지대). */
 function itemHref(it){ return '#/item?id='+encodeURIComponent(it.id); }
 function adOk(it){ return true; } /* 페이백·구매평도 쿠팡 링크 표시(2026-10-18 시온님 결정, 제재 오면 다시 막기) */
+function isSrch(it){ return !it.infUrl&&/coupang\.com\/(np|tp)\/search/.test(it.cpUrl||""); }  /* 쿠팡에 같은 상품이 없어 검색 결과 수익 링크(2026-12-02 시온님) */
 function priceUrl(it){ return adOk(it)?safeUrl(it.infUrl||it.viewUrl):""; }
 var CARD_PRICE=false; /* 카드의 가격보기 링크: 2026-10-18 시온님 요청으로 뺌(상세 페이지 아래 버튼에만). 다시 넣으려면 true */
 function priceLink(it,big){ if(!CARD_PRICE) return ''; var u=priceUrl(it); if(!u) return ''; var c=catOf(it)==="stay";
@@ -868,7 +869,7 @@ function itemView(){
     (closed?'<div class="dclosed"><b>모집이 끝난 체험단이에요</b><span>같은 '+(stay?'숙소':'제품')+'가 다시 모집하면 알림으로 알려드려요.'+(priceUrl(it)?' 지금 바로 이용하려면 아래 '+(stay?'숙소 사진 보기':(catOf(it)==='etc'?'입장권 가격 보기':'상품 가격 보기'))+'를 눌러 주세요.':'')+'</span></div>'
       :'<p class="dnote">신청은 '+esc(src)+'에서 진행돼요. 리뷰 조건·체험 가능일을 꼭 확인해 주세요.</p>')+
     '<div class="dbar"><button class="fv dbfav'+(isFav(it.id)?" on":"")+'" data-fav="'+esc(it.id)+'" aria-label="찜하기" aria-pressed="'+isFav(it.id)+'">'+ico(I.heart)+'</button>'+
-      (priceUrl(it)?'<a class="dbl" '+ext(priceUrl(it))+'>'+(stay?'숙소 사진 보기':(catOf(it)==='etc'?'입장권 가격 보기':'제품 상세 보기'))+'</a>':'')+(closed?reopenBtn(it):applyBtn(it,"dbp"))+'</div>'+
+      (priceUrl(it)?'<a class="dbl" '+ext(priceUrl(it))+'>'+(isSrch(it)?'쿠팡 검색 결과 보기':stay?'숙소 사진 보기':(catOf(it)==='etc'?'입장권 가격 보기':'제품 상세 보기'))+'</a>':'')+(closed?reopenBtn(it):applyBtn(it,"dbp"))+'</div>'+
     babyMore(it)+relDeals(it)+
     recoSection("이런 체험단은 어때요?")+'</div>';
 }
@@ -2605,12 +2606,16 @@ function applyBtns(it,url,src){
   return h;
 }
 /* 신청 팝업의 숙소·제품 바로가기(2026-11-18 시온님). 잠금·강제 이동 없이 버튼만 둔다(쿠팡 운영정책 4.1-2 무효클릭) */
-function apGoBtn(it){ var u=priceUrl(it); if(!u) return ''; var c=catOf(it);
-  /* 2026-11-18 시온님 "이 화면 넣어줘"(쿠팡 상품 화면 캡처): 쿠팡 화면을 흉내 내지 않고 다꾸 모양 상품 카드로. 리뷰 수·구매자 수는 데이터가 없어 쓰지 않는다 */
-  var img=safeUrl(it.image), t=c==="stay"?"객실 사진 더 보기":(c==="etc"?"입장권 가격 보기":"제품 상세 보기"), pr=+it.cpPrice||0;
-  return '<a class="apcard" data-m="cp" '+ext(u)+'>'+(img?'<span class="apci"><i class="apad">AD</i><img src="'+esc(img)+'" alt="" referrerpolicy="no-referrer"></span>':'')+
-    '<span class="apcn">'+esc(it.name||"")+'</span>'+(pr?'<span class="apcp"><b>'+pr.toLocaleString("ko-KR")+'원</b>'+(it.rocket?'<i class="aprk">로켓배송</i>':'')+'<small>쿠팡 판매가 · 등록할 때 가격이라 지금은 다를 수 있어요</small></span>':'')+'</a>'+
-    '<a class="b wide apgo" data-m="cp" '+ext(u)+'>'+t+' ↗</a>'; }  /* 팝업이 화면 맨 위 대가성 줄을 가려서 팝업 안에 AD·대가성 문구(2026-11-18) */
+function apGoBtn(it){ var u=priceUrl(it); if(!u) return ''; return apWait(catOf(it),ext(u),isSrch(it)); }
+/* 2026-12-02 시온님 "나도 이렇게"(모아드 '공구 참여 전에 잠깐!' 창): 신청 전에 쿠팡 가격 확인 안내. 신청 버튼은 같은 창에 그대로 둔다(쿠팡으로만 보내는 가림 창 X, 운영정책 4.1-2·4.1-8) */
+function apWait(c,attr,sr){
+  var w=sr?["쿠팡에서 <b>같은 이름으로 검색한 결과</b>예요.","같은 "+(c==="stay"?"숙소":"상품")+"인지, 지금 얼마인지 확인해 보세요.","쿠팡에서 검색 결과 확인하기"]:c==="stay"?["같은 숙소가 쿠팡트래블에서 <b>지금 얼마에</b> 예약되는지,","객실 사진은 어떤지 먼저 확인해 보세요.","쿠팡에서 실제 가격·객실 확인하기"]:
+        c==="etc"?["같은 입장권이 쿠팡에서 <b>지금 얼마에</b> 팔리는지,","이용 조건은 어떤지 먼저 확인해 보세요.","쿠팡에서 실제 가격·입장권 확인하기"]:
+                  ["같은 상품이 쿠팡에서 <b>지금 얼마에</b> 팔리는지,","실제 상품 구성은 어떤지 먼저 확인해 보세요.","쿠팡에서 실제 가격·상품 확인하기"];
+  return '<div class="apw"><h3>🛒 신청 전에 잠깐!</h3><p>'+w[0]+'<br>'+w[1]+'</p>'+
+    '<div class="apwbox">쿠팡에서 확인하고 <b>창을 닫으면</b><br>이 체험단 화면으로 돌아와요.</div>'+
+    '<p class="apwad">📢 광고 안내 · 이 버튼은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.</p>'+
+    '<a class="b wide apgo apwgo" data-m="cp" '+attr+'>'+w[2]+' →</a></div>'; }
 /* 모집 사이트로 넘어가기 전 5초 기다린 뒤 건너뛰기를 눌러야 이동(2026-11-18 시온님) "이동 중" 화면 + 다꾸키즈 신상(2026-11-18 시온님).
    쿠팡 광고는 넣지 않는다(커버형 배너·오클릭 유도 = 쿠팡 운영정책 4.1-8·4.1-2). 다꾸키즈는 시온님 쇼핑몰 */
 function goWait(url,src,it,cp){  /* cp=true: 쿠팡 상품 페이지로 이동(제목 '쿠팡으로 이동 중', X 없음, 2026-11-18 시온님) */
@@ -2658,7 +2663,7 @@ function applyPopup(it){
   var wrap=document.createElement("div"); wrap.className="modal applym"; wrap.setAttribute("role","dialog"); wrap.setAttribute("aria-modal","true"); wrap.setAttribute("aria-label",src+" 홈페이지로 이동");
   wrap.innerHTML='<div class="sheet apsheet"><button class="mx" data-m="x" aria-label="닫기">'+ico(I.x)+'</button>'+  /* 다꾸 로고·"홈페이지로 이동해요"·안내 문구 2026-11-18 시온님 요청으로 뺌 */
     apGoBtn(it)+applyBtns(it,url,src)+
-    '<button class="b sec wide" data-m="x" style="margin-top:8px">닫기</button></div>';
+    (priceUrl(it)?'<p class="apwx">창 바깥을 누르면 닫혀요</p>':'<button class="b sec wide" data-m="x" style="margin-top:8px">닫기</button>')+'</div>';
   function close(){ wrap.remove(); document.removeEventListener("keydown",esck); }
   function esck(e){ if(e.key==="Escape") close(); }
   wrap.addEventListener("click",function(e){
