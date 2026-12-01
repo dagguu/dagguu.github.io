@@ -2636,7 +2636,7 @@ function apWait(c,attr,sr){
         c==="etc"?["같은 입장권이 쿠팡에서 <b>지금 얼마에</b> 팔리는지,","이용 조건은 어떤지 먼저 확인해 보세요.","쿠팡에서 실제 가격·입장권 확인하기"]:
                   ["같은 상품이 쿠팡에서 <b>지금 얼마에</b> 팔리는지,","실제 상품 구성은 어떤지 먼저 확인해 보세요.","쿠팡에서 실제 가격·상품 확인하기"];
   return '<div class="apw"><h3>🛒 신청 전에 잠깐!</h3><p>'+w[0]+'<br>'+w[1]+'</p>'+
-    '<div class="apwbox">쿠팡에서 확인하고 <b>창을 닫으면</b><br>이 체험단 화면으로 돌아와요.</div>'+
+    '<div class="apwbox">쿠팡에서 확인하고 <b>창을 닫으면</b><br>여기에 신청 버튼이 나타나요.</div>'+
     '<p class="apwad">📢 광고 안내 · 이 버튼은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.</p>'+
     '<a class="b wide apgo apwgo" data-m="cp" '+attr+'>'+w[2]+' →</a></div>'; }
 /* 모집 사이트로 넘어가기 전 5초 기다린 뒤 건너뛰기를 눌러야 이동(2026-11-18 시온님) "이동 중" 화면 + 다꾸키즈 신상(2026-11-18 시온님).
@@ -2679,14 +2679,15 @@ function goWait(url,src,it,cp){  /* cp=true: 쿠팡 상품 페이지로 이동(�
 }
 /* 상세 페이지 아래 "제품 상세 보기/숙소 사진 보기" 버튼도 쿠팡으로 가기 전 다꾸키즈 화면(2026-11-18 시온님) */
 /* 2026-11-23 시온님 "쿠팡으로 이동 중이에요 안 뜨게": 쿠팡 링크는 대기 화면 없이 바로 연다(위 상세 버튼 가로채기 뺌) */
-function apAfter(w){ setTimeout(function(){ var a=w.querySelector(".apw"); if(!a) return; var d=document.createElement("div"); d.className="apdone"; d.innerHTML='<h3>✅ 쿠팡에서 확인하셨나요?</h3><p>이제 아래에서 신청해 보세요.</p>'; a.replaceWith(d); },300); }
+function cpSeen(id,set){ try{ var o=JSON.parse(localStorage.getItem("dakku-cpseen")||"{}"); if(set){ o[id]=Date.now(); localStorage.setItem("dakku-cpseen",JSON.stringify(o)); } return !!o[id]; }catch(e){ return !!set; } }
+function apAfter(w){ setTimeout(function(){ var l=w.querySelector(".aplock"); if(l){ l.hidden=false; } var a=w.querySelector(".apw"); if(!a) return; var d=document.createElement("div"); d.className="apdone"; d.innerHTML='<h3>✅ 쿠팡에서 확인하셨나요?</h3><p>이제 아래에서 신청해 보세요.</p>'; a.replaceWith(d); },300); }
 function applyPopup(it){
   var url=safeUrl(it.refUrl||it.applyUrl); if(!url) return;
   var old=document.querySelector(".modal.applym"); if(old) old.remove();
   var src=it.source||"체험단";
   var wrap=document.createElement("div"); wrap.className="modal applym"; wrap.setAttribute("role","dialog"); wrap.setAttribute("aria-modal","true"); wrap.setAttribute("aria-label",src+" 홈페이지로 이동");
   wrap.innerHTML='<div class="sheet apsheet"><button class="mx" data-m="x" aria-label="닫기">'+ico(I.x)+'</button>'+  /* 다꾸 로고·"홈페이지로 이동해요"·안내 문구 2026-11-18 시온님 요청으로 뺌 */
-    apGoBtn(it)+applyBtns(it,url,src)+
+    apGoBtn(it)+(priceUrl(it)&&!cpSeen(it.id)?'<div class="aplock" hidden>'+applyBtns(it,url,src)+'</div>':applyBtns(it,url,src))+
     (priceUrl(it)?'<p class="apwx">창 바깥을 누르면 닫혀요</p>':'<button class="b sec wide" data-m="x" style="margin-top:8px">닫기</button>')+'</div>';
   function close(){ wrap.remove(); document.removeEventListener("keydown",esck); }
   function esck(e){ if(e.key==="Escape") close(); }
@@ -2694,7 +2695,7 @@ function applyPopup(it){
     if(e.target===wrap) return close();
     var b=e.target.closest("[data-m]"); if(!b) return;
     if(b.dataset.m==="go"){ markApplied(it.id); e.preventDefault(); close(); goWait(b.getAttribute("href"),src,it); return; }
-    if(b.dataset.m==="cp"){ ga("coupang_click",{place:"apply_popup",item_id:it.id}); apAfter(wrap); return; }  /* 2026-12-02 시온님 "쿠팡 다녀오면 이렇게": 창은 그대로 두고 신청 버튼만 남김 */  /* 바로 쿠팡(2026-11-23) */
+    if(b.dataset.m==="cp"){ ga("coupang_click",{place:"apply_popup",item_id:it.id}); cpSeen(it.id,1); apAfter(wrap); return; }  /* 2026-12-02 시온님 "쿠팡 다녀오면 이렇게": 창은 그대로 두고 신청 버튼만 남김 */  /* 바로 쿠팡(2026-11-23) */
     if(b.dataset.m==="srch"){ ga("apply_search",{item_id:it.id,source:it.source||""}); return; }
     if(b.dataset.m==="x") close();
   });
