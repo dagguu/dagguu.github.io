@@ -1,7209 +1,4893 @@
 {
- "updated": "2026-12-01 16:16",
+ "updated": "2026-12-01 20:20",
  "hints": [
-  "냄비세트",
-  "에어프라이어",
-  "가족잠옷",
-  "크리스마스파자마",
-  "교환선물"
+  "윙잇",
+  "마니커에프앤지",
+  "앙방",
+  "혜경찬",
+  "코페르",
+  "하이뷰독서대",
+  "윗클",
+  "힐조",
+  "에몬트",
+  "라비킷",
+  "닥터티니",
+  "카인드스텝",
+  "컷슬린",
+  "메디트리",
+  "GRN",
+  "비타민마을",
+  "본아페티",
+  "독톡",
+  "하루올데이",
+  "앨리스랩",
+  "래디웰",
+  "테라브루",
+  "수페",
+  "메이영",
+  "리상회",
+  "리비트",
+  "글램쿡",
+  "프로라미",
+  "머그비",
+  "에끌무아",
+  "포티니",
+  "넛데이즈",
+  "시크벨",
+  "빌라쥬11팩토리",
+  "칼로비스",
+  "채운",
+  "솔로스",
+  "예스카모",
+  "퓨어솜",
+  "바이오젠트라",
+  "첼리노",
+  "탠저린생리대",
+  "닥터메인유",
+  "아이리버",
+  "펫모닝",
+  "그린스토아",
+  "리리엘"
  ],
  "rows": [
   {
-   "kw": "에어프라이어",
-   "vol": 211000,
-   "comp": "높음",
-   "hint": true
-  },
-  {
-   "kw": "잠옷",
-   "vol": 88600,
+   "kw": "키보드",
+   "vol": 115200,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "수면잠옷",
-   "vol": 55190,
+   "kw": "핫핑",
+   "vol": 115000,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "프라이팬",
-   "vol": 55000,
+   "kw": "유산균",
+   "vol": 100800,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "고구마에어프라이어",
-   "vol": 48890,
+   "kw": "리리앤코",
+   "vol": 79500,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "밥솥",
-   "vol": 46400,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "냄비",
-   "vol": 37700,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "에어프라이어고구마",
-   "vol": 34310,
+   "kw": "다바걸",
+   "vol": 78500,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "에어프라이기",
-   "vol": 32940,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "겨울잠옷",
-   "vol": 31620,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "저압냄비",
-   "vol": 26500,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "테팔후라이팬",
-   "vol": 26410,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "멀티쿠커",
-   "vol": 24630,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "찜기",
-   "vol": 24330,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "커플잠옷",
-   "vol": 23910,
+   "kw": "로미스토리",
+   "vol": 76800,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "전자레인지계란찜",
-   "vol": 21880,
-   "comp": "높음",
+   "kw": "카무트효소",
+   "vol": 57370,
+   "comp": "중간",
    "hint": false
   },
   {
-   "kw": "냄비세트",
-   "vol": 17940,
+   "kw": "라비킷",
+   "vol": 50670,
    "comp": "중간",
    "hint": true
   },
   {
-   "kw": "에어프라이어추천",
-   "vol": 16930,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "해피콜후라이팬",
-   "vol": 16400,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "에어프라이어군밤",
-   "vol": 15930,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "전골냄비",
-   "vol": 14940,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "스텐냄비",
-   "vol": 14280,
+   "kw": "효소",
+   "vol": 37490,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "슬립",
-   "vol": 13690,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "솥밥냄비",
-   "vol": 13160,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "후라이펜",
-   "vol": 12600,
+   "kw": "프로바이오틱스",
+   "vol": 31900,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "홈웨어",
-   "vol": 12270,
+   "kw": "라보에이치샴푸",
+   "vol": 31780,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "누빔잠옷",
-   "vol": 11780,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "인덕션냄비",
-   "vol": 11200,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "에어프라이어요리",
-   "vol": 11060,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "스텐찜기",
-   "vol": 10590,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "유니클로잠옷",
-   "vol": 10550,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "여름원피스",
-   "vol": 10360,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "미니오븐",
-   "vol": 10130,
+   "kw": "프로바이오틱스유산균",
+   "vol": 25970,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "40대여성쇼핑몰",
-   "vol": 9790,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "후라이팬추천",
-   "vol": 9250,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "해피콜냄비",
-   "vol": 9220,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "토스트만들기",
-   "vol": 9030,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "여자잠옷",
-   "vol": 9010,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "파스타냄비",
-   "vol": 8990,
+   "kw": "아베다",
+   "vol": 18240,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "거품기",
-   "vol": 8770,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "에어프라이기고구마",
-   "vol": 8550,
+   "kw": "실크테라피",
+   "vol": 18180,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "미니전자레인지",
-   "vol": 8420,
+   "kw": "다이어트보조제",
+   "vol": 17910,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "빅사이즈잠옷",
-   "vol": 8240,
+   "kw": "아윤채샴푸",
+   "vol": 17680,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "고양이장난감",
+   "vol": 17680,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "테팔매직핸즈",
-   "vol": 8200,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "에어프라이어삼겹살",
-   "vol": 8070,
+   "kw": "아베다샴푸",
+   "vol": 16370,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "전기냄비",
-   "vol": 8070,
+   "kw": "유산균추천",
+   "vol": 15360,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "주물냄비",
-   "vol": 7900,
+   "kw": "뱃살빼는법",
+   "vol": 14320,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "테팔에어프라이어",
-   "vol": 7740,
+   "kw": "려샴푸",
+   "vol": 13510,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "케라시스샴푸",
+   "vol": 13340,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "마이더스비",
+   "vol": 12040,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "쿤달샴푸",
+   "vol": 11840,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "아로마티카샴푸",
+   "vol": 11390,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "아모스녹차실감샴푸",
+   "vol": 11210,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "편수냄비",
-   "vol": 7720,
+   "kw": "아이리버",
+   "vol": 10850,
+   "comp": "중간",
+   "hint": true
+  },
+  {
+   "kw": "가르시니아",
+   "vol": 10820,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "임산부잠옷",
-   "vol": 7680,
+   "kw": "조이유",
+   "vol": 10620,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "스팀에어프라이어",
-   "vol": 7610,
+   "kw": "비이심플",
+   "vol": 10580,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "인덕션냄비세트",
+   "kw": "코페르",
+   "vol": 10540,
+   "comp": "중간",
+   "hint": true
+  },
+  {
+   "kw": "프로스트제이",
+   "vol": 9800,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "라보에이치",
+   "vol": 9200,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "기초대사량",
+   "vol": 9100,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "실크테라피헤어에센스",
+   "vol": 9020,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "윙잇",
+   "vol": 8620,
+   "comp": "낮음",
+   "hint": true
+  },
+  {
+   "kw": "소형카메라",
+   "vol": 7910,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "에끌무아",
+   "vol": 7580,
+   "comp": "중간",
+   "hint": true
+  },
+  {
+   "kw": "비타민마을",
+   "vol": 7540,
+   "comp": "중간",
+   "hint": true
+  },
+  {
+   "kw": "내장지방빼는법",
+   "vol": 7500,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "심으뜸",
    "vol": 7460,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "인덕션용냄비",
-   "vol": 7420,
+   "kw": "대용량텀블러",
+   "vol": 7120,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "엄마옷",
-   "vol": 7370,
+   "kw": "마이녹셀샴푸",
+   "vol": 6990,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "헤이즐모드",
+   "vol": 6510,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "스텐후라이팬",
-   "vol": 7290,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "자동회전냄비",
-   "vol": 7070,
+   "kw": "본아페티",
+   "vol": 6480,
    "comp": "중간",
-   "hint": false
+   "hint": true
   },
   {
-   "kw": "가정용오븐",
-   "vol": 6970,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "삼겹살에어프라이어",
-   "vol": 6910,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "드부이에",
-   "vol": 6880,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "올스텐에어프라이어",
-   "vol": 6650,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "미니에어프라이어",
-   "vol": 6610,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "라면냄비",
-   "vol": 6420,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "계란말이팬",
-   "vol": 6400,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "계란후라이팬",
-   "vol": 6380,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "잠옷브랜드",
+   "kw": "디바걸",
    "vol": 6080,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "토스터기추천",
-   "vol": 6050,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "양은냄비",
-   "vol": 5900,
+   "kw": "체지방줄이는법",
+   "vol": 6030,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "글라스에어프라이어",
-   "vol": 5870,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "크리스마스잠옷",
-   "vol": 5840,
+   "kw": "붓기빼는법",
+   "vol": 5950,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "대용량에어프라이어",
-   "vol": 5830,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "궁중팬",
-   "vol": 5790,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "실내복",
-   "vol": 5670,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "남성겨울잠옷",
-   "vol": 5630,
+   "kw": "르네휘테르샴푸",
+   "vol": 5810,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "인덕션프라이팬",
-   "vol": 5630,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "에어프라이",
-   "vol": 5610,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "삼겹살굽는기계",
-   "vol": 5360,
+   "kw": "프롬데이원",
+   "vol": 5760,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "유리에어프라이어",
-   "vol": 5250,
+   "kw": "식단",
+   "vol": 5570,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "휘슬러후라이팬",
-   "vol": 5210,
+   "kw": "혈당스파이크증상",
+   "vol": 5520,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "키티잠옷",
-   "vol": 5170,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "인덕션후라이팬",
-   "vol": 5150,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "코팅냄비",
-   "vol": 5130,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "스텐웍",
-   "vol": 5130,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "오븐형에어프라이어",
-   "vol": 5060,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "순면잠옷",
-   "vol": 5010,
+   "kw": "말토덱스트린",
+   "vol": 4540,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "테팔프라이팬",
-   "vol": 5010,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "군고구마에어프라이어",
-   "vol": 4970,
+   "kw": "카페인샴푸",
+   "vol": 4480,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "무지잠옷",
-   "vol": 4960,
+   "kw": "효소의기능",
+   "vol": 4370,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "테팔냄비",
-   "vol": 4920,
+   "kw": "워터저그",
+   "vol": 4290,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "법랑냄비",
-   "vol": 4780,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "스텐냄비세트",
-   "vol": 4760,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "계란말이후라이팬",
-   "vol": 4750,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "50대여성옷",
-   "vol": 4730,
+   "kw": "살빼는법",
+   "vol": 4270,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "여름잠옷",
-   "vol": 4690,
+   "kw": "살",
+   "vol": 4190,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "인덕션웍",
-   "vol": 4680,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "에어프라이어가격",
-   "vol": 4620,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "식도",
-   "vol": 4610,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "세라믹후라이팬",
-   "vol": 4550,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "에어후라이기",
-   "vol": 4550,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "피치기모",
-   "vol": 4530,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "에어프라이어가성비",
-   "vol": 4490,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "스텐프라이팬",
-   "vol": 4490,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "다마스커스칼",
-   "vol": 4450,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "무쇠냄비",
-   "vol": 4430,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "주방칼",
-   "vol": 4420,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "에어프라이어청소",
-   "vol": 4330,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "오븐에어프라이어",
-   "vol": 4320,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "해피콜프라이팬",
-   "vol": 4260,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "식칼",
+   "kw": "마니커에프앤지",
    "vol": 4110,
    "comp": "중간",
-   "hint": false
+   "hint": true
   },
   {
-   "kw": "잠옷세트",
-   "vol": 4060,
+   "kw": "닥터방기원샴푸",
+   "vol": 3970,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "코팅웍",
-   "vol": 4050,
+   "kw": "난소화성말토덱스트린",
+   "vol": 3970,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "코팅프라이팬",
-   "vol": 4010,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "무쇠팬",
-   "vol": 3910,
+   "kw": "옆구리",
+   "vol": 3860,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "통주물냄비",
-   "vol": 3850,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "대용량오븐",
-   "vol": 3850,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "군고구마냄비",
-   "vol": 3760,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "1인용에어프라이어",
-   "vol": 3750,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "냄비추천",
+   "kw": "카테킨",
    "vol": 3740,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "남자겨울잠옷",
-   "vol": 3730,
+   "kw": "단기간다이어트",
+   "vol": 3710,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "스테인리스에어프라이어",
-   "vol": 3720,
-   "comp": "중간",
+   "kw": "얼굴살빼는법",
+   "vol": 3630,
+   "comp": "높음",
    "hint": false
   },
   {
-   "kw": "에어프라이기추천",
-   "vol": 3660,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "가정용웍",
-   "vol": 3640,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "업소용에어프라이어",
+   "kw": "학센",
    "vol": 3620,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "코팅냄비세트",
-   "vol": 3610,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "주물팬",
-   "vol": 3610,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "에어프라이어7L",
-   "vol": 3540,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "올스텐오븐",
-   "vol": 3510,
+   "kw": "시카선크림",
+   "vol": 3600,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "데일리잠옷",
-   "vol": 3510,
+   "kw": "리비트",
+   "vol": 3340,
+   "comp": "중간",
+   "hint": true
+  },
+  {
+   "kw": "기초대사량높이는방법",
+   "vol": 3270,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "가정용냄비",
-   "vol": 3500,
+   "kw": "하루올데이",
+   "vol": 3200,
+   "comp": "높음",
+   "hint": true
+  },
+  {
+   "kw": "칼로리",
+   "vol": 3180,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "1인용오븐",
-   "vol": 3480,
+   "kw": "다이어트방법",
+   "vol": 3100,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "스텐팬",
-   "vol": 3320,
+   "kw": "듀록",
+   "vol": 3100,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "오븐레인지",
-   "vol": 3250,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "헬로키티잠옷",
-   "vol": 3240,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "미니압력솥",
-   "vol": 3220,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "무쇠후라이팬",
-   "vol": 3190,
+   "kw": "고양이용품",
+   "vol": 3100,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "에어프라이고구마",
-   "vol": 3130,
+   "kw": "DIET",
+   "vol": 3050,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "황학동주방거리",
-   "vol": 3130,
+   "kw": "다이어트식품",
+   "vol": 2990,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "아베다트리트먼트",
+   "vol": 2850,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "라운지웨어",
-   "vol": 3120,
+   "kw": "다이어트보조제추천",
+   "vol": 2840,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "뱃살",
+   "vol": 2810,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "알텐바흐냄비",
-   "vol": 3080,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "네오플램냄비",
-   "vol": 3080,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "오븐추천",
-   "vol": 3060,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "AIRFRYER",
-   "vol": 3040,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "주방칼추천",
-   "vol": 3010,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "에어프라이어오븐",
-   "vol": 2980,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "304스테인레스",
-   "vol": 2830,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "냄비28CM",
-   "vol": 2770,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "전기오븐",
+   "kw": "수제맥주",
    "vol": 2730,
-   "comp": "중간",
+   "comp": "높음",
    "hint": false
   },
   {
-   "kw": "주물후라이팬",
+   "kw": "바이오틴탈모샴푸",
    "vol": 2720,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "주방칼세트",
-   "vol": 2680,
+   "kw": "기초대사량높이기",
+   "vol": 2720,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "쿠커",
+   "kw": "채운",
+   "vol": 2670,
+   "comp": "중간",
+   "hint": true
+  },
+  {
+   "kw": "분리대두단백",
    "vol": 2630,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "여성겨울잠옷",
-   "vol": 2610,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "조리도구세트",
-   "vol": 2610,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "곰솥냄비",
+   "kw": "수페",
    "vol": 2600,
    "comp": "중간",
-   "hint": false
+   "hint": true
   },
   {
-   "kw": "양수냄비",
-   "vol": 2600,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "울랄라잠옷",
-   "vol": 2580,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "세라믹냄비",
-   "vol": 2570,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "핀일로냄비",
-   "vol": 2530,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "디즈니잠옷",
+   "kw": "생맥주기계",
    "vol": 2520,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "50대엄마옷",
-   "vol": 2470,
+   "kw": "다이어트환",
+   "vol": 2330,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "키친아트냄비",
-   "vol": 2380,
+   "kw": "히스테모샴푸",
+   "vol": 2270,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "통5중스텐냄비",
-   "vol": 2370,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "캠핑냄비",
-   "vol": 2360,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "프라이팬추천",
-   "vol": 2340,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "커플잠옷세트",
-   "vol": 2310,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "냄비뚜껑",
-   "vol": 2310,
+   "kw": "어성초샴푸",
+   "vol": 2190,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "오븐전자레인지",
-   "vol": 2280,
+   "kw": "일본선크림",
+   "vol": 2050,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "어묵탕냄비",
-   "vol": 2230,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "크리스마스파자마",
-   "vol": 2220,
+   "kw": "내장지방",
+   "vol": 2050,
    "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "캠핑장비",
+   "vol": 2030,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "체지방",
+   "vol": 1990,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "GRN",
+   "vol": 1880,
+   "comp": "중간",
    "hint": true
   },
   {
-   "kw": "키친아트에어프라이어",
-   "vol": 2220,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "테팔냄비세트",
-   "vol": 2220,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "찜냄비",
-   "vol": 2220,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "후라이팬세트",
-   "vol": 2210,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "스텐볼",
-   "vol": 2160,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "커플파자마",
-   "vol": 2120,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "골프샤워가운",
-   "vol": 2090,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "테팔후라이팬세트",
-   "vol": 2020,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "오븐렌지",
-   "vol": 2010,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "코팅후라이팬",
-   "vol": 2000,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "범랑냄비",
-   "vol": 1990,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "정육칼",
-   "vol": 1980,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "냉동피자에어프라이어",
-   "vol": 1970,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "생선구이오븐",
-   "vol": 1950,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "토스트기추천",
-   "vol": 1930,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "인덕션전골냄비",
-   "vol": 1910,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "샤브샤브냄비",
-   "vol": 1880,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "미니후라이팬",
-   "vol": 1880,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "프라이팬순위",
+   "kw": "혈당스파이크방지",
    "vol": 1860,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "무쇠주물냄비",
-   "vol": 1840,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "광파오븐렌지",
-   "vol": 1840,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "과도칼",
-   "vol": 1830,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "스테인리스냄비",
-   "vol": 1820,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "키친플라워",
-   "vol": 1820,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "테팔인덕션후라이팬",
+   "kw": "볼살빼는법",
    "vol": 1810,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "계란찜냄비",
+   "kw": "갈색지방",
    "vol": 1810,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "크리스마스실내복",
-   "vol": 1790,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "수면파자마",
-   "vol": 1780,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "리큅에어프라이어",
-   "vol": 1780,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "양면팬",
-   "vol": 1780,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "겨울커플잠옷",
-   "vol": 1740,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "키티수면잠옷",
-   "vol": 1730,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "전자레인지에어프라이어",
-   "vol": 1720,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "가족잠옷",
-   "vol": 1710,
+   "kw": "메디트리",
+   "vol": 1800,
    "comp": "높음",
    "hint": true
   },
   {
-   "kw": "풍년냄비",
-   "vol": 1710,
+   "kw": "루톤",
+   "vol": 1750,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "전자레인지오븐겸용",
-   "vol": 1710,
+   "kw": "녹차카테킨",
+   "vol": 1740,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "미니냄비",
-   "vol": 1700,
+   "kw": "체지방빼는법",
+   "vol": 1710,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "40대쇼핑몰",
-   "vol": 1690,
+   "kw": "레몬밤효능",
+   "vol": 1680,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "유니클로파자마",
+   "kw": "시세이도프로페셔널",
    "vol": 1660,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "한일스텐냄비",
-   "vol": 1650,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "해피콜냄비세트",
+   "kw": "고양이낚시대",
    "vol": 1640,
-   "comp": "높음",
+   "comp": "중간",
    "hint": false
   },
   {
-   "kw": "튀김냄비",
+   "kw": "리상회",
    "vol": 1610,
+   "comp": "낮음",
+   "hint": true
+  },
+  {
+   "kw": "체지방컷팅제",
+   "vol": 1580,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "리큅오븐",
-   "vol": 1600,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "스텐에어프라이어",
-   "vol": 1600,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "에그팬",
-   "vol": 1590,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "스텐전골냄비",
-   "vol": 1570,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "코팅팬",
-   "vol": 1570,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "겨울홈웨어",
-   "vol": 1560,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "겨울누빔잠옷",
+   "kw": "오일미스트",
    "vol": 1560,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "에어프라이어감자",
-   "vol": 1550,
+   "kw": "갱년기다이어트",
+   "vol": 1560,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "통3중스텐냄비",
-   "vol": 1550,
-   "comp": "높음",
-   "hint": false
+   "kw": "머그비",
+   "vol": 1560,
+   "comp": "낮음",
+   "hint": true
   },
   {
-   "kw": "파자마세트",
+   "kw": "초록이",
    "vol": 1540,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "극세사파자마",
-   "vol": 1530,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "소형에어프라이어",
-   "vol": 1520,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "압력밥솥추천",
-   "vol": 1520,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "엄마옷브랜드",
-   "vol": 1510,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "스테인레스후라이팬",
-   "vol": 1500,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "무쇠주물팬",
-   "vol": 1500,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "오넬리",
-   "vol": 1470,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "공주잠옷",
-   "vol": 1460,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "패밀리잠옷",
-   "vol": 1460,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "오븐요리",
-   "vol": 1460,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "인덕션용후라이팬",
-   "vol": 1460,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "골프가운",
-   "vol": 1440,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "오븐형에어프라이어추천",
-   "vol": 1440,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "호피잠옷",
+   "kw": "일본썬크림",
    "vol": 1420,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "락앤락냄비",
-   "vol": 1410,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "엄마옷쇼핑몰",
-   "vol": 1400,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "요루면잠옷",
-   "vol": 1380,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "차박준비물",
-   "vol": 1380,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "스테인레스냄비",
-   "vol": 1360,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "에어프라이군밤",
-   "vol": 1360,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "인덕션곰솥",
-   "vol": 1360,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "가족잠옷세트",
-   "vol": 1350,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "퀸센스냄비",
-   "vol": 1350,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "토스트기계",
-   "vol": 1350,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "경질냄비",
-   "vol": 1320,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "커플겨울잠옷",
+   "kw": "독톡",
    "vol": 1310,
+   "comp": "중간",
+   "hint": true
+  },
+  {
+   "kw": "카테킨효능",
+   "vol": 1290,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "전자레인지오븐",
-   "vol": 1300,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "드메이어",
-   "vol": 1300,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "데팔후라이팬",
+   "kw": "호시자키",
    "vol": 1280,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "스타우드냄비",
+   "kw": "탄수화물컷팅제",
+   "vol": 1270,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "2주다이어트",
+   "vol": 1270,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "타포C210",
+   "vol": 1270,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "똥배빼는법",
    "vol": 1260,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "내장지방분해",
+   "vol": 1250,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "메르헨트샴푸",
+   "vol": 1200,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "내열유리냄비",
-   "vol": 1260,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "에어프라이어치킨",
-   "vol": 1240,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "새송이버섯에어프라이어",
-   "vol": 1230,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "인덕션라면냄비",
-   "vol": 1230,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "테팔웍",
-   "vol": 1210,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "에어프라이어전자레인지",
-   "vol": 1210,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "반반냄비",
+   "kw": "려루트젠",
    "vol": 1190,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "전자렌지에어프라이어",
-   "vol": 1180,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "전자레인지23L",
-   "vol": 1180,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "사각냄비",
+   "kw": "식욕억제",
    "vol": 1160,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "직화냄비",
+   "kw": "다이어트차추천",
+   "vol": 1160,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "퓨어솜",
+   "vol": 1160,
+   "comp": "중간",
+   "hint": true
+  },
+  {
+   "kw": "티피링크홈캠",
    "vol": 1150,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "크리스마스커플잠옷",
-   "vol": 1140,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "에어프라이어오븐형",
-   "vol": 1140,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "유리냄비",
-   "vol": 1140,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "테팔후라이팬28",
-   "vol": 1130,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "베이킹오븐",
-   "vol": 1130,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "큰냄비",
-   "vol": 1120,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "락앤락에어프라이어",
-   "vol": 1110,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "스텐레스",
-   "vol": 1100,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "산리오잠옷",
-   "vol": 1100,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "전자레인지라면",
-   "vol": 1100,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "생선에어프라이어",
-   "vol": 1080,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "미니전자렌지",
-   "vol": 1080,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "스팀에어프라이기",
-   "vol": 1060,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "미키마우스잠옷",
-   "vol": 1050,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "인덕션후라이팬추천",
+   "kw": "뱃살다이어트",
    "vol": 1040,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "윗클",
+   "vol": 1030,
+   "comp": "중간",
+   "hint": true
+  },
+  {
+   "kw": "칼로비스",
+   "vol": 1030,
+   "comp": "중간",
+   "hint": true
+  },
+  {
+   "kw": "혈당스파이크졸음",
+   "vol": 1020,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "에어플라이",
+   "kw": "체감환",
    "vol": 1010,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "피치기모원피스잠옷",
-   "vol": 1000,
+   "kw": "국산홈캠",
+   "vol": 1010,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "김명철수의사",
+   "vol": 990,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "가정용오븐기",
-   "vol": 1000,
+   "kw": "식욕",
+   "vol": 980,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "후라이팬거치대",
-   "vol": 970,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "일본냄비",
-   "vol": 970,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "전기오븐레인지",
-   "vol": 970,
+   "kw": "공복혈당105",
+   "vol": 980,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "주방가전",
+   "kw": "효소역가수치",
+   "vol": 970,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "KOPHER",
    "vol": 960,
-   "comp": "높음",
+   "comp": "낮음",
    "hint": false
   },
   {
-   "kw": "크리스마스파티룩",
+   "kw": "코페르미스트",
    "vol": 950,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "테팔인덕션냄비",
-   "vol": 940,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "에어프라이어받침대",
-   "vol": 940,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "에어프라이어요리추천",
+   "kw": "앨리스랩",
+   "vol": 950,
+   "comp": "낮음",
+   "hint": true
+  },
+  {
+   "kw": "체중감량",
    "vol": 930,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "스텐곰솥",
-   "vol": 920,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "멀티팬",
-   "vol": 920,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "반팔잠옷",
-   "vol": 910,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "인덕션전용냄비",
-   "vol": 910,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "훠궈냄비",
-   "vol": 910,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "스팀오븐",
-   "vol": 910,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "레오파드잠옷",
-   "vol": 900,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "스탠냄비",
+   "kw": "일주일다이어트",
    "vol": 900,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "노브라잠옷",
+   "kw": "역가수치",
    "vol": 900,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "홈베이킹오븐",
-   "vol": 900,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "테팔인덕션",
-   "vol": 890,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "인덕션궁중팬",
-   "vol": 890,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "찜기냄비",
-   "vol": 880,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "누빔파자마",
-   "vol": 880,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "후라이팬코팅",
-   "vol": 870,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "스테나에어프라이어",
-   "vol": 860,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "업소용전골냄비",
-   "vol": 860,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "도루코프라이팬",
-   "vol": 860,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "에어프라이어세척",
-   "vol": 850,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "귀여운잠옷",
-   "vol": 850,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "티타늄냄비",
+   "kw": "붓기약",
    "vol": 840,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "에어프라이어유리",
+   "kw": "다이어트영양제",
    "vol": 830,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "해피콜플렉스팬",
+   "kw": "폴리덱스트로스",
    "vol": 830,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "스텐편수냄비",
+   "kw": "초록이분홍이",
    "vol": 820,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "에지리냄비",
-   "vol": 820,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "인덕션용냄비세트",
-   "vol": 810,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "인덕션냄비추천",
-   "vol": 810,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "유니클로홈웨어",
-   "vol": 800,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "멀티오븐",
-   "vol": 800,
+   "kw": "올리브영다이어트보조제",
+   "vol": 790,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "에어후라이어",
+   "kw": "남자다이어트보조제",
+   "vol": 790,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "테라브루",
    "vol": 780,
-   "comp": "높음",
-   "hint": false
+   "comp": "중간",
+   "hint": true
   },
   {
-   "kw": "전기전골냄비",
+   "kw": "메이영",
    "vol": 780,
-   "comp": "높음",
-   "hint": false
+   "comp": "중간",
+   "hint": true
   },
   {
-   "kw": "로얄그래프톤냄비",
+   "kw": "CHICLINE",
    "vol": 770,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "사각전골냄비",
+   "kw": "건강한다이어트",
    "vol": 760,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "쿠쉐프",
-   "vol": 760,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "햄튼냄비",
-   "vol": 750,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "캠핑전골냄비",
-   "vol": 750,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "세라믹코팅냄비",
+   "kw": "맥주케그",
    "vol": 740,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "키친플라워냄비",
-   "vol": 740,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "한일스텐",
-   "vol": 740,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "광파오븐군고구마",
-   "vol": 740,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "압력솥추천",
+   "kw": "살빠지는차",
    "vol": 730,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "테팔후라이팬24",
+   "kw": "EZVIZ",
+   "vol": 730,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "복부지방빼는법",
    "vol": 720,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "기펠에어프라이어",
-   "vol": 700,
+   "kw": "혈당컷다이어트",
+   "vol": 720,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "보습핸드크림",
+   "vol": 710,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "독일냄비",
+   "kw": "가르시니아캄보지아",
+   "vol": 710,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "역가수치높은효소",
+   "vol": 710,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "가정용생맥주기계",
    "vol": 700,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "프라이팬세트",
+   "kw": "맥주냉장고",
    "vol": 700,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "무쇠솥밥",
-   "vol": 700,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "에어프라이어베이킹",
-   "vol": 690,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "라면냄비추천",
-   "vol": 690,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "에어프라이어사용법",
-   "vol": 680,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "냄비후라이팬세트",
-   "vol": 680,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "대형냄비",
-   "vol": 680,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "로얄그래프톤",
+   "kw": "EGCG",
    "vol": 680,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "냄비브랜드",
-   "vol": 670,
+   "kw": "맥주디스펜서",
+   "vol": 680,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "대용량냄비",
-   "vol": 670,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "미니오븐기",
-   "vol": 670,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "에어프라이기요리",
+   "kw": "케그",
    "vol": 660,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "꽃무늬잠옷",
-   "vol": 660,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "에어프라이어대용량",
+   "kw": "연예인다이어트",
    "vol": 650,
-   "comp": "높음",
+   "comp": "낮음",
    "hint": false
   },
   {
-   "kw": "카이칼",
-   "vol": 650,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "홈드레스",
+   "kw": "카테킨아세로라",
    "vol": 640,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "통삼겹에어프라이어",
+   "kw": "녹차의효능",
    "vol": 640,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "편수냄비18",
-   "vol": 640,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "한일냄비",
-   "vol": 640,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "무쇠웍",
-   "vol": 640,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "가족파자마",
+   "kw": "40대다이어트",
    "vol": 630,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "체크파자마",
-   "vol": 630,
+   "kw": "코페르더마앰플",
+   "vol": 620,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "삼겹살팬",
-   "vol": 630,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "스탠후라이팬",
-   "vol": 630,
+   "kw": "가르시니아효능",
+   "vol": 620,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "키즈겨울잠옷",
-   "vol": 630,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "홈베이킹오븐추천",
+   "kw": "소특양",
    "vol": 610,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "업소용냄비",
-   "vol": 610,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "에어프라이어돈까스",
+   "kw": "IRIVER",
    "vol": 600,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "에어프라이어바스켓",
-   "vol": 600,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "전자렌지에어프라이어겸용",
-   "vol": 590,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "1인용냄비",
+   "kw": "독일샴푸",
    "vol": 590,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "스파게티냄비",
+   "kw": "뱃살빼기",
+   "vol": 590,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "래디웰",
+   "vol": 590,
+   "comp": "중간",
+   "hint": true
+  },
+  {
+   "kw": "칼로리컷",
    "vol": 580,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "가정용오븐추천",
+   "kw": "중년다이어트",
    "vol": 580,
-   "comp": "중간",
+   "comp": "높음",
    "hint": false
   },
   {
-   "kw": "작은냄비",
+   "kw": "정직한실험실",
    "vol": 570,
-   "comp": "높음",
+   "comp": "중간",
    "hint": false
   },
   {
-   "kw": "잠옷쇼핑몰",
+   "kw": "단백질분해효소",
+   "vol": 560,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "홈브루",
    "vol": 560,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "티타늄팬",
-   "vol": 560,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "에어프라이어기",
-   "vol": 550,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "에어프라이삼겹살",
-   "vol": 550,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "에어프라이어글라스",
-   "vol": 550,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "인덕션편수냄비",
-   "vol": 550,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "복합오븐레인지",
-   "vol": 550,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "보오글후라이팬",
+   "kw": "윙윗",
    "vol": 540,
    "comp": "낮음",
    "hint": false
   },
   {
-   "kw": "쿠쿠오븐형에어프라이어",
+   "kw": "자외선차단핸드크림",
    "vol": 540,
-   "comp": "중간",
+   "comp": "높음",
    "hint": false
   },
   {
-   "kw": "칼추천",
+   "kw": "올리브영다이어트",
+   "vol": 540,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "아임마리",
+   "vol": 540,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "가르시니아추천",
    "vol": 530,
-   "comp": "높음",
+   "comp": "중간",
    "hint": false
   },
   {
-   "kw": "테팔후라이팬인덕션",
+   "kw": "카샤카샤",
    "vol": 530,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "냄비세트추천",
-   "vol": 520,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "신혼부부잠옷",
-   "vol": 520,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "TEFAL",
-   "vol": 520,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "벨벳잠옷",
-   "vol": 520,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "네오플램냄비세트",
-   "vol": 520,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "따뜻한잠옷",
-   "vol": 520,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "부가티냄비",
-   "vol": 520,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "복합오븐",
+   "kw": "앙방",
    "vol": 520,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "오븐형에어프라이기",
-   "vol": 510,
    "comp": "중간",
-   "hint": false
+   "hint": true
   },
   {
-   "kw": "겨울잠옷세트",
-   "vol": 510,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "전자레인지에어프라이어겸용",
-   "vol": 500,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "빅사이즈남자잠옷",
+   "kw": "다이어트에좋은음식",
    "vol": 500,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "비젼냄비",
-   "vol": 500,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "스텐냄비추천",
-   "vol": 490,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "50대쇼핑몰",
-   "vol": 490,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "오븐에어프라이어차이",
+   "kw": "지알엔",
    "vol": 490,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "에어프라이어생선",
-   "vol": 490,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "생선구이에어프라이어",
-   "vol": 490,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "양수냄비24",
-   "vol": 490,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "부들이잠옷",
-   "vol": 490,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "CAF-E0810TW",
-   "vol": 490,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "쿠쉐프냄비",
-   "vol": 490,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "멀티쿠커추천",
-   "vol": 490,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "유리에어프라이기",
-   "vol": 480,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "국산스텐냄비",
+   "kw": "살빼는방법",
    "vol": 480,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "편수냄비20",
+   "kw": "단기다이어트",
    "vol": 480,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "1인냄비",
-   "vol": 480,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "세신퀸센스",
-   "vol": 480,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "컨벤션오븐",
-   "vol": 480,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "비전냄비",
-   "vol": 480,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "잠옷브랜드추천",
+   "kw": "지방분해",
    "vol": 470,
-   "comp": "높음",
+   "comp": "중간",
    "hint": false
   },
   {
-   "kw": "신혼냄비세트",
+   "kw": "펫모닝",
    "vol": 470,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "찌개냄비",
-   "vol": 470,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "텐셀잠옷",
-   "vol": 460,
    "comp": "중간",
-   "hint": false
+   "hint": true
   },
   {
-   "kw": "글라스에어프라이기",
-   "vol": 460,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "락앤락스팀에어프라이어",
+   "kw": "그린몬스터다이어트",
    "vol": 460,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "테팔스텐냄비",
+   "kw": "칼로리컷팅제",
    "vol": 460,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "오븐토스터기",
+   "kw": "50대다이어트",
    "vol": 460,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "AMT후라이팬",
-   "vol": 460,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "에어프라이어스텐",
-   "vol": 450,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "국산에어프라이어",
-   "vol": 450,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "에어프라이어순위",
-   "vol": 450,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "에어프라이기오븐",
-   "vol": 450,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "극세사커플잠옷",
-   "vol": 450,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "전자렌지오븐",
-   "vol": 450,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "AMT웍",
-   "vol": 450,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "푸마홈웨어",
-   "vol": 440,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "통5중냄비",
-   "vol": 440,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "에델코첸통5중",
+   "kw": "분홍이",
    "vol": 440,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "코팅후라이팬추천",
+   "kw": "고함량가르시니아",
+   "vol": 440,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "이지슬림",
    "vol": 440,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "CAFO-C1810EDG",
+   "kw": "닥터뮨",
+   "vol": 440,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "맛있는다이어트음식",
    "vol": 430,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "국냄비",
-   "vol": 430,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "캠핑용냄비",
-   "vol": 430,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "패밀리파자마",
-   "vol": 420,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "키친아트냄비세트",
+   "kw": "그린몬스터가르시니아",
    "vol": 420,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "동대문잠옷",
-   "vol": 420,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "카이세키마고로쿠",
-   "vol": 420,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "고기구이팬",
+   "kw": "효소의효능",
    "vol": 420,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "리큅에어프라이어오븐",
+   "kw": "DHEM",
+   "vol": 415,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "더마프샴푸",
    "vol": 410,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "에어플라이기",
+   "kw": "다이어트보조제순위",
    "vol": 410,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "후라이펜세트",
-   "vol": 410,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "멀티압력쿠커",
+   "kw": "그린커피빈",
    "vol": 410,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "AMT냄비세트",
+   "kw": "리오링크",
    "vol": 410,
-   "comp": "높음",
+   "comp": "중간",
    "hint": false
   },
   {
-   "kw": "코렐냄비",
+   "kw": "식욕억제보조제",
    "vol": 400,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "스테인레스304",
+   "kw": "술배빼는법",
    "vol": 400,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "뚝배기냄비",
+   "kw": "업소용생맥주기계",
    "vol": 400,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "세라믹코팅팬",
-   "vol": 400,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "스테이크팬",
-   "vol": 400,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "해피콜진공냄비",
-   "vol": 390,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "스판잠옷",
-   "vol": 390,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "쿠쿠에어프라이어오븐",
+   "kw": "핸드크림30ML",
    "vol": 390,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "전자레인지20L",
+   "kw": "식단관리",
    "vol": 390,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "잠옷선물",
+   "kw": "가을캠핑",
+   "vol": 390,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "손주름",
    "vol": 380,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "고급잠옷",
-   "vol": 380,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "푸마언더웨어",
+   "kw": "분홍이초록이",
    "vol": 380,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "양수냄비20",
-   "vol": 380,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "인덕션스텐냄비",
-   "vol": 380,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "손잡이냄비",
-   "vol": 380,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "두꺼운잠옷",
-   "vol": 380,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "초등겨울잠옷",
+   "kw": "고양이장난감추천",
    "vol": 380,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "테팔티타늄후라이팬",
-   "vol": 380,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "인덕션팬",
-   "vol": 380,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "락앤락웍",
-   "vol": 380,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "올스텐에어프라이어추천",
+   "kw": "여자다이어트보조제",
    "vol": 370,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "에어프라이기오븐형",
+   "kw": "고도비만다이어트",
+   "vol": 370,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "레디웰",
    "vol": 370,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "글라스에어프라이어추천",
+   "kw": "포티니",
    "vol": 370,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "휘슬러코펜하겐3종",
-   "vol": 370,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "무연마제냄비",
-   "vol": 370,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "인덕션그릇",
-   "vol": 370,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "세라믹냄비세트",
-   "vol": 360,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "마이어냄비",
-   "vol": 360,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "스텐레스냄비",
-   "vol": 360,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "풍년냄비세트",
-   "vol": 360,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "AMT사각팬",
-   "vol": 360,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "계란팬",
-   "vol": 360,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "오슬로냄비",
-   "vol": 350,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "홈쇼핑에어프라이어",
-   "vol": 350,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "스텐라면냄비",
-   "vol": 350,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "성인실내복",
-   "vol": 350,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "락앤락냄비세트",
-   "vol": 350,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "광파오븐전자레인지",
-   "vol": 350,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "부대찌개냄비",
-   "vol": 350,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "법랑캐니스터",
-   "vol": 350,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "에어후라이",
-   "vol": 340,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "회전에어프라이어",
-   "vol": 340,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "디즈니파자마",
-   "vol": 340,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "미니토스트기",
-   "vol": 340,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "인덕션후라이펜",
-   "vol": 340,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "깊은후라이팬",
-   "vol": 340,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "후라이팬28",
-   "vol": 340,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "해피콜인덕션냄비",
-   "vol": 330,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "중년원피스",
-   "vol": 330,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "실크로브",
-   "vol": 330,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "빵오븐",
-   "vol": 330,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "에어후라이기추천",
-   "vol": 330,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "저소음에어프라이어",
-   "vol": 330,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "인덕션무쇠솥",
-   "vol": 330,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "엔유씨멀티쿠커",
-   "vol": 330,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "오븐전자렌지",
-   "vol": 330,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "오븐에어프라이기",
-   "vol": 320,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "에어프라이어스팀",
-   "vol": 320,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "유리에어프라이어추천",
-   "vol": 320,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "예쁜냄비",
-   "vol": 320,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "바스켓에어프라이어",
-   "vol": 320,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "WMF냄비세트",
-   "vol": 320,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "복합레인지",
-   "vol": 320,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "샤브냄비",
-   "vol": 310,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "홈쇼핑후라이팬",
-   "vol": 310,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "스팀에프",
-   "vol": 300,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "임산부파자마",
-   "vol": 300,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "파자마팬츠",
-   "vol": 300,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "풍년스텐냄비",
-   "vol": 300,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "압력쿠커",
-   "vol": 300,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "국산후라이팬",
-   "vol": 300,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "원룸에어프라이어",
-   "vol": 290,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "스팀에어프라이어추천",
-   "vol": 290,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "올인원에어프라이어",
-   "vol": 290,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "해피콜전골냄비",
-   "vol": 290,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "가벼운냄비",
-   "vol": 290,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "겨울잠옷추천",
-   "vol": 290,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "명품냄비",
-   "vol": 290,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "가정용베이킹오븐",
-   "vol": 290,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "냄비4종세트",
-   "vol": 285,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "냄비셋트",
-   "vol": 280,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "가벼운후라이팬",
-   "vol": 280,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "전자레인지30L",
-   "vol": 280,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "파자마파티잠옷",
-   "vol": 270,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "에어프라이계란",
-   "vol": 270,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "남성겨울파자마",
-   "vol": 270,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "국산냄비",
-   "vol": 270,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "네오플램피카냄비",
-   "vol": 270,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "웍추천",
-   "vol": 270,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "보이는에어프라이어",
-   "vol": 260,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "에어프라이어용량",
-   "vol": 260,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "에어프라이오븐",
-   "vol": 260,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "해피콜편수냄비",
-   "vol": 260,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "316TI",
-   "vol": 260,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "냄비프라이팬세트",
-   "vol": 260,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "겨울순면잠옷",
-   "vol": 260,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "누빔잠옷세트",
-   "vol": 260,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "튀김팬",
-   "vol": 260,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "인덕션후라이팬세트",
-   "vol": 260,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "전자레인지가성비",
-   "vol": 260,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "해피콜곰솥",
-   "vol": 250,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "에어프라이어소형",
-   "vol": 250,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "대형에어프라이어",
-   "vol": 250,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "에어프라이어그릴",
-   "vol": 250,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "미니에어프라이기",
-   "vol": 250,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "내열냄비",
-   "vol": 250,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "에어프라이어바스켓형",
-   "vol": 250,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "커플극세사잠옷",
-   "vol": 250,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "엄마잠옷",
-   "vol": 250,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "소형오븐",
-   "vol": 250,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "광파오븐레인지",
-   "vol": 250,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "주물웍",
-   "vol": 250,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "50대여성의류쇼핑몰",
-   "vol": 240,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "가성비에어프라이어",
-   "vol": 240,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "1인에어프라이어",
-   "vol": 240,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "에어프라이요리",
-   "vol": 240,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "CAF-G0610TB",
-   "vol": 240,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "토스트메이커",
-   "vol": 240,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "QUEENAR",
-   "vol": 240,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "웍팬",
-   "vol": 240,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "에어프라이추천",
-   "vol": 230,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "전골냄비28",
-   "vol": 230,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "식칼세트",
-   "vol": 230,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "소형냄비",
-   "vol": 230,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "사각법랑냄비",
-   "vol": 230,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "스텐사각냄비",
-   "vol": 230,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "1000W전자레인지",
-   "vol": 230,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "1등급전자레인지",
-   "vol": 230,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "전자레인지용량",
-   "vol": 230,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "전자레인지크기",
-   "vol": 230,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "부모님잠옷",
-   "vol": 230,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "에어프라이어브랜드",
-   "vol": 220,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "에어프라이어간식",
-   "vol": 220,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "오덴세냄비",
-   "vol": 220,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "엄마아기커플잠옷",
-   "vol": 220,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "국수냄비",
-   "vol": 220,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "국내산잠옷",
-   "vol": 220,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "하이라이트추천",
-   "vol": 220,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "동원금속냄비",
-   "vol": 220,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "스테인레스웍",
-   "vol": 220,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "인덕션겸용냄비",
-   "vol": 210,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "IH냄비",
-   "vol": 210,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "가족커플잠옷",
-   "vol": 210,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "잠옷사이트",
-   "vol": 210,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "50대미시옷",
-   "vol": 210,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "자동세척에어프라이어",
-   "vol": 210,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "투명에어프라이어",
-   "vol": 210,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "미니오븐추천",
-   "vol": 210,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "국내생산잠옷",
-   "vol": 210,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "롱원피스잠옷",
-   "vol": 210,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "여자기모잠옷",
-   "vol": 210,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "홈쇼핑냄비세트",
-   "vol": 210,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "키즈모달잠옷",
-   "vol": 210,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "후라이팬브랜드",
-   "vol": 210,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "국산파자마",
-   "vol": 200,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "임부잠옷",
-   "vol": 200,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "오픈형에어프라이어",
-   "vol": 200,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "크리스마스수면잠옷",
-   "vol": 200,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "핀일로고메",
-   "vol": 200,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "손잡이탈부착냄비",
-   "vol": 200,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "통3중냄비",
-   "vol": 200,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "솔로잠옷",
-   "vol": 200,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "성인수면잠옷",
-   "vol": 200,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "1인용라면냄비",
-   "vol": 200,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "태팔",
-   "vol": 200,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "락앤락살롱냄비",
-   "vol": 200,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "스텐316냄비",
-   "vol": 200,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "AMT스텐팬",
-   "vol": 200,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "전자렌지20L",
-   "vol": 200,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "코팅팬추천",
-   "vol": 200,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "리본잠옷",
-   "vol": 195,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "크리스마스잠옷바지",
-   "vol": 190,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "에어프라이어올스텐",
-   "vol": 190,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "삼겹살에어프라이",
-   "vol": 190,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "디디오랩스팀에어프라이어",
-   "vol": 190,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "테팔후라이팬32",
-   "vol": 190,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "매직핸즈후라이팬",
-   "vol": 190,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "인덕션무쇠팬",
-   "vol": 190,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "푸마반바지",
-   "vol": 180,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "리큅미니에어프라이어",
-   "vol": 180,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "에어프라이어음식",
-   "vol": 180,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "에어프라이기유리",
-   "vol": 180,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "일본법랑냄비",
-   "vol": 180,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "통5중냄비세트",
-   "vol": 180,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "코튼잠옷",
-   "vol": 180,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "된장찌개냄비",
-   "vol": 180,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "미니오븐토스트기",
-   "vol": 180,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "전자렌지에어프라이기",
-   "vol": 180,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "전자레인지미니",
-   "vol": 180,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "풀스텐에어프라이어",
-   "vol": 170,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "대용량에어프라이기",
-   "vol": 170,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "핀일로냄비세트",
-   "vol": 170,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "키친아트인덕션냄비",
-   "vol": 170,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "주방냄비",
-   "vol": 170,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "호피파자마",
-   "vol": 170,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "연마제없는냄비",
-   "vol": 170,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "주방세트",
-   "vol": 170,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "대형후라이팬",
-   "vol": 170,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "전골냄비추천",
-   "vol": 170,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "네오플램전골냄비",
-   "vol": 170,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "캠핑사각냄비",
-   "vol": 170,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "멀티전자레인지",
-   "vol": 170,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "전자렌지1000W",
-   "vol": 170,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "소형후라이팬",
-   "vol": 170,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "에어프라이기세척",
-   "vol": 160,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "에어프라이어국산",
-   "vol": 160,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "피치기모커플잠옷",
-   "vol": 160,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "라운드잠옷",
-   "vol": 160,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "극세사파자마세트",
-   "vol": 160,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "인덕션주물냄비",
-   "vol": 160,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "손잡이분리냄비",
-   "vol": 160,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "NUC멀티쿠커",
-   "vol": 160,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "COOKEVER",
-   "vol": 160,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "AMT사각그리들",
-   "vol": 160,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "비전유리냄비",
-   "vol": 160,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "광파오븐기",
-   "vol": 160,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "가정용튀김기추천",
-   "vol": 150,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "에어프라이어6L",
-   "vol": 150,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "에어프라이기대용량",
-   "vol": 150,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "올스텐에어프라이기",
-   "vol": 150,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "스팀에어프라이",
-   "vol": 150,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "전골냄비24",
-   "vol": 150,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "식빵굽는기계",
-   "vol": 150,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "항공냄비",
-   "vol": 150,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "네모냄비",
-   "vol": 150,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "수면잠옷커플",
-   "vol": 150,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "로티세리에어프라이어",
-   "vol": 140,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "파자마브랜드추천",
-   "vol": 140,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "신혼냄비추천",
-   "vol": 140,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "가정용전기오븐",
-   "vol": 140,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "인덕션프라이팬추천",
-   "vol": 140,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "스마트오븐",
-   "vol": 140,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "초미니전자레인지",
-   "vol": 140,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "고기굽는후라이팬",
-   "vol": 140,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "체크무늬파자마",
-   "vol": 135,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "에이엠티냄비",
-   "vol": 135,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "크리스마스커플파자마",
-   "vol": 130,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "홈웨어로브",
-   "vol": 130,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "엄마쇼핑몰",
-   "vol": 130,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "에프추천",
-   "vol": 130,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "에프요리",
-   "vol": 130,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "에어프라이어유리바스켓",
-   "vol": 130,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "에어프라이어자동세척",
-   "vol": 130,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "세척쉬운에어프라이어",
-   "vol": 130,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "통5중스텐냄비세트",
-   "vol": 130,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "핀일로스튜팟",
-   "vol": 130,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "바스켓형에어프라이어",
-   "vol": 130,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "성인파자마",
-   "vol": 130,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "잠옷커플",
-   "vol": 130,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "에어프라이어전자렌지",
-   "vol": 130,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "무쇠후라이팬추천",
-   "vol": 130,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "스트라이프커플잠옷",
-   "vol": 125,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "커플기모잠옷",
-   "vol": 125,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "COOBINOX냄비",
-   "vol": 125,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "대용량올스텐에어프라이어",
-   "vol": 120,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "오븐에어프라이",
-   "vol": 120,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "1인가구에어프라이어",
-   "vol": 120,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "사각에어프라이어",
-   "vol": 120,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "자취에어프라이어",
-   "vol": 120,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "락앤락인덕션냄비",
-   "vol": 120,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "신혼냄비",
-   "vol": 120,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "주방용칼세트",
-   "vol": 120,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "셔츠잠옷",
-   "vol": 120,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "주니어모달잠옷",
-   "vol": 120,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "휘슬러샌프란시스코5종",
-   "vol": 120,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "인덕션사각전골냄비",
-   "vol": 120,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "캠핑용에어프라이어",
-   "vol": 110,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "세라믹코팅후라이팬",
-   "vol": 110,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "스테인레스에어프라이어",
-   "vol": 110,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "에어프라이어비교",
-   "vol": 110,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "스팀에어프라이어오븐",
-   "vol": 110,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "스텐304냄비",
-   "vol": 110,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "올스텐냄비",
-   "vol": 110,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "스테인레스냄비세트",
-   "vol": 110,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "스테인리스편수냄비",
-   "vol": 110,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "인덕션코팅냄비",
-   "vol": 110,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "빵굽는오븐",
-   "vol": 110,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "미니토스터기",
-   "vol": 110,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "인덕션대형냄비",
-   "vol": 110,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "라믈리에",
-   "vol": 110,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "아기커플잠옷",
-   "vol": 110,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "스텐토스트기",
-   "vol": 110,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "쿠쉐프스텐냄비",
-   "vol": 110,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "한일스테인레스냄비",
-   "vol": 110,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "오븐레인지추천",
-   "vol": 110,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "제빵용오븐",
-   "vol": 110,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "베이글토스트기",
-   "vol": 110,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "스텐멀티쿠커",
-   "vol": 110,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "가정용미니오븐",
-   "vol": 110,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "인덕션사각냄비",
-   "vol": 110,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "쿠쿠오븐에어프라이어",
-   "vol": 110,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "전자레인지가격비교",
-   "vol": 110,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "전자레인지출력",
-   "vol": 110,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "냉동삼겹에어프라이어",
-   "vol": 105,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "AMT그리들팬",
-   "vol": 105,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "크리스마스홈웨어",
-   "vol": 100,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "자취생냄비",
-   "vol": 100,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "에어오븐",
-   "vol": 100,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "대용량에어프라이어추천",
-   "vol": 100,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "뚜껑형에어프라이어",
-   "vol": 100,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "유리에어프라이",
-   "vol": 100,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "베이킹오븐추천",
-   "vol": 100,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "인덕션세트",
-   "vol": 100,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "혼수냄비",
-   "vol": 100,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "내복잠옷",
-   "vol": 100,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "실내잠옷",
-   "vol": 100,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "인덕션전용냄비세트",
-   "vol": 100,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "홈쇼핑냄비",
-   "vol": 100,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "세신냄비",
-   "vol": 100,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "가스렌지냄비",
-   "vol": 100,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "실바트프라이팬",
-   "vol": 100,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "비젼유리냄비",
-   "vol": 100,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "가벼운프라이팬",
-   "vol": 100,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "눌러붙지않는프라이팬",
-   "vol": 100,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "BRK냄비세트",
-   "vol": 95,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "에어프라이어종류",
-   "vol": 90,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "스텐에어프라이기",
-   "vol": 90,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "에어프라이어3L",
-   "vol": 90,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "CAFO-A1410TB",
-   "vol": 90,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "에어프라이어로티세리",
-   "vol": 90,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "에어프라이어오븐겸용",
-   "vol": 90,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "오슬로냄비세트",
-   "vol": 90,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "주물냄비세트",
-   "vol": 90,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "스판파자마",
-   "vol": 90,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "냄비코팅",
-   "vol": 90,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "중학생파자마",
-   "vol": 90,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "남녀커플잠옷",
-   "vol": 90,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "주물냄비추천",
-   "vol": 90,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "수입냄비",
-   "vol": 90,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "생선구이전기그릴",
-   "vol": 90,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "IMI냄비",
-   "vol": 90,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "카사니냄비",
-   "vol": 90,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "행켈냄비",
-   "vol": 90,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "전기오븐렌지",
-   "vol": 90,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "눌러붙지않는팬",
-   "vol": 90,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "에어프라이어기능",
-   "vol": 85,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "독일냄비세트",
-   "vol": 85,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "퓨마운동복",
-   "vol": 80,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "자취생에어프라이어",
-   "vol": 80,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "에어프라이어오븐추천",
-   "vol": 80,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "에어프라이어15L",
-   "vol": 80,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "에프오븐",
-   "vol": 80,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "16냄비",
-   "vol": 80,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "인덕션겸용냄비세트",
-   "vol": 80,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "인덕션용편수냄비",
-   "vol": 80,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "포근한잠옷",
-   "vol": 80,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "미니오븐토스터기",
-   "vol": 80,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "오븐겸용전자렌지",
-   "vol": 80,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "키친아트통5중",
-   "vol": 80,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "전기오븐기",
-   "vol": 80,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "김치찌개냄비",
-   "vol": 80,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "레트로전자렌지",
-   "vol": 80,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "가스레인지후라이팬",
-   "vol": 80,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "유리에프",
-   "vol": 75,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "크로와상에어프라이어",
-   "vol": 75,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "해피콜세라믹냄비",
-   "vol": 75,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "인덕션냄비셋트",
-   "vol": 75,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "백화점파자마",
-   "vol": 75,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "공주풍잠옷",
-   "vol": 75,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "수면홈웨어",
-   "vol": 75,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "에델코첸통5중냄비",
-   "vol": 75,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "키즈잠옷바지",
-   "vol": 75,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "소형에어프라이기",
-   "vol": 70,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "에어프라이기미니",
-   "vol": 70,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "오븐에프",
-   "vol": 70,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "오븐용냄비",
-   "vol": 70,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "인덕션냄비세트추천",
-   "vol": 70,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "CAF-G0610DW",
-   "vol": 70,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "CAF-H0510TW",
-   "vol": 70,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "예쁜실내복",
-   "vol": 70,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "신혼부부냄비",
-   "vol": 70,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "텐셀파자마",
-   "vol": 70,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "잠옷메이커",
-   "vol": 70,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "겨울잠옷브랜드",
-   "vol": 70,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "스팀토스터",
-   "vol": 70,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "스탠냄비추천",
-   "vol": 70,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "프라이팬냄비세트",
-   "vol": 70,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "캡슐커피자판기",
-   "vol": 70,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "인덕션전용용기",
-   "vol": 70,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "엔유씨멀티압력쿠커",
-   "vol": 70,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "가정용오븐기추천",
-   "vol": 70,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "해피콜멀티팬",
-   "vol": 70,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "논스틱팬",
-   "vol": 70,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "볶음후라이팬",
-   "vol": 70,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "금광뚝배기",
-   "vol": 70,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "푸드커터",
-   "vol": 70,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "28냄비",
-   "vol": 65,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "어른실내복",
-   "vol": 65,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "타탄체크파자마",
-   "vol": 65,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "쉐프윈냄비세트",
-   "vol": 65,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "남매잠옷",
-   "vol": 65,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "에어프라이어오븐형추천",
-   "vol": 60,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "에어프라이기소형",
-   "vol": 60,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "CAFO-B1210TG",
-   "vol": 60,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "글라스쿡",
-   "vol": 60,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "자취냄비",
-   "vol": 60,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "스텐5중냄비",
-   "vol": 60,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "CAF-F0510TB",
-   "vol": 60,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "60수잠옷",
-   "vol": 60,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "가스레인지용냄비",
-   "vol": 60,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "셔츠형잠옷",
-   "vol": 60,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "신혼부부냄비세트",
-   "vol": 60,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "24CM전골냄비",
-   "vol": 60,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "오븐형토스트기",
-   "vol": 60,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "오븐기추천",
-   "vol": 60,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "가정용생선구이",
-   "vol": 60,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "스텐토스터기",
-   "vol": 60,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "렌지오븐",
-   "vol": 60,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "쿠쿠에어프라이어오븐형",
-   "vol": 60,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "전자레인지15L",
-   "vol": 60,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "전자레인지브랜드",
-   "vol": 60,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "소형웍",
-   "vol": 60,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "홈쇼핑프라이팬",
-   "vol": 60,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "신축성잠옷",
-   "vol": 55,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "회전구이기계",
-   "vol": 55,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "에어프라이어1위",
-   "vol": 55,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "국내산에어프라이어",
-   "vol": 55,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "스텐냄비304",
-   "vol": 55,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "스텐냄비편수",
-   "vol": 55,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "60대잠옷",
-   "vol": 55,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "9부잠옷",
-   "vol": 55,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "50대잠옷",
-   "vol": 55,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "고등학생잠옷",
-   "vol": 55,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "가스렌지용냄비",
-   "vol": 55,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "맘커플잠옷",
-   "vol": 55,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "엄마아기잠옷",
-   "vol": 55,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "유아모달잠옷",
-   "vol": 55,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "포스코냄비",
-   "vol": 55,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "작은전자렌지",
-   "vol": 55,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "전자렌지가격비교",
-   "vol": 55,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "무쇠주물웍",
-   "vol": 55,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "세라믹후라이팬추천",
-   "vol": 55,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "후라이팬가격",
-   "vol": 55,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "5060옷",
-   "vol": 50,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "주방냄비세트",
-   "vol": 50,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "올스텐스팀에어프라이어",
-   "vol": 50,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "에어프라이기스텐",
-   "vol": 50,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "에어프라이어대용량추천",
-   "vol": 50,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "더블히팅에어프라이어",
-   "vol": 50,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "에어프라이기순위",
-   "vol": 50,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "에어프라이어판매순위",
-   "vol": 50,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "16편수냄비",
-   "vol": 50,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "스텐편수",
-   "vol": 50,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "눌러붙지않는냄비",
-   "vol": 50,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "로브파자마",
-   "vol": 50,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "인덕션용스텐냄비",
-   "vol": 50,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "토스트기기",
-   "vol": 50,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "냄비웍",
-   "vol": 50,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "마스터쿡",
-   "vol": 50,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "전자레인지20",
-   "vol": 50,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "스테인레스프라이팬",
-   "vol": 50,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "튀김웍",
-   "vol": 50,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "스팀냄비",
-   "vol": 50,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "에어프라이기올스텐",
-   "vol": 45,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "에어프라이어크기",
-   "vol": 45,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "좋은냄비",
-   "vol": 45,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "해피콜티타늄냄비",
-   "vol": 45,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "흰색냄비",
-   "vol": 45,
-   "comp": "낮음",
-   "hint": false
-  },
-  {
-   "kw": "통7중냄비",
-   "vol": 45,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "가벼운냄비세트",
-   "vol": 45,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "안타는냄비",
-   "vol": 45,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "질좋은잠옷",
-   "vol": 45,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "핑크색잠옷",
-   "vol": 45,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "빨간체크잠옷",
-   "vol": 45,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "백종원냄비",
-   "vol": 45,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "좋은잠옷",
-   "vol": 45,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "캡스톤냄비",
-   "vol": 45,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "스텐304곰솥",
-   "vol": 45,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "쉐프윈304",
-   "vol": 45,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "알라딘냄비20",
-   "vol": 45,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "쿠쉐프냄비세트",
-   "vol": 45,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "포스코스텐냄비",
-   "vol": 45,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "미니광파오븐",
-   "vol": 45,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "사각냄비세트",
-   "vol": 45,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "AMT와이드팬",
-   "vol": 45,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "식당냄비",
-   "vol": 45,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "수입후라이팬",
-   "vol": 45,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "인덕션웍추천",
-   "vol": 45,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "좋은후라이팬",
-   "vol": 45,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "AMT스텐후라이팬",
-   "vol": 45,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "오븐형에어프라이기추천",
-   "vol": 40,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "멀티에어프라이어",
-   "vol": 40,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "올스텐오븐에어프라이어",
-   "vol": 40,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "에어프라이어스팀청소",
-   "vol": 40,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "팝업토스터기",
-   "vol": 40,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "20L오븐",
-   "vol": 40,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "오븐40L",
-   "vol": 40,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "소형전자레인지추천",
-   "vol": 40,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "전자레인지25",
-   "vol": 40,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "전자레인지40L",
-   "vol": 40,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "전자렌지23리터",
-   "vol": 40,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "가족홈웨어",
-   "vol": 35,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "올스텐에어프라이",
-   "vol": 35,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "소형에어프라이어추천",
-   "vol": 35,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "5L에어프라이어",
-   "vol": 35,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "에어프라이어1인",
-   "vol": 35,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "에어프라이어식기세척기",
-   "vol": 35,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "에어프라이어2단",
-   "vol": 35,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "제빵오븐추천",
-   "vol": 35,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "스팀에어프라이기추천",
-   "vol": 35,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "IH냄비세트",
-   "vol": 35,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "예쁜냄비세트",
-   "vol": 35,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "손잡이분리냄비세트",
-   "vol": 35,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "스텐인덕션냄비",
-   "vol": 35,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "시샘냄비",
-   "vol": 35,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "검정잠옷",
-   "vol": 35,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "집옷",
-   "vol": 35,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "멀티핸들냄비",
-   "vol": 35,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "바스켓에어프라이기",
-   "vol": 35,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "60수파자마",
-   "vol": 35,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "빈티지잠옷",
-   "vol": 35,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "남녀공용파자마",
-   "vol": 35,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "초록색잠옷",
-   "vol": 35,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "신혼부부냄비추천",
-   "vol": 35,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "1인가구냄비",
-   "vol": 35,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "1구토스트기",
-   "vol": 35,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "넘치지않는냄비",
-   "vol": 35,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "CORNINGWARE",
-   "vol": 35,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "스테인레스냄비인덕션",
-   "vol": 35,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "스텐냄비세트추천",
-   "vol": 35,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "광파오븐렌지추천",
-   "vol": 35,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "오븐렌지추천",
-   "vol": 35,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "결혼기념일부모님선물",
-   "vol": 35,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "쿠쿠오븐형에어프라이기",
-   "vol": 35,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "인덕션스텐냄비세트",
-   "vol": 35,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "해피콜플렉스",
-   "vol": 35,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "광파워오븐",
-   "vol": 35,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "실버전자레인지",
-   "vol": 35,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "전자렌지20리터",
-   "vol": 35,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "달라붙지않는후라이팬",
-   "vol": 35,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "무쇠스테이크팬",
-   "vol": 35,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "어린이모달잠옷",
-   "vol": 35,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "미니에어프라이어오븐",
-   "vol": 30,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "스테나에어프레셔",
-   "vol": 30,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "에어프라이어투명",
-   "vol": 30,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "가성비에어프라이기",
-   "vol": 30,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "에어프라이기레시피",
-   "vol": 30,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "오븐겸용에어프라이어",
-   "vol": 30,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "오븐프라이어",
-   "vol": 30,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "업소용에어프라이기",
-   "vol": 30,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "열선없는에어프라이어",
-   "vol": 30,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "가성비냄비세트",
-   "vol": 30,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "손잡이분리형냄비",
-   "vol": 30,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "광파오븐전자렌지",
-   "vol": 30,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "에어프라이어겸용전자레인지",
-   "vol": 30,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "인덕션용냄비세트추천",
-   "vol": 30,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "한일스텐레스올파이브",
-   "vol": 30,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "식당용냄비",
-   "vol": 30,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "쿠쉐프프라이팬",
-   "vol": 30,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "오븐60L",
-   "vol": 30,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "디지털전자레인지",
-   "vol": 30,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "전자레인지다이얼식",
-   "vol": 30,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "초미니전자렌지",
-   "vol": 30,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "리큅오븐형에어프라이어",
-   "vol": 25,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "스텐에어프라이어추천",
-   "vol": 25,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "에어프라이어찜기",
-   "vol": 25,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "올스텐에어프라이어오븐",
-   "vol": 25,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "국민에어프라이어",
-   "vol": 25,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "에어프라이어7리터",
-   "vol": 25,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "화이트에어프라이어",
-   "vol": 25,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "오븐식에어프라이어",
-   "vol": 25,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "스텐에어프라이",
-   "vol": 25,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "2단에어프라이어",
-   "vol": 25,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "에어프라이어사각",
-   "vol": 25,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "20L에어프라이어",
-   "vol": 25,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "해피콜편수",
-   "vol": 25,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "국산인덕션냄비",
-   "vol": 25,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "테팔16CM",
-   "vol": 25,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "화이트후라이팬",
-   "vol": 25,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "고급스텐냄비",
-   "vol": 25,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "네이비잠옷",
-   "vol": 25,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "블랙파자마",
-   "vol": 25,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "올스텐바스켓에어프라이어",
-   "vol": 25,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "올스텐에어프라이어바스켓",
-   "vol": 25,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "선물용잠옷",
-   "vol": 25,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "40대잠옷",
-   "vol": 25,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "엄마파자마",
-   "vol": 25,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "오가닉파자마",
-   "vol": 25,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "고급커플잠옷",
-   "vol": 25,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "1구토스터기",
-   "vol": 25,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "예쁜토스트기",
-   "vol": 25,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "토스트기오븐",
-   "vol": 25,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "엔유씨전기그릴",
-   "vol": 25,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "리퍼냄비",
-   "vol": 25,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "퀸센스댄디",
-   "vol": 25,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "예쁜전골냄비",
-   "vol": 25,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "스텐레스냄비세트",
-   "vol": 25,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "휘슬러냄비5종",
-   "vol": 25,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "빵토스트기",
-   "vol": 25,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "빵집오븐",
-   "vol": 25,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "피자전기오븐",
-   "vol": 25,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "광파레인지",
-   "vol": 25,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "오븐30L",
-   "vol": 25,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "AMT궁중팬",
-   "vol": 25,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "광파오븐레시피",
-   "vol": 25,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "17L전자레인지",
-   "vol": 25,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "전자레인지블랙",
-   "vol": 25,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "전자레인지비교",
-   "vol": 25,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "전자레인지터치식",
-   "vol": 25,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "인덕션주물후라이팬",
-   "vol": 25,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "코팅웍추천",
-   "vol": 25,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "316티타늄",
-   "vol": 25,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "쌀꽃요거트",
-   "vol": 25,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "오븐사이즈",
-   "vol": 20,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "에어프라이어기추천",
-   "vol": 20,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "에어프라이어4리터",
-   "vol": 20,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "올스텐오븐형에어프라이어",
-   "vol": 20,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "2단오븐",
-   "vol": 20,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "프리미엄파자마",
-   "vol": 20,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "어르신홈웨어",
-   "vol": 20,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "가성비토스트기",
-   "vol": 20,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "아놀론",
-   "vol": 20,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "오븐레시피",
-   "vol": 20,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "미니전자레인지추천",
-   "vol": 20,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "신혼전자레인지",
-   "vol": 20,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "12L에어프라이어",
-   "vol": 15,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "식당오븐",
-   "vol": 15,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "올스테인레스에어프라이어",
-   "vol": 15,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "에어프라이어304",
-   "vol": 15,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "1인용에어프라이기",
-   "vol": 15,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "304에어프라이어",
-   "vol": 15,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "에어프라이어화이트",
-   "vol": 15,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "30L에어프라이어",
-   "vol": 15,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "3L에어프라이어",
-   "vol": 15,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "7L에어프라이어",
-   "vol": 15,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "7리터에어프라이어",
-   "vol": 15,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "8L에어프라이어",
-   "vol": 15,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "가정용에어프라이기",
-   "vol": 15,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "에어프라이기4L",
-   "vol": 15,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "에어프라이기가성비",
-   "vol": 15,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "에어프라이어1인가구",
-   "vol": 15,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "에어프라이어3.5L",
-   "vol": 15,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "에어프라이어자취",
-   "vol": 15,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "에어프라이어토스터",
-   "vol": 15,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "에어후라이추천",
-   "vol": 15,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "예쁜에어프라이기",
-   "vol": 15,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "자취방에어프라이기",
-   "vol": 15,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "자취생에어프라이어추천",
-   "vol": 15,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "스텐레스에어프라이어",
-   "vol": 15,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "대용량에어프라이어오븐",
-   "vol": 15,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "대용량오븐형에어프라이어",
-   "vol": 15,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "오븐겸용에어프라이기",
-   "vol": 15,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "올스텐에어프라이어오븐형",
-   "vol": 15,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "스팀형에어프라이어",
-   "vol": 15,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "스텐304에어프라이어",
-   "vol": 15,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "식기세척기에어프라이어",
-   "vol": 15,
-   "comp": "낮음",
-   "hint": false
-  },
-  {
-   "kw": "에어프라이오븐형",
-   "vol": 15,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "에어프라이어강화유리",
-   "vol": 15,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "열선비노출에어프라이어",
-   "vol": 15,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "오븐형에어프라이어대용량",
-   "vol": 15,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "청소쉬운에어프라이기",
-   "vol": 15,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "투명에어프라이기",
-   "vol": 15,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "에어프라이어대여",
-   "vol": 15,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "20리터에어프라이어",
-   "vol": 15,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "에어프라이어20리터",
-   "vol": 15,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "오븐형스팀에어프라이어",
-   "vol": 15,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "자취생냄비세트",
-   "vol": 15,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "테팔공식",
-   "vol": 15,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "친구잠옷",
-   "vol": 15,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "자취냄비세트",
-   "vol": 15,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "통5중냄비추천",
-   "vol": 15,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "깅엄체크잠옷",
-   "vol": 15,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "노브라실내복",
-   "vol": 15,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "파자마매장",
-   "vol": 15,
-   "comp": "낮음",
-   "hint": false
-  },
-  {
-   "kw": "77잠옷",
-   "vol": 15,
-   "comp": "낮음",
-   "hint": false
-  },
-  {
-   "kw": "대용량바스켓에어프라이어",
-   "vol": 15,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "스텐바스켓에어프라이어",
-   "vol": 15,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "잠옷전문",
-   "vol": 15,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "잠옷쇼핑몰추천",
-   "vol": 15,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "지지미파자마",
-   "vol": 15,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "20대잠옷",
-   "vol": 15,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "홈웨어투피스",
-   "vol": 15,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "파자마사이트",
-   "vol": 15,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "이쁜파자마",
-   "vol": 15,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "신혼여행커플잠옷",
-   "vol": 15,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "가성비인덕션냄비",
-   "vol": 15,
-   "comp": "낮음",
-   "hint": false
-  },
-  {
-   "kw": "제빵기기",
-   "vol": 15,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "통오중냄비",
-   "vol": 15,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "스테인리스토스트기",
-   "vol": 15,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "스팀미니오븐",
-   "vol": 15,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "패밀리홈웨어",
-   "vol": 15,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "테팔멀티핸들",
-   "vol": 15,
-   "comp": "낮음",
-   "hint": false
-  },
-  {
-   "kw": "냄비홈쇼핑",
-   "vol": 15,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "쉐프드테이블",
-   "vol": 15,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "쉐프윈316냄비세트",
-   "vol": 15,
-   "comp": "낮음",
-   "hint": false
-  },
-  {
-   "kw": "스테인레스316냄비",
-   "vol": 15,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "쿠쉐프통5중",
-   "vol": 15,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "통냄비",
-   "vol": 15,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "엔유씨압력쿠커",
-   "vol": 15,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "매장용오븐",
-   "vol": 15,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "테팔6X언리미티드",
-   "vol": 15,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "45L오븐",
-   "vol": 15,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "60L오븐",
-   "vol": 15,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "80L오븐",
-   "vol": 15,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "오븐80L",
-   "vol": 15,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "오븐랜지",
-   "vol": 15,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "제과용오븐",
-   "vol": 15,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "인덕션팟",
-   "vol": 15,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "자취전자레인지추천",
-   "vol": 15,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "전자레인지800W",
-   "vol": 15,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "전자레인지자취",
-   "vol": 15,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "전자레인지전자식",
-   "vol": 15,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "전자레인지타이머",
-   "vol": 15,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "전자레인지흰색",
-   "vol": 15,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "가정용후라이팬",
-   "vol": 15,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "고기굽는프라이팬",
-   "vol": 15,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "킨델후라이팬",
-   "vol": 15,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "신혼파자마",
-   "vol": 15,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "교환선물",
-   "vol": 10,
    "comp": "높음",
    "hint": true
   },
   {
-   "kw": "LAF-MO1208",
+   "kw": "루톤헤어토닉",
+   "vol": 360,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "맥주기계",
+   "vol": 360,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "맥주제조기",
+   "vol": 360,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "흑곡샴푸",
+   "vol": 350,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "클로로겐산",
+   "vol": 350,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "상체살빼기",
+   "vol": 350,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "살빼는운동",
+   "vol": 350,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "생맥주디스펜서",
+   "vol": 350,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "고양이낚시대리필",
+   "vol": 340,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "손주름핸드크림",
+   "vol": 330,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "카인드스텝",
+   "vol": 330,
+   "comp": "낮음",
+   "hint": true
+  },
+  {
+   "kw": "다이어트프로그램",
+   "vol": 330,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "하이네켄생맥주",
+   "vol": 330,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "윗잉",
+   "vol": 320,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "실크테라피본드앤리페어",
+   "vol": 320,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "가르니시아",
+   "vol": 320,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "가르시니아먹는법",
+   "vol": 320,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "녹차추출물",
+   "vol": 320,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "닥터티니",
+   "vol": 310,
+   "comp": "중간",
+   "hint": true
+  },
+  {
+   "kw": "글램쿡",
+   "vol": 310,
+   "comp": "중간",
+   "hint": true
+  },
+  {
+   "kw": "듀록목살",
+   "vol": 310,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "ROOTON",
+   "vol": 300,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "한국콜마선크림",
+   "vol": 300,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "올리브영무기자차선크림",
+   "vol": 300,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "다이어트보조식품",
+   "vol": 300,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "체지방감소",
+   "vol": 300,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "닥터메인유",
+   "vol": 300,
+   "comp": "중간",
+   "hint": true
+  },
+  {
+   "kw": "카이쿠라",
+   "vol": 300,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "온천수미스트",
+   "vol": 290,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "컷슬린",
+   "vol": 290,
+   "comp": "중간",
+   "hint": true
+  },
+  {
+   "kw": "GRN초록이",
+   "vol": 290,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "가르시니아다이어트",
+   "vol": 290,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "HCA",
+   "vol": 290,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "탠저린생리대",
+   "vol": 290,
+   "comp": "낮음",
+   "hint": true
+  },
+  {
+   "kw": "고양이카샤카샤",
+   "vol": 290,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "올리브영선크림순위",
+   "vol": 280,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "효과좋은다이어트보조제",
+   "vol": 280,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "다이어트제품",
+   "vol": 280,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "술디스펜서",
+   "vol": 280,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "남자다이어트",
+   "vol": 270,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "체지방빼기",
+   "vol": 270,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "골드카뮤트",
+   "vol": 270,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "생맥주케그",
+   "vol": 270,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "네츄럴랩",
+   "vol": 270,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "체지방감소보조제",
+   "vol": 260,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "체지방분해",
+   "vol": 260,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "촉촉페스츄리오징어",
+   "vol": 260,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "엘지홈브루",
+   "vol": 260,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "펫캠추천",
+   "vol": 260,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "홀리데이키친",
+   "vol": 250,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "사무실미스트",
+   "vol": 250,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "코페르때국물",
+   "vol": 240,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "녹차다이어트",
+   "vol": 240,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "내살을부탁해",
+   "vol": 240,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "남성다이어트보조제",
+   "vol": 240,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "캠핑용품사이트",
+   "vol": 240,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "캠핑주방용품",
+   "vol": 240,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "캠핑에미치다",
+   "vol": 240,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "리리엘",
+   "vol": 240,
+   "comp": "중간",
+   "hint": true
+  },
+  {
+   "kw": "효소분말",
+   "vol": 230,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "코페르핸드밤",
+   "vol": 220,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "히알루론산미스트",
+   "vol": 220,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "가르시니아캄보지아추출물",
+   "vol": 220,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "내장비만",
+   "vol": 220,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "혈당스틱",
+   "vol": 220,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "생맥주통",
+   "vol": 220,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "캠핑보냉백",
+   "vol": 220,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "예민한장",
+   "vol": 220,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "POECCTV",
+   "vol": 220,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "고양이깃털장난감",
+   "vol": 220,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "코페르선크림",
+   "vol": 210,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "체지방감소영양제",
+   "vol": 210,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "탄수화물차단제",
+   "vol": 210,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "다이어트가르시니아",
+   "vol": 210,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "식욕억제차",
+   "vol": 210,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "곡물효소프로바이오틱스",
+   "vol": 210,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "아사히생맥주기계",
+   "vol": 210,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "생맥주잔",
+   "vol": 210,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "HILOOK",
+   "vol": 210,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "카샤카샤붕붕",
+   "vol": 210,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "체지방분해제",
+   "vol": 205,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "광미스트",
+   "vol": 200,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "가르시니아효과",
+   "vol": 200,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "기네스생맥주기계",
+   "vol": 200,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "고양이강아지풀",
+   "vol": 200,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "단기다이어트보조제",
+   "vol": 195,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "코페르SOS",
+   "vol": 190,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "잇윙",
+   "vol": 190,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "연예인다이어트보조제",
+   "vol": 190,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "복부다이어트",
+   "vol": 190,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "워터믹스",
+   "vol": 190,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "운동보조제",
+   "vol": 190,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "장디톡스",
+   "vol": 190,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "BIONEER",
+   "vol": 190,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "팻캠",
+   "vol": 190,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "휴대용CCTV",
+   "vol": 190,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "지방분해알약",
+   "vol": 185,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "코페르시그니처앰플",
+   "vol": 180,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "효과좋은단기간다이어트",
+   "vol": 180,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "체지방줄이는식단",
+   "vol": 180,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "50대다이어트방법",
+   "vol": 180,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "효소곡물발효효소",
+   "vol": 180,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "리버스탭",
+   "vol": 180,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "캠핑크리스마스",
+   "vol": 180,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "바베큐용고기",
+   "vol": 180,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "코페르오일드롭",
+   "vol": 170,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "핸드선크림",
+   "vol": 170,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "미백핸드크림",
+   "vol": 170,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "손주름크림",
+   "vol": 170,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "다이어트보조제내돈내산",
+   "vol": 170,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "다이어트센터",
+   "vol": 170,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "남자체지방",
+   "vol": 170,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "체지방다이어트",
+   "vol": 170,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "쾌변주스",
+   "vol": 170,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "물에타먹는다이어트",
+   "vol": 170,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "비어테크",
+   "vol": 170,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "빌라쥬11팩토리",
+   "vol": 170,
+   "comp": "낮음",
+   "hint": true
+  },
+  {
+   "kw": "카테킨다이어트",
+   "vol": 160,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "비글로어",
+   "vol": 160,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "효소식품",
+   "vol": 160,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "LG맥주제조기",
+   "vol": 160,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "가을글램핑",
+   "vol": 160,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "REOLINK",
+   "vol": 160,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "코페르큐리페어",
+   "vol": 150,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "선크림대용량",
+   "vol": 150,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "중학생다이어트",
+   "vol": 150,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "중년뱃살",
+   "vol": 150,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "갱년기다이어트보조제",
+   "vol": 150,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "보조제",
+   "vol": 150,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "차전자피가르시니아",
+   "vol": 150,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "소화효소제추천",
+   "vol": 150,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "생맥주냉장고",
+   "vol": 150,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "루어캣",
+   "vol": 150,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "코페르핸드크림",
+   "vol": 145,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "주름개선핸드크림",
+   "vol": 140,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "지알앤",
+   "vol": 140,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "탄수화물분해",
+   "vol": 140,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "디톡스환",
+   "vol": 140,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "단식다이어트",
+   "vol": 140,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "TAPOC500",
+   "vol": 140,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "코페르비비",
+   "vol": 130,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "코페르앰플",
+   "vol": 130,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "임산부미스트",
+   "vol": 130,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "에몬트",
+   "vol": 130,
+   "comp": "낮음",
+   "hint": true
+  },
+  {
+   "kw": "힐조",
+   "vol": 130,
+   "comp": "중간",
+   "hint": true
+  },
+  {
+   "kw": "지방분해제",
+   "vol": 130,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "내장지방제거",
+   "vol": 130,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "다이어트건강기능식품",
+   "vol": 130,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "10키로감량",
+   "vol": 130,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "다이어트샵",
+   "vol": 130,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "혈당건강바나바",
+   "vol": 130,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "차전자피다이어트",
+   "vol": 130,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "탄수화물효소",
+   "vol": 130,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "가을캠핑장",
+   "vol": 130,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "에프엔바이오",
+   "vol": 130,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "코페르크림",
+   "vol": 120,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "코페르팩투폼",
+   "vol": 120,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "팩투폼",
+   "vol": 120,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "체지방감량",
+   "vol": 120,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "중년여성다이어트",
+   "vol": 120,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "기초대사량영양제",
+   "vol": 120,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "체중관리",
+   "vol": 120,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "생맥주기계대여",
+   "vol": 120,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "맥주만들기",
+   "vol": 120,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "캠핑카용품",
+   "vol": 120,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "넛데이즈",
+   "vol": 120,
+   "comp": "낮음",
+   "hint": true
+  },
+  {
+   "kw": "예스카모",
+   "vol": 120,
+   "comp": "중간",
+   "hint": true
+  },
+  {
+   "kw": "야외무선CCTV",
+   "vol": 120,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "네츄럴랩사료",
+   "vol": 120,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "설채현간식",
+   "vol": 120,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "어스배스",
+   "vol": 120,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "그린스토아",
+   "vol": 120,
+   "comp": "중간",
+   "hint": true
+  },
+  {
+   "kw": "코페르화장품",
+   "vol": 110,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "보타닉샴푸",
+   "vol": 110,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "기능성핸드크림",
+   "vol": 110,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "등살빼기",
+   "vol": 110,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "에버핏다이어트",
+   "vol": 110,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "잔티바발포비타민",
+   "vol": 110,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "다이어트캡슐",
+   "vol": 110,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "다이어트비타민",
+   "vol": 110,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "고급맥주잔",
+   "vol": 110,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "선핸드크림",
+   "vol": 100,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "GRN다이어트",
+   "vol": 100,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "다이어트컷",
+   "vol": 100,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "지방컷팅제",
+   "vol": 100,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "체지방분해보조제",
+   "vol": 100,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "탄수화물억제제",
+   "vol": 100,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "리셋다이어트",
+   "vol": 100,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "체지방약",
+   "vol": 100,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "호르몬다이어트",
+   "vol": 100,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "단기간다이어트식단",
+   "vol": 100,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "후코잔틴",
+   "vol": 100,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "하체다이어트",
+   "vol": 100,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "살빠지는효소",
+   "vol": 100,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "카무트브랜드밀효소골드",
+   "vol": 100,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "업소용디스펜서",
+   "vol": 100,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "맥주냉각기",
+   "vol": 100,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "캠핑가구",
+   "vol": 100,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "CCTV커버",
+   "vol": 100,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "네롤리미스트",
+   "vol": 90,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "핑크원더미스트",
+   "vol": 90,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "컷팅제",
+   "vol": 90,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "다이어트관리",
+   "vol": 90,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "해독환",
+   "vol": 90,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "탄수화물다이어트",
+   "vol": 90,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "남자뱃살빼는약",
+   "vol": 90,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "가르시니아유산균",
+   "vol": 90,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "뱃살제거",
+   "vol": 90,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "살얼음냉장고",
+   "vol": 90,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "캠핑용품쇼핑몰",
+   "vol": 90,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "체지방감소가르시니아",
+   "vol": 85,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "고양이자동낚시대",
+   "vol": 85,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "블랙셀",
+   "vol": 80,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "비타민미스트",
+   "vol": 80,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "MEDITREE",
+   "vol": 80,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "헬스컷",
+   "vol": 80,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "녹차카테킨효능",
+   "vol": 80,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "가르시아효과",
+   "vol": 80,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "체지방컷",
+   "vol": 80,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "가르시아나",
+   "vol": 80,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "다이어트비대면",
+   "vol": 80,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "한혜진다이어트",
+   "vol": 80,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "아모레퍼시픽다이어트",
+   "vol": 80,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "종아리살빼기",
+   "vol": 80,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "고구마효소",
+   "vol": 80,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "캠핑맥주잔",
+   "vol": 80,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "호시자키디스펜서",
+   "vol": 80,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "블루투스CCTV",
+   "vol": 80,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "IMOU",
+   "vol": 80,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "닥터메인유포스파티딜세린",
+   "vol": 80,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "식스스텝",
+   "vol": 80,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "펫햄프",
+   "vol": 80,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "50대다이어트보조제",
+   "vol": 75,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "CHERRYKOKO",
+   "vol": 75,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "코페르솔루션크림",
+   "vol": 70,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "캡슐미스트",
+   "vol": 70,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "체지방보조제",
+   "vol": 70,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "체지방감소건강기능식품",
+   "vol": 70,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "카테킨바나바",
+   "vol": 70,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "미국다이어트보조제",
+   "vol": 70,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "칼로리커트",
+   "vol": 70,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "비비랩다이어트",
+   "vol": 70,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "발포다이어트",
+   "vol": 70,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "그린빈커피",
+   "vol": 70,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "가정용맥주디스펜서",
+   "vol": 70,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "단체글램핑장",
+   "vol": 70,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "태양광무선CCTV",
+   "vol": 70,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "카탈리시스",
+   "vol": 70,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "제비꽃샴푸",
+   "vol": 65,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "GRN분홍이",
+   "vol": 65,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "체지방컷팅",
+   "vol": 65,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "그린몬스터녹차카테킨",
+   "vol": 65,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "내장지방약",
+   "vol": 65,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "시크벨",
+   "vol": 65,
+   "comp": "낮음",
+   "hint": true
+  },
+  {
+   "kw": "코스맥스선크림",
+   "vol": 60,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "펩타이드미스트",
+   "vol": 60,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "홈쇼핑썬크림",
+   "vol": 60,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "남성용미스트",
+   "vol": 60,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "GRN분홍이초록이",
+   "vol": 60,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "녹차카테킨다이어트",
+   "vol": 60,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "다이어트보조",
+   "vol": 60,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "체지방관리",
+   "vol": 60,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "복부비만다이어트",
+   "vol": 60,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "다이어트업체",
+   "vol": 60,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "인슐린다이어트",
+   "vol": 60,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "가정용맥주기계",
+   "vol": 60,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "미큐어",
+   "vol": 60,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "솔로스",
+   "vol": 60,
+   "comp": "낮음",
+   "hint": true
+  },
+  {
+   "kw": "바이오젠트라",
+   "vol": 60,
+   "comp": "중간",
+   "hint": true
+  },
+  {
+   "kw": "코페르멀티밤",
+   "vol": 55,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "아카셀",
+   "vol": 55,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "뿌리는마스크팩",
+   "vol": 55,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "가르시니아보조제",
+   "vol": 55,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "탄수화물컷",
+   "vol": 55,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "올영다이어트",
+   "vol": 55,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "젤리다이어트",
+   "vol": 55,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "변비다이어트",
+   "vol": 55,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "고양이장난감정리",
+   "vol": 55,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "핸드썬크림",
+   "vol": 50,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "커팅제",
+   "vol": 50,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "다이어트보조제효과",
+   "vol": 50,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "잔티바",
+   "vol": 50,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "남성다이어트보조제추천",
+   "vol": 50,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "카무트효소프리미엄",
+   "vol": 50,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "수제맥주제조기",
+   "vol": 50,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "리버스텝",
+   "vol": 50,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "수제맥주기계",
+   "vol": 50,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "호시자키맥주디스펜서",
+   "vol": 50,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "생맥주기계렌탈",
+   "vol": 50,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "닥터메인유콘드로이친",
+   "vol": 50,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "펫츠루트",
+   "vol": 50,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "고양이막대장난감",
+   "vol": 50,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "콜라겐미스트추천",
+   "vol": 45,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "다이어트식욕억제",
+   "vol": 45,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "당뇨보조식품",
+   "vol": 45,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "고구마맛효소",
+   "vol": 45,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "카무트브랜드밀발효효소",
+   "vol": 45,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "맥주만드는기계",
+   "vol": 45,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "루어캣스크래쳐리필",
+   "vol": 45,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "체질다이어트",
+   "vol": 40,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "체지방감량보조제",
+   "vol": 40,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "다이어트건강식품",
+   "vol": 40,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "기초대사량다이어트",
+   "vol": 40,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "사이클다이어트",
+   "vol": 40,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "60대다이어트",
+   "vol": 40,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "남자다이어트보조제추천",
+   "vol": 40,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "중년여성뱃살",
+   "vol": 40,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "비타민차",
+   "vol": 40,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "다이어트혈당",
+   "vol": 40,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "본아페티유산균",
+   "vol": 40,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "생맥주탭",
+   "vol": 40,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "캠핑감성용품",
+   "vol": 40,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "혜경찬",
+   "vol": 35,
+   "comp": "낮음",
+   "hint": true
+  },
+  {
+   "kw": "코페르때꾹물",
+   "vol": 35,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "광택미스트",
+   "vol": 35,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "뿌리는화장품",
+   "vol": 35,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "누타",
+   "vol": 35,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "SPF핸드크림",
+   "vol": 35,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "백탁없는무기자차선크림",
+   "vol": 35,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "병원선크림",
+   "vol": 35,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "썬크림알러지",
+   "vol": 35,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "식전다이어트보조제",
+   "vol": 35,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "탄수화물컷팅",
+   "vol": 35,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "체지방컷팅제추천",
+   "vol": 35,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "체중감량보조제",
+   "vol": 35,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "뱃살다이어트보조제",
+   "vol": 35,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "가르시니아차전자피",
+   "vol": 35,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "체중조절",
+   "vol": 35,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "바나바잎다이어트",
+   "vol": 35,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "혈당억제제",
+   "vol": 35,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "살빠지는음료",
+   "vol": 35,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "하이생녹차로빼",
+   "vol": 35,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "본아페티기관지",
+   "vol": 35,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "본아페티영양제",
+   "vol": 35,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "롱검",
+   "vol": 35,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "LG생맥주기계",
+   "vol": 35,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "캠핑음식사이트",
+   "vol": 35,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "금강아지",
+   "vol": 35,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "고양이실리콘장난감",
+   "vol": 35,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "UV핸드크림",
+   "vol": 30,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "체지방커팅제",
+   "vol": 30,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "내장지방다이어트",
+   "vol": 30,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "다이어트브랜드",
+   "vol": 30,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "오늘은그린커피빈",
+   "vol": 30,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "남성다이어트",
+   "vol": 30,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "좋은습관애사비",
+   "vol": 30,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "그린커피빈다이어트",
+   "vol": 30,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "본아페티브레스캡스",
+   "vol": 30,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "윙잇고객센터",
+   "vol": 25,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "잉윗",
+   "vol": 25,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "코페르카밍오션선크림",
+   "vol": 25,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "기미미스트",
+   "vol": 25,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "코페르프리미엄브릴리언트미스트",
+   "vol": 25,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "선비비크림",
+   "vol": 25,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "NMN핸드크림",
+   "vol": 25,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "무기자차선로션",
+   "vol": 25,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "자극없는선크림",
+   "vol": 25,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "자외선크림",
+   "vol": 25,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "하체다이어트보조제",
+   "vol": 25,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "탄수화물억제",
+   "vol": 25,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "칼로리컷팅",
+   "vol": 25,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "수용성가르시니아",
+   "vol": 25,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "가르시아캄보지아",
+   "vol": 25,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "커피빈다이어트",
+   "vol": 25,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "식욕억제다이어트",
+   "vol": 25,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "올리브영보조제",
+   "vol": 25,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "내돈내산다이어트",
+   "vol": 25,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "지방컷",
+   "vol": 25,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "다이어트컷팅",
+   "vol": 25,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "내장지방보조제",
+   "vol": 25,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "닥터다이어트",
+   "vol": 25,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "세라컷",
+   "vol": 25,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "비비랩혈당컷",
+   "vol": 25,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "비비랩사이클다이어트",
+   "vol": 25,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "돌외에빠지다",
+   "vol": 25,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "하체비만보조제",
+   "vol": 25,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "혈당관리다이어트",
+   "vol": 25,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "효소제품",
+   "vol": 25,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "비타민마을곡물효소프로바이오틱스",
+   "vol": 25,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "호프기계",
+   "vol": 25,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "맥주따르는기계",
+   "vol": 25,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "업소용생맥주",
+   "vol": 25,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "고양이장난감세트",
+   "vol": 25,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "고양이스틱장난감",
+   "vol": 25,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "BB선크림",
+   "vol": 20,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "다이어트건기식",
+   "vol": 20,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "건강기능식품다이어트",
+   "vol": 20,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "효과적인다이어트",
+   "vol": 20,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "그린커피빈추출물",
+   "vol": 20,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "다이어트원료",
+   "vol": 20,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "WINGEAT",
+   "vol": 15,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "화이트닝미스트",
+   "vol": 15,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "핸드크림선크림",
+   "vol": 15,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "비타민C스프레이",
+   "vol": 15,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "화이트닝핸드크림",
+   "vol": 15,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "손티에이징",
+   "vol": 15,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "튤립핸드크림",
+   "vol": 15,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "하이뷰독서대",
+   "vol": 15,
+   "comp": "중간",
+   "hint": true
+  },
+  {
+   "kw": "메디트리공식스토어",
+   "vol": 15,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "초록이액티브클린",
+   "vol": 15,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "GRN초록이분홍이",
+   "vol": 15,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "다이어트초록이",
+   "vol": 15,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "초록이다이어트",
+   "vol": 15,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "초록이슬림밸런스",
+   "vol": 15,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "초록이시즌4",
+   "vol": 15,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "분홍이슬림밸런스",
+   "vol": 15,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "슬림밸런스",
+   "vol": 15,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "지알엔분홍이",
+   "vol": 15,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "지방분해성분",
+   "vol": 15,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "가르시니아HCA",
+   "vol": 15,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "가르시니아추출물",
+   "vol": 15,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "다이어트컷팅제",
+   "vol": 15,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "칼로리커팅제",
+   "vol": 15,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "탄수화물커팅제",
+   "vol": 15,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "탄수화물흡수억제",
+   "vol": 15,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "경남제약리셋다이어트",
+   "vol": 15,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "식후다이어트",
+   "vol": 15,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "가르시니아함량",
+   "vol": 15,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "카테킨가르시니아",
+   "vol": 15,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "체중조절식품",
+   "vol": 15,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "홈다이어트",
+   "vol": 15,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "천연식욕억제",
+   "vol": 15,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "뱃살체지방",
+   "vol": 15,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "지방커팅",
+   "vol": 15,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "녹차추출물다이어트",
+   "vol": 15,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "콜라겐다이어트",
+   "vol": 15,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "다이어트식품쇼핑몰",
+   "vol": 15,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "다이어트콜라겐",
+   "vol": 15,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "가르시니아가루",
+   "vol": 15,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "혈액순환다이어트",
+   "vol": 15,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "혈당케어다이어트",
+   "vol": 15,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "그린빈다이어트",
+   "vol": 15,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "혈당스파이크다이어트",
+   "vol": 15,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "발포가르시니아",
+   "vol": 15,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "칼로리컷트",
+   "vol": 15,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "타먹는다이어트",
+   "vol": 15,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "다이어트패키지",
+   "vol": 15,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "혈당케어바나바잎",
+   "vol": 15,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "바나바잎추출",
+   "vol": 15,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "잔티젠내돈내산",
+   "vol": 15,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "발포비타민다이어트",
+   "vol": 15,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "아모레다이어트",
+   "vol": 15,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "클로로겐산커피",
+   "vol": 15,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "다이어트식이요법",
+   "vol": 15,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "율무원액",
+   "vol": 15,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "애플페논다이어트",
+   "vol": 15,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "독일산비타민",
+   "vol": 15,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "숙면다이어트",
+   "vol": 15,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "녹차로빼",
+   "vol": 15,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "브레스캡스",
+   "vol": 15,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "효소고구마맛",
+   "vol": 15,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "효소분해",
+   "vol": 15,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "효소스틱",
+   "vol": 15,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "캐나다카무트",
+   "vol": 15,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "효소선물세트",
+   "vol": 15,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "맥주기계대여",
+   "vol": 15,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "맥주슬러시기계",
+   "vol": 15,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "생맥주머신",
+   "vol": 15,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "살얼음맥주기계",
+   "vol": 15,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "얼음맥주기계",
+   "vol": 15,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "글램핑워크샵",
+   "vol": 15,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "생맥주렌탈",
+   "vol": 15,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "칼로비스내돈내산",
+   "vol": 15,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "버러독",
+   "vol": 15,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "반딧불낚시대",
+   "vol": 15,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "CHERRYCOCO",
+   "vol": 15,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "마미띠에",
+   "vol": 10,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "써드베이커리",
+   "vol": 10,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "윙잇랠리",
+   "vol": 10,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "윙잇배송",
+   "vol": 10,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "윙잇새벽배송",
    "vol": 10,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "2WE",
+   "kw": "윙잇입점",
    "vol": 10,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "스테나에어프레셔304",
+   "kw": "윙잇첫구매",
    "vol": 10,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "올스테인리스에어프라이어",
-   "vol": 10,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "에어플라이어",
-   "vol": 10,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "오븐형올스텐에어프라이어",
-   "vol": 10,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "10L에어프라이어",
-   "vol": 10,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "에어프라이스텐",
+   "kw": "윙잇추천템",
    "vol": 10,
    "comp": "낮음",
    "hint": false
   },
   {
-   "kw": "오븐형에어프라이어올스텐",
+   "kw": "코페르릴렉서",
+   "vol": 10,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "더롬브선크림",
    "vol": 10,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "에어프라이어더블히팅",
+   "kw": "솔금",
+   "vol": 10,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "손에바르는선크림",
+   "vol": 10,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "손주름케어",
    "vol": 10,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "오븐형에어후라이기",
+   "kw": "자외선차단기능성화장품",
    "vol": 10,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "에어후라이기오븐",
+   "kw": "미세먼지차단선크림",
+   "vol": 10,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "자외선차단썬크림",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "바이옴레미디수분선크림",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "메디트리몰",
    "vol": 10,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "AB02C00W",
+   "kw": "메디트리스마트스토어",
+   "vol": 10,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "(주)티지알앤",
+   "vol": 10,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "GRN시즌4",
    "vol": 10,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "16리터에어프라이어",
-   "vol": 10,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "스팀쉐프",
-   "vol": 10,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "에어프라이어15리터",
-   "vol": 10,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "에어프라이어미니오븐",
-   "vol": 10,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "오븐형에어프라이어전자레인지",
+   "kw": "주식회사티지알앤",
    "vol": 10,
    "comp": "낮음",
    "hint": false
   },
   {
-   "kw": "이쁜에어프라이어",
-   "vol": 10,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "올스텐에어프라이어스팀",
+   "kw": "다이어트보조제초록이",
    "vol": 10,
    "comp": "낮음",
    "hint": false
   },
   {
-   "kw": "에어프라이어끝판왕",
+   "kw": "GRN벨리곰",
+   "vol": 10,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "다이어트분홍이",
+   "vol": 10,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "분홍이다이어트",
    "vol": 10,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "에어프라이어렌탈",
-   "vol": 10,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "통5중인덕션냄비",
-   "vol": 10,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "잠옷후기",
-   "vol": 10,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "친구파자마",
-   "vol": 10,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "CAF-C0510DB",
-   "vol": 10,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "CAF-C0510DW",
-   "vol": 10,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "감성파자마",
-   "vol": 10,
-   "comp": "낮음",
-   "hint": false
-  },
-  {
-   "kw": "친환경잠옷",
-   "vol": 10,
-   "comp": "낮음",
-   "hint": false
-  },
-  {
-   "kw": "1구토스터",
-   "vol": 10,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "테팔매직핸즈블랙",
-   "vol": 10,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "부모님파자마",
-   "vol": 10,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "전자레인지겸용에어프라이기",
-   "vol": 10,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "네오플램베리타",
-   "vol": 10,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "실리트BRK",
-   "vol": 10,
-   "comp": "낮음",
-   "hint": false
-  },
-  {
-   "kw": "오델로스텐팬",
-   "vol": 10,
-   "comp": "낮음",
-   "hint": false
-  },
-  {
-   "kw": "인덕션통5중",
-   "vol": 10,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "자성냄비",
-   "vol": 10,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "자성스텐냄비",
-   "vol": 10,
-   "comp": "낮음",
-   "hint": false
-  },
-  {
-   "kw": "홈쇼핑스텐냄비",
-   "vol": 10,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "캡슐머신렌탈",
-   "vol": 10,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "미니오븐토스트",
-   "vol": 10,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "식당용오븐",
-   "vol": 10,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "오븐업체",
-   "vol": 10,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "키움주방",
+   "kw": "분홍이시즌4",
    "vol": 10,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "캡슐커피머신대여",
+   "kw": "칼로리커팅",
    "vol": 10,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "AMT사각와이드팬",
+   "kw": "헬스컷팅제",
    "vol": 10,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "12L전자레인지",
-   "vol": 10,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "가성비좋은전자레인지",
+   "kw": "가르시니아체지방",
    "vol": 10,
    "comp": "낮음",
    "hint": false
   },
   {
-   "kw": "전자레인지900W",
-   "vol": 10,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "전자레인지원룸",
+   "kw": "지방커팅제",
    "vol": 10,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "붙지않는후라이팬",
+   "kw": "카테킨보조제",
+   "vol": 10,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "체지방감소제",
    "vol": 10,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "부모님여름잠옷",
+   "kw": "탄수화물커트",
+   "vol": 10,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "식후다이어트보조제",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "체지방감소다이어트",
+   "vol": 10,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "가르시니아고함량",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "케어플러스리셋다이어트",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "EGCG카테킨",
+   "vol": 10,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "건기식다이어트",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "피트니엘",
+   "vol": 10,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "카테킨함량",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "녹차카테킨추천",
+   "vol": 10,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "녹차추출물건강기능식품",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "사이클다이어트그린",
+   "vol": 10,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "다이어트커팅제",
+   "vol": 10,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "경남제약다이어트",
+   "vol": 10,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "휘게클렌즈다이어트",
+   "vol": 10,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "운동선수다이어트",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "아래뱃살빼기",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "국가대표다이어트보조제",
+   "vol": 10,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "가르시니아효소",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "가르시니아프로바이오틱스",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "비비랩사이클다이어트그린",
+   "vol": 10,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "비비랩혈당컷다이어트",
+   "vol": 10,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "차주영다이어트",
+   "vol": 10,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "카테킨가루",
+   "vol": 10,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "뉴트리원혈당",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "다이어트기능식품",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "다이어트남자",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "사이클다이어트레드",
+   "vol": 10,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "체지방건강기능식품",
+   "vol": 10,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "남자체지방컷팅제",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "비비랩사이클",
+   "vol": 10,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "식탐억제",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "남성뱃살다이어트",
+   "vol": 10,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "가르시니아분말",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "풋사과추출물",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "가르시니아제품",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "가르시니아액상",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "남자디톡스",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "가르시니아발포",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "내츄럴플러스에버핏",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "마시는가르시니아",
+   "vol": 10,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "에버핏유산균다이어트",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "카테킨분말",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "남자뱃살다이어트",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "레몬밤카테킨",
+   "vol": 10,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "뉴트리원혈당컷",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "제지방다이어트",
+   "vol": 10,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "남자다이어트식품",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "남자다이어트영양제",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "남자체지방감소",
+   "vol": 10,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "칼로비스가녀릴소다",
+   "vol": 10,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "코스바디",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "가르시니아음료",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "기초대사량증가",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "혈당조절건강식품",
+   "vol": 10,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "롯데헬스케어필팟",
+   "vol": 10,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "필팟",
+   "vol": 10,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "CLA추천",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "메디바디",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "여름차",
+   "vol": 10,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "리즈슬림",
+   "vol": 10,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "노바렉스잔티젠",
+   "vol": 10,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "본아페티강아지영양제",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "본아페티아이즈캡스",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "본아페티하트캡스",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "아이즈캡스",
+   "vol": 10,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "종합소화효소제",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "이효리카무트효소",
+   "vol": 10,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "래디웰센시티브",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "LG홈브루렌탈",
+   "vol": 10,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "홈브루렌탈",
+   "vol": 10,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "맥주기계렌탈",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "캠핑용맥주",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "맥주렌탈",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "여름캠핑음식",
+   "vol": 10,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "한맥크리미서버",
+   "vol": 10,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "하이네캔5L",
+   "vol": 10,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "업소용맥주기계",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "캠핑생맥주",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "여름캠핑요리",
+   "vol": 10,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "수제맥주제조",
+   "vol": 10,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "프로라미",
+   "vol": 10,
+   "comp": "낮음",
+   "hint": true
+  },
+  {
+   "kw": "KALOVIS",
+   "vol": 10,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "첼리노",
+   "vol": 10,
+   "comp": "낮음",
+   "hint": true
+  },
+  {
+   "kw": "닥터메인유노스릴리브",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "락토소프트",
+   "vol": 10,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "비우시드",
    "vol": 10,
    "comp": "낮음",
    "hint": false
