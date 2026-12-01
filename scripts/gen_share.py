@@ -153,7 +153,7 @@ function ms(e){return new Date(e+"T23:59:59+09:00").getTime()+1000-Date.now()}
 function t(e){var m=Math.max(0,ms(e)),d=Math.floor(m/864e5);m-=d*864e5;return(d>0?d+"일 ":"")+p(Math.floor(m/36e5))+":"+p(Math.floor(m%36e5/6e4))+":"+p(Math.floor(m%6e4/1e3))}
 function tick(){[].forEach.call(document.querySelectorAll("[data-dcd]"),function(b){b.textContent=t(b.getAttribute("data-dcd"))})}tick();setInterval(tick,1000);
 var a=document.getElementById("dcd"),f=document.getElementById("dcdfix");if(a&&f&&"IntersectionObserver" in window)new IntersectionObserver(function(es){es.forEach(function(x){f.classList.toggle("on",!x.isIntersecting&&x.boundingClientRect.top<0)})}).observe(a);
-var s=document.getElementById("shb");if(s)s.onclick=function(){var d={title:document.title,url:location.href};if(navigator.share)navigator.share(d).catch(function(){});else if(navigator.clipboard)navigator.clipboard.writeText(location.href).then(function(){alert("링크를 복사했어요")})};
+var s=document.getElementById("shb");document.querySelectorAll(".shb[data-sh]").forEach(function(k){k.onclick=function(){s&&s.onclick()}});if(s)s.onclick=function(){var d={title:document.title,url:location.href};if(navigator.share)navigator.share(d).catch(function(){});else if(navigator.clipboard)navigator.clipboard.writeText(location.href).then(function(){alert("링크를 복사했어요")})};
 ["gesturestart","gesturechange"].forEach(function(n){document.addEventListener(n,function(e){e.preventDefault()},{passive:false})});})();</script>"""
 
 def shell_app(title, desc, canon, body, img="", robots="index,follow", ld=None, h=""):
@@ -178,7 +178,7 @@ def shell_app(title, desc, canon, body, img="", robots="index,follow", ld=None, 
 <meta name="theme-color" content="#ffffff">
 <link rel="icon" href="/icons/icon-192.png">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
-<link rel="stylesheet" href="/style.css"><link rel="stylesheet" href="/simple.css?v=446">
+<link rel="stylesheet" href="/style.css"><link rel="stylesheet" href="/simple.css?v=447">
 <style>{APPX}</style>{lds}
 </head><body>
 <div class="disclose">이 사이트는 쿠팡 파트너스, 토스쇼핑 쉐어링크, 여기어때, 마이리얼트립, 트립닷컴 등 제휴 활동의 일환으로 일정액의 수수료를 제공받을 수 있습니다.</div>
@@ -271,8 +271,6 @@ for it in items:
         except Exception: pass
     dday = "마감" if not op else ("오늘 마감" if dleft == 0 else (f"D-{dleft}" if dleft is not None else ""))
     rows2 = f'<dt>제공 내역</dt><dd>{e(it.get("benefit") or "")}' + (f'<br><b>{e(it["worth"])} 상당</b>' if it.get("worth") else "") + '</dd>'
-    rows2 += ('<dt>' + ('' if not op else '<i class="blink" aria-hidden="true"></i>') + '모집 기간</dt><dd>' + ('상시 모집</dd>' if not endd and op else (e(mmdd(it.get("start"))) + ' ' if it.get("start") else '') +
-              '~ ' + e(mmdd(endd)) + f' <span class="dd2{" hot" if (dleft is not None and dleft <= 3 and op) else ""}">{e(dday)}</span></dd>'))
     ap = it.get("ap")
     if op and isinstance(ap, list) and len(ap) >= 2 and (ap[1] or 0) > 0:
         a0, a1 = int(ap[0] or 0), int(ap[1]); r = a0 / a1
@@ -290,15 +288,44 @@ for it in items:
     SEND = '<svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 3 10.2 13.8M21 3l-6.6 18-4.2-7.2L3 9.6Z"/></svg>'
     body = '<div class="pg dpg">'
     body += '<div class="dthimg">' + (f'<span class="dcd" id="dcd"><b data-dcd="{e(endd)}"></b> 남음</span>' if op and endd else '') + ((f'<a class="dthl" href="{e(view)}" target="_blank" rel="sponsored nofollow noopener">' if view else '') + f'<img src="{e(img)}" alt="{e(name)}" referrerpolicy="no-referrer" onerror="this.remove()">' + (f'<span class="dthm">📷 {"숙소" if cat == "stay" else "제품"} 사진 더 보기 ↗</span></a>' if view else '') if img else '') + '</div>'
-    body += f'<div class="dhd">{badge_html}<h1>{e(name)}</h1><div class="dico"><span class="shtip">친구에게도 공유하기</span><button class="shb" id="shb" aria-label="공유하기">{SEND}</button></div></div>'
+    if img: body += f'<p class="dcap">사진: {"쿠팡" if re.search("coupang|ads-partners", img) else e(src)}</p>'
+    DCH = {"blog": "블로그", "insta": "인스타그램", "clip": "클립", "reels": "릴스", "youtube": "유튜브", "tiktok": "틱톡", "cafe": "맘카페", "coupang": "쿠팡 리뷰", "musinsa": "무신사 후기", "nshop": "네이버 구매평", "ohou": "오늘의집 리뷰", "olive": "올리브영 리뷰"}
+    KK = '<svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" stroke="none" d="M12 4C7 4 3 7.1 3 11c0 2.5 1.6 4.6 4.1 5.9l-.9 3.3c-.1.3.3.6.6.4l3.9-2.6c.4 0 .8.1 1.3.1 5 0 9-3.1 9-7s-4-7-9-7Z"/></svg>'
+    CALI = '<svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 3v3M17 3v3M4 8h16M5 5h14a1 1 0 0 1 1 1v13a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1Z"/></svg>'
+    paybs = [x for x in badges if x in ("premier", "ret", "payback", "review")]
+    pay_html = ('<div class="chbs">' + "".join(f'<span class="chb chb-{e(c)}">{e(CHL.get(c, c))}</span>' for c in paybs) + '</div>') if paybs else ""
+    meta = e(cn) + ("" if not chs else " · " + e(" · ".join(DCH.get(c, c) for c in chs)))
+    sub = f'{e(src)}에서 모집' + (f' · {e(it["region"])}' if it.get("region") else '') + (f' · {e(it["worth"])} 상당' if it.get("worth") else '')
+    body += f'<div class="dhd"><p class="dmeta">{meta}</p><div class="dttl"><h1>{e(name)}</h1><div class="dico"><button class="shb kk" aria-label="카카오톡으로 공유하기" data-sh="1">{KK}</button><button class="shb" id="shb" aria-label="공유하기">{SEND}</button></div></div><p class="dsub">{sub}</p>{pay_html}</div>'
+    if not endd:
+        body += '<div class="dper"><div class="dpt"><b>모집 기간</b><span>상시 모집</span></div></div>'
+    else:
+        try:
+            ed = datetime.strptime(endd, "%Y-%m-%d")
+            sd = datetime.strptime(it["start"], "%Y-%m-%d") if it.get("start") else (datetime.fromtimestamp(int(it["createdAt"]) / 1000) if it.get("createdAt") else None)
+        except Exception:
+            ed, sd = None, None
+        if ed:
+            tdy = datetime.strptime(TODAY, "%Y-%m-%d")
+            if sd: sd = sd.replace(hour=0, minute=0, second=0, microsecond=0)
+            pct = 100 if not op else (min(100, max(4, ((tdy - sd).days + 1) / max(1, (ed - sd).days + 1) * 100)) if sd else max(4, 100 - (dleft or 0) * 7))
+            nx = (ed + timedelta(days=1)).strftime("%Y%m%d"); e8 = ed.strftime("%Y%m%d")
+            ttl = "[마감] " + name
+            gcal = "https://calendar.google.com/calendar/render?action=TEMPLATE&text=" + urllib.parse.quote(ttl) + f"&dates={e8}/{nx}&details=" + urllib.parse.quote(f"다꾸체험단 {SITE}/s/{iid}.html")
+            tsafe = re.sub(r"[,;\\]", " ", ttl)
+            ics = ("BEGIN:VCALENDAR\r\nVERSION:2.0\r\nPRODID:-//dagguu//KO\r\nBEGIN:VEVENT\r\nUID:" + iid + "@dagguu.com\r\nDTSTAMP:" + TODAY.replace("-", "") + "T000000Z\r\nDTSTART;VALUE=DATE:" + e8 + "\r\nDTEND;VALUE=DATE:" + nx + "\r\nSUMMARY:" + tsafe + "\r\nDESCRIPTION:" + f"{SITE}/s/{iid}.html" + "\r\nBEGIN:VALARM\r\nTRIGGER:-PT15H\r\nACTION:DISPLAY\r\nDESCRIPTION:" + tsafe + "\r\nEND:VALARM\r\nEND:VEVENT\r\nEND:VCALENDAR")
+            msg = "모집이 끝났어요" if not op else ("오늘 마감이에요" if dleft == 0 else f"{dleft}일 남았어요")
+            body += (f'<div class="dper{"" if op else " off"}"><div class="dpt"><b>모집 기간</b><span>' + (e(mmdd(it.get("start"))) + ' – ' if it.get("start") else '~ ') + e(mmdd(endd)) + '</span></div>'
+                     + f'<div class="dpbar"><i style="width:{pct:.0f}%"></i></div><p class="dpm"><b>{msg}</b>' + (f' · {ed.month}/{ed.day} 마감' if op else '') + '</p>'
+                     + (f'<div class="dpcal"><a href="{e(gcal)}" target="_blank" rel="noopener">{CALI}구글 캘린더에 저장</a><a href="data:text/calendar;charset=utf-8,{urllib.parse.quote(ics)}" download="dagguu-{e(iid)}.ics">{CALI}폰 캘린더에 저장</a></div>' if op else '') + '</div>')
     if op and endd: body += f'<span class="dcd dcdfix" id="dcdfix" aria-hidden="true"><b data-dcd="{e(endd)}"></b> 남음</span>'
     body += f'<dl class="dtl">{rows2}</dl>' + fee + ai
     if op and it.get("own"): body += f'<p class="dnote">다꾸체험단 운영사(플랜비)가 운영하는 쇼핑몰 {e(src)}에서 직접 모집하는 체험단이에요. 신청·선정·진행은 {e(src)}에서 진행해요.</p>'
     elif op: body += f'<p class="dnote">신청은 {e(src)}에서 진행돼요. 리뷰 조건·체험 가능일을 꼭 확인해 주세요.</p>'
     else: body += f'<div class="dclosed"><b>모집이 끝난 체험단이에요</b><span>같은 {"숙소" if cat == "stay" else "제품"}가 다시 모집하면 다꾸 앱에서 알림으로 알려드려요.</span></div>'
     body += f'<div class="dbar"><a class="fv dbfav" href="/#/item?id={e(iid)}" aria-label="다꾸 앱에서 찜하기">{HEART}</a>'
-    if view: body += f'<a class="dbl" href="{e(view)}" target="_blank" rel="sponsored nofollow noopener">{plab}</a>'
-    if op and apply_: body += f'<a class="b pri dbp" href="{e(apply_)}" target="_blank" rel="nofollow noopener" data-ap="1" data-id="{e(iid)}" data-src="{e(src)}" data-cat="{e(cat)}" data-view="{e(view or "")}" data-img="{e(img or "")}" data-pb="{"1" if "payback" in pay else "0"}" data-name="{e(name)}" data-price="{int(it.get("cpPrice") or 0) or ""}" data-rocket="{"1" if it.get("rocket") else "0"}" data-srch="{"1" if (not it.get("infUrl") and re.search(r"coupang\.com/(np|tp)/search", it.get("cpUrl") or "")) else "0"}"{apl_attr(it)}>신청하기</a>'
+    if view and not op: body += f'<a class="dbl" href="{e(view)}" target="_blank" rel="sponsored nofollow noopener">{plab}</a>'
+    if op and apply_: body += f'<a class="b pri dbp dgo" href="{e(apply_)}" target="_blank" rel="nofollow noopener" data-ap="1" data-id="{e(iid)}" data-src="{e(src)}" data-cat="{e(cat)}" data-view="{e(view or "")}" data-img="{e(img or "")}" data-pb="{"1" if "payback" in pay else "0"}" data-name="{e(name)}" data-price="{int(it.get("cpPrice") or 0) or ""}" data-rocket="{"1" if it.get("rocket") else "0"}" data-srch="{"1" if (not it.get("infUrl") and re.search(r"coupang\.com/(np|tp)/search", it.get("cpUrl") or "")) else "0"}"{apl_attr(it)}>신청하러 가기</a>'
     elif not op: body += f'<a class="b pri dbp" href="/#/item?id={e(iid)}">🔔 재모집 알림받기</a>'
     body += '</div>'
     sim = [x for x in open_items if x["id"] != iid and (x.get("cat") or "stay") == cat and (cat != "stay" or (sg and sigun(x) == sg) or x.get("region") == it.get("region"))]

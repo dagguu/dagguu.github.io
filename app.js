@@ -850,6 +850,29 @@ function dcdInit(){
   var io=new IntersectionObserver(function(es){ es.forEach(function(e){ f.classList.toggle("on",!e.isIntersecting && e.boundingClientRect.top<0); }); },{threshold:0});
   io.observe(a); window._dcdIO&&window._dcdIO.disconnect(); window._dcdIO=io;
 }
+/* 상세 페이지 모아드식(2026-12-02 시온님 "이렇게 수정해줄래?"): 분야·채널 줄, 모집 기간 카드(진행 막대·남은 날·캘린더 저장) */
+var KK_ICO='<svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" stroke="none" d="M12 4C7 4 3 7.1 3 11c0 2.5 1.6 4.6 4.1 5.9l-.9 3.3c-.1.3.3.6.6.4l3.9-2.6c.4 0 .8.1 1.3.1 5 0 9-3.1 9-7s-4-7-9-7Z"/></svg>';
+var CAL_D="M7 3v3M17 3v3M4 8h16M5 5h14a1 1 0 0 1 1 1v13a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1Z";
+var DCHN={blog:"블로그",insta:"인스타그램",clip:"클립",reels:"릴스",youtube:"유튜브",tiktok:"틱톡",cafe:"맘카페",coupang:"쿠팡 리뷰",musinsa:"무신사 후기",nshop:"네이버 구매평",ohou:"오늘의집 리뷰",olive:"올리브영 리뷰"};
+function dMeta(it){ var c=catInfo(catOf(it)), ch=chOf(it).map(function(x){ return DCHN[x]||x; }); return '<p class="dmeta">'+esc(c?c.t:"체험단")+(ch.length?' · '+esc(ch.join(" · ")):'')+'</p>'; }
+function dPay(it){ var P=payOf(it).filter(function(x){ return x!=="review"||!platOf(it).length; }); return P.length?'<div class="chbs">'+P.map(chBadge).join("")+'</div>':''; }
+function icsHref(it){ var e=parseDate(it.end); if(!e) return ""; var n=new Date(e); n.setDate(n.getDate()+1); var f=function(d){ return ymd(d).replace(/-/g,""); };
+  var t=("[마감] "+(it.name||"체험단")).replace(/[,;\\]/g," "), u=location.origin+"/s/"+it.id+".html";
+  var ics="BEGIN:VCALENDAR\r\nVERSION:2.0\r\nPRODID:-//dagguu//KO\r\nBEGIN:VEVENT\r\nUID:"+it.id+"@dagguu.com\r\nDTSTAMP:"+f(today())+"T000000Z\r\nDTSTART;VALUE=DATE:"+f(e)+"\r\nDTEND;VALUE=DATE:"+f(n)+"\r\nSUMMARY:"+t+"\r\nDESCRIPTION:"+u+"\r\nBEGIN:VALARM\r\nTRIGGER:-PT15H\r\nACTION:DISPLAY\r\nDESCRIPTION:"+t+"\r\nEND:VALARM\r\nEND:VEVENT\r\nEND:VCALENDAR";
+  return "data:text/calendar;charset=utf-8,"+encodeURIComponent(ics); }
+function gcalHref(it){ var e=parseDate(it.end); if(!e) return ""; var n=new Date(e); n.setDate(n.getDate()+1); var f=function(d){ return ymd(d).replace(/-/g,""); };
+  return "https://calendar.google.com/calendar/render?action=TEMPLATE&text="+encodeURIComponent("[마감] "+(it.name||"체험단"))+"&dates="+f(e)+"/"+f(n)+"&details="+encodeURIComponent("다꾸체험단 "+location.origin+"/s/"+it.id+".html"); }
+function periodCard(it){
+  var closed=statusOf(it).key==="closed";
+  if(!it.end) return '<div class="dper"><div class="dpt"><b>모집 기간</b><span>상시 모집</span></div></div>';
+  var e=parseDate(it.end), st=parseDate(it.start)||(it.createdAt?new Date(+it.createdAt):null); if(st) st.setHours(0,0,0,0);
+  var left=daysLeft(it), tot=st?Math.max(1,(e-st)/864e5+1):0, pct=closed?100:(st?Math.min(100,Math.max(4,((today()-st)/864e5+1)/tot*100)):Math.max(4,100-left*7));
+  var dd=e.getMonth()+1+"/"+e.getDate(), msg=closed?"모집이 끝났어요":(left<=0?"오늘 마감이에요":left+"일 남았어요");
+  return '<div class="dper'+(closed?' off':'')+'"><div class="dpt"><b>모집 기간</b><span>'+(it.start?esc(fmt(it.start))+' – ':'~ ')+esc(fmt(it.end))+'</span></div>'+
+    '<div class="dpbar"><i style="width:'+pct.toFixed(0)+'%"></i></div><p class="dpm"><b>'+msg+'</b>'+(closed?'':' · '+dd+' 마감')+'</p>'+
+    (closed?'':'<div class="dpcal"><a href="'+esc(gcalHref(it))+'" target="_blank" rel="noopener" data-cal="google">'+ico(CAL_D)+'구글 캘린더에 저장</a><a href="'+esc(icsHref(it))+'" download="dagguu-'+esc(it.id)+'.ics" data-cal="phone">'+ico(CAL_D)+'폰 캘린더에 저장</a></div>')+'</div>';
+}
+function imgSrcName(it){ var u=it.image||""; if(/coupang|ads-partners/.test(u)) return "쿠팡"; return it.source||"모집 사이트"; }
 function itemView(){
   var it=seed.items.filter(function(x){ return String(x.id)===String(state.itemId); })[0];
   if(!it) return '<div class="pg"><div class="empty sm"><b>😢 이 체험단을 찾을 수 없어요</b>모집이 끝나 목록에서 내려갔을 수 있어요.</div><a class="morebig" href="#/list">🎟️ 지금 모집 중인 체험단 보기 ›</a></div>';
@@ -857,19 +880,19 @@ function itemView(){
   var mapQ=(it.name||"").replace(/\s*\(([^)]*)\)\s*$/,function(m,g){ return " "+g; });
   var rows='<dl class="dtl">'+
     '<dt>제공 내역</dt><dd>'+esc(it.benefit||"")+(it.worth?'<br><b>'+esc(it.worth)+' 상당</b>':'')+'</dd>'+
-    '<dt>'+(closed?'':'<i class="blink" aria-hidden="true"></i>')+'모집 기간</dt><dd>'+(it.end?(it.start?fmt(it.start)+' ':'')+'~ '+fmt(it.end)+' <span class="dd2'+(s.hot?' hot':'')+'">'+esc(s.dday)+'</span>':'상시 모집')+'</dd>'+
     (apOf(it)?'<dt>경쟁률</dt><dd>'+apLine(it).replace(/<\/?p[^>]*>/g,'')+'</dd>':'')+
     '<dt>모집 사이트</dt><dd>'+esc(src)+'</dd>'+
     (it.region?'<dt>지역</dt><dd>'+esc(it.region)+'</dd>':'')+'</dl>';
   return '<div class="pg dpg">'+
     '<div class="dthimg">'+(closed||!it.end?'':'<span class="dcd" id="dcd"><b data-dcd="'+esc(it.end)+'">'+dcdText(it.end)+'</b> 남음</span>')+(img?(priceUrl(it)?'<a class="dthl" '+ext(priceUrl(it))+' aria-label="'+(stay?'숙소':'제품')+' 사진 더 보기">':'')+'<img src="'+esc(img)+'" alt="'+esc(it.name)+'" referrerpolicy="no-referrer" onerror="this.remove()">'+(priceUrl(it)?'<span class="dthm">📷 '+(stay?'숙소':'제품')+' 사진 더 보기 ↗</span></a>':''):'')+'</div>'+
-    '<div class="dhd">'+(chTip(it)?'<span class="chtip" id="chtip">'+esc(chTip(it))+'</span>':'')+chBadges(it)+'<h1>'+esc(it.name)+'</h1>'+'<div class="dico"><span class="shtip">친구에게도 공유하기</span><button class="shb" data-ishare="'+esc(it.id)+'" aria-label="공유하기">'+ico(I.send)+'</button></div></div>'+
+    (img?'<p class="dcap">사진: '+esc(imgSrcName(it))+'</p>':'')+
+    '<div class="dhd">'+(chTip(it)?'<span class="chtip" id="chtip">'+esc(chTip(it))+'</span>':'')+dMeta(it)+'<div class="dttl"><h1>'+esc(it.name)+'</h1><div class="dico"><button class="shb kk" data-ishare="'+esc(it.id)+'" aria-label="카카오톡으로 공유하기">'+KK_ICO+'</button><button class="shb" data-ishare="'+esc(it.id)+'" aria-label="공유하기">'+ico(I.send)+'</button></div></div>'+'<p class="dsub">'+esc(src)+'에서 모집'+(it.region?' · '+esc(it.region):'')+(it.worth?' · '+esc(it.worth)+' 상당':'')+'</p>'+dPay(it)+'</div>'+periodCard(it)+
     (closed||!it.end?'':'<span class="dcd dcdfix" id="dcdfix" aria-hidden="true"><b data-dcd="'+esc(it.end)+'">'+dcdText(it.end)+'</b> 남음</span>')+
     rows+feeBox(it)+aiSum(it)+(it.own?'<p class="srcnote">다꾸체험단 운영사(플랜비)가 운영하는 쇼핑몰 '+esc(it.source||"")+'에서 직접 모집하는 체험단이에요. 신청·선정·진행은 '+esc(it.source||"")+'에서 진행해요.</p>':'<p class="srcnote">다꾸체험단은 모집 정보를 모아 보여 주는 서비스로 '+esc(it.source||"모집 사이트")+'와 무관해요. 신청·선정·진행은 '+esc(it.source||"해당 사이트")+'에서 이뤄져요.</p>')+
     (closed?'<div class="dclosed"><b>모집이 끝난 체험단이에요</b><span>같은 '+(stay?'숙소':'제품')+'가 다시 모집하면 알림으로 알려드려요.'+(priceUrl(it)?' 지금 바로 이용하려면 아래 '+(stay?'숙소 사진 보기':(catOf(it)==='etc'?'입장권 가격 보기':'상품 가격 보기'))+'를 눌러 주세요.':'')+'</span></div>'
       :'<p class="dnote">신청은 '+esc(src)+'에서 진행돼요. 리뷰 조건·체험 가능일을 꼭 확인해 주세요.</p>')+
     '<div class="dbar"><button class="fv dbfav'+(isFav(it.id)?" on":"")+'" data-fav="'+esc(it.id)+'" aria-label="찜하기" aria-pressed="'+isFav(it.id)+'">'+ico(I.heart)+'</button>'+
-      (priceUrl(it)?'<a class="dbl" '+ext(priceUrl(it))+'>'+(isSrch(it)?'쿠팡 검색 결과 보기':stay?'숙소 사진 보기':(catOf(it)==='etc'?'입장권 가격 보기':'제품 상세 보기'))+'</a>':'')+(closed?reopenBtn(it):applyBtn(it,"dbp"))+'</div>'+
+      (closed&&priceUrl(it)?'<a class="dbl" '+ext(priceUrl(it))+'>'+(isSrch(it)?'쿠팡 검색 결과 보기':stay?'숙소 사진 보기':(catOf(it)==='etc'?'입장권 가격 보기':'제품 상세 보기'))+'</a>':'')+(closed?reopenBtn(it):applyBtn(it,"dbp dgo").replace('>신청하기<','>신청하러 가기<'))+'</div>'+
     babyMore(it)+relDeals(it)+
     recoSection("이런 체험단은 어때요?")+'</div>';
 }
