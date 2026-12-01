@@ -27,7 +27,7 @@ for it in json.load(open(IP)):
     x = {'id': it['id'], 'region': '', 'name': it['name'], 'benefit': it['benefit'], 'start': it.get('start', ''), 'end': it['end'],
          'image': img, 'viewUrl': '', 'cpUrl': it.get('cpUrl', ''), 'applyUrl': it['url'], 'source': it['source'], 'cat': it['cat'],
          'ch': it['ch'], 'createdAt': int(time.time() * 1000)}
-    for k in ('ages', 'worth', 'applies', 'pay'):
+    for k in ('ages', 'worth', 'applies', 'pay', 'pet', 'cpPrice'):
         if it.get(k): x[k] = it[k]
     d['items'].append(x)
     log['added'].append([x['id'], x['name'], img[:90]])
