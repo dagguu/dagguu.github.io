@@ -1476,7 +1476,7 @@
       /* 12월 다꾸키즈데이(2026-12-01 시온님 "1일부터 7일까지 메인 팝업"): 12/1 기준 회원(가족·지인 제외 38명)에게 1만원 쿠폰(5만원 이상)+적립금 1만원, 12/7까지 사용, 안 쓴 적립금 12/8 회수. 12/8 0시(한국)부터 자동으로 안 보임 */
       var kday = new Date(Date.now() + 9 * 3600000).toISOString().slice(0, 10), dkd = "";
       if (kday >= "2026-12-01" && kday <= "2026-12-07") {
-        dkd = "<a class='ps' href='" + (logged ? "/myshop/coupon/coupon.html" : "/member/login.html") + "' style='background-image:url(" + PH2 + ")'><i class='s1'>🎁 12월 다꾸키즈데이</i><i class='s2'>12/7까지</i><span class='tx'><b>1만원 쿠폰 +<br>적립금 1만원 💜</b><small>" + (logged ? "주문 1건에 쿠폰(5만원 이상)·적립금 중 하나만 · 안 쓴 적립금은 12/8 회수" : "12/1 기준 회원에게 지급됐어요 · 로그인하고 쿠폰함 확인") + "</small></span></a>";
+        dkd = "<a class='ps' href='" + (logged ? "/myshop/coupon/coupon.html" : "/member/login.html") + "' style='background-image:url(" + PH2 + ")'><i class='s1'>🎁 12월 다꾸키즈데이</i><i class='s2'>12/7까지</i><span class='tx'><b>1만원 쿠폰 +<br>적립금 1만원 💜</b><small>" + (logged ? "쿠폰함에서 확인해 보세요" : "로그인하고 쿠폰함에서 확인해 보세요") + "</small></span></a>";
         first = dkd + first;
       }
       var n = 1 + BM_BAN.length + (dkd ? 1 : 0);
