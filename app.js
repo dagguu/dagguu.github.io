@@ -2631,14 +2631,15 @@ function applyBtns(it,url,src){
 /* 신청 팝업의 숙소·제품 바로가기(2026-11-18 시온님). 잠금·강제 이동 없이 버튼만 둔다(쿠팡 운영정책 4.1-2 무효클릭) */
 function apGoBtn(it){ var u=priceUrl(it); if(!u) return ''; return apWait(catOf(it),ext(u),isSrch(it)); }
 /* 2026-12-02 시온님 "나도 이렇게"(모아드 '공구 참여 전에 잠깐!' 창): 신청 전에 쿠팡 가격 확인 안내. 신청 버튼은 같은 창에 그대로 둔다(쿠팡으로만 보내는 가림 창 X, 운영정책 4.1-2·4.1-8) */
-function apWait(c,attr,sr){
-  var w=sr?["쿠팡에서 <b>같은 이름으로 검색한 결과</b>예요.","같은 "+(c==="stay"?"숙소":"상품")+"인지, 지금 얼마인지 확인해 보세요.","검색 결과 확인하기"]:c==="stay"?["같은 숙소가 쿠팡트래블에서 <b>지금 얼마에</b> 예약되는지,","객실 사진은 어떤지 먼저 확인해 보세요.","실제 가격·객실 확인하기"]:
-        c==="etc"?["같은 입장권이 쿠팡에서 <b>지금 얼마에</b> 팔리는지,","이용 조건은 어떤지 먼저 확인해 보세요.","실제 가격·입장권 확인하기"]:
-                  ["같은 상품이 쿠팡에서 <b>지금 얼마에</b> 팔리는지,","실제 상품 구성은 어떤지 먼저 확인해 보세요.","실제 가격·상품 확인하기"];
-  return '<div class="apw"><h3>🛒 신청 전에 잠깐!</h3><p>'+w[0]+'<br>'+w[1]+'</p>'+
-    '<div class="apwbox">쿠팡에서 확인하고 <b>창을 닫으면</b><br>여기에 신청 버튼이 나타나요.</div>'+
-    '<p class="apwad">📢 광고 안내 · 이 버튼은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.</p>'+
-    '<a class="b wide apgo apwgo" data-m="cp" '+attr+'>'+w[2]+' →</a></div>'; }
+var apWait=function(c,attr,sr){
+  var n=c==="stay"?"숙소":(c==="etc"?"입장권":"상품");
+  var sub=sr?"쿠팡에서 같은 이름으로 검색한 결과예요. 같은 "+n+"인지 확인해 보세요.":c==="stay"?"같은 숙소의 지금 가격과 객실 사진을 쿠팡트래블에서 볼 수 있어요.":c==="etc"?"같은 입장권의 지금 가격과 이용 조건을 쿠팡에서 볼 수 있어요.":"같은 상품의 지금 가격과 구성을 쿠팡에서 볼 수 있어요.";
+  var lab=sr?"검색 결과 확인하기":"실제 가격·"+(c==="stay"?"객실":n)+" 확인하기";
+  return '<div class="apw apw2"><div class="apstep"><span class="on"><b>1</b>'+n+' 확인</span><i></i><span><b>2</b>신청하기</span></div>'+
+    '<h3>어떤 '+n+'인지<br>먼저 확인해 볼까요?</h3><p class="apsub">'+sub+'</p>'+
+    '<a class="b wide apgo apwgo" data-m="cp" '+attr+'>'+(c==="stay"?"🏡 ":c==="etc"?"🎟️ ":"📦 ")+lab+' ↗</a>'+
+    '<p class="apwad">이 버튼은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.</p>'+
+    '<p class="apnext">🔓 확인하고 돌아오면 신청 버튼이 열려요</p></div>'; };
 /* 모집 사이트로 넘어가기 전 5초 기다린 뒤 건너뛰기를 눌러야 이동(2026-11-18 시온님) "이동 중" 화면 + 다꾸키즈 신상(2026-11-18 시온님).
    쿠팡 광고는 넣지 않는다(커버형 배너·오클릭 유도 = 쿠팡 운영정책 4.1-8·4.1-2). 다꾸키즈는 시온님 쇼핑몰 */
 function goWait(url,src,it,cp){  /* cp=true: 쿠팡 상품 페이지로 이동(제목 '쿠팡으로 이동 중', X 없음, 2026-11-18 시온님) */
@@ -2680,7 +2681,7 @@ function goWait(url,src,it,cp){  /* cp=true: 쿠팡 상품 페이지로 이동(�
 /* 상세 페이지 아래 "제품 상세 보기/숙소 사진 보기" 버튼도 쿠팡으로 가기 전 다꾸키즈 화면(2026-11-18 시온님) */
 /* 2026-11-23 시온님 "쿠팡으로 이동 중이에요 안 뜨게": 쿠팡 링크는 대기 화면 없이 바로 연다(위 상세 버튼 가로채기 뺌) */
 function cpSeen(id,set){ try{ var o=JSON.parse(localStorage.getItem("dakku-cpseen")||"{}"); if(set){ o[id]=Date.now(); localStorage.setItem("dakku-cpseen",JSON.stringify(o)); } return !!o[id]; }catch(e){ return !!set; } }
-function apAfter(w){ setTimeout(function(){ var l=w.querySelector(".aplock"); if(l){ l.hidden=false; } var a=w.querySelector(".apw"); if(!a) return; var d=document.createElement("div"); d.className="apdone"; d.innerHTML='<h3>✅ 쿠팡에서 확인하셨나요?</h3><p>이제 아래에서 신청해 보세요.</p>'; a.replaceWith(d); },300); }
+function apAfter(w){ setTimeout(function(){ var l=w.querySelector(".aplock"); if(l){ l.hidden=false; } var a=w.querySelector(".apw"); if(!a) return; var d=document.createElement("div"); d.className="apdone"; d.innerHTML='<div class="apstep"><span class="ok"><b>✓</b>확인 완료</span><i class="on"></i><span class="on"><b>2</b>신청하기</span></div><h3>이제 신청할 차례예요</h3><p>원하는 방법으로 신청해 주세요.</p>'; a.replaceWith(d); },300); }
 function applyPopup(it){
   var url=safeUrl(it.refUrl||it.applyUrl); if(!url) return;
   var old=document.querySelector(".modal.applym"); if(old) old.remove();

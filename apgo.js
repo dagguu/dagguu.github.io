@@ -60,7 +60,15 @@
     var d=a.dataset, url=a.getAttribute("href"), src=d.src||"체험단", cat=d.cat||"stay";
     var t=cat==="stay"?"객실 사진 더 보기":(cat==="etc"?"입장권 가격 보기":"제품 상세 보기"), pr=+d.price||0, R=' href="'+esc(d.view)+'" target="_blank" rel="sponsored nofollow noopener"';
     var W=d.srch==="1"?["쿠팡에서 <b>같은 이름으로 검색한 결과</b>예요.","같은 "+(cat==="stay"?"숙소":"상품")+"인지, 지금 얼마인지 확인해 보세요.","검색 결과 확인하기"]:cat==="stay"?["같은 숙소가 쿠팡트래블에서 <b>지금 얼마에</b> 예약되는지,","객실 사진은 어떤지 먼저 확인해 보세요.","실제 가격·객실 확인하기"]:cat==="etc"?["같은 입장권이 쿠팡에서 <b>지금 얼마에</b> 팔리는지,","이용 조건은 어떤지 먼저 확인해 보세요.","실제 가격·입장권 확인하기"]:["같은 상품이 쿠팡에서 <b>지금 얼마에</b> 팔리는지,","실제 상품 구성은 어떤지 먼저 확인해 보세요.","실제 가격·상품 확인하기"];
-    var cp=d.view?'<div class="apw"><h3>🛒 신청 전에 잠깐!</h3><p>'+W[0]+'<br>'+W[1]+'</p><div class="apwbox">쿠팡에서 확인하고 <b>창을 닫으면</b><br>여기에 신청 버튼이 나타나요.</div><p class="apwad">📢 광고 안내 · 이 버튼은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.</p><a class="b wide apgo apwgo" data-m="cp"'+R+'>'+W[2]+' →</a></div>':'';  /* 2026-12-02 시온님 모아드 '잠깐!' 창처럼(app.js apWait 와 같이) */
+    var cp=d.view?(function(c,attr,sr){
+  var n=c==="stay"?"숙소":(c==="etc"?"입장권":"상품");
+  var sub=sr?"쿠팡에서 같은 이름으로 검색한 결과예요. 같은 "+n+"인지 확인해 보세요.":c==="stay"?"같은 숙소의 지금 가격과 객실 사진을 쿠팡트래블에서 볼 수 있어요.":c==="etc"?"같은 입장권의 지금 가격과 이용 조건을 쿠팡에서 볼 수 있어요.":"같은 상품의 지금 가격과 구성을 쿠팡에서 볼 수 있어요.";
+  var lab=sr?"검색 결과 확인하기":"실제 가격·"+(c==="stay"?"객실":n)+" 확인하기";
+  return '<div class="apw apw2"><div class="apstep"><span class="on"><b>1</b>'+n+' 확인</span><i></i><span><b>2</b>신청하기</span></div>'+
+    '<h3>어떤 '+n+'인지<br>먼저 확인해 볼까요?</h3><p class="apsub">'+sub+'</p>'+
+    '<a class="b wide apgo apwgo" data-m="cp" '+attr+'>'+(c==="stay"?"🏡 ":c==="etc"?"🎟️ ":"📦 ")+lab+' ↗</a>'+
+    '<p class="apwad">이 버튼은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.</p>'+
+    '<p class="apnext">🔓 확인하고 돌아오면 신청 버튼이 열려요</p></div>'; })(cat,R.trim(),d.srch==="1"):'';  /* 2026-12-02 시온님 '좀 달라보이게': 1 상품 확인 → 2 신청하기 단계 창(app.js apWait 와 같이) */
     var w=document.createElement("div"); w.className="modal applym"; w.setAttribute("role","dialog"); w.setAttribute("aria-modal","true");
     w.innerHTML='<div class="sheet apsheet"><button class="mx" data-m="x" aria-label="닫기">✕</button>'+
 
@@ -70,7 +78,7 @@
     w.addEventListener("click",function(e){
       if(e.target===w) return close();
       var b=e.target.closest("[data-m]"); if(!b) return;
-      if(b.dataset.m==="cp"){ ga("coupang_click",{place:"apply_popup_share",item_id:d.id}); seen(d.id,1); setTimeout(function(){ var l=w.querySelector(".aplock"); if(l) l.hidden=false; var a=w.querySelector(".apw"); if(!a) return; var x=document.createElement("div"); x.className="apdone"; x.innerHTML='<h3>✅ 쿠팡에서 확인하셨나요?</h3><p>이제 아래에서 신청해 보세요.</p>'; a.replaceWith(x); },300); return; }
+      if(b.dataset.m==="cp"){ ga("coupang_click",{place:"apply_popup_share",item_id:d.id}); seen(d.id,1); setTimeout(function(){ var l=w.querySelector(".aplock"); if(l) l.hidden=false; var a=w.querySelector(".apw"); if(!a) return; var x=document.createElement("div"); x.className="apdone"; x.innerHTML='<div class="apstep"><span class="ok"><b>✓</b>확인 완료</span><i class="on"></i><span class="on"><b>2</b>신청하기</span></div><h3>이제 신청할 차례예요</h3><p>원하는 방법으로 신청해 주세요.</p>'; a.replaceWith(x); },300); return; }
       if(b.dataset.m==="go"){ e.preventDefault(); try{ var A=JSON.parse(localStorage.getItem("dakku-applied")||"[]"); A=A.filter(function(x){ return x!==d.id; }); A.unshift(d.id); localStorage.setItem("dakku-applied",JSON.stringify(A.slice(0,50))); }catch(_){}
         close(); goWait(b.getAttribute("href")||url,src,d.id); return; }
       if(b.dataset.m==="x") close();
