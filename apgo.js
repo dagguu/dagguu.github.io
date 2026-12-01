@@ -69,7 +69,7 @@
     w.addEventListener("click",function(e){
       if(e.target===w) return close();
       var b=e.target.closest("[data-m]"); if(!b) return;
-      if(b.dataset.m==="cp"){ ga("coupang_click",{place:"apply_popup_share",item_id:d.id}); close(); return; }
+      if(b.dataset.m==="cp"){ ga("coupang_click",{place:"apply_popup_share",item_id:d.id}); setTimeout(function(){ var a=w.querySelector(".apw"); if(!a) return; var x=document.createElement("div"); x.className="apdone"; x.innerHTML='<h3>✅ 쿠팡에서 확인하셨나요?</h3><p>이제 아래에서 신청해 보세요.</p>'; a.replaceWith(x); },300); return; }
       if(b.dataset.m==="go"){ e.preventDefault(); try{ var A=JSON.parse(localStorage.getItem("dakku-applied")||"[]"); A=A.filter(function(x){ return x!==d.id; }); A.unshift(d.id); localStorage.setItem("dakku-applied",JSON.stringify(A.slice(0,50))); }catch(_){}
         close(); goWait(b.getAttribute("href")||url,src,d.id); return; }
       if(b.dataset.m==="x") close();

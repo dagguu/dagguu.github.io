@@ -2679,6 +2679,7 @@ function goWait(url,src,it,cp){  /* cp=true: 쿠팡 상품 페이지로 이동(�
 }
 /* 상세 페이지 아래 "제품 상세 보기/숙소 사진 보기" 버튼도 쿠팡으로 가기 전 다꾸키즈 화면(2026-11-18 시온님) */
 /* 2026-11-23 시온님 "쿠팡으로 이동 중이에요 안 뜨게": 쿠팡 링크는 대기 화면 없이 바로 연다(위 상세 버튼 가로채기 뺌) */
+function apAfter(w){ setTimeout(function(){ var a=w.querySelector(".apw"); if(!a) return; var d=document.createElement("div"); d.className="apdone"; d.innerHTML='<h3>✅ 쿠팡에서 확인하셨나요?</h3><p>이제 아래에서 신청해 보세요.</p>'; a.replaceWith(d); },300); }
 function applyPopup(it){
   var url=safeUrl(it.refUrl||it.applyUrl); if(!url) return;
   var old=document.querySelector(".modal.applym"); if(old) old.remove();
@@ -2693,7 +2694,7 @@ function applyPopup(it){
     if(e.target===wrap) return close();
     var b=e.target.closest("[data-m]"); if(!b) return;
     if(b.dataset.m==="go"){ markApplied(it.id); e.preventDefault(); close(); goWait(b.getAttribute("href"),src,it); return; }
-    if(b.dataset.m==="cp"){ ga("coupang_click",{place:"apply_popup",item_id:it.id}); close(); return; }  /* 바로 쿠팡(2026-11-23) */
+    if(b.dataset.m==="cp"){ ga("coupang_click",{place:"apply_popup",item_id:it.id}); apAfter(wrap); return; }  /* 2026-12-02 시온님 "쿠팡 다녀오면 이렇게": 창은 그대로 두고 신청 버튼만 남김 */  /* 바로 쿠팡(2026-11-23) */
     if(b.dataset.m==="srch"){ ga("apply_search",{item_id:it.id,source:it.source||""}); return; }
     if(b.dataset.m==="x") close();
   });
