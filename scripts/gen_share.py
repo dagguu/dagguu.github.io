@@ -178,7 +178,7 @@ def shell_app(title, desc, canon, body, img="", robots="index,follow", ld=None, 
 <meta name="theme-color" content="#ffffff">
 <link rel="icon" href="/icons/icon-192.png">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
-<link rel="stylesheet" href="/style.css"><link rel="stylesheet" href="/simple.css?v=453">
+<link rel="stylesheet" href="/style.css"><link rel="stylesheet" href="/simple.css?v=454">
 <style>{APPX}</style>{lds}
 </head><body>
 <div class="disclose">이 사이트는 쿠팡 파트너스, 토스쇼핑 쉐어링크, 여기어때, 마이리얼트립, 트립닷컴 등 제휴 활동의 일환으로 일정액의 수수료를 제공받을 수 있습니다.</div>

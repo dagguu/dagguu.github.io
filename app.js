@@ -217,7 +217,7 @@ function route(){
   (parts[1]||"").split("&").forEach(function(p){ var kv=p.split("="); if(kv[0]) qs[decodeURIComponent(kv[0])]=decodeURIComponent(kv[1]||""); });
   if(!PMODE&&PART_LIVE&&P_ONLY.test(tab)){ location.replace(PART_URL+"#/"+h); return; }
   if(PMODE&&!P_TABS.test(tab)){ location.replace(MAIN_URL+"#/"+h); return; }
-  if(!/^(home|list|fav|map|benefit|shop|mag|tix|deals|reporter|press|contact|item|my|privacy|price|event|trip|edu|checkout|pjob|padmin|dp|sites|season)$/.test(tab)) tab="home";
+  if(!/^(home|list|fav|map|benefit|shop|mag|tix|deals|reporter|press|contact|item|my|privacy|price|event|trip|edu|checkout|pjob|padmin|dp|sites|season|cal)$/.test(tab)) tab="home";
   state.tab=tab;
   if(tab==="item") state.itemId=qs.id||"";
   if(tab==="event") state.evAbr=qs.t==="abroad";
@@ -225,6 +225,7 @@ function route(){
   if(tab==="map") state.mapC=qs.c==="stay"||qs.c==="etc"||qs.c==="mag"?qs.c:"";
   if(tab==="mag") state.magT=qs.t==="p"?"p":qs.t==="g"?"g":qs.t==="d"?"d":"s";
   if(tab==="tix") state.tixI=qs.i||"";
+  if(tab==="cal"){ state.calD=/^\d{4}-\d{2}-\d{2}$/.test(qs.d||"")?qs.d:ymd(today()); state.calC=qs.c||""; }
   if(tab==="checkout") state.coK=qs.c||"";
   if(tab==="pjob") state.pjId=qs.id||"";
   state.focusT=(tab==="deals"&&qs.t)?qs.t:"";
@@ -257,6 +258,7 @@ function render(){
   else if(state.tab==="mag") v.innerHTML=magView();
   else if(state.tab==="sites") v.innerHTML=sitesView();
   else if(state.tab==="season") v.innerHTML=seasonView();
+  else if(state.tab==="cal") v.innerHTML=calView();
   else if(state.tab==="tix"){ v.innerHTML=tixView(); if(state.tixI!==""){ setTimeout(function(){ var e=document.getElementById("tix"+state.tixI); if(e) e.scrollIntoView({block:"center"}); },60); } }
   else if(state.tab==="deals") v.innerHTML=dealsView();
   else if(state.tab==="reporter") v.innerHTML=reporterView();
@@ -449,7 +451,7 @@ function hrow(title,more,list,sub){
     '<div class="hs">'+list.slice(0,10).map(hcard).join("")+'</div></section>';
 }
 var HOME_MENU=[ /* 2026-10-21 시온님: 공짜여행 빼고, 마감임박 옆 재택알바·매거진·블로그, 숙박 옆 티켓. 윗줄/아랫줄은 숙박에서 나눔 */
-  ["✨","오늘 오픈","#/list?cat=all&s=todayOpen","NEW"],["⏰","마감임박","#/list?cat=all&s=closing","HOT"],["💻","재택알바","#/press"],["📚","매거진","#/mag"],["📝","블로그","#/list?cat=all&s=open&ch=blog"],["📸","인스타그램","#/list?cat=all&s=open&ch=insta"],["🎬","숏폼","#/list?cat=all&s=open&ch=clip,reels,youtube"],["🎁","혜택","#/benefit"],["🔗","바로가기","#/sites"],
+  ["✨","오늘 오픈","#/list?cat=all&s=todayOpen","NEW"],["⏰","마감임박","#/cal","HOT"],["💻","재택알바","#/press"],["📚","매거진","#/mag"],["📝","블로그","#/list?cat=all&s=open&ch=blog"],["📸","인스타그램","#/list?cat=all&s=open&ch=insta"],["🎬","숏폼","#/list?cat=all&s=open&ch=clip,reels,youtube"],["🎁","혜택","#/benefit"],["🔗","바로가기","#/sites"],
   ["🏨","숙박","#/list?cat=stay&s=open"],["🎟️","티켓","#/list?cat=etc"],["👶","육아","#/list?cat=baby"],["💄","뷰티","#/list?cat=beauty"],["🧺","생활","#/list?cat=life"],["🔌","가전/가구","#/list?cat=elec"],["💊","건강·식품","#/list?cat=health"],["🐾","반려동물","#/list?cat=pet"],["👗","패션","#/list?cat=fashion"]
 ].filter(function(m){ return BENEFIT_ON||m[2]!=="#/benefit"; });
 /* 슬라이드 배너 위 한 줄 소식 (2026-10-18 시온님 요청). 지어낸 이용자 후기는 쓰지 않고 data.json 실제 숫자만 */
@@ -873,6 +875,32 @@ function periodCard(it){
     (closed?'':'<div class="dpcal"><a href="'+esc(gcalHref(it))+'" target="_blank" rel="noopener" data-cal="google">'+ico(CAL_D)+'구글 캘린더에 저장</a><a href="'+esc(icsHref(it))+'" download="dagguu-'+esc(it.id)+'.ics" data-cal="phone">'+ico(CAL_D)+'폰 캘린더에 저장</a></div>')+'</div>';
 }
 function imgSrcName(it){ var u=it.image||""; if(/coupang|ads-partners/.test(u)) return "쿠팡"; return it.source||"모집 사이트"; }
+/* 마감 캘린더(2026-12-02 시온님, 홈 메뉴 ⏰ 마감임박 자리): 한 주 날짜 줄 + 그날 마감 체험단. 디자인은 다꾸 보라 */
+function calView(){
+  var td=today(), sel=parseDate(state.calD)||td, c=state.calC||"";
+  var mon=new Date(sel); mon.setDate(mon.getDate()-((mon.getDay()+6)%7));
+  var open=seed.items.filter(function(it){ return it.end&&statusOf(it).key!=="closed"&&(!c||catOf(it)===c); });
+  var cnt={}; open.forEach(function(it){ cnt[it.end]=(cnt[it.end]||0)+1; });
+  var DN=["월","화","수","목","금","토","일"], days="";
+  for(var i=0;i<7;i++){ var d=new Date(mon); d.setDate(mon.getDate()+i); var k=ymd(d), n=cnt[k]||0, past=d<td;
+    days+='<a class="cday'+(k===ymd(sel)?' on':'')+(past?' past':'')+(k===ymd(td)?' td':'')+'" href="#/cal?d='+k+(c?'&c='+c:'')+'"><small>'+DN[i]+'</small><b>'+d.getDate()+'</b><em>'+(n?n:'')+'</em></a>'; }
+  var pw=new Date(mon); pw.setDate(pw.getDate()-7); var nw=new Date(mon); nw.setDate(nw.getDate()+7);
+  var L=open.filter(function(it){ return it.end===ymd(sel); }).sort(function(a,b){ return valOf(b)-valOf(a); });
+  var chips=[["","전체"]].concat(CAT_ORDER.map(function(o){ return o.k; }).filter(function(k){ return seed.items.some(function(it){ return it.end&&statusOf(it).key!=="closed"&&catOf(it)===k; })||(c===k); }).map(function(k){ var ci=catInfo(k)||{}; return [k,ci.t||k]; }));
+  var left=Math.round((sel-td)/864e5);
+  var row=function(it){ var img=safeUrl(it.image), ap=apOf(it), ci=catInfo(catOf(it));
+    var v=it.worth?it.worth+' 상당':(it.cpPrice?(+it.cpPrice).toLocaleString()+'원 상품':'');
+    var tag=left===0?'<span class="ctag hot">오늘 마감</span>':left===1?'<span class="ctag">내일 마감</span>':'<span class="ctag soft">D-'+left+'</span>';
+    return '<a class="crow" href="#/item?id='+esc(it.id)+'"><span class="cimg">'+(img?'<img src="'+esc(img)+'" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.remove()">':'')+'</span>'+
+      '<span class="ctx"><b>'+esc(it.name)+'</b>'+(v?'<i>'+esc(v)+'</i>':'')+'<small>'+esc(ci?ci.t:"")+' · '+esc(it.source||"")+(ap?' · 경쟁률 '+(ap[0]/ap[1]).toFixed(1)+':1':'')+'</small></span>'+tag+'</a>'; };
+  var dl=(sel.getMonth()+1)+'월 '+sel.getDate()+'일 '+"일월화수목금토"[sel.getDay()]+'요일';
+  return '<div class="pg calpg"><div class="calhd"><h1>마감 캘린더</h1><div class="calnav"><a href="#/cal?d='+ymd(pw)+(c?'&c='+c:'')+'">‹ 지난 주</a><a href="#/cal?d='+ymd(nw)+(c?'&c='+c:'')+'">다음 주 ›</a></div></div>'+
+    '<div class="cweek">'+days+'</div>'+
+    '<div class="cchips">'+chips.map(function(x){ return '<a href="#/cal?d='+ymd(sel)+(x[0]?'&c='+x[0]:'')+'"'+(c===x[0]?' class="on"':'')+'>'+esc(x[1])+'</a>'; }).join("")+'</div>'+
+    '<div class="cdh"><h2>'+dl+' 마감</h2><span>'+L.length+'곳</span></div>'+
+    (sel<td?'<div class="empty sm"><b>지난 날짜예요</b>마감된 체험단은 목록에서 내려가요.</div>':L.length?'<div class="clist">'+L.map(row).join("")+'</div>':'<div class="empty sm"><b>이날 마감하는 체험단이 없어요</b>다른 날짜를 눌러 보세요.</div>')+
+    '<a class="morebig" href="#/list?cat=all&s=closing">⏰ 3일 안에 마감되는 체험단 모두 보기 ›</a></div>';
+}
 function itemView(){
   var it=seed.items.filter(function(x){ return String(x.id)===String(state.itemId); })[0];
   if(!it) return '<div class="pg"><div class="empty sm"><b>😢 이 체험단을 찾을 수 없어요</b>모집이 끝나 목록에서 내려갔을 수 있어요.</div><a class="morebig" href="#/list">🎟️ 지금 모집 중인 체험단 보기 ›</a></div>';

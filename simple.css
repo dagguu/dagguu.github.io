@@ -1440,3 +1440,25 @@ input,select,textarea{font-size:16px!important}
 .applym .apw2 .apwad{margin:10px 0 0;font-size:11.5px;line-height:1.5;color:#a3a0b2;background:none;padding:0}
 .applym .apw2 .apnext{margin:14px 0 4px;padding:10px 12px;border-radius:12px;background:#f7f5fd;color:#5b3fd6;font-size:13.5px;font-weight:700}
 .applym .apdone .apstep{margin-bottom:14px}
+/* 2026-12-02 마감 캘린더(#/cal, 홈 메뉴 마감임박) */
+.calpg .calhd{display:flex;align-items:center;justify-content:space-between;margin:4px 0 14px}
+.calpg .calhd h1{margin:0;font-size:24px;font-weight:800}
+.calpg .calnav{display:flex;gap:12px}.calpg .calnav a{color:#8a8698;font-size:14px;text-decoration:none;font-weight:600}
+.cweek{display:grid;grid-template-columns:repeat(7,1fr);gap:4px;background:#f6f4fc;border-radius:20px;padding:8px}
+.cday{display:flex;flex-direction:column;align-items:center;gap:2px;padding:9px 0 7px;border-radius:14px;text-decoration:none;color:#222}
+.cday small{font-size:12px;color:#9a96a8}.cday b{font-size:19px;font-weight:800}
+.cday em{font-style:normal;font-size:11px;font-weight:800;color:#5b3fd6;min-height:15px}
+.cday.past{opacity:.4}.cday.td b{color:#5b3fd6}
+.cday.on{background:#5b3fd6;color:#fff;box-shadow:0 4px 12px rgba(91,63,214,.3)}.cday.on small,.cday.on em,.cday.on b{color:#fff}
+.cchips{display:flex;gap:6px;overflow-x:auto;margin:12px -16px 4px;padding:0 16px;scrollbar-width:none}.cchips::-webkit-scrollbar{display:none}
+.cchips a{flex:none;padding:7px 12px;border-radius:999px;background:#f3f2f7;color:#555;font-size:13px;font-weight:700;text-decoration:none}
+.cchips a.on{background:#1d1a2b;color:#fff}
+.cdh{display:flex;align-items:baseline;justify-content:space-between;margin:16px 0 4px}.cdh h2{margin:0;font-size:17px;font-weight:800}.cdh span{color:#9a96a8;font-size:14px}
+.clist{display:flex;flex-direction:column}
+.crow{display:flex;align-items:center;gap:12px;padding:12px 0;border-bottom:1px solid #f1f0f5;text-decoration:none;color:inherit}
+.cimg{flex:none;width:68px;height:68px;border-radius:14px;overflow:hidden;background:#f2f2f4}.cimg img{width:100%;height:100%;object-fit:cover;display:block}
+.ctx{flex:1;min-width:0;display:flex;flex-direction:column;gap:2px}
+.ctx b{font-size:15px;font-weight:700;line-height:1.35;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.ctx i{font-style:normal;font-size:14px;font-weight:800;color:#5b3fd6}.ctx small{font-size:12.5px;color:#9a96a8;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.ctag{flex:none;padding:6px 10px;border-radius:10px;background:#efeafd;color:#5b3fd6;font-size:12.5px;font-weight:800}
+.ctag.hot{background:#ffe9ec;color:#e5354f}.ctag.soft{background:#f3f2f7;color:#777}
