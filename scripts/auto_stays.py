@@ -160,7 +160,9 @@ def main():
         key = (src, re.sub(r'\s', '', nm))
         g = groups.setdefault(key, {'region': region, 'nm': nm, 'city': city, 'src': src, 'list': []})
         g['list'].append((u, x, offer))
-    n = 0
+    # 2026-12-01: 같은 날 두 번 돌면 a01부터 다시 매겨 id 가 겹쳤음(102개) → 오늘 이미 쓴 가장 큰 번호 다음부터
+    _pre = f"i{TODAY.replace('-', '')}-a"
+    n = max([int(m.group(1)) for x in items for m in [re.match(re.escape(_pre) + r'(\d+)$', str(x.get('id', '')))] if m] + [0])
     for (src, nk), g in groups.items():
         full = g['nm'] + (f" ({g['city']})" if g['city'] else '')
         if re.sub(r'\s|\(.*?\)', '', full) in names:
