@@ -59,7 +59,7 @@
   function popup(a){
     var d=a.dataset, url=a.getAttribute("href"), src=d.src||"체험단", cat=d.cat||"stay";
     var t=cat==="stay"?"객실 사진 더 보기":(cat==="etc"?"입장권 가격 보기":"제품 상세 보기"), pr=+d.price||0, R=' href="'+esc(d.view)+'" target="_blank" rel="sponsored nofollow noopener"';
-    var W=d.srch==="1"?["쿠팡에서 <b>같은 이름으로 검색한 결과</b>예요.","같은 "+(cat==="stay"?"숙소":"상품")+"인지, 지금 얼마인지 확인해 보세요.","쿠팡에서 검색 결과 확인하기"]:cat==="stay"?["같은 숙소가 쿠팡트래블에서 <b>지금 얼마에</b> 예약되는지,","객실 사진은 어떤지 먼저 확인해 보세요.","쿠팡에서 실제 가격·객실 확인하기"]:cat==="etc"?["같은 입장권이 쿠팡에서 <b>지금 얼마에</b> 팔리는지,","이용 조건은 어떤지 먼저 확인해 보세요.","쿠팡에서 실제 가격·입장권 확인하기"]:["같은 상품이 쿠팡에서 <b>지금 얼마에</b> 팔리는지,","실제 상품 구성은 어떤지 먼저 확인해 보세요.","쿠팡에서 실제 가격·상품 확인하기"];
+    var W=d.srch==="1"?["쿠팡에서 <b>같은 이름으로 검색한 결과</b>예요.","같은 "+(cat==="stay"?"숙소":"상품")+"인지, 지금 얼마인지 확인해 보세요.","검색 결과 확인하기"]:cat==="stay"?["같은 숙소가 쿠팡트래블에서 <b>지금 얼마에</b> 예약되는지,","객실 사진은 어떤지 먼저 확인해 보세요.","실제 가격·객실 확인하기"]:cat==="etc"?["같은 입장권이 쿠팡에서 <b>지금 얼마에</b> 팔리는지,","이용 조건은 어떤지 먼저 확인해 보세요.","실제 가격·입장권 확인하기"]:["같은 상품이 쿠팡에서 <b>지금 얼마에</b> 팔리는지,","실제 상품 구성은 어떤지 먼저 확인해 보세요.","실제 가격·상품 확인하기"];
     var cp=d.view?'<div class="apw"><h3>🛒 신청 전에 잠깐!</h3><p>'+W[0]+'<br>'+W[1]+'</p><div class="apwbox">쿠팡에서 확인하고 <b>창을 닫으면</b><br>여기에 신청 버튼이 나타나요.</div><p class="apwad">📢 광고 안내 · 이 버튼은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.</p><a class="b wide apgo apwgo" data-m="cp"'+R+'>'+W[2]+' →</a></div>':'';  /* 2026-12-02 시온님 모아드 '잠깐!' 창처럼(app.js apWait 와 같이) */
     var w=document.createElement("div"); w.className="modal applym"; w.setAttribute("role","dialog"); w.setAttribute("aria-modal","true");
     w.innerHTML='<div class="sheet apsheet"><button class="mx" data-m="x" aria-label="닫기">✕</button>'+

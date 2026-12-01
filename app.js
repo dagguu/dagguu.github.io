@@ -892,7 +892,7 @@ function itemView(){
     (closed?'<div class="dclosed"><b>모집이 끝난 체험단이에요</b><span>같은 '+(stay?'숙소':'제품')+'가 다시 모집하면 알림으로 알려드려요.'+(priceUrl(it)?' 지금 바로 이용하려면 아래 '+(stay?'숙소 사진 보기':(catOf(it)==='etc'?'입장권 가격 보기':'상품 가격 보기'))+'를 눌러 주세요.':'')+'</span></div>'
       :'<p class="dnote">신청은 '+esc(src)+'에서 진행돼요. 리뷰 조건·체험 가능일을 꼭 확인해 주세요.</p>')+
     '<div class="dbar"><button class="fv dbfav'+(isFav(it.id)?" on":"")+'" data-fav="'+esc(it.id)+'" aria-label="찜하기" aria-pressed="'+isFav(it.id)+'">'+ico(I.heart)+'</button>'+
-      (closed&&priceUrl(it)?'<a class="dbl" '+ext(priceUrl(it))+'>'+(isSrch(it)?'쿠팡 검색 결과 보기':stay?'숙소 사진 보기':(catOf(it)==='etc'?'입장권 가격 보기':'제품 상세 보기'))+'</a>':'')+(closed?reopenBtn(it):applyBtn(it,"dbp dgo").replace('>신청하기<','>신청하러 가기<'))+'</div>'+
+      (closed&&priceUrl(it)?'<a class="dbl" '+ext(priceUrl(it))+'>'+(isSrch(it)?'검색 결과 보기':stay?'숙소 사진 보기':(catOf(it)==='etc'?'입장권 가격 보기':'제품 상세 보기'))+'</a>':'')+(closed?reopenBtn(it):applyBtn(it,"dbp dgo").replace('>신청하기<','>신청하러 가기<'))+'</div>'+
     babyMore(it)+relDeals(it)+
     recoSection("이런 체험단은 어때요?")+'</div>';
 }
@@ -2632,9 +2632,9 @@ function applyBtns(it,url,src){
 function apGoBtn(it){ var u=priceUrl(it); if(!u) return ''; return apWait(catOf(it),ext(u),isSrch(it)); }
 /* 2026-12-02 시온님 "나도 이렇게"(모아드 '공구 참여 전에 잠깐!' 창): 신청 전에 쿠팡 가격 확인 안내. 신청 버튼은 같은 창에 그대로 둔다(쿠팡으로만 보내는 가림 창 X, 운영정책 4.1-2·4.1-8) */
 function apWait(c,attr,sr){
-  var w=sr?["쿠팡에서 <b>같은 이름으로 검색한 결과</b>예요.","같은 "+(c==="stay"?"숙소":"상품")+"인지, 지금 얼마인지 확인해 보세요.","쿠팡에서 검색 결과 확인하기"]:c==="stay"?["같은 숙소가 쿠팡트래블에서 <b>지금 얼마에</b> 예약되는지,","객실 사진은 어떤지 먼저 확인해 보세요.","쿠팡에서 실제 가격·객실 확인하기"]:
-        c==="etc"?["같은 입장권이 쿠팡에서 <b>지금 얼마에</b> 팔리는지,","이용 조건은 어떤지 먼저 확인해 보세요.","쿠팡에서 실제 가격·입장권 확인하기"]:
-                  ["같은 상품이 쿠팡에서 <b>지금 얼마에</b> 팔리는지,","실제 상품 구성은 어떤지 먼저 확인해 보세요.","쿠팡에서 실제 가격·상품 확인하기"];
+  var w=sr?["쿠팡에서 <b>같은 이름으로 검색한 결과</b>예요.","같은 "+(c==="stay"?"숙소":"상품")+"인지, 지금 얼마인지 확인해 보세요.","검색 결과 확인하기"]:c==="stay"?["같은 숙소가 쿠팡트래블에서 <b>지금 얼마에</b> 예약되는지,","객실 사진은 어떤지 먼저 확인해 보세요.","실제 가격·객실 확인하기"]:
+        c==="etc"?["같은 입장권이 쿠팡에서 <b>지금 얼마에</b> 팔리는지,","이용 조건은 어떤지 먼저 확인해 보세요.","실제 가격·입장권 확인하기"]:
+                  ["같은 상품이 쿠팡에서 <b>지금 얼마에</b> 팔리는지,","실제 상품 구성은 어떤지 먼저 확인해 보세요.","실제 가격·상품 확인하기"];
   return '<div class="apw"><h3>🛒 신청 전에 잠깐!</h3><p>'+w[0]+'<br>'+w[1]+'</p>'+
     '<div class="apwbox">쿠팡에서 확인하고 <b>창을 닫으면</b><br>여기에 신청 버튼이 나타나요.</div>'+
     '<p class="apwad">📢 광고 안내 · 이 버튼은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.</p>'+
