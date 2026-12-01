@@ -1473,7 +1473,13 @@
         : "<a class='ps' href='/member/agreement.html' style='background-image:url(" + PH1 + ")'><i class='s1'>🎁 첫 가입 혜택</i><i class='s2'>바로 지급</i><span class='tx'><b>1초 가입하면<br>1만원 쿠폰!</b><small>8만원 이상 주문 시 · 수신 동의하면 적립금 1,000원도</small></span></a>";
       var dd = new Date(Date.now() + 9 * 3600000).toISOString().slice(0, 10).replace(/-/g, "");
       var bans = BM_BAN.map(function(x){ return "<a class='ps' href='" + x[1] + "' style='background-image:url(https://www.dagguu.com/kids/banner/B" + x[0] + "m.jpg?d=" + dd + "v2)'></a>"; }).join("");
-      var n = 1 + BM_BAN.length;
+      /* 12월 다꾸키즈데이(2026-12-01 시온님 "1일부터 7일까지 메인 팝업"): 12/1 기준 회원(가족·지인 제외 38명)에게 1만원 쿠폰(5만원 이상)+적립금 1만원, 12/7까지 사용, 안 쓴 적립금 12/8 회수. 12/8 0시(한국)부터 자동으로 안 보임 */
+      var kday = new Date(Date.now() + 9 * 3600000).toISOString().slice(0, 10), dkd = "";
+      if (kday >= "2026-12-01" && kday <= "2026-12-07") {
+        dkd = "<a class='ps' href='" + (logged ? "/myshop/coupon/coupon.html" : "/member/login.html") + "' style='background-image:url(" + PH2 + ")'><i class='s1'>🎁 12월 다꾸키즈데이</i><i class='s2'>12/7까지</i><span class='tx'><b>1만원 쿠폰 +<br>적립금 1만원 💜</b><small>" + (logged ? "쿠폰 5만원 이상 · 적립금은 결제 금액 10%까지 · 안 쓴 적립금은 12/8 회수" : "12/1 기준 회원에게 지급됐어요 · 로그인하고 쿠폰함 확인") + "</small></span></a>";
+        first = dkd + first;
+      }
+      var n = 1 + BM_BAN.length + (dkd ? 1 : 0);
       var p = document.createElement("div"); p.id = "dk-pop";
       if (!document.getElementById("dk-pop2-css")) { var st = document.createElement("style"); st.id = "dk-pop2-css";
         st.textContent = "#dk-pop .pr{position:relative}#dk-pop .pt{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none}#dk-pop .pt::-webkit-scrollbar{display:none}" +
