@@ -1425,3 +1425,4 @@ input,select,textarea{font-size:16px!important}
 .applym .apdone h3{margin:0 0 6px;font-size:19px;font-weight:800}
 .applym .apdone p{margin:0;color:#666;font-size:14.5px}
 .applym .apdone~.b.pri,.applym .apdone~a.b{height:64px;min-height:64px;border-radius:20px!important;font-size:18px;font-weight:800;display:flex;align-items:center;justify-content:center;margin:0 0 10px}
+.applym .apdone{padding-left:28px;padding-right:28px}

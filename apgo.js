@@ -64,8 +64,8 @@
     var w=document.createElement("div"); w.className="modal applym"; w.setAttribute("role","dialog"); w.setAttribute("aria-modal","true");
     w.innerHTML='<div class="sheet apsheet"><button class="mx" data-m="x" aria-label="닫기">✕</button>'+
 
-      cp+(d.view&&!seen(d.id)?'<div class="aplock" hidden>':'')+(d.apl?d.apl.split(";;").map(function(x){ var p=x.split("|"); return '<a class="b pri wide apch" data-m="go" href="'+esc(p.slice(1).join("|"))+'">'+esc(p[0])+' 체험단 신청 ↗</a>'; }).join(""):'<a class="b pri wide" data-m="go" href="'+esc(url)+'">'+esc(src)+'에서 신청하기 ↗</a>')+(d.view&&!seen(d.id)?'</div>':'')+
-      (d.view?'<p class="apwx">창 바깥을 누르면 닫혀요</p>':'<button class="b sec wide" data-m="x" style="margin-top:8px">닫기</button>')+'</div>';
+      (d.view?'':'<div class="apdone"><h3>📝 체험단 신청</h3><p>'+esc(src)+'에서 신청서를 작성해요.<br>모집 조건을 꼭 확인해 주세요.</p></div>')+cp+(d.view&&!seen(d.id)?'<div class="aplock" hidden>':'')+(d.apl?d.apl.split(";;").map(function(x){ var p=x.split("|"); return '<a class="b pri wide apch" data-m="go" href="'+esc(p.slice(1).join("|"))+'">'+esc(p[0])+' 체험단 신청 ↗</a>'; }).join(""):'<a class="b pri wide" data-m="go" href="'+esc(url)+'">'+esc(src)+'에서 신청하기 ↗</a>')+(d.view&&!seen(d.id)?'</div>':'')+
+      '<p class="apwx">창 바깥을 누르면 닫혀요</p>'+'</div>';
     function close(){ w.remove(); }
     w.addEventListener("click",function(e){
       if(e.target===w) return close();

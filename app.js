@@ -2687,8 +2687,8 @@ function applyPopup(it){
   var src=it.source||"체험단";
   var wrap=document.createElement("div"); wrap.className="modal applym"; wrap.setAttribute("role","dialog"); wrap.setAttribute("aria-modal","true"); wrap.setAttribute("aria-label",src+" 홈페이지로 이동");
   wrap.innerHTML='<div class="sheet apsheet"><button class="mx" data-m="x" aria-label="닫기">'+ico(I.x)+'</button>'+  /* 다꾸 로고·"홈페이지로 이동해요"·안내 문구 2026-11-18 시온님 요청으로 뺌 */
-    apGoBtn(it)+(priceUrl(it)&&!cpSeen(it.id)?'<div class="aplock" hidden>'+applyBtns(it,url,src)+'</div>':applyBtns(it,url,src))+
-    (priceUrl(it)?'<p class="apwx">창 바깥을 누르면 닫혀요</p>':'<button class="b sec wide" data-m="x" style="margin-top:8px">닫기</button>')+'</div>';
+    (priceUrl(it)?'':'<div class="apdone"><h3>📝 체험단 신청</h3><p>'+esc(src)+'에서 신청서를 작성해요.<br>모집 조건을 꼭 확인해 주세요.</p></div>')+apGoBtn(it)+(priceUrl(it)&&!cpSeen(it.id)?'<div class="aplock" hidden>'+applyBtns(it,url,src)+'</div>':applyBtns(it,url,src))+
+    '<p class="apwx">창 바깥을 누르면 닫혀요</p></div>';
   function close(){ wrap.remove(); document.removeEventListener("keydown",esck); }
   function esck(e){ if(e.key==="Escape") close(); }
   wrap.addEventListener("click",function(e){
