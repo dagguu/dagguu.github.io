@@ -27,7 +27,8 @@
   function goWait(url,src,id,cp){
     var w=document.createElement("div"); w.className="goint"; w.setAttribute("role","dialog");
     var done=false, tm, cd;
-    function go(){ if(done) return; done=true; clearTimeout(tm); clearInterval(cd); w.remove(); location.href=url; }
+    var nw=null; if(!cp){ try{ nw=window.open(url,"_blank"); if(nw) nw.opener=null; }catch(_){ nw=null; } }  /* 2026-12-01 새 창으로 열기 */
+    function go(){ if(done) return; done=true; clearTimeout(tm); clearInterval(cd); w.remove(); if(nw) return; location.href=url; }
     function kids(){
       var L=(KIDS||[]).slice(); if(L.length<3) return "";
       var o=(new Date().getMinutes())%L.length; L=L.slice(o).concat(L.slice(0,o));
@@ -37,8 +38,8 @@
         L.map(kCard).join("")+
         '</div><a class="gikm" data-gk href="'+esc(kgo("/"))+'" target="_blank" rel="noopener">다꾸키즈 구경가기 ›</a></div>';
     }
-    w.innerHTML='<div class="gis">'+(cp?'':'<button class="gix" data-gx aria-label="닫기">✕</button>')+'<div class="gil"><span class="gisp"></span><b>'+(cp?'쿠팡으로 이동 중이에요':esc(src)+' 사이트로 이동 중이에요')+'</b><small>'+(cp?'3초 뒤 상품 페이지가 열려요':'3초 뒤 신청 페이지가 자동으로 열려요')+'</small></div>'+
-      '<div class="gibar"><i></i></div><div class="gikw">'+kids()+'</div>'+(cp?'':'<button class="b pri wide gskip" data-gnow><span class="gicd">3</span>초 후 이동 · 바로 가기 ›</button>')+'</div>';
+    w.innerHTML='<div class="gis">'+(cp?'':'<button class="gix" data-gx aria-label="닫기">✕</button>')+'<div class="gil"><span class="gisp"></span><b>'+(cp?'쿠팡으로 이동 중이에요':nw?esc(src)+' 신청 페이지를 새 창으로 열었어요':esc(src)+' 사이트로 이동 중이에요')+'</b><small>'+(cp?'3초 뒤 상품 페이지가 열려요':nw?'신청을 마치고 이 창으로 돌아오면 다른 체험단도 볼 수 있어요':'3초 뒤 신청 페이지가 자동으로 열려요')+'</small></div>'+
+      (nw?'':'<div class="gibar"><i></i></div>')+'<div class="gikw">'+kids()+'</div>'+(cp?'':nw?'<button class="b sec wide" data-gx>닫기</button>':'<button class="b pri wide gskip" data-gnow><span class="gicd">3</span>초 후 이동 · 바로 가기 ›</button>')+'</div>';
     w.addEventListener("click",function(e){
       if(e.target.closest("[data-gx]")){ done=true; clearInterval(cd); w.remove(); ga("apply_wait_close",{item_id:id,page:"share"}); return; }
       var sk=e.target.closest("[data-gnow]"); if(sk){ if(sk.disabled) return; ga(cp?"coupang_go":"apply_go",{item_id:id,how:"now",page:"share"}); return go(); }
@@ -48,6 +49,7 @@
     loadKids(function(){ var k=w.querySelector(".gikw"); if(k&&!done) k.innerHTML=kids(); });
     var KPG=0, rot=setInterval(function(){ if(done||!w.isConnected){ clearInterval(rot); return; } if(!KIDS||KIDS.length<6) return;
       KPG++; var r=w.querySelector(".gikr"); if(r){ r.classList.add("gfade"); setTimeout(function(){ var k=w.querySelector(".gikw"); if(k) k.innerHTML=kids(); var r2=w.querySelector(".gikr"); if(r2){ r2.classList.add("gfade"); requestAnimationFrame(function(){ requestAnimationFrame(function(){ r2.classList.remove("gfade"); }); }); } },250); } },3000);
+    if(nw){ ga("apply_wait",{item_id:id,source:src,page:"share"}); ga("apply_go",{item_id:id,how:"newtab",page:"share"}); return; }
     var left=3; cd=setInterval(function(){ left--; var el=w.querySelector(".gicd"), bt=w.querySelector(".gskip"); if(el) el.textContent=left;
       if(left<=0){ clearInterval(cd); if(bt) bt.innerHTML="이동 중…"; } },1000);
     ga(cp?"coupang_wait":"apply_wait",{item_id:id,source:src,page:"share"});
