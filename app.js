@@ -366,10 +366,12 @@ function lifeDeals(){ var now=Date.now(), seen={}; return (Array.isArray(seed.li
 var KIDS_URL="https://dagguukids.com", KIDS=null;
 function kidsGo(path){ return KIDS_URL+(path||"/")+((path||"/").indexOf("?")>=0?"&":"?")+"utm_source=dagguu&utm_medium=site"; }
 function kidsHot(){ setTimeout(kidsLoad,0); return '<div data-kids>'+(KIDS?kidsHtml(KIDS):'')+'</div>'; }
+/* 2026-12-03 시온님 "정가·할인가·할인% 표기": 카페24 공개 API embed=discountprice(손님 기준 할인가 — 신상 할인 등)로 줄그은 정가·할인율·할인가 */
+function kPrice(x){ if(!(x.dp>0&&x.dp<x.p)) return '<span class="hdp"><b>'+esc(x.price)+'</b></span>'; var r=Math.round((1-x.dp/x.p)*100); return '<span class="hdp kdp"><s>'+esc(x.price)+'</s><b><em>'+r+'%</em>'+x.dp.toLocaleString("ko-KR")+'원</b></span>'; }
 function kidsHtml(L){
   if(!L||L.length<2) return "";
-  return '<section class="hdl kdl"><div class="hdh"><span class="hdk">👕 다꾸키즈</span><b>매일 신상 아동복</b><small>다꾸체험단이 운영하는 아동복 쇼핑몰 · 5만원 이상 무료배송</small></div>'+
-    '<div class="hdr">'+L.map(function(x){ return '<a class="hdi" data-gsec="kids" href="'+esc(kidsGo("/product/detail.html?product_no="+x.no))+'" target="_blank" rel="noopener"><span class="hdm"><img src="'+esc(x.img)+'" alt="" loading="lazy" referrerpolicy="no-referrer"></span><span class="hdn">'+esc(x.name)+'</span><span class="hdp"><b>'+esc(x.price)+'</b></span></a>'; }).join("")+
+  return '<section class="hdl kdl"><div class="hdh"><span class="hdk">👕 다꾸키즈</span><b>매일 신상 아동복</b><small>4만원 이상 무료배송</small></div>'+
+    '<div class="hdr">'+L.map(function(x){ return '<a class="hdi" data-gsec="kids" href="'+esc(kidsGo("/product/detail.html?product_no="+x.no))+'" target="_blank" rel="noopener"><span class="hdm"><img src="'+esc(x.img)+'" alt="" loading="lazy" referrerpolicy="no-referrer"></span><span class="hdn">'+esc(x.name)+'</span>'+kPrice(x)+'</a>'; }).join("")+
     '<a class="hdi kmore" href="'+esc(kidsGo("/"))+'" target="_blank" rel="noopener"><span class="hdm kmm">👕<br>전체 보기</span><span class="hdn">다꾸키즈 구경가기 ›</span></a></div></section>';
 }
 /* 다꾸키즈 상품 딱지·할인가(2026-11-18 시온님): 사진 주소의 등록 날짜(/YYYYMMDD/)로 신상 3일 회원 10% 할인(카페24 혜택 "신상 3일 10% 할인", 1원 단위 내림, 비회원 5%)을 계산.
@@ -385,9 +387,9 @@ function kCard(x){
 function kidsLoad(){
   var paint=function(){ [].forEach.call(document.querySelectorAll("[data-kids]"),function(el){ el.innerHTML=kidsHtml(KIDS); }); };
   if(KIDS){ paint(); return; } if(kidsLoad.busy) return; kidsLoad.busy=1;
-  fetch("https://dagguu.cafe24api.com/api/v2/products?display=T&selling=T&limit=12&sort=created_date&order=desc&fields=product_no,product_name,price,list_image,list_icon",{headers:{"X-Cafe24-Client-Id":"JzTmuiBPItGvZ6KG8g3aPC"}})
+  fetch("https://dagguu.cafe24api.com/api/v2/products?display=T&selling=T&limit=12&sort=created_date&order=desc&fields=product_no,product_name,price,list_image,list_icon,discountprice&embed=discountprice",{headers:{"X-Cafe24-Client-Id":"JzTmuiBPItGvZ6KG8g3aPC"}})
     .then(function(r){ return r.json(); }).then(function(j){
-      KIDS=(j.products||[]).filter(function(p){ return p.list_image&&+p.price>0; }).map(function(p){ var m=String(p.list_image).match(/\/(20\d{6})\//); return {no:p.product_no,name:p.product_name,img:safeUrl(p.list_image),price:(+p.price).toLocaleString("ko-KR")+"원",p:+p.price,d:m?m[1]:"",nw:!!(p.list_icon&&p.list_icon.new_icon)}; });
+      KIDS=(j.products||[]).filter(function(p){ return p.list_image&&+p.price>0; }).map(function(p){ var m=String(p.list_image).match(/\/(20\d{6})\//); return {no:p.product_no,name:p.product_name,img:safeUrl(p.list_image),price:(+p.price).toLocaleString("ko-KR")+"원",p:+p.price,dp:(function(){ var d=p.discountprice||{}, v=+(d.mobile_discount_price||d.pc_discount_price||0); return v>0&&v<+p.price?Math.floor(v):0; })(),d:m?m[1]:"",nw:!!(p.list_icon&&p.list_icon.new_icon)}; });
       paint();
     }).catch(function(){});
 }
@@ -1611,7 +1613,7 @@ function heroSlides(){
   var s=[], ig=safeUrl((seed.sns||{}).instagram), oc=safeUrl(seed.openchat);
   var ST=stayToday(); if(ST) s.push({bg:"#1a0b3d",photo:ST.img,k:"오늘의 감성숙소 ["+stayNo(ST)+"]",t:stayTitle(ST),d:(ST.name?esc(ST.name)+" · ":"")+esc(ST.area||""),b:"숙소 소개 보기",h:stayHref(ST),noart:1,st:1});
   s.push({bg:"radial-gradient(120% 90% at 50% 20%,#5b2fd6 0%,#3a1aa8 45%,#1d0b5c 100%)",t:"이제 <span>공짜여행</span>이 시작된다!",d:"아직도 몰랐어? 여행 무료 체험단<br>여행도 다니고 돈도 아끼고!",b:"지금 바로가기",h:"#/trip",art:"images/free-trip.svg",ft:1});
-  s.push({bg:"linear-gradient(120deg,#2a1866,#6a3fc8 60%,#a77bf0)",k:"다꾸체험단이 운영하는 쇼핑몰",t:"매일 신상 <span>아동복</span>은<br>다꾸키즈에서!",d:"남대문 유아동복을 집에서 편하게<br>2만원 이상 무료배송",b:"다꾸키즈 구경가기",h:kidsGo("/"),x:1,e:["👕","🧸","💜"]});
+  s.push({bg:"linear-gradient(120deg,#2a1866,#6a3fc8 60%,#a77bf0)",k:"매일 신상 아동복 쇼핑몰",t:"매일 신상 <span>아동복</span>은<br>다꾸키즈에서!",d:"남대문 유아동복을 집에서 편하게<br>4만원 이상 무료배송",b:"다꾸키즈 구경가기",h:kidsGo("/"),x:1,e:["👕","🧸","💜"]});
   /* 다꾸 수익화 배너는 2026-10-21 시온님 요청으로 뺌 */ //s.push({bg:"linear-gradient(120deg,#3a1670,#8a3fd0 55%,#d46fd8)",t:"<span>다꾸 수익화</span> 1:1 코칭",d:"한번 배우면 평생 써먹는<br>블로그 수익화",b:"자세히 보기",h:"#/edu",e:["🧑‍🏫","📈","✍️"]});
   var P=promoOn(); if(P) s.push({bg:"linear-gradient(120deg,#3a1670,#8a3fd0 55%,#b558d6)",t:P.t,d:P.d,b:P.b,h:P.u,x:1,art:P.art});
   var M=mrtList();
@@ -1658,7 +1660,7 @@ function wideBanners(open,closing){
   var W=[], st=open.filter(function(it){ return catOf(it)==="stay"; });
   var ST=stayToday(); if(ST) W.push({h:stayHref(ST),st:1,bg:"linear-gradient(90deg,#1a0b3d 0%,#3a1a8a 60%,#6a3fd6 100%)",s:"오늘의 감성숙소 ["+stayNo(ST)+"] · "+esc(ST.area||""),t:esc(ST.name||(ST.tl||[]).join(" ")||ST.t||"")+" <em>보러가기</em>",art:ST.img});
   W.push({h:"#/trip",bg:"linear-gradient(90deg,#12063f 0%,#2a0f8a 55%,#5b3fd6 100%)",s:"아직도 몰랐어? 여행 무료 체험단",t:"이제 <em>공짜여행</em>이 시작된다!",art:"images/free-trip.svg"});
-  W.push({h:kidsGo("/"),x:1,bg:"linear-gradient(90deg,#2a1866 0%,#6a3fc8 60%,#a77bf0 100%)",s:"다꾸체험단이 운영하는 아동복 쇼핑몰",t:"매일 신상 <em>다꾸키즈</em> 구경가기",e:"👕"});
+  W.push({h:kidsGo("/"),x:1,bg:"linear-gradient(90deg,#2a1866 0%,#6a3fc8 60%,#a77bf0 100%)",s:"남대문 유아동복 쇼핑몰",t:"매일 신상 <em>다꾸키즈</em> 구경가기",e:"👕"});
   /* 다꾸 수익화 배너는 2026-10-21 시온님 요청으로 뺌 */ //W.push({h:"#/edu",bg:"linear-gradient(90deg,#3a1670 0%,#8a3fd0 60%,#d46fd8 100%)",s:"한번 배우면 평생 써먹는 블로그 수익화",t:"다꾸체험단에서 <em>알려드려요!</em>",e:"🧑‍🏫"});
   if(closing.length) W.push({h:"#/list?cat=all&s=todayClose",bg:"linear-gradient(90deg,#2b1055 0%,#5a1f8f 60%,#a43f9f 100%)",s:'오늘 밤 12시까지 · ⏳ <span id="stripcd">'+clock(msToMidnight())+'</span>',t:"오늘 마감 체험단 <em>"+closing.length+"곳</em>",e:"⏰"});
   else W.push({h:"#/list?cat=all&s=open",bg:"linear-gradient(90deg,#2b1055 0%,#5a1f8f 60%,#a43f9f 100%)",s:"지금 신청할 수 있어요",t:"모집 중 체험단 <em>"+open.length+"곳</em>",e:"🎟️"});
@@ -2698,7 +2700,7 @@ function goWait(url,src,it,cp){  /* cp=true: 쿠팡 상품 페이지로 이동(�
     var o=(new Date().getMinutes())%L.length; L=L.slice(o).concat(L.slice(0,o));
     L=L.filter(kSale).concat(L.filter(function(x){ return !kSale(x); }));
       var n=Math.floor(L.length/3)||1; var pg=(KPG||0)%n; L=L.slice(pg*3,pg*3+3);  /* 3초마다 다음 3개(2026-11-18 시온님) */
-    return '<div class="gik"><div class="gikh"><b>👕 다꾸키즈 오늘의 신상</b><small>다꾸체험단이 운영하는 아동복 쇼핑몰</small></div><div class="gikr">'+
+    return '<div class="gik"><div class="gikh"><b>👕 다꾸키즈 오늘의 신상</b><small>4만원 이상 무료배송</small></div><div class="gikr">'+
       L.map(kCard).join("")+
       '</div><a class="gikm" data-gk href="'+esc(kidsGo("/"))+'" target="_blank" rel="noopener">다꾸키즈 구경가기 ›</a></div>';
   }
