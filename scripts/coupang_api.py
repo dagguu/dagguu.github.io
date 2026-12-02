@@ -46,6 +46,32 @@ def next7():
     if t <= n: t += timedelta(days=1)
     return t.isoformat()
 
+def subtest():
+    """2026-12-02 진단: 딥링크에 subId 가 실제로 붙는지, 리포트 API 가 subId 로 나눠 주는지 (숫자는 남기지 않음, 저장소 공개)"""
+    import urllib.parse as up
+    out = {"at": datetime.now(KST).isoformat()}
+    try:
+        r = call("POST", BASE + "/v1/deeplink", body={"coupangUrls": ["https://www.coupang.com/np/goldbox"], "subId": "dagguu"}) or []
+        lu = (r[0] or {}).get("landingUrl", "") if r else ""
+        q = up.parse_qs(up.urlparse(lu).query)
+        out["deeplink_keys"] = sorted(r[0].keys()) if r else []
+        out["landing_params"] = sorted(q.keys())
+        out["landing_subId"] = (q.get("subId") or q.get("subid") or [""])[0]
+    except Exception as e:
+        out["deeplink_err"] = str(e)[:200]
+    end = (datetime.now(KST) - timedelta(days=1)).strftime("%Y%m%d"); st = (datetime.now(KST) - timedelta(days=3)).strftime("%Y%m%d")
+    for sub in ("", "dagguu", "dagguuchat"):
+        key = "report_" + (sub or "default")
+        try:
+            d = call("GET", BASE + "/v1/reports/clicks", f"startDate={st}&endDate={end}&page=0" + (f"&subId={sub}" if sub else ""))
+            if isinstance(d, dict): d = d.get("data") or d.get("content") or []
+            d = d or []
+            out[key] = {"rows": len(d), "keys": sorted(d[0].keys()) if d else [], "subIds": sorted({str(x.get("subId")) for x in d if isinstance(x, dict)})[:5], "has_clicks": any(float(str(x.get("click") or 0)) > 0 for x in d if isinstance(x, dict))}
+        except Exception as e:
+            out[key] = {"err": str(e)[:200]}
+    json.dump(out, open(os.path.join(ROOT, "scripts", "subtest.json"), "w"), ensure_ascii=False, indent=1)
+    print(out)
+
 def main():
     if not AK or not SK:
         print("COUPANG 키가 Secrets 에 없어서 건너뜀"); return 0
