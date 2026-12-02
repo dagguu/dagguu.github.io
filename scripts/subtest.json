@@ -1,0 +1,41 @@
+{
+ "at": "2026-12-02T16:25:50.845238+09:00",
+ "deeplink_keys": [
+  "landingUrl",
+  "originalUrl",
+  "shortenUrl"
+ ],
+ "landing_params": [
+  "lptag",
+  "subid",
+  "traceid"
+ ],
+ "landing_subId": "dagguu",
+ "report_default": {
+  "rows": 15,
+  "keys": [
+   "addtag",
+   "click",
+   "ctag",
+   "date",
+   "subId",
+   "trackingCode"
+  ],
+  "subIds": [
+   ""
+  ],
+  "has_clicks": true
+ },
+ "report_dagguu": {
+  "rows": 0,
+  "keys": [],
+  "subIds": [],
+  "has_clicks": false
+ },
+ "report_dagguuchat": {
+  "rows": 0,
+  "keys": [],
+  "subIds": [],
+  "has_clicks": false
+ }
+}
