@@ -486,13 +486,26 @@ function travelAds(inMag){
   if(!h) return "";
   return '<section class="hsec tvads'+(inMag?' tvmag':'')+'"><div class="hsh"><h2>✈️ <em>여행</em> 특가 둘러보기</h2></div>'+h+'</section>';
 }
+/* AI 추천 칸(2026-12-02 시온님 "AI가 추천해줘요 식으로"): data.json aiPicks = Claude 가 모집 중 체험단을 직접 보고 고른 것(날마다 새벽 등록 작업이 갱신).
+   2일 넘게 안 바뀌었으면 "AI" 라는 말을 쓰지 않고 규칙(recScore)으로 고른 "오늘의 추천"으로 보여 준다(AI 가 아닌데 AI 라고 하지 않기). */
+function aiBox(open){
+  var ap=seed.aiPicks||{}, fresh=ap.at&&((today()-parseDate(ap.at))/864e5)<=2, by={}; open.forEach(function(it){ by[it.id]=it; });
+  var L=fresh?(ap.items||[]).filter(function(x){ return by[x.id]; }).map(function(x){ return {it:by[x.id],why:x.why}; }):[];
+  var ai=L.length>=3;
+  if(!ai) L=open.slice().sort(function(a,b){ return (typeof recScore==="function"?recScore(b)-recScore(a):0)||valOf(b)-valOf(a); }).slice(0,5).map(function(it){ return {it:it,why:""}; });
+  var chips=[["🏡","이번 주 숙소","#/list?cat=stay&s=open"],["👶","아이랑","#/list?cat=stay&s=open&th=kid"],["🙌","경쟁률 낮은","#/list?cat=all&s=open&o=comp"],["⏰","곧 마감","#/cal"],["✨","오늘 오픈","#/list?cat=all&s=todayOpen"]];
+  var row=function(x){ var it=x.it, img=safeUrl(it.image), c=catInfo(catOf(it)), dl=daysLeft(it), v=it.worth?it.worth+' 상당':(it.cpPrice?(+it.cpPrice).toLocaleString()+'원':'');
+    return '<a class="aip" href="#/item?id='+esc(it.id)+'"><span class="aipi">'+(img?'<img src="'+esc(img)+'" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.remove()">':'')+(it.end?'<i>'+(dl<=0?'오늘 마감':'D-'+dl)+'</i>':'')+'</span><small>'+esc(c?c.t:"")+'</small><b>'+esc(it.name)+'</b>'+(v?'<strong>'+esc(v)+'</strong>':'')+'</a>'; };
+  return '<section class="aibox"><div class="aihd"><h2><span>✦ '+(ai?'AI가':'오늘')+'</span> 고른 오늘의 체험단</h2><p>'+(ai?'모집 중인 '+open.length+'곳을 보고 골랐어요':'금액·인기·경쟁률로 골랐어요')+'</p></div>'+
+    '<div class="aichips">'+chips.map(function(c){ return '<a href="'+c[2]+'">'+c[0]+' '+c[1]+'</a>'; }).join("")+'</div>'+
+    '<div class="ailist">'+L.slice(0,6).map(row).join("")+'</div></section>';
+}
 function homeView(){
   var td=ymd(today()), open=seed.items.filter(function(it){ return statusOf(it).key==="open"; });
-  var h=tickerHtml(open)+slideBanners(false);
+  var h=aiBox(open);  /* 2026-12-02 시온님 "슬라이딩배너 빼주고, AI가 추천해줘요 식으로 심플하게" */
   var hmA=function(m){ return '<a href="'+m[2]+'"'+(m[3]?' class="hmhot"':'')+'><span class="hmi">'+m[0]+(m[3]?'<i class="hmb">'+m[3]+'</i>':'')+'</span><span>'+m[1]+'</span></a>'; }, hmH=HOME_MENU.findIndex(function(m){ return m[1]==="숙박"; }); if(hmH<1) hmH=Math.ceil(HOME_MENU.length/2);
   h+='<nav class="hmenu hms" aria-label="바로가기"><div class="hmr">'+HOME_MENU.slice(0,hmH).map(hmA).join("")+'</div><div class="hmr">'+HOME_MENU.slice(hmH).map(hmA).join("")+'</div></nav>';
   var closingToday=open.filter(function(it){ return it.end===td; });
-  h+=wideBanners(open,closingToday);
   var byNew=function(a,b){ return (b.createdAt||0)-(a.createdAt||0); };
   var fresh=open.filter(function(it){ return (Date.now()-(it.createdAt||0))<3*864e5; }).sort(byNew);
   h+=hrow('✨ <em>새로 올라온</em> 체험단','#/list?cat=all&s=open',fresh);
@@ -504,10 +517,7 @@ function homeView(){
   h+=hrow('👶 <em>육아</em> 체험단도 있어요','#/list?cat=baby&s=open',baby);
   var tdy=ymd(today()), easy=open.filter(function(it){ return apRatio(it)<=1.5 && it.end!==tdy; }).sort(function(a,b){ return apRatio(a)-apRatio(b) || valOf(b)-valOf(a); });
   h+=hrow('🙌 <em>경쟁률 낮은</em> 체험단','#/list?cat=all&s=open&o=comp',easy);
-  [["beauty","💄 <em>뷰티</em> 체험단"],["health","💊 <em>건강·식품</em> 체험단"],["life","🧺 <em>생활</em> 체험단"],["elec","🔌 <em>가전/가구</em> 체험단"],["pet","🐾 <em>반려동물</em> 체험단"]].forEach(function(c){
-    var l=open.filter(function(it){ return catOf(it)===c[0]; }).sort(function(a,b){ return valOf(b)-valOf(a) || (b.createdAt||0)-(a.createdAt||0); });
-    if(l.length>=3) h+=hrow(c[1],'#/list?cat='+c[0]+'&s=open',l);
-  });
+  /* 분야별 줄(뷰티·식품·생활·가전·반려동물)은 2026-12-02 시온님 "심플하게"로 홈에서 뺌 — 홈 메뉴 아이콘으로 들어감 */
   var pool=open.filter(function(it){ return /풀빌라|풀 ?빌라/.test(it.name+" "+it.benefit); }).sort(byDeadline);
   if(pool.length>=2) h+='<section class="promo"><div class="pl"><small>물놀이 걱정 없는</small><b>풀빌라<br>체험단</b><a href="#/list?cat=stay&s=open&q=%ED%92%80%EB%B9%8C%EB%9D%BC">모두 보기 ›</a></div><div class="pr">'+pool.slice(0,6).map(function(it){ var img=safeUrl(it.image), v=safeUrl(it.infUrl||it.viewUrl);
       return '<a class="pi" '+(v?ext(v):'href="#/list"')+'>'+(img?'<span class="pimg"><img src="'+esc(img)+'" alt="" loading="lazy" referrerpolicy="no-referrer"><em>'+esc(it.region||"")+'</em></span>':'')+'<span class="pt"><b>'+esc(it.name)+'</b><small>'+leftText(it)+'</small></span></a>'; }).join("")+'</div></section>';
@@ -916,7 +926,7 @@ function itemView(){
     (img?'<p class="dcap">사진: '+esc(imgSrcName(it))+'</p>':'')+
     '<div class="dhd">'+(chTip(it)?'<span class="chtip" id="chtip">'+esc(chTip(it))+'</span>':'')+dMeta(it)+'<div class="dttl"><h1>'+esc(it.name)+'</h1><div class="dico"><button class="shb kk" data-ishare="'+esc(it.id)+'" aria-label="카카오톡으로 공유하기">'+KK_ICO+'</button><button class="shb" data-ishare="'+esc(it.id)+'" aria-label="공유하기">'+ico(I.send)+'</button></div></div>'+'<p class="dsub">'+esc(src)+'에서 모집'+(it.region?' · '+esc(it.region):'')+(it.worth?' · '+esc(it.worth)+' 상당':'')+'</p>'+dPay(it)+'</div>'+periodCard(it)+
     (closed||!it.end?'':'<span class="dcd dcdfix" id="dcdfix" aria-hidden="true"><b data-dcd="'+esc(it.end)+'">'+dcdText(it.end)+'</b> 남음</span>')+
-    rows+feeBox(it)+aiSum(it)+(it.own?'<p class="srcnote">다꾸체험단 운영사(플랜비)가 운영하는 쇼핑몰 '+esc(it.source||"")+'에서 직접 모집하는 체험단이에요. 신청·선정·진행은 '+esc(it.source||"")+'에서 진행해요.</p>':'<p class="srcnote">다꾸체험단은 모집 정보를 모아 보여 주는 서비스로 '+esc(it.source||"모집 사이트")+'와 무관해요. 신청·선정·진행은 '+esc(it.source||"해당 사이트")+'에서 이뤄져요.</p>')+
+    rows+aiWhy(it)+feeBox(it)+aiSum(it)+(it.own?'<p class="srcnote">다꾸체험단 운영사(플랜비)가 운영하는 쇼핑몰 '+esc(it.source||"")+'에서 직접 모집하는 체험단이에요. 신청·선정·진행은 '+esc(it.source||"")+'에서 진행해요.</p>':'<p class="srcnote">다꾸체험단은 모집 정보를 모아 보여 주는 서비스로 '+esc(it.source||"모집 사이트")+'와 무관해요. 신청·선정·진행은 '+esc(it.source||"해당 사이트")+'에서 이뤄져요.</p>')+
     (closed?'<div class="dclosed"><b>모집이 끝난 체험단이에요</b><span>같은 '+(stay?'숙소':'제품')+'가 다시 모집하면 알림으로 알려드려요.'+(priceUrl(it)?' 지금 바로 이용하려면 아래 '+(stay?'숙소 사진 보기':(catOf(it)==='etc'?'입장권 가격 보기':'상품 가격 보기'))+'를 눌러 주세요.':'')+'</span></div>'
       :'<p class="dnote">신청은 '+esc(src)+'에서 진행돼요. 리뷰 조건·체험 가능일을 꼭 확인해 주세요.</p>')+
     '<div class="dbar"><button class="fv dbfav'+(isFav(it.id)?" on":"")+'" data-fav="'+esc(it.id)+'" aria-label="찜하기" aria-pressed="'+isFav(it.id)+'">'+ico(I.heart)+'</button>'+
@@ -957,6 +967,7 @@ function relDeals(it){
 var FEE_ROWS=[["p","👥","인원 추가"],["b","🍖","바베큐"],["f","🔥","불멍"],["w","♨️","온수·수영장"],["j","🛁","자쿠지·스파"],["d","🐶","반려동물"]];
 function feeBox(it){ var f=it.fee; if(!f||catOf(it)!=="stay") return ""; var r=FEE_ROWS.filter(function(x){ return f[x[0]]; }); if(!r.length) return "";
   return '<div class="feebox"><b class="fbt">추가 요금 안내</b><dl>'+r.map(function(x){ return '<dt>'+x[1]+' '+x[2]+'</dt><dd>'+esc(f[x[0]])+'</dd>'; }).join("")+'</dl><small>모집 글에 적힌 내용이에요. 요금은 바뀔 수 있으니 예약할 때 숙소에 꼭 확인하세요.</small></div>'; }
+function aiWhy(it){ var ap=seed.aiPicks||{}; if(!ap.at||((today()-parseDate(ap.at))/864e5)>2) return ""; var x=(ap.items||[]).filter(function(p){ return p.id===it.id; })[0]; if(!x||!x.why) return ""; return '<div class="aisum aiwhy"><span class="aisl">✦ AI 추천 이유</span><p>'+esc(x.why)+'</p></div>'; }
 function aiSum(it){ var t=(it.sum||"").trim(); if(!t) return ""; return '<div class="aisum"><span class="aisl">✦ AI 요약</span><p>'+esc(t)+'</p><small>숙소·제품 소개 자료를 바탕으로 AI가 정리했어요. 정확한 정보는 판매 페이지에서 확인해 주세요.</small></div>'; }
 /* ---------- 지도 (2026-10-25 시온님 "숙소/티켓 지도, 하단 찜 자리에 지도보기, 찜은 마이다꾸로") ----------
    좌표 = geo.json (scripts/geo.py · Actions geo.yml: 카카오 로컬 키워드 검색 → 못 찾으면 시·군 중심).
