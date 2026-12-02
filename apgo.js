@@ -24,6 +24,7 @@
     return '<a data-gk href="'+esc(kgo("/product/detail.html?product_no="+x.no))+'" target="_blank" rel="noopener"><span>'+tag+'<img src="'+esc(x.img)+'" alt="" referrerpolicy="no-referrer"></span><em>'+esc(x.name)+'</em>'+pr+'</a>';
   }
   var LOGO='<svg width="40" height="40" viewBox="0 0 100 100" aria-hidden="true"><rect x="0.5" y="0.5" width="99" height="99" rx="23" fill="#6a3fc8"></rect><path fill="#ffffff" fill-rule="evenodd" d="M26 22H52C70 22 77 31.5 77 49.5C77 67.5 70 77 52 77H26Z M43 36H51.5C56 36 58 38 58 42.5V56.5C58 61 56 63 51.5 63H43Z"></path></svg>';
+  function cpWin(e,a){ try{ var u=a.getAttribute("href"); if(!u) return; var w=window.open(u,"_blank"); if(!w) return; e.preventDefault(); try{ w.opener=null; }catch(_){} var t0=Date.now(); var fin=function(){ if(Date.now()-t0<1500) return; try{ w.close(); }catch(_){} document.removeEventListener("visibilitychange",vis); window.removeEventListener("focus",fin); }; var vis=function(){ if(document.visibilityState==="visible") fin(); }; document.addEventListener("visibilitychange",vis); window.addEventListener("focus",fin); }catch(_){} }  /* 2026-12-02 시온님 "쿠팡 갔다 오면 쿠팡 창 꺼줘": 돌아오면 연 쿠팡 창을 닫음 */
   function seen(id,set){ try{ var o=JSON.parse(localStorage.getItem("dakku-cpseen")||"{}"); if(set){ o[id]=Date.now(); localStorage.setItem("dakku-cpseen",JSON.stringify(o)); } return !!o[id]; }catch(_){ return !!set; } }
   function goWait(url,src,id,cp){
     var w=document.createElement("div"); w.className="goint"; w.setAttribute("role","dialog");
@@ -78,7 +79,7 @@
     w.addEventListener("click",function(e){
       if(e.target===w) return close();
       var b=e.target.closest("[data-m]"); if(!b) return;
-      if(b.dataset.m==="cp"){ ga("coupang_click",{place:"apply_popup_share",item_id:d.id}); seen(d.id,1); setTimeout(function(){ var l=w.querySelector(".aplock"); if(l) l.hidden=false; var a=w.querySelector(".apw"); if(!a) return; var x=document.createElement("div"); x.className="apdone"; x.innerHTML='<div class="apstep"><span class="ok"><b>✓</b>확인 완료</span><i class="on"></i><span class="on"><b>2</b>신청하기</span></div><h3>이제 신청할 차례예요</h3><p>원하는 방법으로 신청해 주세요.</p>'; a.replaceWith(x); },300); return; }
+      if(b.dataset.m==="cp"){ cpWin(e,b); ga("coupang_click",{place:"apply_popup_share",item_id:d.id}); seen(d.id,1); setTimeout(function(){ var l=w.querySelector(".aplock"); if(l) l.hidden=false; var a=w.querySelector(".apw"); if(!a) return; var x=document.createElement("div"); x.className="apdone"; x.innerHTML='<div class="apstep"><span class="ok"><b>✓</b>확인 완료</span><i class="on"></i><span class="on"><b>2</b>신청하기</span></div><h3>이제 신청할 차례예요</h3><p>원하는 방법으로 신청해 주세요.</p>'; a.replaceWith(x); },300); return; }
       if(b.dataset.m==="go"){ e.preventDefault(); try{ var A=JSON.parse(localStorage.getItem("dakku-applied")||"[]"); A=A.filter(function(x){ return x!==d.id; }); A.unshift(d.id); localStorage.setItem("dakku-applied",JSON.stringify(A.slice(0,50))); }catch(_){}
         close(); goWait(b.getAttribute("href")||url,src,d.id); return; }
       if(b.dataset.m==="x") close();
