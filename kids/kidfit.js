@@ -1996,6 +1996,14 @@
       document.getElementById("dkx-shb").onclick = function(){ exShare(x, document.getElementById("dkx-h").textContent); };
       if (TOK[x.id]) mine(function(m){ var z = m[x.id]; if (!z) return; var fx = document.getElementById("dkx-fx"), st = document.getElementById("dkx-st"); if (!fx || !st) return;
         if (z.status === "rejected") { fx.innerHTML = "<span class='dkx-btn dkx-off'>아쉽게도 이번에는 선정되지 않았어요</span>"; return; }
+        if (z.status === "applied") { /* 2026-12-02 시온님: 선정 전이면 신청 취소 (supabase/exp_cancel.sql) */
+          var cx = document.createElement("a"); cx.href = "#"; cx.textContent = "신청 취소하기"; cx.style.cssText = "display:block;text-align:center;font-size:12.5px;color:#999;margin-top:8px;text-decoration:underline";
+          cx.onclick = function(e){ e.preventDefault(); if (!confirm("이 체험단 신청을 취소할까요?\n취소하면 신청 내용이 지워져요. (모집 중이면 다시 신청할 수 있어요)")) return; cx.textContent = "취소하는 중…";
+            fetch(SBU + "/rest/v1/rpc/exp_cancel", { method: "POST", headers: { apikey: SBK, Authorization: "Bearer " + SBK, "Content-Type": "application/json" }, body: JSON.stringify({ p_tok: TOK[x.id] }) }).then(function(r){ return r.json(); }).then(function(res){
+              if (res === "ok" || res === "none") { try { var o = tkGet(); delete o[x.id]; localStorage.setItem(TKK, JSON.stringify(o)); var a = apGet(); delete a[x.id]; localStorage.setItem(APK, JSON.stringify(a)); sessionStorage.removeItem("dk_expsync"); } catch(e2){} try { gtag("event", "exp_cancel", { exp: x.id }); } catch(e3){} alert("신청을 취소했어요."); location.reload(); }
+              else { cx.textContent = "신청 취소하기"; alert(res === "locked" ? "이미 선정 결과가 나온 체험단은 취소할 수 없어요. 카카오톡 채널로 문의해 주세요." : "취소하지 못했어요. 카카오톡 채널 '다꾸키즈'로 문의해 주세요."); }
+            }).catch(function(){ cx.textContent = "신청 취소하기"; alert("취소하지 못했어요. 잠시 후 다시 시도해 주세요."); }); };
+          fx.appendChild(cx); return; }
         if (z.status !== "selected" && z.status !== "posted") return;
         fx.innerHTML = "<span class='dkx-btn' style='background:#e8456b'>🎉 축하합니다 선정되셨습니다!</span>";
         var sub = !!z.post_url;
