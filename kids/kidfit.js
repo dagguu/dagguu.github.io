@@ -1868,6 +1868,8 @@
     var cf = document.querySelector(".cf"); if (!cf) return true;
     EXP_DONE = 1; cf.style.visibility = "hidden";
     var Q = location.search, id = (Q.match(/[?&]id=([a-z0-9-]+)/) || [])[1] || "", step = (Q.match(/[?&]step=([a-z]+)/) || [])[1] || "";
+    /* 2026-12-02 시온님 "링크 제출하기가 안 보여": 11/18 전 신청·다른 기기 신청은 이 기기에 열쇠가 없어 제출 칸이 안 떴음 → 다꾸파트너스에서 복사한 개인 제출 링크(&k=열쇠)로 들어오면 열쇠를 이 기기에 저장 */
+    (function(){ var kk = (Q.match(/[?&]k=([0-9a-f]{32})/) || [])[1]; if (!kk || !id) return; try { var o = JSON.parse(localStorage.getItem("dk_exp_tok") || "{}") || {}; o[id] = kk; localStorage.setItem("dk_exp_tok", JSON.stringify(o)); var a = JSON.parse(localStorage.getItem("dk_exp_applied") || "{}") || {}; if (!a[id]) a[id] = Date.now(); localStorage.setItem("dk_exp_applied", JSON.stringify(a)); history.replaceState(null, "", location.pathname + "?t=exp&id=" + id); } catch(e){} })();
     var P = "#6a3fc8", SBU = "https://nytoxoupvaozgjpnmmdh.supabase.co", SBK = "sb_publishable_i57GJzzp-hE1tNUaLGmMqA_Lw0jSJvD";
     function kd(s){ return new Date(s + "T00:00:00+09:00"); }
     function md(s){ var d = kd(s); return (d.getMonth() + 1) + "." + d.getDate() + "(" + "일월화수목금토".charAt(d.getDay()) + ")"; }
