@@ -18,10 +18,10 @@ DAYS = int(os.environ.get("REPORT_DAYS") or 30)
 start = (now - timedelta(days=DAYS)).strftime("%Y%m%d")
 
 
-def rows(kind):
+def rows(kind, sub=None):
     out, page = [], 0
     while page < 30:
-        q = f"startDate={start}&endDate={end}&page={page}"
+        q = f"startDate={start}&endDate={end}&page={page}" + (f"&subId={sub}" if sub else "")
         try:
             d = C.call("GET", f"{C.BASE}/v1/reports/{kind}", q)
         except Exception as e:
@@ -50,6 +50,12 @@ def g(r, *keys):
 
 
 clicks, orders, comm = rows("clicks"), rows("orders"), rows("commission")
+# 2026-12-02: 리포트 API 는 subId 를 안 넣으면 기본 채널만 준다(웹 화면 '채널 아이디: 기본값'과 같음) → 사이트·단톡방 채널을 따로 받아 합친다
+for _sub in ("dagguu", "dagguuchat"):
+    for _k, _lst in (("clicks", clicks), ("orders", orders), ("commission", comm)):
+        for _r in rows(_k, _sub):
+            if isinstance(_r, dict) and not _r.get("subId"): _r["subId"] = _sub
+            _lst.append(_r)
 tot_click = sum(num(g(r, "click", "clicks", "clickCount")) for r in clicks)
 by_sub = collections.defaultdict(lambda: {"click": 0, "order": 0, "gmv": 0, "fee": 0})
 for r in clicks:
