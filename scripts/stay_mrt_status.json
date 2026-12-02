@@ -1,5 +1,5 @@
 {
- "at": "2026-12-03 02:04",
+ "at": "2026-12-03 06:14",
  "checkIn": "2026-12-12",
  "stays": {
   "boryeong-lava-poolvilla": {
@@ -13,20 +13,20 @@
      "region": "보령",
      "type": "CITY",
      "pages": 11,
-     "n": 430,
+     "n": 432,
      "keys": [
       "totalCount",
       "page",
       "size"
      ],
-     "total": 453
+     "total": 455
     },
     {
      "kw": "충남",
      "region": "태안",
      "type": "CITY",
      "pages": 27,
-     "n": 1227,
+     "n": 1226,
      "keys": [
       "totalCount",
       "page",
@@ -66,7 +66,7 @@
       "page",
       "size"
      ],
-     "total": 1846
+     "total": 1847
     }
    ],
    "hit": "마티에 부산하버시티",
@@ -270,7 +270,7 @@
       "page",
       "size"
      ],
-     "total": 1349
+     "total": 1350
     }
    ],
    "hit": "강릉 다케노모리글램핑&료칸",
@@ -515,7 +515,7 @@
      "region": "고성",
      "type": "CITY",
      "pages": 9,
-     "n": 357,
+     "n": 356,
      "keys": [
       "totalCount",
       "page",
@@ -541,26 +541,26 @@
      "region": "강릉",
      "type": "CITY",
      "pages": 27,
-     "n": 1268,
+     "n": 1269,
      "keys": [
       "totalCount",
       "page",
       "size"
      ],
-     "total": 1289
+     "total": 1290
     },
     {
      "kw": "강원",
      "region": "평창",
      "type": "CITY",
      "pages": 10,
-     "n": 391,
+     "n": 392,
      "keys": [
       "totalCount",
       "page",
       "size"
      ],
-     "total": 404
+     "total": 405
     }
    ]
   },
@@ -700,6 +700,53 @@
     "starRating"
    ]
   },
+  "hongcheon-11914": {
+   "name": "11914 프라이빗 스파&풀빌라",
+   "city": "홍천",
+   "auto": [],
+   "pages": 0,
+   "tried": [
+    {
+     "kw": "홍천",
+     "region": "홍천",
+     "type": "CITY",
+     "pages": 11,
+     "n": 434,
+     "keys": [
+      "totalCount",
+      "page",
+      "size"
+     ],
+     "total": 451
+    },
+    {
+     "kw": "강원",
+     "region": "강릉",
+     "type": "CITY",
+     "pages": 27,
+     "n": 1269,
+     "keys": [
+      "totalCount",
+      "page",
+      "size"
+     ],
+     "total": 1290
+    },
+    {
+     "kw": "강원",
+     "region": "평창",
+     "type": "CITY",
+     "pages": 10,
+     "n": 392,
+     "keys": [
+      "totalCount",
+      "page",
+      "size"
+     ],
+     "total": 405
+    }
+   ]
+  },
   "muan-amotion": {
    "name": "애모시옹 오션뷰 풀빌라",
    "city": "무안",
@@ -751,7 +798,7 @@
       "page",
       "size"
      ],
-     "total": 957
+     "total": 955
     }
    ],
    "hit": "인천 캠프노마드",
@@ -887,7 +934,7 @@
       "page",
       "size"
      ],
-     "total": 143
+     "total": 142
     }
    ],
    "hit": "산청 앤더포레 글램핑",
@@ -921,7 +968,7 @@
       "page",
       "size"
      ],
-     "total": 143
+     "total": 142
     }
    ],
    "hit": "산청 오스테이펜션n글램핑",
@@ -955,7 +1002,7 @@
       "page",
       "size"
      ],
-     "total": 1370
+     "total": 1371
     }
    ],
    "hit": "담앤루리조트",
@@ -982,29 +1029,17 @@
      "kw": "인천",
      "region": "인천",
      "type": "CITY",
-     "pages": 3,
-     "n": 150,
+     "pages": 40,
+     "n": 2000,
      "keys": [
       "totalCount",
       "page",
       "size"
      ],
-     "total": 2081
+     "total": 2080
     }
    ],
-   "hit": "대부도(선재도) 선재담글램핑&카라반리조트",
-   "hitKeys": [
-    "deepLink",
-    "imageUrl",
-    "itemId",
-    "itemName",
-    "originalPrice",
-    "productUrl",
-    "reviewCount",
-    "reviewScore",
-    "salePrice",
-    "starRating"
-   ]
+   "kept": true
   },
   "wanju-boheme-spa": {
    "name": "보엠 유황스파앤리조트",
@@ -1043,13 +1078,13 @@
      "region": "군산",
      "type": "CITY",
      "pages": 6,
-     "n": 227,
+     "n": 226,
      "keys": [
       "totalCount",
       "page",
       "size"
      ],
-     "total": 229
+     "total": 228
     }
    ]
   },
