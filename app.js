@@ -502,9 +502,10 @@ function aiBox(open){
 }
 function homeView(){
   var td=ymd(today()), open=seed.items.filter(function(it){ return statusOf(it).key==="open"; });
-  var h=aiBox(open);  /* 2026-12-02 시온님 "슬라이딩배너 빼주고, AI가 추천해줘요 식으로 심플하게" */
+  var h='';
   var hmA=function(m){ return '<a href="'+m[2]+'"'+(m[3]?' class="hmhot"':'')+'><span class="hmi">'+m[0]+(m[3]?'<i class="hmb">'+m[3]+'</i>':'')+'</span><span>'+m[1]+'</span></a>'; }, hmH=HOME_MENU.findIndex(function(m){ return m[1]==="숙박"; }); if(hmH<1) hmH=Math.ceil(HOME_MENU.length/2);
   h+='<nav class="hmenu hms" aria-label="바로가기"><div class="hmr">'+HOME_MENU.slice(0,hmH).map(hmA).join("")+'</div><div class="hmr">'+HOME_MENU.slice(hmH).map(hmA).join("")+'</div></nav>';
+  h+=aiBox(open);  /* 2026-12-02 시온님: 홈 메뉴를 스타일씨처럼 맨 위로, 그 아래 AI 추천 */
   var closingToday=open.filter(function(it){ return it.end===td; });
   var byNew=function(a,b){ return (b.createdAt||0)-(a.createdAt||0); };
   var fresh=open.filter(function(it){ return (Date.now()-(it.createdAt||0))<3*864e5; }).sort(byNew);
