@@ -18,7 +18,7 @@ try: NAMES = json.load(open(os.path.join(ROOT, "scripts", "travel_names.json"), 
 except Exception: NAMES = {}
 
 # 클릭 경로 구분(2026-10-18 시온님 요청): 파트너스 리포트에서 subId 별로 나눠 봄
-SUB_SITE = "dagguu"       # 사이트(상세 페이지·버튼·핫딜) — 골드박스 API 와 같은 값
+SUB_SITE = ""  # 2026-12-02 시온님: subId 없이 정석 링크로(이름 붙은 클릭이 리포트에 안 잡힘). 예전 값 "dagguu"       # 사이트(상세 페이지·버튼·핫딜) — 골드박스 API 와 같은 값
 SUB_CHAT = "dagguuchat"   # 단톡방 공지 글 (item.chatUrl)
 
 
@@ -80,7 +80,7 @@ def main():
     changed = False
 
     if "goldbox" in sys.argv[1:] or len(sys.argv) == 1:
-        gb = call("GET", BASE + "/products/goldbox", "subId=dagguu") or []
+        gb = call("GET", BASE + "/products/goldbox", "") or []
         travel = [g for g in gb if "AFFTDP" in str(g.get("productUrl", "")) or "여행" in str(g.get("categoryName", ""))]
         rest = [g for g in gb if g not in travel]
         pick = travel + rest
@@ -115,7 +115,7 @@ def main():
         best = {}
         for cid, nm in BEST:
             try:
-                r = call("GET", BASE + f"/products/bestcategories/{cid}", "limit=50&subId=dagguu") or []
+                r = call("GET", BASE + f"/products/bestcategories/{cid}", "limit=50") or []
             except Exception as e:
                 print("베스트 실패:", nm, e); continue
             best[nm] = [{"name": g.get("productName", ""), "u": g.get("productUrl", ""), "img": g.get("productImage", ""),
@@ -152,7 +152,7 @@ def main():
         kws = kws[:10]; got = 0
         for q in kws:
             try:
-                r = call("GET", BASE + "/products/search", "keyword=" + urllib.parse.quote(q) + "&limit=10&subId=dagguu") or {}
+                r = call("GET", BASE + "/products/search", "keyword=" + urllib.parse.quote(q) + "&limit=10") or {}
                 sd[q] = [{"name": i.get("productName"), "price": won(i.get("productPrice")), "img": i.get("productImage"), "u": i.get("productUrl"),
                           "rocket": bool(i.get("isRocket"))} for i in (r.get("productData") or []) if i.get("productUrl")][:8]; got += 1
             except Exception as e:
@@ -167,7 +167,7 @@ def main():
         kc = dict(d.get("kidsCp") or {}); got = 0
         for q in KW:
             try:
-                r = call("GET", BASE + "/products/search", "keyword=" + urllib.parse.quote(q) + "&limit=10&subId=dagguu") or {}
+                r = call("GET", BASE + "/products/search", "keyword=" + urllib.parse.quote(q) + "&limit=10") or {}
                 kc[q] = [{"name": i.get("productName"), "price": won(i.get("productPrice")), "img": i.get("productImage"), "u": i.get("productUrl"),
                           "rocket": bool(i.get("isRocket"))} for i in (r.get("productData") or []) if i.get("productUrl")][:10]; got += 1
             except Exception as e:
@@ -182,7 +182,7 @@ def main():
         rc = dict(d.get("rankCp") or {}); got = 0
         for q in KW:
             try:
-                r = call("GET", BASE + "/products/search", "keyword=" + urllib.parse.quote(q) + "&limit=10&subId=dagguu") or {}
+                r = call("GET", BASE + "/products/search", "keyword=" + urllib.parse.quote(q) + "&limit=10") or {}
                 rc[q] = [{"name": i.get("productName"), "price": won(i.get("productPrice")), "img": i.get("productImage"), "u": i.get("productUrl"),
                           "rocket": bool(i.get("isRocket"))} for i in (r.get("productData") or []) if i.get("productUrl")][:10]; got += 1
             except Exception as e:
@@ -195,19 +195,19 @@ def main():
         for k, x in (d.get("links") or {}).items():  # 사이트 버튼용 쿠팡 링크 (예: 골드박스)
             if isinstance(x, dict) and x.get("cpUrl") and not x.get("u"):
                 try:
-                    r = call("POST", BASE + "/v1/deeplink", body={"coupangUrls": [x["cpUrl"]], "subId": SUB_SITE}) or []
+                    r = call("POST", BASE + "/v1/deeplink", body={"coupangUrls": [x["cpUrl"]]}) or []
                     if r and r[0].get("shortenUrl"): x["u"] = r[0]["shortenUrl"]; changed = True; print("버튼 링크 변환:", k)
                 except Exception as e: print("버튼 링크 변환 실패:", k, e)
         for x in d.get("babyDeals", []) + d.get("lifeDeals", []) + d.get("goldTravel", []):  # 아기용품·생활용품 핫딜·골드박스 숙소/티켓
             if x.get("cpUrl") and not x.get("u"):
                 try:
-                    r = call("POST", BASE + "/v1/deeplink", body={"coupangUrls": [x["cpUrl"]], "subId": SUB_SITE}) or []
+                    r = call("POST", BASE + "/v1/deeplink", body={"coupangUrls": [x["cpUrl"]]}) or []
                     if r and r[0].get("shortenUrl"): x["u"] = r[0]["shortenUrl"]; changed = True
                 except Exception as e: print("핫딜 변환 실패:", x.get("name"), e)
         gtodo = [x for x in d.get("goldAll", []) if x.get("cpUrl") and not x.get("u")]  # 골드박스 전체(2026-10-22): 20개씩 묶어서
         for i in range(0, len(gtodo), 20):
             chunk = gtodo[i:i + 20]
-            try: res = call("POST", BASE + "/v1/deeplink", body={"coupangUrls": [x["cpUrl"] for x in chunk], "subId": SUB_SITE}) or []
+            try: res = call("POST", BASE + "/v1/deeplink", body={"coupangUrls": [x["cpUrl"] for x in chunk]}) or []
             except Exception as e: print("골드박스 전체 변환 실패:", e); res = []
             by = {r.get("originalUrl"): r.get("shortenUrl") for r in res}
             for x in chunk:
@@ -217,11 +217,11 @@ def main():
         for i in range(0, len(todo), 20):
             chunk = todo[i:i + 20]
             try:
-                res = call("POST", BASE + "/v1/deeplink", body={"coupangUrls": [it["cpUrl"] for it in chunk], "subId": SUB_SITE}) or []
+                res = call("POST", BASE + "/v1/deeplink", body={"coupangUrls": [it["cpUrl"] for it in chunk]}) or []
             except Exception as e:
                 print("묶음 변환 실패, 하나씩 다시:", e); res = []
                 for it in chunk:
-                    try: res += call("POST", BASE + "/v1/deeplink", body={"coupangUrls": [it["cpUrl"]], "subId": SUB_SITE}) or []
+                    try: res += call("POST", BASE + "/v1/deeplink", body={"coupangUrls": [it["cpUrl"]]}) or []
                     except Exception as e2: print("변환 실패:", it.get("name"), e2)
             by = {r.get("originalUrl"): r.get("shortenUrl") for r in res}
             for it in chunk:
@@ -231,13 +231,13 @@ def main():
         # 단톡방용 링크(subId=dagguuchat): 최근 3일 안에 올라온 모집 중 숙박·육아만
         since = (datetime.now(KST).timestamp() - 3 * 86400) * 1000
         today = datetime.now(KST).strftime("%Y-%m-%d")
-        ct = [it for it in d.get("items", []) if it.get("cat") in ("stay", "baby") and it.get("cpUrl")
+        ct = [] if True else [it for it in d.get("items", []) if it.get("cat") in ("stay", "baby") and it.get("cpUrl")
               and it.get("viewUrl") and not it.get("chatUrl") and not it.get("closed")
               and (it.get("end") or "") >= today and (it.get("createdAt") or 0) >= since]
         for i in range(0, len(ct), 20):
             chunk = ct[i:i + 20]
             try:
-                res = call("POST", BASE + "/v1/deeplink", body={"coupangUrls": [it["cpUrl"] for it in chunk], "subId": SUB_CHAT}) or []
+                res = call("POST", BASE + "/v1/deeplink", body={"coupangUrls": [it["cpUrl"] for it in chunk]}) or []
             except Exception as e:
                 print("단톡방 링크 변환 실패:", e); res = []
             by = {r.get("originalUrl"): r.get("shortenUrl") for r in res}

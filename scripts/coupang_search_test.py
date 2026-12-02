@@ -6,7 +6,7 @@ import coupang_api as C
 words = ["베베앙 물티슈","하기스 기저귀","앱솔루트 분유","8801043014809","깨끗한나라 화장지","삼다수 2L","다우니 섬유유연제","페리오 치약","햇반 210g","신라면"]
 out = {"started": time.strftime("%Y-%m-%d %H:%M:%S"), "results": []}
 for w in words:
-    q = "keyword=" + urllib.parse.quote(w) + "&limit=5&subId=dagguu"
+    q = "keyword=" + urllib.parse.quote(w) + "&limit=5"
     t = time.time()
     try:
         d = C.call("GET", C.BASE + "/products/search", q) or {}

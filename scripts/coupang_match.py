@@ -9,7 +9,7 @@ out = {}
 LIM = int(os.environ.get("MATCH_LIMIT", "10"))
 for q in qs[:30]:
     try:
-        d = C.call("GET", C.BASE + "/products/search", "keyword=" + urllib.parse.quote(q) + "&limit=" + str(LIM) + "&subId=dagguu") or {}
+        d = C.call("GET", C.BASE + "/products/search", "keyword=" + urllib.parse.quote(q) + "&limit=" + str(LIM) + "") or {}
         out[q] = [{"pid": str(i.get("productId")), "name": i.get("productName"), "price": i.get("productPrice"),
                    "img": i.get("productImage"), "url": i.get("productUrl"), "rocket": i.get("isRocket")} for i in (d.get("productData") or [])]
     except Exception as e:
