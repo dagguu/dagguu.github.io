@@ -61,7 +61,7 @@ print("원고료 기자단", len(out))
 import time, html as _h
 def _txt(u, hd=None):
     req = urllib.request.Request(u, headers=hd or {"User-Agent": "Mozilla/5.0"})
-    with urllib.request.urlopen(req, timeout=20) as r:
+    with urllib.request.urlopen(req, timeout=8) as r:
         return r.read().decode("utf-8", "replace")
 def ap_of(url):
     p = urllib.parse.urlparse(url); h = p.netloc.replace("www.", "", 1); ids = re.findall(r"\d{4,}", p.query + p.path)
@@ -80,18 +80,22 @@ def ap_of(url):
         m = re.search(r"cmp_curr_num['\"][^>]*>\s*([0-9,]+)\s*/\s*([0-9,]+)", _txt("https://www.reviewplace.co.kr/pr/?id=" + i))
         return [int(m.group(1).replace(",", "")), int(m.group(2).replace(",", ""))] if m else None
     return None
-got, fail = 0, {}
+got, fail, errs, t0 = 0, {}, {}, time.time()
 for r in out:
     h = urllib.parse.urlparse(r["url"]).netloc.replace("www.", "", 1)
     if h not in ("popomon.com", "xn--939au0g4vj8sq.net", "reviewplace.co.kr"):
         continue
+    if time.time() - t0 > 240: break                       # 전체 4분 넘으면 그만
+    if fail.get(h, 0) >= 4 and not any(urllib.parse.urlparse(x["url"]).netloc.replace("www.", "", 1) == h and x.get("n") for x in out):
+        continue                                            # 처음 4번 다 못 읽은 사이트는 건너뜀(막힘)
     try:
         v = ap_of(r["url"])
         if v: r["a"], r["n"] = v; got += 1
         else: fail[h] = fail.get(h, 0) + 1
     except Exception as e:
-        fail[h] = fail.get(h, 0) + 1
+        fail[h] = fail.get(h, 0) + 1; errs[h] = str(e)[:80]
     time.sleep(0.3)
+print("오류 예", errs)
 print("경쟁률 읽음", got, "못 읽음", fail)
 
 d = json.load(open("data.json", encoding="utf-8"))
