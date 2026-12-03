@@ -1787,14 +1787,14 @@ function pjList(){
   if(!safeUrl(a.url)||!a.key){ box.hidden=!PMODE; return; }
   fetch(a.url+"/rest/v1/press_jobs?select=id,title,region,kw,pay,slots,ends&status=eq.open&ends=gte."+ymd(today())+"&order=ends",{headers:{apikey:a.key,Authorization:"Bearer "+a.key}}).then(function(r){ return r.ok?r.json():[]; }).catch(function(){ return []; }).then(function(L){
     var hd=box.dataset.h||"다꾸 기자단 모집", sub=PMODE?"신청·글 제출·원고료 적립까지 다꾸파트너스에서 해요.":"다꾸파트너스가 직접 모집해요. 신청은 다꾸파트너스에서 해요.";
-    if(!L||!L.length){ if(PMODE){ box.innerHTML='<h2 class="prh">'+hd+'</h2><div class="empty pjempty">지금 모집 중인 기자단이 없어요<br><small>새 모집이 열리면 카카오톡 채널로 알려드려요</small></div>'; box.hidden=false; } else box.hidden=true; return; }
+    if(!L||!L.length){ if(PMODE&&!box.dataset.quiet){ box.innerHTML='<h2 class="prh">'+hd+'</h2><div class="empty pjempty">지금 모집 중인 기자단이 없어요<br><small>새 모집이 열리면 카카오톡 채널로 알려드려요</small></div>'; box.hidden=false; } else box.hidden=true; return; }
     box.innerHTML='<h2 class="prh">'+hd+'</h2><p class="pjsub">'+sub+'</p>'+L.map(pjCard).join(""); box.hidden=false; plainHeads(box); });
 }
 /* 다이어리뷰(partners) 홈·기자단·마이 */
 function pHomeView(){
   return '<div class="pg phome">'+
     '<section class="phero"><small>DAKKU PARTNERS · 다꾸파트너스</small><h1>블로거와 사장님을 잇는<br><em>기자단·체험단</em> 대행</h1><p>블로거는 글을 쓰고 원고료를 받고, 사장님은 블로그 홍보를 맡기는 곳이에요.</p></section>'+
-    '<div class="pgo"><a href="#/press"><i>✍️</i><span><b>블로거라면</b>기자단 신청하고 원고료 받기</span><em>›</em></a>'+
+    '<div class="pgo"><a href="#/press"><i>✍️</i><span><b>블로거라면</b>원고료 기자단 모아보기 · 7일 무료</span><em>›</em></a>'+
       '<a href="#/dp"><i>🔗</i><span><b>다꾸키즈 수익 링크</b>다꾸키즈 상품 소개하고 판매액 3% 적립금 받기</span><em>›</em></a>'+
       '<a href="#/contact"><i>📣</i><span><b>사장님이라면</b>기자단·체험단 홍보 맡기기</span><em>›</em></a>'+
       '<a href="#/edu"><i>🎓</i><span><b>블로그를 키우고 싶다면</b>블로그 수익화 1:1 클래스</span><em>›</em></a></div>'+
@@ -1803,11 +1803,12 @@ function pHomeView(){
   '</div>';
 }
 function pPressView(){
+  /* 2026-12-03 시온님 "광고주 모집이 어려우니 모아보기로": 자체 기자단 소개 대신 원고료 기자단 모아보기 중심 */
   return '<div class="pg press">'+
-    '<div class="prhero"><small>✍️ 다꾸파트너스 기자단</small><h1>받은 자료로 글 쓰고<br><em>원고료</em> 받아요</h1><p>방문하거나 제품을 받지 않아도 돼요. 광고주가 준 원고·사진으로 블로그 글을 쓰면 원고료가 적립되고, 1만원부터 출금할 수 있어요.</p><p class="prfine">고용 계약이 아니라 글 한 편마다 원고료를 받는 방식이에요. 출금할 때 3.3%(소득세·지방소득세)를 떼고 입금해요.</p></div>'+
-    '<div class="prhow"><div><b>1</b><span>모집 글 보고 신청</span></div><div><b>2</b><span>선정되면 자료 받아 글 쓰기</span></div><div><b>3</b><span>검수 후 원고료 적립</span></div></div>'+
-    '<div id="pjlist" class="pjlist" data-h="모집 중인 기자단" hidden></div>'+
+    '<div class="prhero"><small>✍️ 원고료 기자단 모아보기</small><h1>흩어진 원고료 기자단<br>한곳에서 <em>모아</em> 봐요</h1><p>방문하거나 제품을 받지 않아도 돼요. 여러 체험단 사이트에 올라온 원고료·포인트 기자단을 매일 모아 정리해요. 로그인하면 <b>7일 동안 무료</b>로 전체 목록을 볼 수 있어요.</p><p class="prfine">신청·선정·원고료 지급은 각 모집 사이트에서 이뤄져요. 원고료·조건은 모집 사이트 안내가 우선이에요.</p></div>'+
+    '<div class="prhow"><div><b>1</b><span>로그인하고 7일 무료 시작</span></div><div><b>2</b><span>마음에 드는 기자단 고르기</span></div><div><b>3</b><span>모집 사이트에서 신청</span></div></div>'+
     '<div id="pfeed" class="pfeed"><h2 class="prh">원고료 기자단 모아보기 <span class="pfbeta">시범 운영</span></h2><div class="empty">불러오는 중이에요</div></div>'+
+    '<div id="pjlist" class="pjlist" data-h="다꾸파트너스 기자단 모집" data-quiet="1" hidden></div>'+
   '</div>';
 }
 /* ---------- 원고료 기자단 모아보기(2026-12-03 시온님 "시범운영으로 기자단모아보기 오픈"): 로그인 회원 7일 무료 ----------
