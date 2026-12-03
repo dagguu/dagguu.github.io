@@ -32,13 +32,21 @@ jobs:
           git config user.name "dagguu"; git config user.email "eun901002@gmail.com"
           git add -A
           git diff --cached --quiet && exit 0
-          git commit -qm "쿠팡 자동 업데이트 $(TZ=Asia/Seoul date +%F)"
-          # data.json push 때 split.yml 이 data-live.json 을 먼저 올려 충돌하던 것(2026-11-06) → 겹친 곳은 이쪽 것을 쓰고 data-live 를 다시 나눔
+          MSG="쿠팡 자동 업데이트 $(TZ=Asia/Seoul date +%F)"
+          git commit -qm "$MSG"
+          git push -q && exit 0
+          # push 충돌: 예전엔 pull --rebase -X theirs 로 data.json 을 통째로 덮어써서 다른 작업이 올린 체험단이 사라졌다(2026-12-03).
+          # 이제는 원격 최신 data.json 에 이번 실행이 바꾼 칸만 다시 넣는다(scripts/merge_data.py).
+          git show HEAD~1:data.json > /tmp/base.json; cp data.json /tmp/mine.json
+          cp scripts/merge_data.py /tmp/merge_data.py
           for i in 1 2 3 4; do
-            if git pull --rebase -q -X theirs origin main; then
-              python3 scripts/split_data.py && git add data-live.json data-past.json && (git diff --cached --quiet || git commit -qm "data-live 나누기")
-              git push -q && exit 0
-            else git rebase --abort || true; fi
+            git fetch -q origin main && git reset -q --hard origin/main
+            python3 /tmp/merge_data.py /tmp/base.json /tmp/mine.json
+            python3 scripts/gen_share.py
+            git add -A
+            git diff --cached --quiet && exit 0
+            git commit -qm "$MSG"
+            git push -q && exit 0
             sleep 7
           done
           exit 1
