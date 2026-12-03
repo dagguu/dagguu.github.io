@@ -2311,18 +2311,19 @@ function contactView(){
   return '<div class="pg cform adp">'+
     '<a class="back" href="#/">'+ico(I.back)+'<span>홈</span></a>'+
     '<div class="adh"><small>📣 사장님 · 광고주</small><h1>블로그 기자단,<br>다꾸가 대신 모아 드려요</h1><p>숙소·매장·제품 소개 글을 블로거 여러 명에게 맡기고 싶을 때. 키워드 고르기부터 원고 가이드, 블로거 선정, 결과 보고서까지 한 번에 해요.</p>'+
-      '<div class="adch"><span>⚡ 방문 일정 없이 빠르게</span><span>🔑 키워드 선정</span><span>📊 결과 보고서</span></div>'+
+      '<div class="adch"><span>⚡ 방문 일정 없이 빠르게</span><span>🔑 키워드 선정</span><span>📊 결과 보고서</span><a href="#addisp" data-jumpid="addisp">🖼️ 사이트 배너 광고</a></div>'+
       (AD_PKG_ON?'<a class="b pri" href="#adpk" data-jumpid="adpk">패키지 보기</a>':'<a class="b pri" href="#cform" data-jumpid="cform">무료 상담 신청</a>')+'</div>'+
     '<section class="adsec"><h2>이럴 때 좋아요</h2><ul class="adwhy"><li><i>🏡</i><span><b>새로 열었거나 리뉴얼했어요</b>지역+업종 검색에 소개 글이 아직 없을 때</span></li><li><i>📅</i><span><b>체험단 받을 여유가 없어요</b>성수기라 방을 못 빼거나 매장이 바쁠 때</span></li><li><i>🔍</i><span><b>검색에 보이는 글을 늘리고 싶어요</b>체험단 후기와 함께 노출 개수를 채울 때</span></li></ul></section>'+
     '<section class="adsec" id="adpk">'+(AD_PKG_ON?'<h2>기자단 패키지</h2><p class="adsub">글 1개 = 블로그 1명. 가격은 부가세 포함이에요.</p><div class="adpks">'+pk+'</div>':'<h2>구성·비용은 상담으로</h2><p class="adsub">인원·키워드·일정에 맞춰 상담으로 정해 드려요.</p><div class="adset"><b>📝 블로그 기자단</b><p>업체가 준 사진·정보로 블로거 여러 명이 소개 글을 올려요. 필요한 인원과 키워드를 알려 주세요.</p><a class="b" href="#cform" data-adpk="블로그 기자단">기자단 상담하기 ›</a></div>')+
       '<div class="adset"><b>🤝 체험단 + 기자단 묶음</b><p>체험단 몇 명으로 진짜 후기를 받고, 기자단으로 검색 노출 개수를 채워요. 숙소·매장 상황에 맞춰 상담으로 구성해 드려요.</p><a class="b" href="#cform" data-adpk="체험단 + 기자단 묶음">묶음 상담하기 ›</a></div></section>'+
+    '<section class="adsec" id="addisp"><h2>🖼️ 사이트 광고(디스플레이) 모집</h2><p class="adsub">체험단·여행·육아 정보를 찾는 엄마·여행 관심층이 매일 보는 다꾸체험단(www.dagguu.com)에 배너를 걸어 드려요.</p>'+'<ul class="addsp">'+[['🏠','홈 가로 배너','홈 메뉴 아래 넘어가는 띠 배너 한 칸'],['📋','체험단 목록 중간 배너','분야별(숙박·육아·뷰티 등) 체험단 목록 사이'],['📄','체험단 상세 아래 배너','체험단 상세 정보 아래, 같은 분야 체험단 옆'],['🧳','여행·매거진 배너','감성숙소 추천·여행 특가 탭(숙소·여행 업종)']].map(function(x){ return '<li><i>'+x[0]+'</i><span><b>'+x[1]+'</b>'+x[2]+'</span></li>'; }).join('')+'</ul>'+'<ul class="adrule"><li><b>기간·자리·노출 분야는 상담으로</b>업종·지역에 맞는 자리와 기간(1주·1달)을 정하고, 비용은 상담 때 안내해요.</li><li><b>배너에는 "광고" 표시</b>손님이 광고인 걸 알 수 있게 배너에 광고 표시를 붙여요.</li><li><b>결과 보고</b>기간이 끝나면 배너 노출·클릭 수를 정리해 드려요.</li><li><b>올릴 수 없는 광고</b>성인·도박·대부업, 허위·과장 문구, 건강기능식품·의료 효능 광고는 받지 않아요.</li></ul>'+'<a class="b" href="#cform" data-adpk="사이트 배너 광고">배너 광고 상담하기 ›</a></section>'+
     '<section class="adsec"><h2>진행 순서</h2><ol class="adstep">'+step.map(function(s,i){ return '<li><i>'+s[0]+'</i><span><b>'+(i+1)+'. '+s[1]+'</b>'+s[2]+'</span></li>'; }).join("")+'</ol></section>'+
     '<section class="adsec"><h2>다꾸가 지키는 원칙</h2><ul class="adrule"><li><b>모든 글에 대가성 문구</b>원고료를 받고 쓴 글이라는 걸 글 첫 부분에 밝혀요(공정위 추천·보증 심사지침).</li><li><b>약속한 인원은 책임져요</b>못 채운 인원과 3개월 안에 지워진 글은 다시 채우거나 돌려드려요.</li></ul></section>'+
     '<section class="adsec"><h2>자주 묻는 질문</h2><div class="adfaq">'+faq.map(function(q){ return '<details><summary>'+q[0]+'</summary><p>'+q[1]+'</p></details>'; }).join("")+'</div></section>'+
     '<section class="adsec"><h2>환불 기준</h2><ul class="adref">'+AD_REFUND.map(function(t){ return '<li>'+esc(t)+'</li>'; }).join("")+'</ul></section>'+
     '<section class="adsec adform"><h2>무료 상담 신청</h2><p class="adsub">남겨 주시면 고르신 회신수단으로 연락드려요.</p>'+
     '<form id="cform" class="fbox" novalidate>'+
-      '<span class="fl">관심 상품 <i>*</i></span>'+radios("pkg",(AD_PKG_ON?adPkgs().map(function(x){ return x.t; }):["블로그 기자단"]).concat(["체험단 + 기자단 묶음","체험단 모집"]))+
+      '<span class="fl">관심 상품 <i>*</i></span>'+radios("pkg",(AD_PKG_ON?adPkgs().map(function(x){ return x.t; }):["블로그 기자단"]).concat(["체험단 + 기자단 묶음","체험단 모집","사이트 배너 광고"]))+
       '<label class="fl" for="f-name">업체명 혹은 성함 <i>*</i></label><input id="f-name" name="name" class="fi" placeholder="업체명을 입력해 주세요" required>'+
       '<label class="fl" for="f-area">지역 <i>*</i></label><input id="f-area" name="area" class="fi" placeholder="지역을 입력해 주세요" required>'+
       '<label class="fl" for="f-biz">업종 <i>*</i></label><input id="f-biz" name="biz" class="fi" placeholder="업종을 입력해 주세요 (예: 펜션, 카페)" required>'+
