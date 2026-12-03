@@ -26,6 +26,10 @@ for x in d["items"]:
     if x.get("own") or not k[1] or k not in _seen: _seen.setdefault(k, x); _keep.append(x); continue
     m = _seen[k]
     if m.get("applyUrl") == x.get("applyUrl"): continue
+    # 이름이 같아도 괄호 지역이 다르면 다른 곳(2026-12-03 공주 더존펜션 ↔ 제천 더존펜션이 합쳐진 일)
+    _ra, _rb = _re.findall(r"\(([^)]*)\)", m.get("name") or ""), _re.findall(r"\(([^)]*)\)", x.get("name") or "")
+    if (_ra and _rb and _ra[-1] != _rb[-1]) or (m.get("coupangPid") and x.get("coupangPid") and str(m["coupangPid"]) != str(x["coupangPid"])):
+        _keep.append(x); continue
     def _ap(y): return [dict(a) for a in (y.get("applies") or [])] or [{"ch": list(y.get("ch") or []), "url": y.get("applyUrl"), "end": y.get("end", ""), **({"ap": y["ap"]} if y.get("ap") else {})}]
     L = _ap(m)
     for a in _ap(x):
