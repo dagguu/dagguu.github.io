@@ -23,15 +23,16 @@ def get(url, headers=None, data=None, method=None):
 
 
 def amt(o):
+    """원고료 원문에서 앞에 나온 첫 금액(10,000P · 3만원 · 포인트 3000)."""
     o = (o or "").replace(",", "")
-    m = re.search(r"([0-9]+(?:\.[0-9]+)?)\s*만\s*(원|P|포인트|p)?", o)
-    if m:
-        return int(float(m.group(1)) * 10000)
-    m = re.search(r"([0-9]{3,7})\s*(원|P|p|포인트|point)", o)
-    if m:
-        return int(m.group(1))
-    m = re.search(r"(포인트|원고료)\s*([0-9]{3,7})", o)
-    return int(m.group(2)) if m else None
+    best = None
+    for pat, f in ((r"([0-9]+(?:\.[0-9]+)?)\s*만\s*(?:원|P|p|포인트)?", lambda m: int(float(m.group(1)) * 10000)),
+                   (r"([0-9]{3,7})\s*(?:원|P|p|포인트|point)", lambda m: int(m.group(1))),
+                   (r"(?:포인트|원고료)\s*([0-9]{3,7})", lambda m: int(m.group(1)))):
+        m = re.search(pat, o)
+        if m and (best is None or m.start() < best[0]):
+            best = (m.start(), f(m))
+    return best[1] if best else None
 
 
 q = "&".join("media=" + m for m in MEDIA)
