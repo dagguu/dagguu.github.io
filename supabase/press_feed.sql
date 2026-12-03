@@ -72,6 +72,8 @@ begin
 end $$;
 
 revoke all on public.press_feed, public.press_trial, public.press_vip from anon, authenticated;
+-- 매일 목록을 넣는 GitHub Actions(service_role 키)만 표에 쓰기 가능
+grant select, insert, update, delete on public.press_feed to service_role;
 grant execute on function public.press_feed_status() to authenticated;
 grant execute on function public.press_trial_start() to authenticated;
 grant execute on function public.press_feed_get() to authenticated;

@@ -68,7 +68,7 @@ if key and base:
             get(base + "/rest/v1/press_feed", H, json.dumps(out[i:i + 200], ensure_ascii=False).encode(), "POST")
         print("Supabase press_feed 저장", len(out))
     except urllib.error.HTTPError as e:
-        print("::warning::Supabase press_feed 저장 실패", e.code, "(supabase/press_feed.sql 을 아직 실행 안 했으면 404)")
+        print("::warning::Supabase press_feed 저장 실패", e.code, e.read()[:300].decode("utf-8","replace"))
 else:
     print("::warning::SUPABASE_SERVICE_KEY 가 없어 Supabase 에는 안 넣음")
 
