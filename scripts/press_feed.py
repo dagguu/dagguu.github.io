@@ -5,7 +5,7 @@
 제품을 주는 것("~원 상당")과 시험 글은 뺀다. 체험모아 기자단 API 는 2026-12-03 부터 막혀서 인플렉서로 바꿨다.
 쓰기: SUPABASE_SERVICE_KEY=... python3 scripts/press_feed.py   (키가 없으면 data.json 만 바꿈)
 """
-import json, os, re, sys, datetime, urllib.request, urllib.error, urllib.parse
+import json, os, re, sys, time, datetime, urllib.request, urllib.error, urllib.parse
 
 KST = datetime.timezone(datetime.timedelta(hours=9))
 now = datetime.datetime.now(KST)
@@ -56,6 +56,56 @@ for x in rows:
                 "ch": CH.get(x.get("media"), ""), "s": (x.get("apl_stt_dt") or "")[:10] or None, "e": e,
                 "pub": (x.get("pub_due_dt") or "")[:10] or None, "at": now.isoformat()})
 print("원고료 기자단", len(out))
+
+# 리뷰노트·스타일씨 기자단(인플렉서에 없음, 2026-12-03 추가). 지원자·모집 숫자도 같이 온다. 막히면 건너뜀.
+def _kst(iso):
+    try: return (datetime.datetime.fromisoformat(iso.replace("Z", "+00:00")).astimezone(KST)).date().isoformat()
+    except Exception: return None
+RNCH = {"BLOG": "blog", "BLOG_CLIP": "blog", "INSTAGRAM": "insta", "REELS": "reels", "YOUTUBE": "youtube", "SHORTS": "youtube", "CLIP": "clip", "TIKTOK": "tiktok"}
+try:
+    rn, pg = [], 1
+    while pg < 20:
+        j = get("https://www.reviewnote.co.kr/api/v2/campaigns?s=default&sort=REPORTER&limit=100&page=%d" % pg, {"User-Agent": "Mozilla/5.0", "Referer": "https://www.reviewnote.co.kr/campaigns"})
+        rn += j.get("objects") or []
+        if not j.get("has_more"): break
+        pg += 1; time.sleep(0.6)
+    k = 0
+    for x in rn:
+        e = _kst(x.get("applyEndAt") or "")
+        url = "https://www.reviewnote.co.kr/campaigns/%s" % x.get("id")
+        if x.get("status") != "SELECT" or not e or e < today or url in seen: continue
+        o = re.sub(r"\s+", " ", x.get("offer") or "").strip()
+        if re.search(r"상당|[0-9]개 제공", o) and not re.search(r"원고료", o): continue
+        seen.add(url); k += 1
+        out.append({"id": url, "t": "[기자단] " + (x.get("title") or "")[:190], "src": "리뷰노트", "url": url, "o": o[:200], "amt": x.get("infPoint") or amt(o),
+                    "ch": RNCH.get(x.get("channel"), "blog"), "s": None, "e": e, "pub": None, "at": now.isoformat(),
+                    "a": x.get("applicantCount"), "n": x.get("infNum") or None})
+    print("리뷰노트 기자단", len(rn), "→", k)
+except Exception as ex:
+    print("::warning::리뷰노트 기자단 못 읽음", str(ex)[:120])
+SCCH = {"naverblog": "blog", "instagram": "insta", "instagramreels": "reels", "naverclip": "clip", "youtubeshorts": "youtube", "tiktok": "tiktok"}
+try:
+    sc, pg, tot = [], 1, 1
+    while pg < 10 and len(sc) < tot:
+        j = (get("https://api2.stylec.co.kr:6439/v1/trial?order=default&page=%d&count=200&include_finish=false" % pg, {"User-Agent": "Mozilla/5.0", "Origin": "https://www.stylec.co.kr"}) or {}).get("data") or {}
+        d0 = j.get("data") or []; tot = j.get("Total") or 0; sc += d0
+        if not d0: break
+        pg += 1
+    k = 0
+    for x in sc:
+        if x.get("wr_type_label") != "기자단": continue
+        e = (x.get("tr_recruit_finish") or "")[:10]; url = "https://www.stylec.co.kr/trials/%s" % x.get("wr_id")
+        if not e or e < today or url in seen: continue
+        cb = x.get("tr_cashback_amt") or 0
+        seen.add(url); k += 1
+        out.append({"id": url, "t": "[기자단] " + (x.get("wr_subject") or "")[:190], "src": "스타일씨", "url": url,
+                    "o": ("원고료 %s원 (스타일씨 캐시)" % format(cb, ",")) if cb else "원고료는 모집 글 참고", "amt": cb or None,
+                    "ch": SCCH.get(x.get("sns_type"), "blog"), "s": (x.get("tr_recruit_start") or "")[:10] or None, "e": e, "pub": None, "at": now.isoformat(),
+                    "a": x.get("tr_enroll_cnt"), "n": x.get("tr_recruit_max") or None})
+    print("스타일씨 기자단", k)
+except Exception as ex:
+    print("::warning::스타일씨 기자단 못 읽음", str(ex)[:120])
+print("합계", len(out))
 
 # 경쟁률(지원자/모집): 사이트에서 직접 읽을 수 있는 곳만(포포몬·강남맛집·리뷰플레이스, 레뷰는 시도만). 못 읽으면 비워 둔다.
 import time, html as _h
