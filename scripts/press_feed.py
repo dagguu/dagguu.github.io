@@ -5,7 +5,7 @@
 제품을 주는 것("~원 상당")과 시험 글은 뺀다. 체험모아 기자단 API 는 2026-12-03 부터 막혀서 인플렉서로 바꿨다.
 쓰기: SUPABASE_SERVICE_KEY=... python3 scripts/press_feed.py   (키가 없으면 data.json 만 바꿈)
 """
-import json, os, re, sys, datetime, urllib.request, urllib.parse
+import json, os, re, sys, datetime, urllib.request, urllib.error, urllib.parse
 
 KST = datetime.timezone(datetime.timedelta(hours=9))
 now = datetime.datetime.now(KST)
@@ -61,10 +61,13 @@ key = os.environ.get("SUPABASE_SERVICE_KEY", "").strip()
 base = (d.get("auth") or {}).get("url", "").rstrip("/")
 if key and base:
     H = {"apikey": key, "Authorization": "Bearer " + key, "Content-Type": "application/json", "Prefer": "return=minimal"}
-    get(base + "/rest/v1/press_feed?id=neq.__none__", H, method="DELETE")
-    for i in range(0, len(out), 200):
-        get(base + "/rest/v1/press_feed", H, json.dumps(out[i:i + 200], ensure_ascii=False).encode(), "POST")
-    print("Supabase press_feed 저장", len(out))
+    try:
+        get(base + "/rest/v1/press_feed?id=neq.__none__", H, method="DELETE")
+        for i in range(0, len(out), 200):
+            get(base + "/rest/v1/press_feed", H, json.dumps(out[i:i + 200], ensure_ascii=False).encode(), "POST")
+        print("Supabase press_feed 저장", len(out))
+    except urllib.error.HTTPError as e:
+        print("::warning::Supabase press_feed 저장 실패", e.code, "(supabase/press_feed.sql 을 아직 실행 안 했으면 404)")
 else:
     print("::warning::SUPABASE_SERVICE_KEY 가 없어 Supabase 에는 안 넣음")
 
