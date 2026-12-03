@@ -114,9 +114,10 @@ def _ck(u):
     return q.netloc.replace("www.", "", 1) + "#" + (ids[-1] if ids else q.path)
 have = {_ck(r["url"]) for r in out}
 MVCH = {"블로그": "blog", "인스타": "insta", "릴스": "reels", "클립": "clip", "유튜브": "youtube", "쇼츠": "youtube", "틱톡": "tiktok"}
+MOAVIEW = False  # 2026-12-03 자동 작업 요청을 모아뷰가 거절(406) — 우회하지 않고 끔
 try:
     k, pg = 0, 1
-    while pg < 60:
+    while MOAVIEW and pg < 60:
         req = urllib.request.Request("https://moaview.co.kr/home/filter", data=json.dumps({"Type": 30, "PageNo": pg, "Sort": "1"}).encode(),
                                      headers={"Content-Type": "application/json", "User-Agent": "Mozilla/5.0", "Referer": "https://moaview.co.kr/?type=30"}, method="POST")
         with urllib.request.urlopen(req, timeout=30) as rr:
@@ -146,6 +147,37 @@ try:
 except Exception as ex:
     print("::warning::모아뷰 기자단 못 읽음", str(ex)[:120])
 print("합계(모아뷰 포함)", len(out))
+
+# 디너의여왕 기자단(모아뷰·인플렉서에 없음, 2026-12-03 추가). 신청 a/b 숫자는 그 사이트 카드에 바로 있음.
+try:
+    k, pg = 0, 1
+    while pg < 20:
+        q = urllib.parse.urlencode({"ct": "기자단", "area1": "전국", "area2": "전체", "page": pg, "ctype": "", "query": ""})
+        j = get("https://dinnerqueen.net/taste/taste_list?" + q, {"User-Agent": "Mozilla/5.0", "X-Requested-With": "XMLHttpRequest", "Referer": "https://dinnerqueen.net/taste?ct=%EA%B8%B0%EC%9E%90%EB%8B%A8"}) or {}
+        segs = (j.get("layout") or "").split('qz-dq-card campaign')[1:]
+        if not segs: break
+        for seg in segs:
+            m = re.search(r'href="(/taste/(\d+))"', seg)
+            if not m: continue
+            url = "https://dinnerqueen.net" + m.group(1)
+            if _ck(url) in have: continue
+            t = re.sub(r"\s+", " ", _h.unescape(re.sub(r"<[^>]+>", " ", seg))).strip()
+            dd = re.search(r"(\d+)일 남음", t); e = (now.date() + datetime.timedelta(days=int(dd.group(1)) if dd else 0)).isoformat()
+            if not dd and "오늘까지" not in t: continue
+            ap = re.search(r"신청\s*([0-9,]+)\s*/\s*([0-9,]+)", t)
+            tm = re.search(r"(\[[^\]]*\][^★]*?)(?:★|\d+일 남음|오늘까지)", t)
+            pt = re.search(r"\+\s*([0-9,]+)\s*P?", t)
+            if re.search(r"상당", t) and "기자단" not in t: continue
+            if re.search(r"컨설팅|사주|점집", t): continue
+            have.add(_ck(url)); k += 1
+            out.append({"id": url, "t": (tm.group(1).strip() if tm else "[기자단] 디너의여왕")[:200], "src": "디너의여왕", "url": url,
+                        "o": ("포인트 %s원" % pt.group(1)) if pt else "원고료는 모집 글 참고", "amt": int(pt.group(1).replace(",", "")) if pt else None,
+                        "ch": "blog", "s": None, "e": e, "pub": None, "at": now.isoformat(),
+                        "a": int(ap.group(1).replace(",", "")) if ap else None, "n": int(ap.group(2).replace(",", "")) if ap else None})
+        pg += 1
+    print("디너의여왕 기자단", k)
+except Exception as ex:
+    print("::warning::디너의여왕 기자단 못 읽음", str(ex)[:120])
 
 # 경쟁률(지원자/모집): 사이트에서 직접 읽을 수 있는 곳만(포포몬·강남맛집·리뷰플레이스, 레뷰는 시도만). 못 읽으면 비워 둔다.
 import time, html as _h
