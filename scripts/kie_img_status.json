@@ -1,16 +1,42 @@
 {
- "at": "2026-12-03 17:21",
+ "at": "2026-12-03 19:52",
  "model": "google/nano-banana-edit",
  "res": "2K",
  "images": [
   {
-   "n": 9,
-   "taskId": "411e1d637ae700d4f17b00f57bb9dcf7",
+   "n": 1,
+   "taskId": "a6691a044a172a89ed56525ea6d33ecf",
    "state": "success",
    "credits": 4.0,
    "src_url_is_input": false,
-   "file": "img/2026-12-03/gapyeong-floating-whale/9_edit.jpg"
+   "file": "img/2026-12-03/gangneung-dione/1_edit.jpg"
+  },
+  {
+   "n": 2,
+   "taskId": "8ed02271f4f12a8cef8180db39b4fabc",
+   "state": "success",
+   "credits": 4.0,
+   "src_url_is_input": false,
+   "file": "img/2026-12-03/gangneung-dione/2_edit.jpg"
+  },
+  {
+   "n": 3,
+   "taskId": "d6d6e104e8de65260b230b0d9050e4b6",
+   "state": "fail",
+   "msg": "Image fetch failed. Check access settings or use our File Upload API instead."
+  },
+  {
+   "n": 4,
+   "taskId": "263c6ddd670c0f0bd3aee3b1d7f57d40",
+   "state": "fail",
+   "msg": "Image fetch failed. Check access settings or use our File Upload API instead."
+  },
+  {
+   "n": 5,
+   "taskId": "a9009c761836fccb0fa73e774030c952",
+   "state": "fail",
+   "msg": "Image fetch failed. Check access settings or use our File Upload API instead."
   }
  ],
- "slug": "gapyeong-floating-whale"
+ "slug": "gangneung-dione"
 }
