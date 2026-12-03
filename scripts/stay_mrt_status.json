@@ -1,5 +1,5 @@
 {
- "at": "2026-12-03 17:18",
+ "at": "2026-12-03 19:52",
  "checkIn": "2026-12-12",
  "stays": {
   "boryeong-lava-poolvilla": {
@@ -240,6 +240,40 @@
     }
    ],
    "hit": "강화도펜션AND",
+   "hitKeys": [
+    "deepLink",
+    "imageUrl",
+    "itemId",
+    "itemName",
+    "originalPrice",
+    "productUrl",
+    "reviewCount",
+    "reviewScore",
+    "salePrice",
+    "starRating"
+   ]
+  },
+  "gangneung-dione": {
+   "name": "디오네스파펜션",
+   "city": "강릉",
+   "auto": [],
+   "pages": 0,
+   "tried": [
+    {
+     "kw": "강릉",
+     "region": "강릉",
+     "type": "CITY",
+     "pages": 5,
+     "n": 247,
+     "keys": [
+      "totalCount",
+      "page",
+      "size"
+     ],
+     "total": 1291
+    }
+   ],
+   "hit": "강릉 디오네스파펜션",
    "hitKeys": [
     "deepLink",
     "imageUrl",
