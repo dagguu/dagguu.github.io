@@ -1,0 +1,44 @@
+[Script Info]
+ScriptType: v4.00+
+WrapStyle: 2
+PlayResX: 1080
+PlayResY: 1920
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, OutlineColour, BackColour, Bold, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV
+Style: D,Jalnan,80,&H00FFFFFF,&H00000000,&H64000000,1,1,6,3,5,60,60,0
+Style: T,Jalnan,118,&H00FFFFFF,&H00000000,&H90000000,1,1,6,5,8,50,50,330
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 1,0:00:00.00,0:00:00.80,T,,0,0,0,,{\fad(0,120)}{\fs80}가평{\fnNoto Sans CJK KR Black} {\fnJalnan}산속{\fnNoto Sans CJK KR Black} {\fnJalnan}노천{\fnNoto Sans CJK KR Black} {\fnJalnan}스파{\fnNoto Sans CJK KR Black} {\fnJalnan}숙소\N{\c&H00FFFF&}지금{\fnNoto Sans CJK KR Black} {\fnJalnan}무료라고요?!
+Dialogue: 0,0:00:00.80,0:00:01.53,D,,0,0,0,,{\i1\pos(540,830)}지금{\fnNoto Sans CJK KR Black} {\fnJalnan}여기
+Dialogue: 0,0:00:01.53,0:00:02.00,D,,0,0,0,,{\i1\pos(540,830)}{\c&H0080FF&}무료{\c&HFFFFFF&}예요!
+Dialogue: 0,0:00:02.05,0:00:02.87,D,,0,0,0,,{\i1\pos(540,830)}가평{\fnNoto Sans CJK KR Black} {\fnJalnan}산자락에
+Dialogue: 0,0:00:02.87,0:00:03.49,D,,0,0,0,,{\i1\pos(540,830)}숨은{\fnNoto Sans CJK KR Black} {\fnJalnan}스파
+Dialogue: 0,0:00:03.49,0:00:04.22,D,,0,0,0,,{\i1\pos(540,830)}{\c&H0080FF&}풀빌라{\c&HFFFFFF&}인데요
+Dialogue: 0,0:00:04.27,0:00:04.89,D,,0,0,0,,{\i1\pos(540,830)}{\c&H0080FF&}대나무{\fnNoto Sans CJK KR Black} {\fnJalnan}문{\c&HFFFFFF&}을
+Dialogue: 0,0:00:04.89,0:00:05.62,D,,0,0,0,,{\i1\pos(540,830)}지나{\fnNoto Sans CJK KR Black} {\fnJalnan}들어가면
+Dialogue: 0,0:00:05.67,0:00:06.35,D,,0,0,0,,{\i1\pos(540,830)}테라스{\fnNoto Sans CJK KR Black} {\fnJalnan}너머로
+Dialogue: 0,0:00:06.35,0:00:07.14,D,,0,0,0,,{\i1\pos(540,830)}{\c&H0080FF&}산{\c&HFFFFFF&}이{\fnNoto Sans CJK KR Black} {\fnJalnan}펼쳐지고
+Dialogue: 0,0:00:07.19,0:00:08.24,D,,0,0,0,,{\i1\pos(540,830)}{\c&H0080FF&}둥근{\fnNoto Sans CJK KR Black} {\fnJalnan}창{\c&HFFFFFF&}{\fnNoto Sans CJK KR Black} {\fnJalnan}너머로
+Dialogue: 0,0:00:08.24,0:00:08.94,D,,0,0,0,,{\i1\pos(540,830)}넓은{\fnNoto Sans CJK KR Black} {\fnJalnan}방이
+Dialogue: 0,0:00:08.94,0:00:09.41,D,,0,0,0,,{\i1\pos(540,830)}이어지고
+Dialogue: 0,0:00:09.46,0:00:09.88,D,,0,0,0,,{\i1\pos(540,830)}{\c&H0080FF&}다{\fnNoto Sans CJK KR Black} {\fnJalnan}같이{\c&HFFFFFF&}
+Dialogue: 0,0:00:09.88,0:00:10.71,D,,0,0,0,,{\i1\pos(540,830)}둘러앉아{\fnNoto Sans CJK KR Black} {\fnJalnan}쉬고
+Dialogue: 0,0:00:10.76,0:00:11.56,D,,0,0,0,,{\i1\pos(540,830)}{\c&H0080FF&}포근한{\fnNoto Sans CJK KR Black} {\fnJalnan}침대{\c&HFFFFFF&}에서
+Dialogue: 0,0:00:11.56,0:00:12.04,D,,0,0,0,,{\i1\pos(540,830)}푹{\fnNoto Sans CJK KR Black} {\fnJalnan}잘{\fnNoto Sans CJK KR Black} {\fnJalnan}수
+Dialogue: 0,0:00:12.04,0:00:12.41,D,,0,0,0,,{\i1\pos(540,830)}있는데
+Dialogue: 0,0:00:12.46,0:00:13.12,D,,0,0,0,,{\i1\pos(540,830)}아이{\fnNoto Sans CJK KR Black} {\fnJalnan}식기에
+Dialogue: 0,0:00:13.12,0:00:13.86,D,,0,0,0,,{\i1\pos(540,830)}{\c&H0080FF&}유아{\fnNoto Sans CJK KR Black} {\fnJalnan}욕조{\c&HFFFFFF&}까지
+Dialogue: 0,0:00:13.86,0:00:14.82,D,,0,0,0,,{\i1\pos(540,830)}빌려줘서{\fnNoto Sans CJK KR Black} {\fnJalnan}아이랑
+Dialogue: 0,0:00:14.82,0:00:15.53,D,,0,0,0,,{\i1\pos(540,830)}가기도{\fnNoto Sans CJK KR Black} {\fnJalnan}편해요
+Dialogue: 0,0:00:15.58,0:00:16.30,D,,0,0,0,,{\i1\pos(540,830)}거기다{\fnNoto Sans CJK KR Black} {\fnJalnan}돌로
+Dialogue: 0,0:00:16.30,0:00:17.41,D,,0,0,0,,{\i1\pos(540,830)}둘러싼{\fnNoto Sans CJK KR Black} {\fnJalnan}{\c&H0080FF&}노천스파{\c&HFFFFFF&}에서
+Dialogue: 0,0:00:17.46,0:00:18.18,D,,0,0,0,,{\i1\pos(540,830)}{\c&H0080FF&}따뜻한{\fnNoto Sans CJK KR Black} {\fnJalnan}물{\c&HFFFFFF&}에
+Dialogue: 0,0:00:18.18,0:00:18.85,D,,0,0,0,,{\i1\pos(540,830)}몸{\fnNoto Sans CJK KR Black} {\fnJalnan}담그고
+Dialogue: 0,0:00:18.90,0:00:19.66,D,,0,0,0,,{\i1\pos(540,830)}밤엔{\fnNoto Sans CJK KR Black} {\fnJalnan}불빛
+Dialogue: 0,0:00:19.66,0:00:20.38,D,,0,0,0,,{\i1\pos(540,830)}아래서{\fnNoto Sans CJK KR Black} {\fnJalnan}한{\fnNoto Sans CJK KR Black} {\fnJalnan}번
+Dialogue: 0,0:00:20.38,0:00:21.07,D,,0,0,0,,{\i1\pos(540,830)}더{\fnNoto Sans CJK KR Black} {\fnJalnan}즐겨요
+Dialogue: 0,0:00:21.12,0:00:21.84,D,,0,0,0,,{\i1\pos(540,830)}{\c&H0080FF&}소문나기{\fnNoto Sans CJK KR Black} {\fnJalnan}전에{\c&HFFFFFF&}
+Dialogue: 0,0:00:21.84,0:00:23.23,D,,0,0,0,,{\i1\pos(540,830)}가보세요
