@@ -1,0 +1,44 @@
+name: 원고료 기자단 모아보기
+on:
+  schedule:
+    - cron: "57 1 * * *"    # 오전 10:57 (한국)
+    - cron: "57 8 * * *"    # 오후 5:57
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency: { group: press-feed, cancel-in-progress: false }
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - name: 인플렉서 기자단 → Supabase(전체) · data.json(개수·맛보기 3개)
+        env:
+          SUPABASE_SERVICE_KEY: ${{ secrets.SUPABASE_SERVICE_KEY }}
+        run: |
+          cp data.json /tmp/base.json
+          python3 scripts/press_feed.py
+          cp data.json /tmp/mine.json
+          python3 scripts/split_data.py
+      - name: 저장
+        run: |
+          git config user.name "dagguu"; git config user.email "eun901002@gmail.com"
+          git add data.json data-live.json data-past.json
+          git diff --cached --quiet && exit 0
+          MSG="원고료 기자단 개수 갱신 $(TZ=Asia/Seoul date +%F)"
+          git commit -qm "$MSG"
+          git push -q && exit 0
+          cp scripts/merge_data.py /tmp/merge_data.py
+          for i in 1 2 3 4; do
+            git fetch -q origin main && git reset -q --hard origin/main
+            python3 /tmp/merge_data.py /tmp/base.json /tmp/mine.json
+            python3 scripts/split_data.py
+            git add data.json data-live.json data-past.json
+            git diff --cached --quiet && exit 0
+            git commit -qm "$MSG"
+            git push -q && exit 0
+            sleep 7
+          done
+          exit 1

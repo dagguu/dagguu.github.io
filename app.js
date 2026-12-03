@@ -262,7 +262,7 @@ function render(){
   else if(state.tab==="tix"){ v.innerHTML=tixView(); if(state.tixI!==""){ setTimeout(function(){ var e=document.getElementById("tix"+state.tixI); if(e) e.scrollIntoView({block:"center"}); },60); } }
   else if(state.tab==="deals") v.innerHTML=dealsView();
   else if(state.tab==="reporter") v.innerHTML=reporterView();
-  else if(state.tab==="press"){ v.innerHTML=PMODE?pPressView():pressView(); pjList(); }
+  else if(state.tab==="press"){ v.innerHTML=PMODE?pPressView():pressView(); pjList(); if(PMODE) pfInit(); }
   else if(state.tab==="pjob"){ v.innerHTML=pjobView(); pjobInit(); }
   else if(state.tab==="padmin"){ v.innerHTML=padminView(); padminInit(); }
   else if(state.tab==="dp"){ v.innerHTML=dpView(); dpInit(); }
@@ -1748,8 +1748,8 @@ function pressView(){
   var dd=function(e){ var n=Math.round((new Date(e+"T00:00:00")-today())/864e5); return n<=0?"오늘 마감":"D-"+n; };
   /* 2026-10-21 시온님: 맛보기 카드는 모집 사이트 이름·지원/모집 숫자를 흐리게, 링크 없음(실제 값은 화면에 넣지 않고 가림 글자만) */
   var card=function(x){ return '<div class="prc">'+
-    '<span class="prim"><img src="'+esc(x.img)+'" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.style.visibility=\'hidden\'"><i>'+dd(x.e)+'</i></span>'+
-    '<span class="prx"><small><span class="prbl" aria-label="모집 사이트 가림">체험단사이트</span> · 📝 블로그</small><b>'+esc(x.t)+'</b><em>💰 '+esc(x.o)+'</em><small class="prbl" aria-label="지원·모집 인원 가림">지원 00 · 모집 0 · 0.0:1</small></span></div>'; };
+    (x.img?'<span class="prim"><img src="'+esc(x.img)+'" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.style.visibility=\'hidden\'"><i>'+dd(x.e)+'</i></span>':'<span class="prim noimg"><b>✍️</b><i>'+dd(x.e)+'</i></span>')+
+    '<span class="prx"><small><span class="prbl" aria-label="모집 사이트 가림">체험단사이트</span> · '+(PF_CH[x.ch]||"📝 블로그")+'</small><b>'+esc(x.t)+'</b><em>💰 '+esc(x.o)+'</em><small class="prbl" aria-label="지원·모집 인원 가림">지원 00 · 모집 0 · 0.0:1</small></span></div>'; };
   var sk='<div class="prc sk"><span class="prim"></span><span class="prx"><span class="l1"></span><span class="l2"></span><span class="l3"></span></span></div>';
   return '<div class="pg press">'+
     '<div class="prhero"><small>💻 블로그 재택알바</small><h1>제품 없이 글만 쓰고<br><em>원고료</em> 받아요</h1>'+
@@ -1759,9 +1759,9 @@ function pressView(){
     (L.length?L.map(card).join(""):'<div class="empty">오늘 보여드릴 기자단을 준비하고 있어요</div>')+
     (more?'<div class="prlockw"><div class="prblur">'+sk+sk+sk+'</div>'+
       '<div class="prlock"><span class="pl1">🔒</span><b>모집 중인 기자단이 <em>'+more.toLocaleString()+'개</em> 더 있어요</b>'+
-      '<p>매일 모아 정리한 전체 기자단 목록과<br>당첨 잘 되는 기자단 고르는 법·원고료 받는 글쓰기는<br><b>다꾸 수익화 클래스</b> 수강생에게 알려드려요.</p>'+
-      '<a class="b pri wide" href="'+PART_URL+'#/edu">자세히 보기 ›</a></div></div>':'')+
-    '<p class="prnote">'+(atS?atS+' 기준, '+esc(P.src||"체험모아")+'에 올라온 모집 중 기자단 수예요. ':'')+'기자단 모집 글은 각 모집 사이트에 공개돼 있고, 신청도 각 사이트에서 해요. 원고료·조건은 모집 사이트 안내가 우선이에요.</p>'+
+      '<p>매일 모아 정리한 원고료 기자단 전체 목록을<br><b>다꾸파트너스</b>에 로그인하면 <b>7일 동안 무료</b>로 볼 수 있어요.<br><small>시범 운영 중이에요</small></p>'+
+      '<a class="b pri wide" href="'+PART_URL+'#/press">7일 무료로 전체 보기 ›</a></div></div>':'')+
+    '<p class="prnote">'+(atS?atS+' 기준, '+esc(P.src||"인플렉서")+'에 올라온 모집 중 기자단 수예요. ':'')+'기자단 모집 글은 각 모집 사이트에 공개돼 있고, 신청도 각 사이트에서 해요. 원고료·조건은 모집 사이트 안내가 우선이에요.</p>'+
   '</div>';
 }
 
@@ -1807,8 +1807,59 @@ function pPressView(){
     '<div class="prhero"><small>✍️ 다꾸파트너스 기자단</small><h1>받은 자료로 글 쓰고<br><em>원고료</em> 받아요</h1><p>방문하거나 제품을 받지 않아도 돼요. 광고주가 준 원고·사진으로 블로그 글을 쓰면 원고료가 적립되고, 1만원부터 출금할 수 있어요.</p><p class="prfine">고용 계약이 아니라 글 한 편마다 원고료를 받는 방식이에요. 출금할 때 3.3%(소득세·지방소득세)를 떼고 입금해요.</p></div>'+
     '<div class="prhow"><div><b>1</b><span>모집 글 보고 신청</span></div><div><b>2</b><span>선정되면 자료 받아 글 쓰기</span></div><div><b>3</b><span>검수 후 원고료 적립</span></div></div>'+
     '<div id="pjlist" class="pjlist" data-h="모집 중인 기자단" hidden></div>'+
+    '<div id="pfeed" class="pfeed"><h2 class="prh">원고료 기자단 모아보기 <span class="pfbeta">시범 운영</span></h2><div class="empty">불러오는 중이에요</div></div>'+
   '</div>';
 }
+/* ---------- 원고료 기자단 모아보기(2026-12-03 시온님 "시범운영으로 기자단모아보기 오픈"): 로그인 회원 7일 무료 ----------
+   목록 = Supabase press_feed(supabase/press_feed.sql, press-feed.yml 이 매일 인플렉서 기자단으로 채움). 저장소·사이트 파일에는 개수·맛보기 3개만.
+   상태 press_feed_status: login / none / trial / ended / vip / admin. 7일이 지나면 다시 잠김(자동 결제 없음). */
+var PF_CH={blog:"📝 블로그",clip:"🎬 클립",insta:"📷 인스타",reels:"🎞️ 릴스",youtube:"▶️ 유튜브",tiktok:"🎵 틱톡",threads:"🧵 스레드",shop:"🛒 쇼핑몰 리뷰"};
+var PF={rows:[],ch:"all",sort:"e",st:null};
+function pfBox(h){ var b=document.getElementById("pfeed"); if(b) b.innerHTML='<h2 class="prh">원고료 기자단 모아보기 <span class="pfbeta">시범 운영</span></h2>'+h; return b; }
+function pfInit(){
+  if(!document.getElementById("pfeed")) return;
+  if(!authCfg()){ pfBox('<div class="empty">잠시 후 다시 열어 주세요</div>'); return; }
+  pjWait(function(){
+    if(!SB){ pfBox('<div class="empty">잠시 후 다시 열어 주세요</div>'); return; }
+    if(!USER){ ls("dakku-after-login","#/press"); pfBox('<div class="pfgate"><b>로그인하면 <em>7일 동안 무료</em>로<br>원고료 기자단 전체 목록을 볼 수 있어요</b><p>여러 체험단 사이트에 올라온 원고료·포인트 기자단을 매일 모아 정리해요. 신청은 각 모집 사이트에서 해요.</p><button class="b kakaolg wide" data-login="kakao">카카오로 로그인하고 무료로 보기</button><p class="pffine">7일이 지나면 목록이 다시 잠겨요. 자동 결제는 없어요.</p></div>'); return; }
+    SB.rpc("press_feed_status").then(function(r){
+      if(r.error){ pfBox('<div class="empty">모아보기를 준비하고 있어요. 곧 열려요</div>'); return; }
+      PF.st=r.data||{}; var s=PF.st.state;
+      if(s==="none"){ pfBox('<div class="pfgate"><b>원고료 기자단 전체 목록<br><em>7일 무료</em>로 볼 수 있어요</b><p>시작한 날부터 7일 동안 매일 새로 모은 목록을 볼 수 있어요. 한 계정에 한 번만 시작할 수 있어요.</p><button class="b pri wide" data-pfstart>7일 무료 보기 시작</button><p class="pffine">7일이 지나면 목록이 다시 잠겨요. 결제 정보는 받지 않고 자동 결제도 없어요.</p></div>'); return; }
+      if(s==="ended"){ pfBox('<div class="pfgate"><b>7일 무료 보기가 끝났어요</b><p>모아보기는 지금 시범 운영 중이에요. 정식으로 열리면 카카오톡 채널로 먼저 알려드릴게요.</p><a class="b pri wide" '+ext(kakaoUrl())+' onclick="ga(\'press_feed_kakao\',{})">카카오톡 채널 추가하고 소식 받기</a><a class="b wide pfedu" href="#/edu">당첨 잘 되는 기자단 고르는 법 · 수익화 클래스 ›</a></div>'); return; }
+      pfLoad();
+    });
+  });
+}
+function pfLoad(){
+  SB.rpc("press_feed_get").then(function(r){
+    if(r.error){ pfBox('<div class="empty">목록을 불러오지 못했어요. 잠시 후 다시 열어 주세요</div>'); return; }
+    PF.rows=r.data||[]; pfDraw();
+  });
+}
+function pfDraw(){
+  var st=PF.st||{}, L=PF.rows.slice(), now=today();
+  if(PF.ch!=="all") L=L.filter(function(x){ return PF.ch==="etc"?["blog","insta"].indexOf(x.ch)<0:x.ch===PF.ch; });
+  if(PF.sort==="amt") L.sort(function(a,b){ return (b.amt||0)-(a.amt||0); });
+  else if(PF.sort==="new") L.sort(function(a,b){ return String(b.s||"").localeCompare(String(a.s||"")); });
+  var left="";
+  if(st.state==="trial"&&st.ends){ var en=new Date(st.ends), n=Math.max(0,Math.ceil((en-new Date())/864e5)); left='<div class="pfleft">🎁 무료 보기 <b>'+n+'일</b> 남았어요 · '+(en.getMonth()+1)+'/'+en.getDate()+'까지</div>'; }
+  var chip=function(k,t){ return '<button class="pfc'+(PF.ch===k?' on':'')+'" data-pfch="'+k+'">'+t+'</button>'; };
+  var sel='<select class="pfsort" data-pfsort><option value="e"'+(PF.sort==="e"?" selected":"")+'>마감 임박순</option><option value="amt"'+(PF.sort==="amt"?" selected":"")+'>원고료 높은순</option><option value="new"'+(PF.sort==="new"?" selected":"")+'>최근 올라온 순</option></select>';
+  var card=function(x){ var d=Math.round((new Date(x.e+"T00:00:00")-now)/864e5);
+    return '<a class="pfi" href="'+esc(safeUrl(x.url)||"#")+'" target="_blank" rel="noopener" data-pfgo="'+esc(x.src||"")+'"><span class="pft"><small>'+esc(x.src||"")+' · '+(PF_CH[x.ch]||"기타")+'</small><b>'+esc(x.t)+'</b><em>💰 '+esc(x.o||"원고료는 모집 글 참고")+'</em>'+(x.pub?'<small>글 마감 '+esc(String(x.pub).slice(5).replace("-","/"))+'</small>':'')+'</span><span class="pfr"><i>'+(d<=0?"오늘 마감":"D-"+d)+'</i><small>신청 ↗</small></span></a>'; };
+  pfBox(left+'<div class="pfbar">'+chip("all","전체")+chip("blog","블로그")+chip("insta","인스타")+chip("etc","그 밖에")+sel+'</div>'+
+    '<p class="pfcnt">모집 중 <b>'+L.length.toLocaleString()+'개</b>'+(L.length?' · 누르면 모집 사이트로 가요':'')+'</p>'+
+    (L.length?L.map(card).join(""):'<div class="empty">이 조건의 기자단이 없어요</div>')+
+    '<p class="prnote">매일 오전·오후에 인플렉서에 모인 기자단 중 원고료·포인트를 주는 모집을 정리해요(제품 제공형은 빼요). 원고료·조건·마감은 각 모집 사이트 안내가 우선이에요.</p>');
+}
+document.addEventListener("click",function(e){
+  var t=e.target.closest("[data-pfstart],[data-pfch],[data-pfgo]"); if(!t) return;
+  if(t.hasAttribute("data-pfstart")){ t.disabled=true; SB.rpc("press_trial_start").then(function(r){ if(r.error){ toast("시작하지 못했어요. 잠시 후 다시 해 주세요"); t.disabled=false; return; } ga("press_trial_start",{}); toast("🎁 7일 무료 보기를 시작했어요"); PF.st=r.data||{}; pfLoad(); }); }
+  else if(t.hasAttribute("data-pfch")){ PF.ch=t.getAttribute("data-pfch"); pfDraw(); }
+  else ga("press_feed_go",{src:t.getAttribute("data-pfgo")||""});
+});
+document.addEventListener("change",function(e){ if(e.target.matches&&e.target.matches("[data-pfsort]")){ PF.sort=e.target.value; pfDraw(); } });
 function pMyView(){
   var a=authCfg(), h='<div class="pg my"><h1>마이 다꾸파트너스</h1><a class="pgomain" href="'+MAIN_URL+'#/my" onclick="ga(\'main_go\',{place:\'pmy\'})"><span>'+logoSvg(26)+'</span><b>다꾸체험단 바로가기</b><small>모집 중 체험단 모아보기</small><i>›</i></a>';  // 2026-10-29 시온님
   if(!USER){
@@ -3072,7 +3123,7 @@ function goLogin(msg){ if(msg) toast(msg); ls("dakku-after-login",location.hash|
 function login(provider){
   if(!SB){ toast("잠시 후 다시 눌러 주세요"); initAuth(); return; }
   var _g=ls("dakku-after-login");  // 다이어리뷰에서 그냥 로그인하면 다꾸체험단 마이페이지로(2026-10-29 시온님), 결제·수강·기자단 신청 중이면 그 화면으로
-  if(PMODE){ if(!/^#\/(checkout|edu|pjob|padmin|contact|dp)/.test(_g||"")) ls("dakku-after-login","www"); } else if(!_g) ls("dakku-after-login","#/my");
+  if(PMODE){ if(!/^#\/(checkout|edu|pjob|padmin|contact|dp|press)/.test(_g||"")) ls("dakku-after-login","www"); } else if(!_g) ls("dakku-after-login","#/my");
   SB.auth.signInWithOAuth({provider:provider,options:{redirectTo:location.origin+location.pathname}}).then(function(r){ if(r.error) toast("로그인을 시작하지 못했어요. 잠시 후 다시 시도해 주세요."); });
 }
 function sbErr(r){ if(r&&r.error){ console.warn("[dakku]",r.error.message); return true; } return false; }
