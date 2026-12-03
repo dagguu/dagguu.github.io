@@ -5,7 +5,7 @@
 제품을 주는 것("~원 상당")과 시험 글은 뺀다. 체험모아 기자단 API 는 2026-12-03 부터 막혀서 인플렉서로 바꿨다.
 쓰기: SUPABASE_SERVICE_KEY=... python3 scripts/press_feed.py   (키가 없으면 data.json 만 바꿈)
 """
-import json, os, re, sys, time, datetime, urllib.request, urllib.error, urllib.parse
+import json, os, re, sys, time, datetime, html as _h, urllib.request, urllib.error, urllib.parse
 
 KST = datetime.timezone(datetime.timedelta(hours=9))
 now = datetime.datetime.now(KST)
@@ -106,6 +106,46 @@ try:
 except Exception as ex:
     print("::warning::스타일씨 기자단 못 읽음", str(ex)[:120])
 print("합계", len(out))
+
+# 모아뷰 기자단(Type 30): 인플렉서·리뷰노트·스타일씨에 없는 캠페인만 더함(서울오빠·아싸뷰·어디야 등, 2026-12-03 추가).
+# 경쟁률은 모아뷰 숫자가 늦어서(CLAUDE.md 경쟁률 줄) 넣지 않는다.
+def _ck(u):
+    q = urllib.parse.urlparse(u); ids = re.findall(r"\d{4,}", q.query + q.path)
+    return q.netloc.replace("www.", "", 1) + "#" + (ids[-1] if ids else q.path)
+have = {_ck(r["url"]) for r in out}
+MVCH = {"블로그": "blog", "인스타": "insta", "릴스": "reels", "클립": "clip", "유튜브": "youtube", "쇼츠": "youtube", "틱톡": "tiktok"}
+try:
+    k, pg = 0, 1
+    while pg < 60:
+        req = urllib.request.Request("https://moaview.co.kr/home/filter", data=json.dumps({"Type": 30, "PageNo": pg, "Sort": "1"}).encode(),
+                                     headers={"Content-Type": "application/json", "User-Agent": "Mozilla/5.0", "Referer": "https://moaview.co.kr/?type=30"}, method="POST")
+        with urllib.request.urlopen(req, timeout=30) as rr:
+            hh = rr.read().decode("utf-8", "replace")
+        lis = [(m.group(1), seg) for seg in hh.split('<li class="list_item"')[1:] for m in [re.search(r'data-url="([^"]+)"', seg)] if m]
+        if not lis: break
+        for url, body in lis:
+            url = _h.unescape(url).replace("http://", "https://", 1) if url.startswith("http://") and "odiya" not in url else _h.unescape(url)
+            if _ck(url) in have: continue
+            tx = lambda c: re.sub(r"\s+", " ", _h.unescape(re.sub(r"<[^>]+>", " ", c))).strip()
+            fi = [tx(x) for x in re.findall(r'class="filter_item"[^>]*>(.*?)</li>', body, re.S)]
+            tit = tx((re.search(r'class="info_tit"[^>]*>(.*?)</h3>', body, re.S) or [None, ""])[1])
+            off = tx((re.search(r'class="info_offer"[^>]*>(.*?)</div>', body, re.S) or [None, ""])[1])
+            dd = re.search(r"D-(\d+)|D-DAY|D-day", tx(body))
+            if not dd: continue
+            e = (now.date() + datetime.timedelta(days=int(dd.group(1) or 0))).isoformat()
+            site = tx((re.search(r'마감</span>.*?</div>\s*<div class="date_offer">\s*<span class="tit">(.*?)</span>', body, re.S) or [None, ""])[1])
+            pt = next((f for f in fi if re.search(r"[0-9].*(P|원)", f)), "")
+            o = pt or (off if re.search(r"원고료|포인트|[0-9]+원|[0-9]+P", off) else "")
+            if re.search(r"상당|[0-9]개 제공", off) and not re.search(r"원고료|포인트", off): continue
+            ch = next((MVCH[f.replace(" ", "")] for f in fi if f.replace(" ", "") in MVCH), "blog")
+            have.add(_ck(url)); k += 1
+            out.append({"id": url, "t": ("[기자단] " + (tit or off))[:200], "src": site.replace("체험단", "") or urllib.parse.urlparse(url).netloc,
+                        "url": url, "o": (o or "원고료는 모집 글 참고")[:200], "amt": amt(o), "ch": ch, "s": None, "e": e, "pub": None, "at": now.isoformat()})
+        pg += 1; time.sleep(0.5)
+    print("모아뷰 기자단 더함", k)
+except Exception as ex:
+    print("::warning::모아뷰 기자단 못 읽음", str(ex)[:120])
+print("합계(모아뷰 포함)", len(out))
 
 # 경쟁률(지원자/모집): 사이트에서 직접 읽을 수 있는 곳만(포포몬·강남맛집·리뷰플레이스, 레뷰는 시도만). 못 읽으면 비워 둔다.
 import time, html as _h
