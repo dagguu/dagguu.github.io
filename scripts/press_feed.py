@@ -57,6 +57,11 @@ for x in rows:
                 "pub": (x.get("pub_due_dt") or "")[:10] or None, "at": now.isoformat()})
 print("원고료 기자단", len(out))
 
+def _txt(u, hd=None):
+    req = urllib.request.Request(u, headers=hd or {"User-Agent": "Mozilla/5.0"})
+    with urllib.request.urlopen(req, timeout=20) as r:
+        return r.read().decode("utf-8", "replace")
+
 # 리뷰노트·스타일씨 기자단(인플렉서에 없음, 2026-12-03 추가). 지원자·모집 숫자도 같이 온다. 막히면 건너뜀.
 def _kst(iso):
     try: return (datetime.datetime.fromisoformat(iso.replace("Z", "+00:00")).astimezone(KST)).date().isoformat()
@@ -178,6 +183,33 @@ try:
     print("디너의여왕 기자단", k)
 except Exception as ex:
     print("::warning::디너의여왕 기자단 못 읽음", str(ex)[:120])
+
+# 서울오빠 기자단(인플렉서엔 2개뿐, 2026-12-03 추가): /campaign/?cat=448 한 페이지에 모집 중 전부(li.campaign_content). 신청·모집 숫자도 카드에 있음.
+try:
+    hh = _txt("https://www.seoulouba.co.kr/campaign/?cat=448")
+    k = 0
+    for seg in hh.split('class="campaign_content"')[1:]:
+        m = re.search(r'campaign/\?c=(\d+)', seg)
+        if not m: continue
+        url = "https://www.seoulouba.co.kr/campaign/?c=" + m.group(1)
+        if _ck(url) in have: continue
+        seg = seg[:6000]
+        t = re.sub(r"\s+", " ", _h.unescape(re.sub(r"<script.*?</script>|<[^>]+>", " ", seg, flags=re.S))).strip()
+        tm = re.search(r"(\[기자단\][^0-9]*?)\s+서울오빠", t) or re.search(r"(\[[^\]]+\][^\n]*?)\s+서울오빠", t)
+        dd = re.search(r"D-(\d+)|D-day|D-DAY", t)
+        if not tm or not dd: continue
+        e = (now.date() + datetime.timedelta(days=int(dd.group(1) or 0))).isoformat()
+        pt = re.search(r"([0-9,]+)\s*P", t)
+        ap = re.search(r"신청\s*([0-9,]+)\s*/\s*모집\s*([0-9,]+)", t)
+        ch = "clip" if "thum_ch_clip" in seg else "reels" if "thum_ch_reels" in seg else "youtube" if "thum_ch_you" in seg else "insta" if "thum_ch_insta" in seg else "blog"
+        have.add(_ck(url)); k += 1
+        out.append({"id": url, "t": tm.group(1).strip()[:200], "src": "서울오빠", "url": url,
+                    "o": ("포인트 %sP" % pt.group(1)) if pt else "원고료는 모집 글 참고", "amt": int(pt.group(1).replace(",", "")) if pt else None,
+                    "ch": ch, "s": None, "e": e, "pub": None, "at": now.isoformat(),
+                    "a": int(ap.group(1).replace(",", "")) if ap else None, "n": int(ap.group(2).replace(",", "")) if ap else None})
+    print("서울오빠 기자단", k)
+except Exception as ex:
+    print("::warning::서울오빠 기자단 못 읽음", str(ex)[:120])
 
 # 경쟁률(지원자/모집): 사이트에서 직접 읽을 수 있는 곳만(포포몬·강남맛집·리뷰플레이스, 레뷰는 시도만). 못 읽으면 비워 둔다.
 import time, html as _h
