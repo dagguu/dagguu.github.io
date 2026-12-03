@@ -1,5 +1,5 @@
 {
- "at": "2026-12-03 06:14",
+ "at": "2026-12-03 17:18",
  "checkIn": "2026-12-12",
  "stays": {
   "boryeong-lava-poolvilla": {
@@ -26,13 +26,13 @@
      "region": "태안",
      "type": "CITY",
      "pages": 27,
-     "n": 1226,
+     "n": 1228,
      "keys": [
       "totalCount",
       "page",
       "size"
      ],
-     "total": 1266
+     "total": 1268
     },
     {
      "kw": "충남",
@@ -66,7 +66,7 @@
       "page",
       "size"
      ],
-     "total": 1847
+     "total": 1851
     }
    ],
    "hit": "마티에 부산하버시티",
@@ -100,7 +100,7 @@
       "page",
       "size"
      ],
-     "total": 473
+     "total": 472
     }
    ],
    "hit": "창원 상남동 헤리티지 호텔",
@@ -168,7 +168,7 @@
       "page",
       "size"
      ],
-     "total": 434
+     "total": 436
     }
    ],
    "hit": "대전 유천 스테이 패스포트 키노사키 료칸 by 아늑",
@@ -236,7 +236,7 @@
       "page",
       "size"
      ],
-     "total": 741
+     "total": 743
     }
    ],
    "hit": "강화도펜션AND",
@@ -274,6 +274,40 @@
     }
    ],
    "hit": "강릉 다케노모리글램핑&료칸",
+   "hitKeys": [
+    "deepLink",
+    "imageUrl",
+    "itemId",
+    "itemName",
+    "originalPrice",
+    "productUrl",
+    "reviewCount",
+    "reviewScore",
+    "salePrice",
+    "starRating"
+   ]
+  },
+  "gapyeong-floating-whale": {
+   "name": "가평 플로팅웨일 가평 풀빌라 스파 리조트",
+   "city": "가평",
+   "auto": [],
+   "pages": 0,
+   "tried": [
+    {
+     "kw": "가평",
+     "region": "가평",
+     "type": "CITY",
+     "pages": 1,
+     "n": 50,
+     "keys": [
+      "totalCount",
+      "page",
+      "size"
+     ],
+     "total": 1686
+    }
+   ],
+   "hit": "플로팅웨일 가평풀빌라 스파리조트",
    "hitKeys": [
     "deepLink",
     "imageUrl",
@@ -453,7 +487,7 @@
       "page",
       "size"
      ],
-     "total": 914
+     "total": 913
     }
    ],
    "hit": "거제도 까사델문도펜션",
@@ -487,7 +521,7 @@
       "page",
       "size"
      ],
-     "total": 366
+     "total": 365
     }
    ],
    "hit": "고성 072스테이",
@@ -521,7 +555,7 @@
       "page",
       "size"
      ],
-     "total": 366
+     "total": 365
     },
     {
      "kw": "고성",
@@ -541,13 +575,13 @@
      "region": "강릉",
      "type": "CITY",
      "pages": 27,
-     "n": 1269,
+     "n": 1270,
      "keys": [
       "totalCount",
       "page",
       "size"
      ],
-     "total": 1290
+     "total": 1291
     },
     {
      "kw": "강원",
@@ -711,26 +745,26 @@
      "region": "홍천",
      "type": "CITY",
      "pages": 11,
-     "n": 434,
+     "n": 435,
      "keys": [
       "totalCount",
       "page",
       "size"
      ],
-     "total": 451
+     "total": 452
     },
     {
      "kw": "강원",
      "region": "강릉",
      "type": "CITY",
      "pages": 27,
-     "n": 1269,
+     "n": 1270,
      "keys": [
       "totalCount",
       "page",
       "size"
      ],
-     "total": 1290
+     "total": 1291
     },
     {
      "kw": "강원",
@@ -798,7 +832,7 @@
       "page",
       "size"
      ],
-     "total": 955
+     "total": 951
     }
    ],
    "hit": "인천 캠프노마드",
@@ -1002,7 +1036,7 @@
       "page",
       "size"
      ],
-     "total": 1371
+     "total": 1373
     }
    ],
    "hit": "담앤루리조트",
@@ -1036,7 +1070,7 @@
       "page",
       "size"
      ],
-     "total": 2080
+     "total": 2083
     }
    ],
    "kept": true
@@ -1065,13 +1099,13 @@
      "region": "전주",
      "type": "CITY",
      "pages": 15,
-     "n": 672,
+     "n": 671,
      "keys": [
       "totalCount",
       "page",
       "size"
      ],
-     "total": 679
+     "total": 678
     },
     {
      "kw": "전북",
@@ -1105,7 +1139,7 @@
       "page",
       "size"
      ],
-     "total": 255
+     "total": 256
     }
    ],
    "hit": "영덕 풀문 영덕 풀빌라",
