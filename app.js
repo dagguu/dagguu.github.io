@@ -1814,7 +1814,7 @@ function pPressView(){
 /* ---------- 원고료 기자단 모아보기(2026-12-03 시온님 "시범운영으로 기자단모아보기 오픈"): 로그인 회원 7일 무료 ----------
    목록 = Supabase press_feed(supabase/press_feed.sql, press-feed.yml 이 매일 인플렉서 기자단으로 채움). 저장소·사이트 파일에는 개수·맛보기 3개만.
    상태 press_feed_status: 지금(시범 운영)은 login / free / vip / admin — 로그인 회원 누구나 무료(2026-12-03 시온님 "그냥 무료로"). none·ended 화면은 나중에 기간제로 바꿀 때 쓰려고 남김. */
-var PF_CH={blog:"📝 블로그",clip:"🎬 클립",insta:"📷 인스타",reels:"🎞️ 릴스",youtube:"▶️ 유튜브",tiktok:"🎵 틱톡",threads:"🧵 스레드",shop:"🛒 쇼핑몰 리뷰"};
+var PF_CH={blog:"📝 블로그",clip:"🎬 클립",insta:"📷 인스타 피드",reels:"🎞️ 인스타 릴스",youtube:"▶️ 유튜브",tiktok:"🎵 틱톡",threads:"🧵 스레드",shop:"🛒 쇼핑몰 리뷰"};
 var PF={rows:[],ch:"all",src:"all",sort:"e",st:null};
 function pfBox(h){ var b=document.getElementById("pfeed"); if(b) b.innerHTML='<h2 class="prh">원고료 기자단 모아보기 <span class="pfbeta">시범 운영</span></h2>'+h; return b; }
 function pfInit(){
@@ -1840,24 +1840,25 @@ function pfLoad(){
 }
 function pfDraw(){
   var st=PF.st||{}, L=PF.rows.slice(), now=today();
-  if(PF.ch!=="all") L=L.filter(function(x){ return PF.ch==="etc"?["blog","insta"].indexOf(x.ch)<0:x.ch===PF.ch; });
+  if(PF.ch!=="all") L=L.filter(function(x){ return PF.ch==="etc"?["blog","insta","reels"].indexOf(x.ch)<0:PF.ch==="insta"?(x.ch==="insta"||x.ch==="reels"):x.ch===PF.ch; });
   var sc={}; L.forEach(function(x){ var k=x.src||"기타"; sc[k]=(sc[k]||0)+1; });
   var sites=Object.keys(sc).sort(function(a,b){ return sc[b]-sc[a]||a.localeCompare(b); });
   if(PF.src!=="all"&&!sc[PF.src]) PF.src="all";
   if(PF.src!=="all") L=L.filter(function(x){ return (x.src||"기타")===PF.src; });
   if(PF.sort==="amt") L.sort(function(a,b){ return (b.amt||0)-(a.amt||0); });
+  else if(PF.sort==="comp") L.sort(function(a,b){ var ra=a.n?a.a/a.n:1e9, rb=b.n?b.a/b.n:1e9; return ra-rb; });
   else if(PF.sort==="new") L.sort(function(a,b){ return String(b.s||"").localeCompare(String(a.s||"")); });
   var left="";
   if(st.state==="trial"&&st.ends){ var en=new Date(st.ends), n=Math.max(0,Math.ceil((en-new Date())/864e5)); left='<div class="pfleft">🎁 무료 보기 <b>'+n+'일</b> 남았어요 · '+(en.getMonth()+1)+'/'+en.getDate()+'까지</div>'; }
   var chip=function(k,t){ return '<button class="pfc'+(PF.ch===k?' on':'')+'" data-pfch="'+k+'">'+t+'</button>'; };
-  var sel='<select class="pfsort" data-pfsort><option value="e"'+(PF.sort==="e"?" selected":"")+'>마감 임박순</option><option value="amt"'+(PF.sort==="amt"?" selected":"")+'>원고료 높은순</option><option value="new"'+(PF.sort==="new"?" selected":"")+'>최근 올라온 순</option></select>';
+  var sel='<select class="pfsort" data-pfsort><option value="e"'+(PF.sort==="e"?" selected":"")+'>마감 임박순</option><option value="amt"'+(PF.sort==="amt"?" selected":"")+'>원고료 높은순</option><option value="new"'+(PF.sort==="new"?" selected":"")+'>최근 올라온 순</option><option value="comp"'+(PF.sort==="comp"?" selected":"")+'>경쟁률 낮은순</option></select>';
   var card=function(x){ var d=Math.round((new Date(x.e+"T00:00:00")-now)/864e5);
-    return '<a class="pfi" href="'+esc(safeUrl(x.url)||"#")+'" target="_blank" rel="noopener" data-pfgo="'+esc(x.src||"")+'"><span class="pft"><small>'+esc(x.src||"")+' · '+(PF_CH[x.ch]||"기타")+'</small><b>'+esc(x.t)+'</b><em>💰 '+esc(x.o||"원고료는 모집 글 참고")+'</em>'+(x.pub?'<small>글 마감 '+esc(String(x.pub).slice(5).replace("-","/"))+'</small>':'')+'</span><span class="pfr"><i>'+(d<=0?"오늘 마감":"D-"+d)+'</i><small>신청 ↗</small></span></a>'; };
+    return '<a class="pfi" href="'+esc(safeUrl(x.url)||"#")+'" target="_blank" rel="noopener" data-pfgo="'+esc(x.src||"")+'"><span class="pft"><small>'+esc(x.src||"")+' · '+(PF_CH[x.ch]||"기타")+'</small><b>'+esc(x.t)+'</b><em>💰 '+esc(x.o||"원고료는 모집 글 참고")+'</em>'+(x.pub||x.n?'<small>'+(x.pub?'글 마감 '+esc(String(x.pub).slice(5).replace("-","/")):'')+(x.n?(x.pub?' · ':'')+'<span class="pfap'+(x.a/x.n<=1.5?' low':'')+'">지원 '+x.a+' · 모집 '+x.n+' · '+(x.a/x.n).toFixed(1)+':1</span>':'')+'</small>':'')+'</span><span class="pfr"><i>'+(d<=0?"오늘 마감":"D-"+d)+'</i><small>신청 ↗</small></span></a>'; };
   pfBox(left+'<div class="pfbar">'+chip("all","전체")+chip("blog","블로그")+chip("insta","인스타")+chip("etc","그 밖에")+sel+'</div>'+
     '<div class="pfsites"><button class="pfs'+(PF.src==="all"?' on':'')+'" data-pfsrc="all">모든 사이트</button>'+sites.map(function(k){ return '<button class="pfs'+(PF.src===k?' on':'')+'" data-pfsrc="'+esc(k)+'">'+esc(k)+' <i>'+sc[k]+'</i></button>'; }).join("")+'</div>'+
     '<p class="pfcnt">모집 중 <b>'+L.length.toLocaleString()+'개</b>'+(L.length?' · 누르면 모집 사이트로 가요':'')+'</p>'+
     (L.length?L.map(card).join(""):'<div class="empty">이 조건의 기자단이 없어요</div>')+
-    '<p class="prnote">매일 오전·오후에 인플렉서에 모인 기자단 중 원고료·포인트를 주는 모집을 정리해요(제품 제공형은 빼요). 원고료·조건·마감은 각 모집 사이트 안내가 우선이에요.</p>');
+    '<p class="prnote">경쟁률(지원·모집)은 포포몬·강남맛집·리뷰플레이스처럼 사이트에서 직접 읽을 수 있는 곳만, 모아 온 시각 기준이에요. 매일 오전·오후에 인플렉서에 모인 기자단 중 원고료·포인트를 주는 모집을 정리해요(제품 제공형은 빼요). 원고료·조건·마감은 각 모집 사이트 안내가 우선이에요.</p>');
 }
 document.addEventListener("click",function(e){
   var t=e.target.closest("[data-pfstart],[data-pfch],[data-pfsrc],[data-pfgo]"); if(!t) return;

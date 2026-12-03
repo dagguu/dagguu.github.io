@@ -17,6 +17,8 @@ create table if not exists public.press_feed (
   at timestamptz default now()
 );
 alter table public.press_feed enable row level security;   -- 정책 없음 = 표를 직접 못 읽음
+alter table public.press_feed add column if not exists a integer;  -- 지원자 수(읽을 수 있는 사이트만)
+alter table public.press_feed add column if not exists n integer;  -- 모집 인원
 
 create table if not exists public.press_trial (
   user_id uuid primary key references auth.users(id) on delete cascade,

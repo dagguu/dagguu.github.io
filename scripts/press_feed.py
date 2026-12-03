@@ -57,6 +57,43 @@ for x in rows:
                 "pub": (x.get("pub_due_dt") or "")[:10] or None, "at": now.isoformat()})
 print("원고료 기자단", len(out))
 
+# 경쟁률(지원자/모집): 사이트에서 직접 읽을 수 있는 곳만(포포몬·강남맛집·리뷰플레이스, 레뷰는 시도만). 못 읽으면 비워 둔다.
+import time, html as _h
+def _txt(u, hd=None):
+    req = urllib.request.Request(u, headers=hd or {"User-Agent": "Mozilla/5.0"})
+    with urllib.request.urlopen(req, timeout=20) as r:
+        return r.read().decode("utf-8", "replace")
+def ap_of(url):
+    p = urllib.parse.urlparse(url); h = p.netloc.replace("www.", "", 1); ids = re.findall(r"\d{4,}", p.query + p.path)
+    if not ids: return None
+    i = ids[-1]
+    if h == "popomon.com":
+        j = json.loads(_txt("https://popomon.com/api_p/campaignDetail/fetch_getCampaignData?contentIdx=" + i))
+        c = ((j.get("data") or {}).get("contentsData") or {})
+        a, n = c.get("C_volunteer_count"), c.get("C_choice_count")
+        return [int(a), int(n)] if str(a).isdigit() and str(n).isdigit() and int(n) > 0 else None
+    if h == "xn--939au0g4vj8sq.net":
+        t = re.sub(r"<[^>]+>", " ", _txt("https://xn--939au0g4vj8sq.net/cp/?id=" + i)); t = re.sub(r"\s+", " ", _h.unescape(t))
+        m = re.search(r"신청자\s*([0-9,]+)\s*/\s*([0-9,]+)", t)
+        return [int(m.group(1).replace(",", "")), int(m.group(2).replace(",", ""))] if m else None
+    if h == "reviewplace.co.kr":
+        m = re.search(r"cmp_curr_num['\"][^>]*>\s*([0-9,]+)\s*/\s*([0-9,]+)", _txt("https://www.reviewplace.co.kr/pr/?id=" + i))
+        return [int(m.group(1).replace(",", "")), int(m.group(2).replace(",", ""))] if m else None
+    return None
+got, fail = 0, {}
+for r in out:
+    h = urllib.parse.urlparse(r["url"]).netloc.replace("www.", "", 1)
+    if h not in ("popomon.com", "xn--939au0g4vj8sq.net", "reviewplace.co.kr"):
+        continue
+    try:
+        v = ap_of(r["url"])
+        if v: r["a"], r["n"] = v; got += 1
+        else: fail[h] = fail.get(h, 0) + 1
+    except Exception as e:
+        fail[h] = fail.get(h, 0) + 1
+    time.sleep(0.3)
+print("경쟁률 읽음", got, "못 읽음", fail)
+
 d = json.load(open("data.json", encoding="utf-8"))
 key = os.environ.get("SUPABASE_SERVICE_KEY", "").strip()
 base = (d.get("auth") or {}).get("url", "").rstrip("/")
@@ -64,8 +101,15 @@ if key and base:
     H = {"apikey": key, "Authorization": "Bearer " + key, "Content-Type": "application/json", "Prefer": "return=minimal"}
     try:
         get(base + "/rest/v1/press_feed?id=neq.__none__", H, method="DELETE")
-        for i in range(0, len(out), 200):
-            get(base + "/rest/v1/press_feed", H, json.dumps(out[i:i + 200], ensure_ascii=False).encode(), "POST")
+        rows2 = [dict(r, a=r.get("a"), n=r.get("n")) for r in out]
+        try:
+            for i in range(0, len(rows2), 200):
+                get(base + "/rest/v1/press_feed", H, json.dumps(rows2[i:i + 200], ensure_ascii=False).encode(), "POST")
+        except urllib.error.HTTPError as e:
+            if e.code != 400: raise
+            print("::warning::press_feed 에 a·n 칸이 없어 경쟁률 없이 저장 (press_feed.sql 다시 실행 필요)")
+            for i in range(0, len(out), 200):
+                get(base + "/rest/v1/press_feed", H, json.dumps([{k: v for k, v in r.items() if k not in ("a", "n")} for r in out[i:i + 200]], ensure_ascii=False).encode(), "POST")
         print("Supabase press_feed 저장", len(out))
     except urllib.error.HTTPError as e:
         print("::warning::Supabase press_feed 저장 실패", e.code, e.read()[:300].decode("utf-8","replace"))
