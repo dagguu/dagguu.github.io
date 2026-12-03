@@ -1759,8 +1759,8 @@ function pressView(){
     (L.length?L.map(card).join(""):'<div class="empty">오늘 보여드릴 기자단을 준비하고 있어요</div>')+
     (more?'<div class="prlockw"><div class="prblur">'+sk+sk+sk+'</div>'+
       '<div class="prlock"><span class="pl1">🔒</span><b>모집 중인 기자단이 <em>'+more.toLocaleString()+'개</em> 더 있어요</b>'+
-      '<p>매일 모아 정리한 원고료 기자단 전체 목록을<br><b>다꾸파트너스</b>에 로그인하면 <b>7일 동안 무료</b>로 볼 수 있어요.<br><small>시범 운영 중이에요</small></p>'+
-      '<a class="b pri wide" href="'+PART_URL+'#/press">7일 무료로 전체 보기 ›</a></div></div>':'')+
+      '<p>매일 모아 정리한 원고료 기자단 전체 목록을<br><b>다꾸파트너스</b>에 로그인하면 <b>무료</b>로 볼 수 있어요.<br><small>시범 운영 중이에요</small></p>'+
+      '<a class="b pri wide" href="'+PART_URL+'#/press">무료로 전체 보기 ›</a></div></div>':'')+
     '<p class="prnote">'+(atS?atS+' 기준, '+esc(P.src||"인플렉서")+'에 올라온 모집 중 기자단 수예요. ':'')+'기자단 모집 글은 각 모집 사이트에 공개돼 있고, 신청도 각 사이트에서 해요. 원고료·조건은 모집 사이트 안내가 우선이에요.</p>'+
   '</div>';
 }
@@ -1794,7 +1794,7 @@ function pjList(){
 function pHomeView(){
   return '<div class="pg phome">'+
     '<section class="phero"><small>DAKKU PARTNERS · 다꾸파트너스</small><h1>블로거와 사장님을 잇는<br><em>기자단·체험단</em> 대행</h1><p>블로거는 글을 쓰고 원고료를 받고, 사장님은 블로그 홍보를 맡기는 곳이에요.</p></section>'+
-    '<div class="pgo"><a href="#/press"><i>✍️</i><span><b>블로거라면</b>원고료 기자단 모아보기 · 7일 무료</span><em>›</em></a>'+
+    '<div class="pgo"><a href="#/press"><i>✍️</i><span><b>블로거라면</b>원고료 기자단 모아보기 · 무료</span><em>›</em></a>'+
       '<a href="#/dp"><i>🔗</i><span><b>다꾸키즈 수익 링크</b>다꾸키즈 상품 소개하고 판매액 3% 적립금 받기</span><em>›</em></a>'+
       '<a href="#/contact"><i>📣</i><span><b>사장님이라면</b>기자단·체험단 홍보 맡기기</span><em>›</em></a>'+
       '<a href="#/edu"><i>🎓</i><span><b>블로그를 키우고 싶다면</b>블로그 수익화 1:1 클래스</span><em>›</em></a></div>'+
@@ -1805,15 +1805,15 @@ function pHomeView(){
 function pPressView(){
   /* 2026-12-03 시온님 "광고주 모집이 어려우니 모아보기로": 자체 기자단 소개 대신 원고료 기자단 모아보기 중심 */
   return '<div class="pg press">'+
-    '<div class="prhero"><small>✍️ 원고료 기자단 모아보기</small><h1>흩어진 원고료 기자단<br>한곳에서 <em>모아</em> 봐요</h1><p>방문하거나 제품을 받지 않아도 돼요. 여러 체험단 사이트에 올라온 원고료·포인트 기자단을 매일 모아 정리해요. 로그인하면 <b>7일 동안 무료</b>로 전체 목록을 볼 수 있어요.</p><p class="prfine">신청·선정·원고료 지급은 각 모집 사이트에서 이뤄져요. 원고료·조건은 모집 사이트 안내가 우선이에요.</p></div>'+
-    '<div class="prhow"><div><b>1</b><span>로그인하고 7일 무료 시작</span></div><div><b>2</b><span>마음에 드는 기자단 고르기</span></div><div><b>3</b><span>모집 사이트에서 신청</span></div></div>'+
+    '<div class="prhero"><small>✍️ 원고료 기자단 모아보기</small><h1>흩어진 원고료 기자단<br>한곳에서 <em>모아</em> 봐요</h1><p>방문하거나 제품을 받지 않아도 돼요. 여러 체험단 사이트에 올라온 원고료·포인트 기자단을 매일 모아 정리해요. 로그인하면 <b>무료</b>로 전체 목록을 볼 수 있어요.</p><p class="prfine">신청·선정·원고료 지급은 각 모집 사이트에서 이뤄져요. 원고료·조건은 모집 사이트 안내가 우선이에요.</p></div>'+
+    '<div class="prhow"><div><b>1</b><span>로그인하고 무료로 보기</span></div><div><b>2</b><span>마음에 드는 기자단 고르기</span></div><div><b>3</b><span>모집 사이트에서 신청</span></div></div>'+
     '<div id="pfeed" class="pfeed"><h2 class="prh">원고료 기자단 모아보기 <span class="pfbeta">시범 운영</span></h2><div class="empty">불러오는 중이에요</div></div>'+
     '<div id="pjlist" class="pjlist" data-h="다꾸파트너스 기자단 모집" data-quiet="1" hidden></div>'+
   '</div>';
 }
 /* ---------- 원고료 기자단 모아보기(2026-12-03 시온님 "시범운영으로 기자단모아보기 오픈"): 로그인 회원 7일 무료 ----------
    목록 = Supabase press_feed(supabase/press_feed.sql, press-feed.yml 이 매일 인플렉서 기자단으로 채움). 저장소·사이트 파일에는 개수·맛보기 3개만.
-   상태 press_feed_status: login / none / trial / ended / vip / admin. 7일이 지나면 다시 잠김(자동 결제 없음). */
+   상태 press_feed_status: 지금(시범 운영)은 login / free / vip / admin — 로그인 회원 누구나 무료(2026-12-03 시온님 "그냥 무료로"). none·ended 화면은 나중에 기간제로 바꿀 때 쓰려고 남김. */
 var PF_CH={blog:"📝 블로그",clip:"🎬 클립",insta:"📷 인스타",reels:"🎞️ 릴스",youtube:"▶️ 유튜브",tiktok:"🎵 틱톡",threads:"🧵 스레드",shop:"🛒 쇼핑몰 리뷰"};
 var PF={rows:[],ch:"all",sort:"e",st:null};
 function pfBox(h){ var b=document.getElementById("pfeed"); if(b) b.innerHTML='<h2 class="prh">원고료 기자단 모아보기 <span class="pfbeta">시범 운영</span></h2>'+h; return b; }
@@ -1822,7 +1822,7 @@ function pfInit(){
   if(!authCfg()){ pfBox('<div class="empty">잠시 후 다시 열어 주세요</div>'); return; }
   pjWait(function(){
     if(!SB){ pfBox('<div class="empty">잠시 후 다시 열어 주세요</div>'); return; }
-    if(!USER){ ls("dakku-after-login","#/press"); pfBox('<div class="pfgate"><b>로그인하면 <em>7일 동안 무료</em>로<br>원고료 기자단 전체 목록을 볼 수 있어요</b><p>여러 체험단 사이트에 올라온 원고료·포인트 기자단을 매일 모아 정리해요. 신청은 각 모집 사이트에서 해요.</p><button class="b kakaolg wide" data-login="kakao">카카오로 로그인하고 무료로 보기</button><p class="pffine">7일이 지나면 목록이 다시 잠겨요. 자동 결제는 없어요.</p></div>'); return; }
+    if(!USER){ ls("dakku-after-login","#/press"); pfBox('<div class="pfgate"><b>로그인하면 <em>무료</em>로<br>원고료 기자단 전체 목록을 볼 수 있어요</b><p>여러 체험단 사이트에 올라온 원고료·포인트 기자단을 매일 모아 정리해요. 신청은 각 모집 사이트에서 해요.</p><button class="b kakaolg wide" data-login="kakao">카카오로 로그인하고 무료로 보기</button><p class="pffine">시범 운영 중이라 회원이면 누구나 무료예요.</p></div>'); return; }
     SB.rpc("press_feed_status").then(function(r){
       if(r.error){ pfBox('<div class="empty">모아보기를 준비하고 있어요. 곧 열려요</div>'); return; }
       PF.st=r.data||{}; var s=PF.st.state;

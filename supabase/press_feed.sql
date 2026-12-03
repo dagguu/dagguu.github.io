@@ -1,5 +1,6 @@
 -- 원고료 기자단 모아보기 (2026-12-03 시범 운영)
--- 다꾸파트너스 로그인 회원은 처음 "7일 무료로 보기"를 누른 날부터 7일 동안 전체 목록을 봐요.
+-- 시범 운영: 다꾸파트너스에 로그인한 회원은 누구나 무료로 전체 목록을 봐요(2026-12-03 시온님 "그냥 무료로").
+-- press_trial·press_vip 표는 나중에 유료로 바꿀 때 쓰려고 남겨 둠.
 -- 목록은 저장소·사이트 파일에 올리지 않고 이 표에만 둬요. 표를 직접 읽을 수 없고 함수로만 읽어요.
 -- 매일 GitHub Actions(press-feed.yml)가 service_role 키로 press_feed 를 통째로 바꿔요.
 -- 시온님이 Supabase SQL Editor 에 통째로 붙여 넣고 Run. 여러 번 실행해도 괜찮아요. (press_jobs.sql 을 먼저 실행해 둔 상태여야 해요)
@@ -30,17 +31,14 @@ create table if not exists public.press_vip (
 );
 alter table public.press_vip enable row level security;
 
--- 내 상태: none(아직 시작 안 함) / trial(무료 기간 중) / ended(끝남) / vip / admin
+-- 내 상태: login(로그인 안 함) / free(시범 운영 무료) / vip / admin
 create or replace function public.press_feed_status() returns jsonb language plpgsql stable security definer set search_path = public as $$
 declare st timestamptz;
 begin
   if auth.uid() is null then return jsonb_build_object('state','login'); end if;
   if public.is_press_admin() then return jsonb_build_object('state','admin'); end if;
   if exists(select 1 from press_vip where user_id = auth.uid()) then return jsonb_build_object('state','vip'); end if;
-  select started into st from press_trial where user_id = auth.uid();
-  if st is null then return jsonb_build_object('state','none'); end if;
-  return jsonb_build_object('state', case when st + interval '7 days' > now() then 'trial' else 'ended' end,
-    'started', st, 'ends', st + interval '7 days');
+  return jsonb_build_object('state','free');
 end $$;
 
 -- 7일 무료 시작(한 사람 한 번만, 다시 눌러도 처음 날짜 그대로)
@@ -55,7 +53,7 @@ end $$;
 create or replace function public.press_feed_get() returns setof public.press_feed language plpgsql stable security definer set search_path = public as $$
 declare s text := (public.press_feed_status())->>'state';
 begin
-  if s not in ('trial','vip','admin') then raise exception 'locked:%', s; end if;
+  if s not in ('free','trial','vip','admin') then raise exception 'locked:%', s; end if;
   return query select * from press_feed where e >= (now() at time zone 'Asia/Seoul')::date order by e, amt desc nulls last;
 end $$;
 
