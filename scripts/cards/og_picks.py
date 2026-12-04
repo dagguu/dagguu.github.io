@@ -7,7 +7,7 @@ from playwright.sync_api import sync_playwright
 ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 sys.path.insert(0, os.path.join(ROOT, "scripts"))
 import cp_banned
-EMO = [("할로윈", "🎃"), ("출산", "🎁"), ("아기띠", "👶"), ("무드등", "🌙"), ("트리", "🎄"), ("매트", "🔥")]
+EMO = [("할로윈", "🎃"), ("출산", "🎁"), ("아기띠", "👶"), ("무드등", "🌙"), ("트리", "🎄"), ("매트", "🔥"), ("프라이팬", "🍳")]
 CSS = """*{margin:0;padding:0;box-sizing:border-box}body{width:1200px;height:630px;font-family:"Noto Sans CJK KR",sans-serif;background:#fff;color:#37352f;overflow:hidden;word-break:keep-all}
 .cv{height:160px;background:linear-gradient(90deg,#f1eefa,#f7f3ea)}.pg{padding:0 96px;position:relative}
 .em{font-size:104px;line-height:1;margin-top:-62px}.t{font-size:56px;font-weight:800;letter-spacing:-1px;margin:22px 0 10px;line-height:1.2}
