@@ -1,0 +1,46 @@
+[Script Info]
+ScriptType: v4.00+
+WrapStyle: 2
+PlayResX: 1080
+PlayResY: 1920
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, OutlineColour, BackColour, Bold, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV
+Style: D,Jalnan,80,&H00FFFFFF,&H00000000,&H64000000,1,1,6,3,5,60,60,0
+Style: T,Jalnan,118,&H00FFFFFF,&H00000000,&H90000000,1,1,6,5,8,50,50,330
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 1,0:00:00.00,0:00:00.80,T,,0,0,0,,{\fad(0,120)}{\fs101}동해{\fnNoto Sans CJK KR Black} {\fnJalnan}일출{\fnNoto Sans CJK KR Black} {\fnJalnan}보며{\fnNoto Sans CJK KR Black} {\fnJalnan}깨는\N{\c&H00FFFF&}경주{\fnNoto Sans CJK KR Black} {\fnJalnan}오션뷰{\fnNoto Sans CJK KR Black} {\fnJalnan}풀빌라
+Dialogue: 0,0:00:00.80,0:00:01.84,D,,0,0,0,,{\i1\pos(540,830)}{\c&H0080FF&}바다{\fnNoto Sans CJK KR Black} {\fnJalnan}앞{\fnNoto Sans CJK KR Black} {\fnJalnan}언덕{\c&HFFFFFF&}에
+Dialogue: 0,0:00:01.84,0:00:02.55,D,,0,0,0,,{\i1\pos(540,830)}이런{\fnNoto Sans CJK KR Black} {\fnJalnan}게{\fnNoto Sans CJK KR Black} {\fnJalnan}있다고요?
+Dialogue: 0,0:00:02.60,0:00:03.31,D,,0,0,0,,{\i1\pos(540,830)}경주{\fnNoto Sans CJK KR Black} {\fnJalnan}감포의
+Dialogue: 0,0:00:03.31,0:00:04.06,D,,0,0,0,,{\i1\pos(540,830)}오션뷰{\fnNoto Sans CJK KR Black} {\fnJalnan}독채
+Dialogue: 0,0:00:04.06,0:00:04.74,D,,0,0,0,,{\i1\pos(540,830)}풀빌라인데요
+Dialogue: 0,0:00:04.79,0:00:05.84,D,,0,0,0,,{\i1\pos(540,830)}테라스에{\fnNoto Sans CJK KR Black} {\fnJalnan}나가면
+Dialogue: 0,0:00:05.84,0:00:06.96,D,,0,0,0,,{\i1\pos(540,830)}{\c&H0080FF&}동해{\c&HFFFFFF&}가{\fnNoto Sans CJK KR Black} {\fnJalnan}쫙{\fnNoto Sans CJK KR Black} {\fnJalnan}펼쳐지고
+Dialogue: 0,0:00:07.01,0:00:07.92,D,,0,0,0,,{\i1\pos(540,830)}거실{\fnNoto Sans CJK KR Black} {\fnJalnan}{\c&H0080FF&}통창{\c&HFFFFFF&}으로도
+Dialogue: 0,0:00:07.92,0:00:08.59,D,,0,0,0,,{\i1\pos(540,830)}바다가{\fnNoto Sans CJK KR Black} {\fnJalnan}보이고
+Dialogue: 0,0:00:08.64,0:00:09.55,D,,0,0,0,,{\i1\pos(540,830)}아침엔{\fnNoto Sans CJK KR Black} {\fnJalnan}바다에서
+Dialogue: 0,0:00:09.55,0:00:10.11,D,,0,0,0,,{\i1\pos(540,830)}{\c&H0080FF&}뜨는{\fnNoto Sans CJK KR Black} {\fnJalnan}해{\c&HFFFFFF&}까지
+Dialogue: 0,0:00:10.11,0:00:10.82,D,,0,0,0,,{\i1\pos(540,830)}볼{\fnNoto Sans CJK KR Black} {\fnJalnan}수{\fnNoto Sans CJK KR Black} {\fnJalnan}있거든요
+Dialogue: 0,0:00:10.87,0:00:11.66,D,,0,0,0,,{\i1\pos(540,830)}{\c&H0080FF&}침대{\c&HFFFFFF&}에{\fnNoto Sans CJK KR Black} {\fnJalnan}누워도
+Dialogue: 0,0:00:11.66,0:00:12.39,D,,0,0,0,,{\i1\pos(540,830)}바다가{\fnNoto Sans CJK KR Black} {\fnJalnan}보이고
+Dialogue: 0,0:00:12.44,0:00:13.14,D,,0,0,0,,{\i1\pos(540,830)}{\c&H0080FF&}하얀{\fnNoto Sans CJK KR Black} {\fnJalnan}방{\c&HFFFFFF&}에서
+Dialogue: 0,0:00:13.14,0:00:13.76,D,,0,0,0,,{\i1\pos(540,830)}푹{\fnNoto Sans CJK KR Black} {\fnJalnan}쉬다가
+Dialogue: 0,0:00:13.81,0:00:14.55,D,,0,0,0,,{\i1\pos(540,830)}사계절{\fnNoto Sans CJK KR Black} {\fnJalnan}쓰는
+Dialogue: 0,0:00:14.55,0:00:15.34,D,,0,0,0,,{\i1\pos(540,830)}{\c&H0080FF&}실내{\fnNoto Sans CJK KR Black} {\fnJalnan}온수풀{\c&HFFFFFF&}에서
+Dialogue: 0,0:00:15.34,0:00:15.64,D,,0,0,0,,{\i1\pos(540,830)}놀고
+Dialogue: 0,0:00:15.69,0:00:16.67,D,,0,0,0,,{\i1\pos(540,830)}거기다{\fnNoto Sans CJK KR Black} {\fnJalnan}{\c&H0080FF&}루프탑{\c&HFFFFFF&}엔
+Dialogue: 0,0:00:16.67,0:00:17.18,D,,0,0,0,,{\i1\pos(540,830)}바다{\fnNoto Sans CJK KR Black} {\fnJalnan}보는
+Dialogue: 0,0:00:17.18,0:00:18.07,D,,0,0,0,,{\i1\pos(540,830)}수영장까지{\fnNoto Sans CJK KR Black} {\fnJalnan}있어요
+Dialogue: 0,0:00:18.12,0:00:18.83,D,,0,0,0,,{\i1\pos(540,830)}수영장{\fnNoto Sans CJK KR Black} {\fnJalnan}물이
+Dialogue: 0,0:00:18.83,0:00:19.43,D,,0,0,0,,{\i1\pos(540,830)}{\c&H0080FF&}바다{\c&HFFFFFF&}랑{\fnNoto Sans CJK KR Black} {\fnJalnan}이어진
+Dialogue: 0,0:00:19.43,0:00:19.80,D,,0,0,0,,{\i1\pos(540,830)}것{\fnNoto Sans CJK KR Black} {\fnJalnan}같죠?
+Dialogue: 0,0:00:19.85,0:00:20.55,D,,0,0,0,,{\i1\pos(540,830)}해가{\fnNoto Sans CJK KR Black} {\fnJalnan}지면
+Dialogue: 0,0:00:20.55,0:00:21.21,D,,0,0,0,,{\i1\pos(540,830)}창마다{\fnNoto Sans CJK KR Black} {\fnJalnan}{\c&H0080FF&}불이{\c&HFFFFFF&}
+Dialogue: 0,0:00:21.21,0:00:21.61,D,,0,0,0,,{\i1\pos(540,830)}켜지고
+Dialogue: 0,0:00:21.66,0:00:22.36,D,,0,0,0,,{\i1\pos(540,830)}멀리{\fnNoto Sans CJK KR Black} {\fnJalnan}안{\fnNoto Sans CJK KR Black} {\fnJalnan}가도
+Dialogue: 0,0:00:22.36,0:00:22.91,D,,0,0,0,,{\i1\pos(540,830)}바다{\fnNoto Sans CJK KR Black} {\fnJalnan}보며
+Dialogue: 0,0:00:22.91,0:00:23.75,D,,0,0,0,,{\i1\pos(540,830)}{\c&H0080FF&}쉬기{\fnNoto Sans CJK KR Black} {\fnJalnan}딱{\fnNoto Sans CJK KR Black} {\fnJalnan}좋은{\c&HFFFFFF&}
+Dialogue: 0,0:00:23.75,0:00:24.99,D,,0,0,0,,{\i1\pos(540,830)}곳이에요
