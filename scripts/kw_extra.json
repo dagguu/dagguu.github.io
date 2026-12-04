@@ -1,2991 +1,5597 @@
 {
- "updated": "2026-12-04 11:14",
+ "updated": "2026-12-04 16:16",
  "hints": [
-  "BAS",
-  "푸러블",
-  "디그램",
-  "닥터토비아",
-  "에몬트",
-  "비타젠",
-  "닥터티니",
-  "리얼타민",
-  "화잘먹",
-  "플로라온",
-  "사뮤르",
-  "펠체아주라",
-  "리놀라",
-  "하이뷰",
-  "제로갭",
-  "타닛",
-  "닥터메인유",
-  "올리바",
-  "팔레오",
-  "홈린",
-  "마스테인",
-  "실루미",
-  "웻코트",
-  "퍼리타운",
-  "프리미요",
-  "트러스티푸드",
-  "럭셔리발란스",
-  "모하",
-  "혜경찬",
-  "루이루스",
-  "넛데이즈",
-  "키네오",
-  "아그로수퍼",
-  "엄공",
-  "비노파이",
-  "산세리프",
-  "온도365",
-  "천비설",
-  "릴라이",
-  "씨드보일",
-  "빈스캐빈",
-  "바비펫",
-  "베키베키",
-  "이지핏",
-  "바스탈취제"
+  "프라이팬",
+  "인덕션프라이팬",
+  "전기주전자",
+  "궁중팬",
+  "계란말이팬"
  ],
  "rows": [
   {
-   "kw": "나이아신아마이드",
-   "vol": 59600,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "마스크팩",
-   "vol": 39520,
+   "kw": "에어프라이어",
+   "vol": 214300,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "갈비",
-   "vol": 36970,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "갈매기살",
-   "vol": 19040,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "로션",
-   "vol": 13420,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "와규",
-   "vol": 12860,
+   "kw": "베이비페어",
+   "vol": 69400,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "아벤느",
-   "vol": 10380,
+   "kw": "전기포트",
+   "vol": 56400,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "바스탈취제",
-   "vol": 10210,
+   "kw": "프라이팬",
+   "vol": 55500,
    "comp": "중간",
    "hint": true
   },
   {
-   "kw": "인공눈물추천",
-   "vol": 10090,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "에탄올",
-   "vol": 8700,
+   "kw": "요가매트",
+   "vol": 47500,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "융스위치",
-   "vol": 8300,
+   "kw": "밥솥",
+   "vol": 47000,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "분유포트",
+   "vol": 41340,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "냄비",
+   "vol": 37970,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "출산선물",
+   "vol": 27800,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "비타민C세럼",
-   "vol": 8240,
+   "kw": "테팔후라이팬",
+   "vol": 26400,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "목전지",
-   "vol": 7300,
+   "kw": "압력솥",
+   "vol": 18660,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "오돌뼈",
-   "vol": 6480,
+   "kw": "냄비세트",
+   "vol": 18370,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "메이크업베이스",
-   "vol": 6370,
+   "kw": "휴대용분유포트",
+   "vol": 17210,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "트러스티푸드",
-   "vol": 6110,
+   "kw": "해피콜후라이팬",
+   "vol": 16680,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "바베큐그릴",
+   "vol": 16280,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "스텐도마",
+   "vol": 15940,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "전골냄비",
+   "vol": 15240,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "쿡셀후라이팬",
+   "vol": 14310,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "스텐냄비",
+   "vol": 14140,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "신생아선물",
+   "vol": 12990,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "후라이펜",
+   "vol": 12620,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "전기주전자",
+   "vol": 12540,
+   "comp": "높음",
+   "hint": true
+  },
+  {
+   "kw": "분유제조기",
+   "vol": 11800,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "인덕션냄비",
+   "vol": 11150,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "여행용전기포트",
+   "vol": 11040,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "티포트",
+   "vol": 10290,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "파스타냄비",
+   "vol": 9350,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "후라이팬추천",
+   "vol": 9020,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "휴대용전기포트",
+   "vol": 8570,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "슬로우쿠커",
+   "vol": 8370,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "테팔매직핸즈",
+   "vol": 8180,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "피스카스가위",
+   "vol": 8110,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "임신축하선물",
+   "vol": 8060,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "전기냄비",
+   "vol": 7900,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "사시미칼",
+   "vol": 7890,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "편수냄비",
+   "vol": 7800,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "테팔에어프라이어",
+   "vol": 7710,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "인덕션용냄비",
+   "vol": 7470,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "스텐후라이팬",
+   "vol": 7280,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "인덕션냄비세트",
+   "vol": 7190,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "라면포트",
+   "vol": 7090,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "드부이에",
+   "vol": 6830,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "무선전기포트",
+   "vol": 6500,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "사각후라이팬",
+   "vol": 6430,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "계란후라이팬",
+   "vol": 6310,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "미니전기포트",
+   "vol": 6240,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "계란말이팬",
+   "vol": 6080,
    "comp": "중간",
    "hint": true
   },
   {
-   "kw": "꼬들살",
-   "vol": 5950,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "탄력크림",
-   "vol": 5880,
+   "kw": "칼세트",
+   "vol": 5990,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "모공앰플",
-   "vol": 5670,
+   "kw": "궁중팬",
+   "vol": 5770,
+   "comp": "중간",
+   "hint": true
+  },
+  {
+   "kw": "인덕션프라이팬",
+   "vol": 5470,
+   "comp": "중간",
+   "hint": true
+  },
+  {
+   "kw": "출수형분유포트",
+   "vol": 5470,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "비타민C앰플",
-   "vol": 5600,
+   "kw": "테팔믹서기",
+   "vol": 5350,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "인덕션후라이팬",
+   "vol": 5180,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "모공프라이머추천",
-   "vol": 4870,
+   "kw": "휘슬러후라이팬",
+   "vol": 5050,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "타임모어",
+   "vol": 4990,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "테팔냄비",
+   "vol": 4910,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "닭정육",
+   "kw": "아기용품",
+   "vol": 4890,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "스텐웍",
+   "vol": 4880,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "코팅냄비",
+   "vol": 4850,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "팬",
+   "vol": 4840,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "식도",
+   "vol": 4710,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "테팔프라이팬",
+   "vol": 4700,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "임신선물",
+   "vol": 4690,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "피스카스",
+   "vol": 4680,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "주방도구",
+   "vol": 4680,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "차탕기",
+   "vol": 4590,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "세라믹후라이팬",
+   "vol": 4540,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "계란말이후라이팬",
+   "vol": 4490,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "스텐냄비세트",
+   "vol": 4460,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "주방칼",
    "vol": 4410,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "모공프라이머",
-   "vol": 4400,
+   "kw": "젖병열탕소독",
+   "vol": 4390,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "아트로핀",
-   "vol": 4020,
+   "kw": "식칼",
+   "vol": 4380,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "눈물",
-   "vol": 3990,
+   "kw": "인덕션웍",
+   "vol": 4360,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "펠체아주라",
-   "vol": 3970,
+   "kw": "다마스커스칼",
+   "vol": 4350,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "사각팬",
+   "vol": 4340,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "커피포트추천",
+   "vol": 4340,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "과도",
+   "vol": 4300,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "스텐프라이팬",
+   "vol": 4240,
    "comp": "높음",
-   "hint": true
+   "hint": false
   },
   {
-   "kw": "엄공",
-   "vol": 3880,
-   "comp": "낮음",
-   "hint": true
+   "kw": "차주전자",
+   "vol": 4100,
+   "comp": "높음",
+   "hint": false
   },
   {
-   "kw": "돼지머릿고기",
+   "kw": "출산준비물리스트",
+   "vol": 4090,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "락앤락후라이팬",
+   "vol": 4080,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "올스텐전기포트",
+   "vol": 4070,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "해피콜프라이팬",
+   "vol": 3940,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "무쇠팬",
+   "vol": 3920,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "친구출산선물",
+   "vol": 3920,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "약탕기",
+   "vol": 3870,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "쿡셀",
+   "vol": 3850,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "휴대용포트",
+   "vol": 3840,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "드립커피세트",
+   "vol": 3750,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "코팅웍",
+   "vol": 3740,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "중식도",
+   "vol": 3740,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "대용량전기포트",
    "vol": 3710,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "속건조",
+   "kw": "주물팬",
+   "vol": 3690,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "코팅프라이팬",
    "vol": 3650,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "돼지뽈살",
-   "vol": 3190,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "BAS탈취제",
+   "kw": "가정용약탕기",
+   "vol": 3620,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "전기티포트",
+   "vol": 3600,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "드립포트",
+   "vol": 3580,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "접이식전기포트",
+   "vol": 3550,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "수동커피그라인더",
+   "vol": 3510,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "통주물냄비",
+   "vol": 3500,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "샌드위치메이커",
+   "vol": 3480,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "생선구이팬",
+   "vol": 3470,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "1인용전기포트",
+   "vol": 3440,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "냄비추천",
+   "vol": 3370,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "TPU도마",
+   "vol": 3370,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "스텐팬",
+   "vol": 3350,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "미니압력솥",
+   "vol": 3350,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "가정용웍",
+   "vol": 3310,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "코팅냄비세트",
+   "vol": 3310,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "감자칼",
+   "vol": 3310,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "커피저울",
+   "vol": 3270,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "스테인리스전기포트",
+   "vol": 3260,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "부엌칼",
+   "vol": 3220,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "가정용냄비",
+   "vol": 3200,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "가정용칼",
+   "vol": 3160,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "알텐바흐냄비",
+   "vol": 3110,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "핀일로후라이팬",
+   "vol": 3100,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "무쇠후라이팬",
+   "vol": 3070,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "빅토리녹스칼",
+   "vol": 2910,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "주방칼추천",
+   "vol": 2860,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "실리만조리도구",
+   "vol": 2840,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "타코야끼기계",
+   "vol": 2830,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "육아용품",
+   "vol": 2820,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "핸드드립주전자",
    "vol": 2800,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "시큐리티",
-   "vol": 2660,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "뽈살",
-   "vol": 2560,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "CPS",
+   "kw": "중탕기",
+   "vol": 2800,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "주물후라이팬",
+   "vol": 2750,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "주방칼세트",
+   "vol": 2700,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "휴대용커피포트",
+   "vol": 2690,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "신생아용품",
+   "vol": 2670,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "곰솥냄비",
+   "vol": 2640,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "세라믹냄비",
+   "vol": 2630,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "조리도구세트",
+   "vol": 2580,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "전기포트추천",
+   "vol": 2450,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "전기포터",
    "vol": 2420,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "조리도구",
+   "vol": 2410,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "아그로수퍼",
-   "vol": 2200,
-   "comp": "중간",
-   "hint": true
-  },
-  {
-   "kw": "덜미살",
-   "vol": 2120,
+   "kw": "키친아트냄비",
+   "vol": 2390,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "인계동껍데기",
-   "vol": 2070,
+   "kw": "무선주전자",
+   "vol": 2340,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "냉삼겹살",
-   "vol": 2040,
+   "kw": "냄비뚜껑",
+   "vol": 2320,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "돼지등심",
-   "vol": 2000,
+   "kw": "타임모어저울",
+   "vol": 2300,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "테팔냄비세트",
+   "vol": 2280,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "꼬들살부위",
+   "kw": "스테인레스도마",
+   "vol": 2280,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "키친아트에어프라이어",
+   "vol": 2240,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "후라이팬세트",
+   "vol": 2230,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "어묵탕냄비",
+   "vol": 2190,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "양배추칼",
+   "vol": 2180,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "출산선물추천",
+   "vol": 2180,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "티메이커",
+   "vol": 2160,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "출산용품리스트",
+   "vol": 2150,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "접이식포트",
+   "vol": 2140,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "실리콘용기",
+   "vol": 2140,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "온도조절전기포트",
+   "vol": 2130,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "디스트리뷰터",
+   "vol": 2100,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "키친아트후라이팬",
+   "vol": 2090,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "프라이팬추천",
+   "vol": 2080,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "타임모어그라인더",
+   "vol": 2080,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "정육칼",
    "vol": 1990,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "버블팩",
-   "vol": 1950,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "융콘센트",
-   "vol": 1940,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "녹색인증",
+   "kw": "테팔후라이팬세트",
+   "vol": 1980,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "내열유리티포트",
+   "vol": 1970,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "코팅후라이팬",
+   "vol": 1920,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "미니후라이팬",
+   "vol": 1910,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "여행용커피포트",
    "vol": 1870,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "돼지고기안심",
-   "vol": 1870,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "돼지덜미살",
-   "vol": 1840,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "부산물",
-   "vol": 1840,
-   "comp": "중간",
+   "kw": "테팔인덕션후라이팬",
+   "vol": 1820,
+   "comp": "높음",
    "hint": false
   },
   {
-   "kw": "돼지갈매기살",
+   "kw": "스테인리스냄비",
+   "vol": 1820,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "과도칼",
+   "vol": 1810,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "키친플라워",
+   "vol": 1810,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "분유포트기",
+   "vol": 1810,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "양면팬",
    "vol": 1780,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "화장품성분사전",
-   "vol": 1700,
+   "kw": "4구후라이팬",
+   "vol": 1780,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "커피서버",
+   "vol": 1730,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "BAS",
-   "vol": 1530,
+   "kw": "유리티포트",
+   "vol": 1720,
    "comp": "높음",
-   "hint": true
+   "hint": false
   },
   {
-   "kw": "기계설비법",
+   "kw": "풍년냄비",
+   "vol": 1720,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "여행용포트",
+   "vol": 1710,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "밀크팬",
+   "vol": 1690,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "유아가습기",
+   "vol": 1630,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "에그팬",
+   "vol": 1610,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "코팅팬",
+   "vol": 1590,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "삼겹살구이팬",
+   "vol": 1590,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "유리전기포트",
+   "vol": 1570,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "멀티포트",
+   "vol": 1560,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "드롭스후라이팬",
+   "vol": 1550,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "프라이팬순위",
    "vol": 1510,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "무쇠주물팬",
+   "vol": 1500,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "ALCOHOL",
+   "kw": "해피콜궁중팬",
+   "vol": 1490,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "미니커피포트",
    "vol": 1480,
-   "comp": "낮음",
+   "comp": "중간",
    "hint": false
   },
   {
-   "kw": "버블세럼",
-   "vol": 1390,
+   "kw": "인덕션용후라이팬",
+   "vol": 1470,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "스테인레스후라이팬",
+   "vol": 1470,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "보온포트",
+   "vol": 1470,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "뽈항정살",
+   "kw": "파티웍",
+   "vol": 1460,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "소테팬",
+   "vol": 1450,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "전기보온포트",
+   "vol": 1450,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "유리주전자",
+   "vol": 1440,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "접이식커피포트",
+   "vol": 1430,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "차포트",
+   "vol": 1400,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "내열유리주전자",
+   "vol": 1400,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "퀸센스냄비",
+   "vol": 1380,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "롯지무쇠팬",
    "vol": 1370,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "계전기",
+   "kw": "에델코첸프라이팬",
+   "vol": 1370,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "여행용접이식포트",
+   "vol": 1370,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "무선전기주전자",
+   "vol": 1360,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "락앤락냄비",
+   "vol": 1360,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "스테인레스냄비",
+   "vol": 1350,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "여자신생아선물",
+   "vol": 1350,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "그릴팬",
    "vol": 1330,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "궁중팬28",
+   "vol": 1320,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "올리바",
-   "vol": 1200,
-   "comp": "중간",
-   "hint": true
+   "kw": "압력밥솥추천",
+   "vol": 1320,
+   "comp": "높음",
+   "hint": false
   },
   {
-   "kw": "돼지내장",
-   "vol": 1200,
+   "kw": "데팔후라이팬",
+   "vol": 1250,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "드메이어",
+   "vol": 1250,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "하이뷰안과",
-   "vol": 1170,
+   "kw": "오븐팬",
+   "vol": 1230,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "돼지볼살",
+   "kw": "스테인리스팬",
+   "vol": 1220,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "분유포트추천",
+   "vol": 1210,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "테팔웍",
+   "vol": 1200,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "세라믹팬",
+   "vol": 1180,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "아카이아저울",
+   "vol": 1160,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "핸드밀그라인더",
+   "vol": 1150,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "쿡웨어",
+   "vol": 1140,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "테팔후라이팬28",
+   "vol": 1140,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "이유식밥솥",
+   "vol": 1130,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "무선커피포트",
+   "vol": 1120,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "모즈스웨덴전기포트",
+   "vol": 1110,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "캠핑후라이팬",
    "vol": 1090,
-   "comp": "높음",
+   "comp": "중간",
    "hint": false
   },
   {
-   "kw": "그랜드BS안과",
+   "kw": "티타늄후라이팬",
    "vol": 1080,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "팔레오",
-   "vol": 1080,
+   "kw": "인덕션후라이팬추천",
+   "vol": 1060,
    "comp": "중간",
-   "hint": true
+   "hint": false
   },
   {
-   "kw": "보안등",
+   "kw": "실리콘주방도구",
    "vol": 1060,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "돼지꼬들살",
-   "vol": 1030,
+   "kw": "업소용고기불판",
+   "vol": 1040,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "전력량계",
-   "vol": 1010,
+   "kw": "이케아도마",
+   "vol": 1040,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "SHOWCASE",
-   "vol": 1010,
-   "comp": "중간",
+   "kw": "출산용품",
+   "vol": 1020,
+   "comp": "높음",
    "hint": false
   },
   {
-   "kw": "김향안과",
+   "kw": "숯통",
+   "vol": 1010,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "주방가전",
+   "vol": 1000,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "전기커피포트",
+   "vol": 990,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "스텐사각팬",
+   "vol": 990,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "레몬스퀴저",
    "vol": 980,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "NBP",
-   "vol": 980,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "보론",
+   "kw": "쿡셀냄비",
    "vol": 970,
-   "comp": "낮음",
+   "comp": "중간",
    "hint": false
   },
   {
-   "kw": "프라이머추천",
+   "kw": "인덕션궁중팬",
    "vol": 940,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "사마륨",
+   "kw": "무선포트",
+   "vol": 940,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "테팔인덕션냄비",
+   "vol": 940,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "후라이팬거치대",
+   "vol": 930,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "주방용품쇼핑몰",
+   "vol": 930,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "애기용품",
+   "vol": 930,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "타임모어드립포트",
    "vol": 920,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "소듐벤조에이트",
-   "vol": 920,
+   "kw": "테팔블렌더",
+   "vol": 900,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "모하",
-   "vol": 910,
-   "comp": "낮음",
-   "hint": true
-  },
-  {
-   "kw": "육류",
-   "vol": 910,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "돼지고기등심",
+   "kw": "인덕션전용냄비",
    "vol": 890,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "NIST",
+   "kw": "테팔인덕션",
+   "vol": 880,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "해피콜그래핀",
+   "vol": 880,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "구증구포",
+   "vol": 870,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "찜기냄비",
+   "vol": 870,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "4구에그팬",
+   "vol": 860,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "전기약탕기",
+   "vol": 850,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "육아템",
+   "vol": 850,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "스텐전기포트",
+   "vol": 840,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "유리포트",
    "vol": 840,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "돼지부속구이",
+   "kw": "티타늄냄비",
+   "vol": 840,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "후라이팬코팅",
+   "vol": 830,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "도루코프라이팬",
+   "vol": 830,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "타임모어C3",
+   "vol": 830,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "전기포트기",
+   "vol": 830,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "신생아준비물",
+   "vol": 830,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "테팔궁중팬",
+   "vol": 820,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "토스트팬",
+   "vol": 810,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "차도구",
    "vol": 800,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "종로오피스텔",
-   "vol": 790,
+   "kw": "인덕션냄비추천",
+   "vol": 800,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "BEMS",
+   "kw": "실리콘조리도구세트",
+   "vol": 800,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "무선인덕션",
+   "vol": 800,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "궁중팬30",
    "vol": 780,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "닥터토비아",
-   "vol": 770,
-   "comp": "높음",
-   "hint": true
-  },
-  {
-   "kw": "부속고기",
-   "vol": 760,
+   "kw": "세라믹코팅냄비",
+   "vol": 780,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "메이크업베이스추천",
+   "kw": "인덕션용냄비세트",
+   "vol": 780,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "만삭임산부선물",
+   "vol": 780,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "뒤집게",
+   "vol": 780,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "스탠팬",
+   "vol": 770,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "일본주방칼",
    "vol": 750,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "시약",
+   "kw": "여행용라면포트",
+   "vol": 750,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "쌍둥이선물",
+   "vol": 740,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "티크도마",
+   "vol": 740,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "인덕션그리들",
+   "vol": 730,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "주방용칼",
+   "vol": 730,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "고기칼",
+   "vol": 730,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "티주전자",
+   "vol": 730,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "휴대용라면포트",
+   "vol": 720,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "트윙고트래블팟",
+   "vol": 720,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "보온전기포트",
+   "vol": 710,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "독일냄비",
+   "vol": 710,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "볶음팬",
+   "vol": 700,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "프라이팬세트",
+   "vol": 700,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "테팔후라이팬24",
+   "vol": 700,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "무쇠웍",
    "vol": 690,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "홈네트워크",
-   "vol": 670,
+   "kw": "냄비후라이팬세트",
+   "vol": 690,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "인덕션프레임",
+   "vol": 690,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "종로아파트",
+   "kw": "기펠에어프라이어",
+   "vol": 690,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "유리전기주전자",
+   "vol": 690,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "스테인리스후라이팬",
+   "vol": 680,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "사각스텐팬",
+   "vol": 680,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "업소용웍",
    "vol": 670,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "버블마스크팩",
+   "kw": "사각프라이팬",
+   "vol": 670,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "식칼추천",
+   "vol": 660,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "아기분유포트",
+   "vol": 660,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "생선후라이팬",
    "vol": 650,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "연산동안과",
+   "kw": "유리커피포트",
+   "vol": 650,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "여행용접이식전기포트",
+   "vol": 650,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "자동분유제조기",
+   "vol": 650,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "중식웍",
    "vol": 640,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "비건화장품",
+   "kw": "찻주전자",
+   "vol": 640,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "포트기",
+   "vol": 640,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "한일냄비",
    "vol": 630,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "버블마스크",
+   "kw": "오쿠약탕기",
+   "vol": 630,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "해피콜후라이팬세트",
+   "vol": 620,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "쉐프나이프",
+   "vol": 620,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "스탠후라이팬",
    "vol": 610,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "뽈항정",
+   "kw": "내열유리전기포트",
+   "vol": 610,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "편수냄비18",
+   "vol": 610,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "출산산모선물",
+   "vol": 610,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "스텐궁중팬",
+   "vol": 600,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "삼겹살팬",
    "vol": 600,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "에너지절약",
-   "vol": 590,
+   "kw": "네오플램도마",
+   "vol": 580,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "로션추천",
-   "vol": 590,
-   "comp": "중간",
+   "kw": "티타늄팬",
+   "vol": 560,
+   "comp": "높음",
    "hint": false
   },
   {
-   "kw": "이지핏",
-   "vol": 590,
-   "comp": "중간",
-   "hint": true
+   "kw": "내열유리티팟",
+   "vol": 560,
+   "comp": "높음",
+   "hint": false
   },
   {
-   "kw": "유예지",
-   "vol": 580,
+   "kw": "보오글후라이팬",
+   "vol": 550,
    "comp": "낮음",
    "hint": false
   },
   {
-   "kw": "갈비본살",
-   "vol": 580,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "안과일요일",
-   "vol": 570,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "화잘먹",
-   "vol": 560,
-   "comp": "중간",
-   "hint": true
-  },
-  {
-   "kw": "NCM",
-   "vol": 550,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "산세리프",
-   "vol": 550,
-   "comp": "중간",
-   "hint": true
-  },
-  {
-   "kw": "알목심",
+   "kw": "해피콜궁중팬28",
    "vol": 540,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "두항정살",
+   "kw": "칼추천",
    "vol": 540,
-   "comp": "중간",
+   "comp": "높음",
    "hint": false
   },
   {
-   "kw": "닥터티니",
+   "kw": "인덕션전용후라이팬",
+   "vol": 530,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "락앤락프라이팬",
+   "vol": 530,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "테팔후라이팬인덕션",
+   "vol": 530,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "중식도추천",
+   "vol": 530,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "네모후라이팬",
+   "vol": 520,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "쿠쉐프후라이팬",
    "vol": 520,
    "comp": "중간",
-   "hint": true
+   "hint": false
   },
   {
-   "kw": "리놀라",
+   "kw": "TEFAL",
+   "vol": 520,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "커피포트기",
+   "vol": 520,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "전기주전자추천",
+   "vol": 520,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "칼집안나는도마",
+   "vol": 520,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "린나이인덕션2구",
+   "vol": 520,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "업소용후라이팬",
    "vol": 510,
-   "comp": "낮음",
-   "hint": true
+   "comp": "높음",
+   "hint": false
   },
   {
-   "kw": "카밍로션",
+   "kw": "전기유리포트",
+   "vol": 510,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "냄비세트추천",
+   "vol": 510,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "궁중팬32",
+   "vol": 510,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "해피콜후라이팬28",
+   "vol": 500,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "육아필수템",
    "vol": 500,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "산자나무",
+   "kw": "칼도마세트",
    "vol": 500,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "목덜미살",
+   "kw": "세라믹코팅프라이팬",
+   "vol": 490,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "신혼냄비세트",
+   "vol": 490,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "양수냄비24",
+   "vol": 490,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "궁중팬24",
    "vol": 480,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "적산전력계",
+   "kw": "모즈전기포트",
+   "vol": 480,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "무쇠프라이팬",
+   "vol": 470,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "AMT후라이팬",
+   "vol": 470,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "유리차주전자",
+   "vol": 470,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "미니포트",
+   "vol": 470,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "인덕션사각팬",
    "vol": 460,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "비타민씨세럼",
+   "kw": "스텐냄비추천",
    "vol": 460,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "스마트홈구축",
+   "kw": "홍삼제조기",
+   "vol": 460,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "코팅후라이팬추천",
+   "vol": 450,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "통5중후라이팬",
+   "vol": 450,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "직화유리주전자",
+   "vol": 450,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "국산스텐냄비",
+   "vol": 450,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "테팔스텐냄비",
+   "vol": 450,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "소형전기포트",
+   "vol": 440,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "보온티포트",
+   "vol": 440,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "키친아트인덕션",
+   "vol": 440,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "고기구이팬",
    "vol": 430,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "LANCASTER",
+   "kw": "인덕션용기",
    "vol": 430,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "리즈김상식안과",
+   "kw": "해피콜계란말이팬",
+   "vol": 430,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "AMT웍",
+   "vol": 430,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "달걀후라이팬",
    "vol": 420,
-   "comp": "낮음",
+   "comp": "높음",
    "hint": false
   },
   {
-   "kw": "아스코빅애씨드",
+   "kw": "양면앞치마",
+   "vol": 420,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "여행용전기포트추천",
+   "vol": 420,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "주방도구세트",
+   "vol": 420,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "후라이펜세트",
    "vol": 410,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "보호계전기",
+   "kw": "돌판구이",
+   "vol": 410,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "AMT냄비세트",
+   "vol": 410,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "스테이크팬",
    "vol": 400,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "비노파이",
+   "kw": "세라믹코팅팬",
    "vol": 400,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "스테인리스프라이팬",
+   "vol": 400,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "세라믹프라이팬",
+   "vol": 390,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "양수냄비20",
+   "vol": 390,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "보아르휴대용분유포트",
+   "vol": 390,
    "comp": "중간",
-   "hint": true
+   "hint": false
   },
   {
-   "kw": "포도씨추출물",
-   "vol": 400,
+   "kw": "기름안튀는불판",
+   "vol": 390,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "FEMS",
+   "kw": "업소용궁중팬",
+   "vol": 380,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "손잡이분리후라이팬",
    "vol": 380,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "하이뷰",
-   "vol": 370,
-   "comp": "중간",
-   "hint": true
+   "kw": "미니프라이팬",
+   "vol": 380,
+   "comp": "높음",
+   "hint": false
   },
   {
-   "kw": "수입소고기도매",
+   "kw": "인덕션팬",
+   "vol": 380,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "테팔티타늄후라이팬",
+   "vol": 380,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "인덕션그릇",
+   "vol": 380,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "ATM냄비",
+   "vol": 380,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "인덕션스텐냄비",
+   "vol": 380,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "불판코팅",
+   "vol": 380,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "스텐레스냄비",
    "vol": 370,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "종로5가역하이뷰더광장",
+   "kw": "휘슬러코펜하겐3종",
+   "vol": 370,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "유리도마",
+   "vol": 370,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "주방조리도구",
+   "vol": 370,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "계란팬",
    "vol": 360,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "뒷덜미살",
+   "kw": "후라이팬28",
    "vol": 360,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "두항정",
+   "kw": "무쇠주물후라이팬",
    "vol": 360,
-   "comp": "중간",
+   "comp": "높음",
    "hint": false
   },
   {
-   "kw": "비타민C세럼추천",
+   "kw": "내열유리포트",
    "vol": 360,
-   "comp": "중간",
+   "comp": "높음",
    "hint": false
   },
   {
-   "kw": "삼겹양지",
+   "kw": "락앤락웍",
+   "vol": 360,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "AMT사각팬",
+   "vol": 360,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "에피큐리언도마세트",
+   "vol": 360,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "조리기구",
+   "vol": 360,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "후라이팬냄비세트",
+   "vol": 350,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "스텐펜",
    "vol": 350,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "균주",
+   "kw": "인덕션유리주전자",
+   "vol": 350,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "락앤락냄비세트",
+   "vol": 350,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "소형커피포트",
+   "vol": 350,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "깊은후라이팬",
+   "vol": 340,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "스텐커피포트",
    "vol": 340,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "쌍용더플래티넘잠실",
+   "kw": "쿡셀가마솥",
+   "vol": 340,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "예쁜냄비",
+   "vol": 340,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "인덕션계란말이팬",
+   "vol": 330,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "고기후라이팬",
    "vol": 330,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "수입산돼지고기",
+   "kw": "전기차주전자",
+   "vol": 330,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "홍삼만들기",
    "vol": 330,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "비타젠",
-   "vol": 310,
-   "comp": "낮음",
-   "hint": true
+   "kw": "맷돌믹서기",
+   "vol": 330,
+   "comp": "높음",
+   "hint": false
   },
   {
-   "kw": "종로구오피스텔",
+   "kw": "인덕션계란후라이팬",
+   "vol": 320,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "홈쇼핑후라이팬",
+   "vol": 320,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "계란프라이팬",
+   "vol": 320,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "오슬로냄비",
+   "vol": 320,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "국산전기포트",
+   "vol": 320,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "WMF냄비세트",
+   "vol": 320,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "인덕션후라이펜",
    "vol": 310,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "서울늘봄안과",
-   "vol": 310,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "닥터메인유",
-   "vol": 310,
-   "comp": "중간",
-   "hint": true
-  },
-  {
-   "kw": "특수부위",
+   "kw": "인덕션사각후라이팬",
    "vol": 310,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "돼지고기뽈살",
+   "kw": "논스틱코팅",
+   "vol": 310,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "온도조절포트",
+   "vol": 310,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "미니전기주전자",
+   "vol": 310,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "에어맘분유포트",
+   "vol": 310,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "일본앞치마",
+   "vol": 310,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "칼도마",
+   "vol": 310,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "불판코팅업체",
+   "vol": 310,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "독일후라이팬",
    "vol": 300,
-   "comp": "중간",
+   "comp": "높음",
    "hint": false
   },
   {
-   "kw": "이베리코플루마",
+   "kw": "국산후라이팬",
    "vol": 300,
-   "comp": "중간",
+   "comp": "높음",
    "hint": false
   },
   {
-   "kw": "ERYTHROMYCIN",
+   "kw": "달걀말이팬",
+   "vol": 300,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "작은후라이팬",
+   "vol": 300,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "셰프앞치마",
+   "vol": 300,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "유리약탕기",
+   "vol": 300,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "슬로우쿡",
+   "vol": 300,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "중화웍",
+   "vol": 290,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "해피콜스텐냄비",
+   "vol": 290,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "주방용칼추천",
    "vol": 290,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "종로오피스텔월세",
+   "kw": "국솥",
    "vol": 290,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "종로구월세",
+   "kw": "중국집웍",
    "vol": 290,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "올스텐커피포트",
+   "vol": 280,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "덜미살부위",
-   "vol": 290,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "전기계량기설치",
+   "kw": "냄비셋트",
    "vol": 280,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "전주시올리",
+   "kw": "마이젠",
    "vol": 280,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "하이뷰더광장",
-   "vol": 280,
-   "comp": "낮음",
-   "hint": false
-  },
-  {
-   "kw": "듀록목살",
+   "kw": "캠핑용전기포트",
    "vol": 280,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "한돈꼬들살",
+   "kw": "인덕션용웍",
+   "vol": 270,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "가벼운후라이팬",
+   "vol": 270,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "IH후라이팬",
+   "vol": 270,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "인덕션후라이팬세트",
+   "vol": 270,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "그린팬후라이팬",
+   "vol": 270,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "316스텐팬",
    "vol": 270,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "수입목살",
+   "kw": "전기티팟",
+   "vol": 270,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "접이식주전자",
+   "vol": 270,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "웍추천",
+   "vol": 260,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "튀김팬",
+   "vol": 260,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "인덕션그릴팬",
    "vol": 260,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "씨보드",
-   "vol": 250,
-   "comp": "낮음",
+   "kw": "대형웍",
+   "vol": 260,
+   "comp": "높음",
    "hint": false
   },
   {
-   "kw": "돼지목덜미살",
+   "kw": "전기티포트추천",
+   "vol": 260,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "전기포트1L",
+   "vol": 260,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "업소용삼겹살불판",
+   "vol": 260,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "요리도구",
+   "vol": 260,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "출산아기용품",
+   "vol": 260,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "주물웍",
+   "vol": 250,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "궁중팬추천",
    "vol": 250,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "돈뽈항정",
+   "kw": "해피콜궁중팬30",
+   "vol": 250,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "스텐식깡",
+   "vol": 250,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "휴대용포트기",
+   "vol": 250,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "감성앞치마",
    "vol": 250,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "LGC",
-   "vol": 240,
-   "comp": "중간",
+   "kw": "나무조리도구",
+   "vol": 250,
+   "comp": "높음",
    "hint": false
   },
   {
-   "kw": "MODBUS",
+   "kw": "스텐후라이팬추천",
    "vol": 240,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "바비펫",
+   "kw": "스텐레스후라이팬",
    "vol": 240,
-   "comp": "중간",
-   "hint": true
+   "comp": "높음",
+   "hint": false
   },
   {
-   "kw": "거품팩",
+   "kw": "해피콜인덕션후라이팬",
+   "vol": 240,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "안전한프라이팬",
+   "vol": 240,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "궁중팬26",
+   "vol": 240,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "1L전기포트",
+   "vol": 240,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "국산커피포트",
+   "vol": 240,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "신생아분유포트",
+   "vol": 240,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "웍팬",
+   "vol": 230,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "해피콜궁중팬24",
+   "vol": 230,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "홈쇼핑후라이팬세트",
+   "vol": 230,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "식칼세트",
    "vol": 230,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "홈IOT",
+   "kw": "티포트추천",
+   "vol": 230,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "내열주전자",
+   "vol": 230,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "내열유리커피포트",
+   "vol": 230,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "국산분유포트",
+   "vol": 230,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "칼꽃이",
+   "vol": 230,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "스텐사각냄비",
+   "vol": 230,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "스테인레스웍",
+   "vol": 220,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "스테인레스팬",
    "vol": 220,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "웰리지더테라스",
+   "kw": "홈쇼핑냄비세트",
    "vol": 220,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "잡육",
+   "kw": "소형냄비",
    "vol": 220,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "MERK",
+   "kw": "코팅팬추천",
    "vol": 210,
-   "comp": "낮음",
+   "comp": "중간",
    "hint": false
   },
   {
-   "kw": "스크류캡",
-   "vol": 210,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "바르는마스크팩",
+   "kw": "웍냄비",
    "vol": 210,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "조명제어",
+   "kw": "계란말이사각팬",
+   "vol": 210,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "후라이팬브랜드",
+   "vol": 210,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "예쁜전기포트",
+   "vol": 210,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "쿡셀찜기",
+   "vol": 210,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "인덕션겸용냄비",
+   "vol": 210,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "국수냄비",
+   "vol": 210,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "테팔후라이팬32",
    "vol": 200,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "대기전력차단",
+   "kw": "카본스틸팬",
+   "vol": 200,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "태팔",
+   "vol": 200,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "무연마제스텐팬",
+   "vol": 200,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "부엌칼추천",
    "vol": 200,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "화학약품",
+   "kw": "대용량찜기",
+   "vol": 200,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "AMT스텐팬",
+   "vol": 200,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "캠핑전기포트",
+   "vol": 200,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "업소용대형솥",
+   "vol": 200,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "스테이크후라이팬",
    "vol": 190,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "에어컨원격제어",
+   "kw": "스텐후라이펜",
    "vol": 190,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "MANGANESE",
-   "vol": 190,
-   "comp": "낮음",
-   "hint": false
-  },
-  {
-   "kw": "스마트빌딩",
+   "kw": "스텐팬추천",
    "vol": 190,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "제로갭",
+   "kw": "이유식후라이팬",
+   "vol": 190,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "쉐프웨어",
+   "vol": 190,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "업소용들통",
    "vol": 190,
    "comp": "중간",
-   "hint": true
+   "hint": false
   },
   {
-   "kw": "릴라이",
+   "kw": "전기포트온도조절",
+   "vol": 190,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "무선티포트",
+   "vol": 190,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "올리전기포트",
+   "vol": 190,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "손잡이탈부착냄비",
+   "vol": 190,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "세라믹불판",
+   "vol": 190,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "인덕션무쇠팬",
    "vol": 180,
-   "comp": "낮음",
-   "hint": true
-  },
-  {
-   "kw": "쑥크림",
-   "vol": 170,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "모공커버프라이머",
-   "vol": 170,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "피부장벽강화",
-   "vol": 170,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "종로상가",
-   "vol": 170,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "빽립",
-   "vol": 170,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "피토스테롤",
+   "kw": "매직핸즈후라이팬",
+   "vol": 180,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "무연마제프라이팬",
+   "vol": 180,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "전기차포트",
+   "vol": 180,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "신일약탕기",
+   "vol": 180,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "해피콜후라이팬30",
    "vol": 170,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "스마트월패드",
-   "vol": 160,
+   "kw": "소형후라이팬",
+   "vol": 170,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "대형후라이팬",
+   "vol": 170,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "주방세트",
+   "vol": 170,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "무인경비",
+   "kw": "주물프라이팬",
+   "vol": 170,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "핸드드립용품",
+   "vol": 170,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "스텐전기주전자",
+   "vol": 170,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "무선주전자추천",
+   "vol": 170,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "주방냄비",
+   "vol": 170,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "홍삼약탕기",
+   "vol": 170,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "락앤락살롱냄비",
+   "vol": 170,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "백종원칼",
+   "vol": 170,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "쿠쿠분유포트",
+   "vol": 170,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "인덕션스텐후라이팬",
    "vol": 160,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "전주화니피는꽃",
-   "vol": 160,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "잠실웰리지더테라스",
+   "kw": "커피포트가격",
    "vol": 160,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "PALEO",
-   "vol": 160,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "수입돼지고기도매",
+   "kw": "보온티팟",
    "vol": 160,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "바스탈취제공구",
+   "kw": "홍삼기계",
+   "vol": 160,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "신생아용품점",
+   "vol": 160,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "대형불판",
+   "vol": 160,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "여행전기포트",
    "vol": 160,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "JUNSEI",
+   "kw": "캠핑포트",
+   "vol": 160,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "사각후라이펜",
+   "vol": 150,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "궁중웍",
+   "vol": 150,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "에그후라이팬",
+   "vol": 150,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "뚜껑있는후라이팬",
+   "vol": 150,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "계란말이팬추천",
+   "vol": 150,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "법랑후라이팬",
+   "vol": 150,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "인덕션에그팬",
+   "vol": 150,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "생선그릴팬",
+   "vol": 150,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "고기굽는후라이팬",
    "vol": 150,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "홍조커버",
+   "kw": "통5중프라이팬",
    "vol": 150,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "육가공공장",
+   "kw": "법랑볼",
    "vol": 150,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "씨드보일",
+   "kw": "캠핑용에어프라이어",
    "vol": 150,
-   "comp": "낮음",
-   "hint": true
+   "comp": "높음",
+   "hint": false
   },
   {
-   "kw": "무인경비시스템",
+   "kw": "예쁜커피포트",
+   "vol": 150,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "전기포트스텐",
+   "vol": 150,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "AMT사각그리들",
+   "vol": 150,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "전골냄비24",
+   "vol": 150,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "궁중후라이팬",
+   "vol": 140,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "무쇠궁중팬",
+   "vol": 140,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "가스레인지냄비",
    "vol": 140,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "화학회사",
+   "kw": "인덕션프라이팬추천",
    "vol": 140,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "속건조로션",
+   "kw": "법랑냄비세트",
+   "vol": 140,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "핀일로스텐팬",
+   "vol": 140,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "해피콜그래핀궁중팬",
+   "vol": 140,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "전골냄비추천",
    "vol": 140,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "알레한드로듀록",
+   "kw": "군고구마후라이팬",
    "vol": 140,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "순수비타민C세럼",
+   "kw": "주전자포트",
+   "vol": 140,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "대용량커피포트",
+   "vol": 140,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "대용량티포트",
    "vol": 140,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "닭발도매",
-   "vol": 135,
-   "comp": "높음",
+   "kw": "여행용미니전기포트",
+   "vol": 140,
+   "comp": "중간",
    "hint": false
   },
   {
-   "kw": "에몬트",
-   "vol": 130,
-   "comp": "낮음",
-   "hint": true
-  },
-  {
-   "kw": "전류센서",
+   "kw": "프라이팬코팅",
    "vol": 130,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "송파오피스텔분양",
+   "kw": "인덕션코팅팬",
+   "vol": 130,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "코팅안벗겨지는후라이팬",
+   "vol": 130,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "스텐코팅팬",
    "vol": 130,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "돼지고기볼살",
+   "kw": "명품후라이팬",
    "vol": 130,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "비건이펙트클렌징오일",
+   "kw": "웍뚜껑",
+   "vol": 130,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "통5중스텐팬",
+   "vol": 130,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "티팟추천",
+   "vol": 130,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "통5중스텐냄비세트",
+   "vol": 130,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "임산부용품",
+   "vol": 130,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "우드샐러드볼",
+   "vol": 130,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "에이엠티냄비",
    "vol": 125,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "JEOL",
+   "kw": "무쇠후라이팬추천",
    "vol": 120,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "ACCUSTANDARD",
-   "vol": 120,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "건물에너지관리시스템",
-   "vol": 120,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "자동제어시스템",
-   "vol": 120,
-   "comp": "낮음",
-   "hint": false
-  },
-  {
-   "kw": "OPCUA",
-   "vol": 120,
-   "comp": "낮음",
-   "hint": false
-  },
-  {
-   "kw": "아이핸즈",
-   "vol": 120,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "황제늑간",
-   "vol": 120,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "알지닌",
+   "kw": "북경팬",
    "vol": 120,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "조명제어시스템",
+   "kw": "IH프라이팬",
+   "vol": 120,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "내솥재코팅",
+   "vol": 120,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "주방용칼세트",
+   "vol": 120,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "후라이팬재코팅",
+   "vol": 120,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "무선포트기",
+   "vol": 120,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "커피포트1L",
+   "vol": 120,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "유리분유포트",
+   "vol": 120,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "접이식전기포트추천",
+   "vol": 120,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "가정용중탕기",
+   "vol": 120,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "조리기구세트",
+   "vol": 120,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "원형인덕션",
+   "vol": 120,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "식당웍",
+   "vol": 115,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "에버랩종이호일",
+   "vol": 115,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "중화팬",
    "vol": 110,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "미남애프터눈안과",
+   "kw": "스텐코팅후라이팬",
    "vol": 110,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "넛데이즈",
-   "vol": 110,
-   "comp": "낮음",
-   "hint": true
-  },
-  {
-   "kw": "스미스필드",
+   "kw": "인덕션코팅냄비",
    "vol": 110,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "목항정",
+   "kw": "스테인레스전기포트",
    "vol": 110,
-   "comp": "낮음",
+   "comp": "높음",
    "hint": false
   },
   {
-   "kw": "푸러블",
+   "kw": "쿡셀소테팬",
+   "vol": 110,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "스텐304냄비",
+   "vol": 110,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "신혼냄비",
+   "vol": 110,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "올스텐냄비",
+   "vol": 110,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "업소용볶음팬",
+   "vol": 110,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "홈쇼핑냄비",
+   "vol": 110,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "고기불판코팅",
+   "vol": 110,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "AMT그리들팬",
+   "vol": 105,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "세라믹코팅후라이팬",
    "vol": 100,
-   "comp": "낮음",
-   "hint": true
+   "comp": "중간",
+   "hint": false
   },
   {
-   "kw": "속광",
+   "kw": "눌러붙지않는프라이팬",
+   "vol": 100,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "해피콜후라이팬32",
+   "vol": 100,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "가벼운프라이팬",
    "vol": 100,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "콜라겐로션",
+   "kw": "세라믹웍",
+   "vol": 100,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "대용량웍",
+   "vol": 100,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "에델코첸냄비세트",
+   "vol": 100,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "스텐미니후라이팬",
+   "vol": 100,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "무연마제후라이팬",
+   "vol": 100,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "해피콜티타늄후라이팬",
+   "vol": 100,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "전기무선주전자",
    "vol": 100,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "폴리아크릴아마이드",
+   "kw": "티전기포트",
    "vol": 100,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "베키베키",
-   "vol": 95,
+   "kw": "OLLY전기포트",
+   "vol": 100,
    "comp": "중간",
-   "hint": true
+   "hint": false
   },
   {
-   "kw": "전류측정",
+   "kw": "식판세척기",
+   "vol": 100,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "트윙고전기포트",
+   "vol": 100,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "불판재코팅",
+   "vol": 100,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "눌러붙지않는팬",
    "vol": 90,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "속보습",
-   "vol": 90,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "종로5가오피스텔",
-   "vol": 90,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "종로오피스텔매매",
-   "vol": 90,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "트러스티",
-   "vol": 90,
-   "comp": "낮음",
-   "hint": false
-  },
-  {
-   "kw": "돈뽈살",
+   "kw": "스텐레스웍",
    "vol": 90,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "락토바실러스발효물",
-   "vol": 90,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "암모늄라우릴설페이트",
+   "kw": "친환경프라이팬",
    "vol": 90,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "광채베이스",
+   "kw": "인덕션프라이팬세트",
+   "vol": 90,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "계란말이후라이팬추천",
+   "vol": 90,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "인덕션후라이팬28",
+   "vol": 90,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "4구프라이팬",
+   "vol": 90,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "가스레인지후라이팬",
+   "vol": 90,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "내솥코팅",
+   "vol": 90,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "법랑보울",
+   "vol": 90,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "무연마제스텐후라이팬",
+   "vol": 90,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "명품칼세트",
+   "vol": 90,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "냄비코팅",
+   "vol": 90,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "보온전기주전자",
+   "vol": 90,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "1리터전기포트",
+   "vol": 90,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "온도조절티포트",
+   "vol": 90,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "스테인레스궁중팬",
+   "vol": 90,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "중식팬",
+   "vol": 90,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "316후라이팬",
    "vol": 85,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "빌딩자동제어",
-   "vol": 80,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "표준용액",
-   "vol": 80,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "촉촉한톤업크림",
+   "kw": "실바트프라이팬",
    "vol": 80,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "광화문부동산",
+   "kw": "인덕션겸용후라이팬",
    "vol": 80,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "닥터메인유포스파티딜세린",
+   "kw": "논스틱팬",
    "vol": 80,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "빈스캐빈",
+   "kw": "주방웍",
    "vol": 80,
    "comp": "중간",
-   "hint": true
+   "hint": false
   },
   {
-   "kw": "동래바른안과",
+   "kw": "프라이팬냄비세트",
+   "vol": 80,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "업소용프라이팬",
+   "vol": 80,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "통5중스텐후라이팬",
+   "vol": 80,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "전기포트보온",
+   "vol": 80,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "16냄비",
+   "vol": 80,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "약탕기추천",
+   "vol": 80,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "중국팬",
+   "vol": 80,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "홍삼명작",
+   "vol": 80,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "주방조리기구",
+   "vol": 80,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "무쇠주물웍",
+   "vol": 75,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "고급후라이팬",
+   "vol": 75,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "트루쿡냄비세트",
+   "vol": 75,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "해피콜그래핀세트",
+   "vol": 75,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "해피콜티타늄IH프라이팬",
+   "vol": 75,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "국산전기주전자",
+   "vol": 75,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "홀리에홀리다",
    "vol": 75,
    "comp": "낮음",
    "hint": false
   },
   {
-   "kw": "디그램",
+   "kw": "궁중팬30CM",
    "vol": 70,
-   "comp": "낮음",
-   "hint": true
+   "comp": "높음",
+   "hint": false
   },
   {
-   "kw": "EPMA",
+   "kw": "인덕션코팅후라이팬",
+   "vol": 70,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "커피포트대용량",
+   "vol": 70,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "멀티티포트",
    "vol": 70,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "KNX",
+   "kw": "국산약탕기",
+   "vol": 70,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "국민분유포트",
    "vol": 70,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "리모트스위치",
+   "kw": "휴대용미니포트",
+   "vol": 70,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "여행용전기주전자",
+   "vol": 70,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "여행용전기포트햇반",
    "vol": 70,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "스마트홈IOT",
+   "kw": "육아아이템",
    "vol": 70,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "에너지절감",
-   "vol": 70,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "표준품",
-   "vol": 70,
-   "comp": "낮음",
-   "hint": false
-  },
-  {
-   "kw": "장벽로션",
-   "vol": 70,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "종로하이뷰더광장",
-   "vol": 70,
-   "comp": "낮음",
-   "hint": false
-  },
-  {
-   "kw": "흑내장",
-   "vol": 70,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "퍼리타운",
-   "vol": 70,
-   "comp": "중간",
-   "hint": true
-  },
-  {
-   "kw": "힐텍캔슬러",
-   "vol": 70,
-   "comp": "낮음",
-   "hint": false
-  },
-  {
-   "kw": "특수부위전문점",
-   "vol": 70,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "수입삼겹",
-   "vol": 70,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "아스코빌글루코사이드",
-   "vol": 70,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "폴리쿼터늄-10",
-   "vol": 70,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "피토스핑고신",
-   "vol": 70,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "바르는비타민",
-   "vol": 70,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "메리쏘드모공착프라이머",
-   "vol": 65,
-   "comp": "낮음",
-   "hint": false
-  },
-  {
-   "kw": "종로구오피스텔매매",
+   "kw": "차리담",
    "vol": 65,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "바스싱크대클리너",
+   "kw": "생선프라이팬",
    "vol": 65,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "시약구매",
-   "vol": 60,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "PLC프로그래밍",
-   "vol": 60,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "MODBUSTCP",
-   "vol": 60,
+   "kw": "볶음후라이팬",
+   "vol": 65,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "OMRONPLC",
-   "vol": 60,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "호텔키텍",
-   "vol": 60,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "쑥패드",
-   "vol": 60,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "종로구부동산",
-   "vol": 60,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "세절육",
-   "vol": 60,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "온도365",
-   "vol": 60,
-   "comp": "중간",
-   "hint": true
-  },
-  {
-   "kw": "하이드로제네이티드레시틴",
-   "vol": 60,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "BAS차량용탈취제",
-   "vol": 60,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "30초팩",
-   "vol": 55,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "광채프라이머",
-   "vol": 55,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "종로5가하이뷰더광장",
-   "vol": 55,
+   "kw": "보람코팅",
+   "vol": 65,
    "comp": "낮음",
    "hint": false
   },
   {
-   "kw": "뒤통살",
+   "kw": "중국웍",
+   "vol": 65,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "해피콜티타늄IH",
+   "vol": 65,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "전기포트올스텐",
+   "vol": 65,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "1인인덕션추천",
+   "vol": 65,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "튀김웍",
+   "vol": 60,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "통5중스텐웍",
+   "vol": 60,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "해피콜궁중팬32",
+   "vol": 60,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "해피콜프라이팬세트",
+   "vol": 60,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "탈부착후라이팬",
+   "vol": 60,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "스테인레스프라이팬",
+   "vol": 60,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "홈쇼핑프라이팬",
+   "vol": 60,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "파스타프라이팬",
+   "vol": 60,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "대형궁중팬",
+   "vol": 60,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "높은후라이팬",
+   "vol": 60,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "냄비웍",
+   "vol": 60,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "인덕션용프라이팬",
+   "vol": 60,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "스테인레스후라이팬추천",
+   "vol": 60,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "스테인리스커피포트",
+   "vol": 60,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "올스텐전기주전자",
+   "vol": 60,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "전기포트순위",
+   "vol": 60,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "에어맘",
+   "vol": 60,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "NUC슬로우쿠커",
+   "vol": 60,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "지티스접이식포트",
+   "vol": 60,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "해피콜후라이팬인덕션",
+   "vol": 55,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "해피콜24",
    "vol": 55,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "표준물질",
-   "vol": 50,
+   "kw": "해피콜궁중팬26",
+   "vol": 55,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "스탠리프라이팬",
+   "vol": 55,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "MBH",
-   "vol": 50,
+   "kw": "세라믹후라이팬추천",
+   "vol": 55,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "24웍",
+   "vol": 55,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "염경환쿡셀",
+   "vol": 55,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "3초팩",
-   "vol": 50,
+   "kw": "업소용코팅웍",
+   "vol": 55,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "강동SK뷰",
+   "kw": "유리티메이커",
+   "vol": 55,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "업소용튀김팬",
+   "vol": 55,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "5중후라이팬",
    "vol": 50,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "닥터메인유콘드로이친",
+   "kw": "소형웍",
    "vol": 50,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "실루미",
-   "vol": 50,
-   "comp": "낮음",
-   "hint": true
-  },
-  {
-   "kw": "웻코트",
+   "kw": "웍24",
    "vol": 50,
    "comp": "높음",
-   "hint": true
+   "hint": false
   },
   {
-   "kw": "혜경찬",
-   "vol": 50,
-   "comp": "낮음",
-   "hint": true
-  },
-  {
-   "kw": "돼지지육",
+   "kw": "신혼냄비세트추천",
    "vol": 50,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "소듐코코일글루타메이트",
+   "kw": "인덕션스텐팬",
+   "vol": 50,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "스텐레스팬",
+   "vol": 50,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "궁중팬36",
    "vol": 50,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "에너지절약전문기업",
+   "kw": "눌러붙지않는냄비",
+   "vol": 50,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "스팀냄비",
+   "vol": 50,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "무선전기포트추천",
+   "vol": 50,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "커피포트브랜드",
+   "vol": 50,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "가정용커피포트",
+   "vol": 50,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "대용량전기주전자",
+   "vol": 50,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "레트로전기포트",
+   "vol": 50,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "온도전기포트",
+   "vol": 50,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "유리전기포트추천",
+   "vol": 50,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "전기유리주전자",
+   "vol": 50,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "미니무선주전자",
+   "vol": 50,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "유리주전자인덕션",
+   "vol": 50,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "휴대용인덕션추천",
+   "vol": 50,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "산모용품",
+   "vol": 50,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "주방냄비세트",
+   "vol": 50,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "캡스톤냄비",
+   "vol": 50,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "좋은후라이팬",
+   "vol": 45,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "주물궁중팬",
+   "vol": 45,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "수입후라이팬",
+   "vol": 45,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "흰색후라이팬",
    "vol": 45,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "고기판매",
+   "kw": "안전한후라이팬",
    "vol": 45,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "돼지뒷통",
+   "kw": "눌러붙지않는후라이팬",
+   "vol": 45,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "스텐후라이팬세트",
+   "vol": 45,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "인덕션용팬",
+   "vol": 45,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "인덕션웍추천",
+   "vol": 45,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "후라이팬가격",
+   "vol": 45,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "논스틱후라이팬",
    "vol": 45,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "BACNET",
+   "kw": "양수궁중팬",
+   "vol": 45,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "가스렌지냄비세트",
+   "vol": 45,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "초록색앞치마",
+   "vol": 45,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "미니전기티포트",
+   "vol": 45,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "OLLY커피포트",
+   "vol": 45,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "올리커피포트",
+   "vol": 45,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "유리포트추천",
+   "vol": 45,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "인덕션약탕기",
+   "vol": 45,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "인덕션용유리주전자",
+   "vol": 45,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "통7중냄비",
+   "vol": 45,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "AMT와이드팬",
+   "vol": 45,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "홍삼기",
+   "vol": 45,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "디자이너앞치마",
+   "vol": 45,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "업소용사각불판",
+   "vol": 45,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "안타는냄비",
+   "vol": 45,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "소댕코리아",
    "vol": 40,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "아큐스탠다드",
+   "kw": "이쁜후라이팬",
+   "vol": 40,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "후라이팬4구",
+   "vol": 40,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "소형프라이팬",
+   "vol": 40,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "코팅스텐팬",
    "vol": 40,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "무인경비업체",
+   "kw": "스텐프라이팬추천",
    "vol": 40,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "전력제어",
-   "vol": 40,
-   "comp": "낮음",
-   "hint": false
-  },
-  {
-   "kw": "L-CYSTEINE",
+   "kw": "전기포트브랜드",
    "vol": 40,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "태양광콘트롤러",
-   "vol": 40,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "진정로션",
-   "vol": 40,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "디유니크강동투웨니퍼스트",
+   "kw": "소형포트",
    "vol": 40,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "럭셔리발란스",
-   "vol": 40,
-   "comp": "중간",
-   "hint": true
-  },
-  {
-   "kw": "키네오",
-   "vol": 40,
-   "comp": "낮음",
-   "hint": true
-  },
-  {
-   "kw": "육가공회사",
+   "kw": "경질북경팬",
    "vol": 40,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "고기구매",
+   "kw": "생활용품쇼핑몰",
    "vol": 40,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "글리세릴카프릴레이트",
-   "vol": 40,
+   "kw": "해피콜인덕션후라이팬세트",
+   "vol": 35,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "폴리글루타믹애씨드",
-   "vol": 40,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "알루미늄하이드록사이드",
-   "vol": 40,
-   "comp": "낮음",
-   "hint": false
-  },
-  {
-   "kw": "KANSO",
+   "kw": "차리담후라이팬",
    "vol": 35,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "종로오피스텔전세",
+   "kw": "예쁜프라이팬",
    "vol": 35,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "원시시력",
-   "vol": 35,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "루이루스",
-   "vol": 35,
-   "comp": "중간",
-   "hint": true
-  },
-  {
-   "kw": "삼겹살납품",
+   "kw": "무쇠스테이크팬",
    "vol": 35,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "달팽이점액여과물",
+   "kw": "손잡이후라이팬",
    "vol": 35,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "적색산화철",
-   "vol": 35,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "바스섬유탈취제",
+   "kw": "에그팬인덕션",
    "vol": 35,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "ASPERGILLUSBRASILIENSIS",
-   "vol": 30,
+   "kw": "소댕프라이팬",
+   "vol": 35,
    "comp": "낮음",
    "hint": false
   },
   {
-   "kw": "모텔키텍",
+   "kw": "화강암프라이팬",
+   "vol": 35,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "철판코팅",
+   "vol": 35,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "달라붙지않는후라이팬",
+   "vol": 35,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "인덕션주물후라이팬",
+   "vol": 35,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "스테이크프라이팬",
+   "vol": 35,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "주철프라이팬",
+   "vol": 35,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "인덕션스텐냄비세트",
+   "vol": 35,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "32웍",
+   "vol": 35,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "큰웍",
+   "vol": 35,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "주물스테이크팬",
+   "vol": 35,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "AMT스텐후라이팬",
+   "vol": 35,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "1인전기포트",
+   "vol": 35,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "내열유리약탕기",
+   "vol": 35,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "차유리주전자",
+   "vol": 35,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "국산인덕션냄비",
+   "vol": 35,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "실리콘접이식포트",
+   "vol": 35,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "접이식포트햇반",
+   "vol": 35,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "여행용스텐전기포트",
+   "vol": 35,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "대형볶음팬",
+   "vol": 35,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "여행용커피포트추천",
+   "vol": 35,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "HAPPYCALL인덕션",
+   "vol": 35,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "멀티핸들냄비",
+   "vol": 35,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "구이바다코팅",
    "vol": 30,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "전주아고트",
+   "kw": "아놀론",
    "vol": 30,
-   "comp": "낮음",
+   "comp": "중간",
    "hint": false
   },
   {
-   "kw": "프리미요",
+   "kw": "쿠쉐프프라이팬",
    "vol": 30,
-   "comp": "높음",
-   "hint": true
-  },
-  {
-   "kw": "슈퍼포크",
-   "vol": 30,
-   "comp": "낮음",
+   "comp": "중간",
    "hint": false
   },
   {
-   "kw": "리놀레익애씨드",
-   "vol": 30,
-   "comp": "낮음",
-   "hint": false
-  },
-  {
-   "kw": "세테아릴올리베이트",
-   "vol": 30,
-   "comp": "낮음",
-   "hint": false
-  },
-  {
-   "kw": "화장품원료검색",
+   "kw": "무쇠팬추천",
    "vol": 30,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "바스탈취제미니",
+   "kw": "분리형전기포트",
    "vol": 30,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "시약판매",
-   "vol": 25,
+   "kw": "더존쿡",
+   "vol": 30,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "스마트PDU",
+   "kw": "내열유리차주전자",
+   "vol": 30,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "한약약탕기",
+   "vol": 30,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "가성비냄비세트",
+   "vol": 30,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "대용량약탕기",
+   "vol": 30,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "접이식포트추천",
+   "vol": 30,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "무쇠웍추천",
    "vol": 25,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "KT스마트홈",
-   "vol": 25,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "사무실보안",
-   "vol": 25,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "전기절감",
+   "kw": "고급프라이팬",
    "vol": 25,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "숙련도시험",
+   "kw": "인덕션용후라이팬추천",
    "vol": 25,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "객실관리",
-   "vol": 25,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "플로라온",
-   "vol": 25,
-   "comp": "높음",
-   "hint": true
-  },
-  {
-   "kw": "건조피부로션",
+   "kw": "궁중팬코팅",
    "vol": 25,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "모공가리기",
-   "vol": 25,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "에스쁘아메이크업베이스",
+   "kw": "코팅볶음팬",
    "vol": 25,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "쑥클렌징폼",
+   "kw": "토스코후라이팬",
    "vol": 25,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "피부과여드름크림",
+   "kw": "자취생후라이팬",
+   "vol": 25,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "34CM웍",
    "vol": 25,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "종로5가하이뷰",
-   "vol": 25,
-   "comp": "낮음",
-   "hint": false
-  },
-  {
-   "kw": "서면하이뷰",
+   "kw": "예쁜전골냄비",
    "vol": 25,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "서머셋팰리스매매",
+   "kw": "핀일로스텐",
    "vol": 25,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "부산유명한안과",
+   "kw": "웍36",
    "vol": 25,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "마스테인",
-   "vol": 25,
-   "comp": "낮음",
-   "hint": true
-  },
-  {
-   "kw": "키네오휠",
-   "vol": 25,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "돼지고기쫀득살",
-   "vol": 25,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "대망살",
-   "vol": 25,
-   "comp": "낮음",
-   "hint": false
-  },
-  {
-   "kw": "돼지황제살",
+   "kw": "해피콜티타늄궁중팬",
    "vol": 25,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "이베리코목살원육",
+   "kw": "주물후라이팬추천",
    "vol": 25,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "디아만티나",
-   "vol": 25,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "소듐PCA",
-   "vol": 25,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "분열조직",
-   "vol": 25,
-   "comp": "낮음",
-   "hint": false
-  },
-  {
-   "kw": "바스탈취제핑크",
+   "kw": "예쁜전기주전자",
    "vol": 25,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "인증표준물질",
+   "kw": "1L커피포트",
+   "vol": 25,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "1인용커피포트",
+   "vol": 25,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "가벼운전기포트",
+   "vol": 25,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "스텐전기포트추천",
+   "vol": 25,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "이쁜전기포트",
+   "vol": 25,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "전기무선포트",
+   "vol": 25,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "전기포트기추천",
+   "vol": 25,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "전기포트분유",
+   "vol": 25,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "화이트전기포트",
+   "vol": 25,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "티메이커추천",
+   "vol": 25,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "무선드립포트",
+   "vol": 25,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "홍삼달임기",
+   "vol": 25,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "인덕션유리포트",
+   "vol": 25,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "테팔16CM",
+   "vol": 25,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "자동출수포트",
+   "vol": 25,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "AMT궁중팬",
+   "vol": 25,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "재코팅",
+   "vol": 25,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "트윙고포트",
+   "vol": 25,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "뚜껑있는프라이팬",
    "vol": 20,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "시약회사",
-   "vol": 20,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "테프론용기",
+   "kw": "5중스텐팬",
    "vol": 20,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "통합SI",
-   "vol": 20,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "1-PROPANOL",
+   "kw": "스테인레스포트",
    "vol": 20,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "전주웨딩부케",
+   "kw": "접이식커피포트추천",
    "vol": 20,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "서울상가분양",
-   "vol": 20,
-   "comp": "중간",
+   "kw": "스텐궁중팬28",
+   "vol": 15,
+   "comp": "높음",
    "hint": false
   },
   {
-   "kw": "세트리모늄클로라이드",
-   "vol": 20,
-   "comp": "중간",
+   "kw": "해피콜인덕션프라이팬",
+   "vol": 15,
+   "comp": "높음",
    "hint": false
   },
   {
-   "kw": "숙련도평가",
+   "kw": "차리담담다프라이팬",
    "vol": 15,
    "comp": "낮음",
    "hint": false
   },
   {
-   "kw": "국제숙련도",
-   "vol": 15,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "BASKOREA",
-   "vol": 15,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "전력모니터링",
+   "kw": "화이트프라이팬",
    "vol": 15,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "전력감시",
-   "vol": 15,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "소비전력측정",
+   "kw": "코팅스텐후라이팬",
    "vol": 15,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "전력시스템",
-   "vol": 15,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "건물보안",
-   "vol": 15,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "원룸보안",
-   "vol": 15,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "RACKPDU",
-   "vol": 15,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "전력절감기",
-   "vol": 15,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "IMIQUIMOD",
+   "kw": "해피콜궁중팬세트",
    "vol": 15,
    "comp": "낮음",
    "hint": false
   },
   {
-   "kw": "표준시료",
+   "kw": "테팔6X언리미티드",
    "vol": 15,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "PLC제어사",
+   "kw": "친환경후라이팬",
    "vol": 15,
-   "comp": "중간",
+   "comp": "높음",
    "hint": false
   },
   {
-   "kw": "프로직스",
-   "vol": 15,
-   "comp": "낮음",
-   "hint": false
-  },
-  {
-   "kw": "HOMEIOT",
-   "vol": 15,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "전력감시시스템",
-   "vol": 15,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "HEXAVALENTCHROMIUM",
+   "kw": "눌지않는후라이팬",
    "vol": 15,
    "comp": "낮음",
    "hint": false
   },
   {
-   "kw": "미생물시험",
+   "kw": "식당용웍",
    "vol": 15,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "비건레티놀",
+   "kw": "서진이네후라이팬",
    "vol": 15,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "쿨링프라이머",
-   "vol": 15,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "청보리클렌징폼",
-   "vol": 15,
-   "comp": "낮음",
-   "hint": false
-  },
-  {
-   "kw": "청보리클렌징오일",
+   "kw": "안벗겨지는후라이팬",
    "vol": 15,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "비건콜라겐앰플",
+   "kw": "후라이팬내돈내산",
    "vol": 15,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "프라이머선밤",
+   "kw": "법랑프라이팬",
+   "vol": 15,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "건강한후라이팬",
    "vol": 15,
    "comp": "낮음",
    "hint": false
   },
   {
-   "kw": "사뮤르",
-   "vol": 15,
-   "comp": "낮음",
-   "hint": true
-  },
-  {
-   "kw": "천호젠트리스오피스텔",
-   "vol": 15,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "사직동밝은빛안과",
-   "vol": 15,
-   "comp": "낮음",
-   "hint": false
-  },
-  {
-   "kw": "망막클리닉",
+   "kw": "가정용후라이팬",
    "vol": 15,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "수입오리고기",
-   "vol": 15,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "축산물직거래",
+   "kw": "고기굽는프라이팬",
    "vol": 15,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "삼겹살대량",
-   "vol": 15,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "돼지고기업체",
+   "kw": "코팅웍추천",
    "vol": 15,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "돈까스업체",
-   "vol": 15,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "돈까스고기납품",
-   "vol": 15,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "수입돈육",
-   "vol": 15,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "돈가스납품",
-   "vol": 15,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "삼겹살대량구매",
-   "vol": 15,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "천비설",
-   "vol": 15,
-   "comp": "낮음",
-   "hint": true
-  },
-  {
-   "kw": "디카프릴릴카보네이트",
-   "vol": 15,
-   "comp": "낮음",
-   "hint": false
-  },
-  {
-   "kw": "KAKADUPLUM",
-   "vol": 15,
-   "comp": "낮음",
-   "hint": false
-  },
-  {
-   "kw": "캐모마일꽃수",
-   "vol": 15,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "산자나무오일",
+   "kw": "킨델후라이팬",
    "vol": 15,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "블루베리추출물",
+   "kw": "테팔멀티핸들",
+   "vol": 15,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "스테인레스후라이팬세트",
    "vol": 15,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "에델바이스추출물",
+   "kw": "주방용웍",
    "vol": 15,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "오디추출물",
-   "vol": 15,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "에스쿨린",
+   "kw": "프라이팬재코팅",
    "vol": 15,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "홍삼추출물",
-   "vol": 15,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "BAS바스탈취제",
-   "vol": 15,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "바스탈취제고체",
-   "vol": 15,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "BAS변기세정제",
+   "kw": "백종원웍",
    "vol": 15,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "바스건조기시트",
+   "kw": "304스텐후라이팬",
    "vol": 15,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "BAS탈취제공구",
-   "vol": 15,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "바스변기세정제",
+   "kw": "스텐팬20",
    "vol": 15,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "BAS섬유탈취제",
+   "kw": "스텐레스프라이팬",
    "vol": 15,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "BAS배수구클리너",
+   "kw": "36CM웍",
    "vol": 15,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "바스탈취",
+   "kw": "궁중팬40",
    "vol": 15,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "바스배수구클리너",
+   "kw": "업소용대형팬",
    "vol": 15,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "빌딩자동제어시스템",
-   "vol": 10,
+   "kw": "메쏘인덕션",
+   "vol": 15,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "흑연블럭",
-   "vol": 10,
+   "kw": "해피콜조리도구",
+   "vol": 15,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "단체급식볶음솥",
+   "vol": 15,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "BRAMMER",
+   "kw": "무쇠주물프라이팬",
+   "vol": 15,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "대형전기주전자",
+   "vol": 15,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "멀티주전자",
+   "vol": 15,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "분유티포트",
+   "vol": 15,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "소형궁중팬",
+   "vol": 15,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "소형약탕기",
+   "vol": 15,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "자취생냄비세트",
+   "vol": 15,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "테팔공식",
+   "vol": 15,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "AIRMOM",
+   "vol": 15,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "여행용포트햇반",
+   "vol": 15,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "여행용햇반포트",
+   "vol": 15,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "해외여행접이식전기포트",
+   "vol": 15,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "앞치마이니셜",
+   "vol": 15,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "중국후라이팬",
+   "vol": 15,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "AMT사각와이드팬",
+   "vol": 15,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "인덕션팟",
+   "vol": 15,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "여행용무선주전자",
+   "vol": 15,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "여행용스텐포트",
+   "vol": 15,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "접이식여행포트",
+   "vol": 15,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "린넨에이프런",
+   "vol": 15,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "캠핑용라면포트",
+   "vol": 15,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "자취냄비세트",
+   "vol": 15,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "석쇠코팅",
+   "vol": 15,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "코팅석쇠",
+   "vol": 15,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "담다프라이팬",
    "vol": 10,
    "comp": "낮음",
    "hint": false
   },
   {
-   "kw": "표준시약",
+   "kw": "차리담프라이팬",
+   "vol": 10,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "인덕션용스텐후라이팬",
    "vol": 10,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "ICP표준용액",
+   "kw": "붙지않는후라이팬",
    "vol": 10,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "빌딩자동화",
-   "vol": 10,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "BACNETGATEWAY",
-   "vol": 10,
-   "comp": "낮음",
-   "hint": false
-  },
-  {
-   "kw": "유럽형배선기구",
-   "vol": 10,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "호텔객실관리",
-   "vol": 10,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "대기전력차단시스템",
+   "kw": "테팔매직핸즈블랙",
    "vol": 10,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "전력관리시스템",
+   "kw": "백금후라이팬",
    "vol": 10,
    "comp": "낮음",
    "hint": false
   },
   {
-   "kw": "NETIO",
+   "kw": "담다궁중팬",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "차리담궁중팬",
+   "vol": 10,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "유럽주방용품",
+   "vol": 10,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "단체급식볶음팬",
    "vol": 10,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "원격전원관리",
-   "vol": 10,
-   "comp": "낮음",
-   "hint": false
-  },
-  {
-   "kw": "전력설계",
-   "vol": 10,
-   "comp": "낮음",
-   "hint": false
-  },
-  {
-   "kw": "매장보안",
+   "kw": "대용량볶음팬",
    "vol": 10,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "원룸방범",
-   "vol": 10,
-   "comp": "낮음",
-   "hint": false
-  },
-  {
-   "kw": "스마트홈업체",
+   "kw": "해피콜도마",
    "vol": 10,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "KTAI아파트",
+   "kw": "해피콜몬드",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "해피콜플랑",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "마블볶음팬",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "스텐위생통",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "전기포트1.5L",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "윤식당후라이팬",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "디지털전기포트",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "접이식스텐전기포트",
+   "vol": 10,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "접이식전기포트보아르",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "트래블폴딩포트",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "폴딩주전자",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "NSC-100K",
+   "vol": 10,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "유아가전",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "에이프런브랜드",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "매직백금",
+   "vol": 10,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "쿡핏매직백금",
+   "vol": 10,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "쿡핏프라이팬",
+   "vol": 10,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "쿡핏후라이팬",
    "vol": 10,
    "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "전력스카다",
-   "vol": 10,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "UYEG",
-   "vol": 10,
-   "comp": "낮음",
-   "hint": false
-  },
-  {
-   "kw": "스마트EOCR",
-   "vol": 10,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "전력절감",
-   "vol": 10,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "SPEXCERTIPREP",
-   "vol": 10,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "CALCIUMFORMATE",
-   "vol": 10,
-   "comp": "낮음",
-   "hint": false
-  },
-  {
-   "kw": "CALCIUMSULFATEDIHYDRATE",
-   "vol": 10,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "DECANAL",
-   "vol": 10,
-   "comp": "낮음",
-   "hint": false
-  },
-  {
-   "kw": "DIALLYLDISULFIDE",
-   "vol": 10,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "JOHNSONMATTHEY",
-   "vol": 10,
-   "comp": "낮음",
-   "hint": false
-  },
-  {
-   "kw": "N-BUTYLLITHIUM",
-   "vol": 10,
-   "comp": "낮음",
-   "hint": false
-  },
-  {
-   "kw": "보안게이트웨이",
-   "vol": 10,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "MODLINK",
-   "vol": 10,
-   "comp": "낮음",
-   "hint": false
-  },
-  {
-   "kw": "스마트팜원격제어",
-   "vol": 10,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "컨트롤러개발",
-   "vol": 10,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "PECTINASE",
-   "vol": 10,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "PANREACAPPLICHEM",
-   "vol": 10,
-   "comp": "낮음",
-   "hint": false
-  },
-  {
-   "kw": "검사시약",
-   "vol": 10,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "수질검사시약",
-   "vol": 10,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "정량균주",
-   "vol": 10,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "캡웨어",
-   "vol": 10,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "리얼타민",
-   "vol": 10,
-   "comp": "중간",
-   "hint": true
-  },
-  {
-   "kw": "비건스킨케어",
-   "vol": 10,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "전주플레르비",
-   "vol": 10,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "비건이펙트클렌징",
-   "vol": 10,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "라하클렌징폼",
-   "vol": 10,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "비건콜라겐화장품",
-   "vol": 10,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "프라이머썬밤",
-   "vol": 10,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "종로오피스텔분양",
-   "vol": 10,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "종로하이뷰",
-   "vol": 10,
-   "comp": "낮음",
-   "hint": false
-  },
-  {
-   "kw": "종로5가역하이뷰",
-   "vol": 10,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "마포오피스텔분양",
-   "vol": 10,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "힐스테이트청량리역월세",
-   "vol": 10,
-   "comp": "낮음",
-   "hint": false
-  },
-  {
-   "kw": "타닛",
-   "vol": 10,
-   "comp": "낮음",
-   "hint": true
-  },
-  {
-   "kw": "홈린",
-   "vol": 10,
-   "comp": "낮음",
-   "hint": true
-  },
-  {
-   "kw": "닥터메인유노스릴리브",
-   "vol": 10,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "슈바인골드",
-   "vol": 10,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "양념육납품",
-   "vol": 10,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "제이에스고려유통",
-   "vol": 10,
-   "comp": "낮음",
-   "hint": false
-  },
-  {
-   "kw": "뽈살항정",
-   "vol": 10,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "돈볼살",
-   "vol": 10,
-   "comp": "낮음",
-   "hint": false
-  },
-  {
-   "kw": "돼지두항정",
-   "vol": 10,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "수입우육",
-   "vol": 10,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "수입소고기판매",
-   "vol": 10,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "바바수씨오일",
-   "vol": 10,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "무화과추출물",
-   "vol": 10,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "라다넘오일",
-   "vol": 10,
-   "comp": "낮음",
-   "hint": false
-  },
-  {
-   "kw": "디글리세린",
-   "vol": 10,
-   "comp": "낮음",
-   "hint": false
-  },
-  {
-   "kw": "감나무잎추출물",
-   "vol": 10,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "감국추출물",
-   "vol": 10,
-   "comp": "낮음",
-   "hint": false
-  },
-  {
-   "kw": "바오밥나무씨오일",
-   "vol": 10,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "세테아릴글루코사이드",
-   "vol": 10,
-   "comp": "낮음",
-   "hint": false
-  },
-  {
-   "kw": "소나무잎추출물",
-   "vol": 10,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "바이오사카라이드검-1",
-   "vol": 10,
-   "comp": "낮음",
-   "hint": false
-  },
-  {
-   "kw": "복령추출물",
-   "vol": 10,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "4-터피네올",
-   "vol": 10,
-   "comp": "낮음",
-   "hint": false
-  },
-  {
-   "kw": "호스테일켈프추출물",
-   "vol": 10,
-   "comp": "낮음",
-   "hint": false
-  },
-  {
-   "kw": "아이슬란드이끼추출물",
-   "vol": 10,
-   "comp": "낮음",
-   "hint": false
-  },
-  {
-   "kw": "알루미늄스테아레이트",
-   "vol": 10,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "알테로모나스발효추출물",
-   "vol": 10,
-   "comp": "낮음",
-   "hint": false
-  },
-  {
-   "kw": "애플민트잎추출물",
-   "vol": 10,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "호두추출물",
-   "vol": 10,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "톳추출물",
-   "vol": 10,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "유차나무씨오일",
-   "vol": 10,
-   "comp": "낮음",
-   "hint": false
-  },
-  {
-   "kw": "올리고펩타이드-1",
-   "vol": 10,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "할미꽃추출물",
-   "vol": 10,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "BAS탈취제핑크",
-   "vol": 10,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "바스탈취제오렌지",
-   "vol": 10,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "BAS세탁조클리너",
-   "vol": 10,
-   "comp": "낮음",
-   "hint": false
-  },
-  {
-   "kw": "BAS싱크대클리너",
-   "vol": 10,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "BAS에어컨탈취제",
-   "vol": 10,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "BAS탈취제미니",
-   "vol": 10,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "바스초강력탈취제",
-   "vol": 10,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "BAS초강력탈취제",
-   "vol": 10,
-   "comp": "낮음",
    "hint": false
   }
  ]
