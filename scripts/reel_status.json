@@ -1,6 +1,6 @@
 {
- "at": "2026-12-03T13:13:47.890578",
- "name": "gapyeong-floating-whale",
+ "at": "2026-12-04T08:35:37.626074",
+ "name": "gyeongju-poetis-poolvilla",
  "font": "Jalnan",
  "fontInfo": {
   "error": [],
@@ -10,6 +10,118 @@
   "family": "Jalnan",
   "src": "https://cdn.jsdelivr.net/gh/projectnoonnu/noonfonts_four@1.2/JalnanOTF00.woff"
  },
- "thumbOnly": true,
- "file": "reels/gapyeong-floating-whale/thumb.jpg"
+ "gapCut": 3.05,
+ "dur": 24.99,
+ "cuts": 12,
+ "plan": [
+  {
+   "video": true,
+   "tr": false,
+   "t": "바다 앞 언덕에 이런 게 있다고요?",
+   "img": "ai:1",
+   "start": 0.0,
+   "end": 2.55,
+   "cuts": 1
+  },
+  {
+   "video": true,
+   "tr": false,
+   "t": "경주 감포의 오션뷰 독채 풀빌라인데요,",
+   "img": "ai:2",
+   "start": 2.55,
+   "end": 4.74,
+   "cuts": 1
+  },
+  {
+   "video": true,
+   "tr": false,
+   "t": "테라스에 나가면 동해가 쫙 펼쳐지고,",
+   "img": "ai:3",
+   "start": 4.74,
+   "end": 6.96,
+   "cuts": 1
+  },
+  {
+   "video": true,
+   "tr": false,
+   "t": "거실 통창으로도 바다가 보이고,",
+   "img": "ai:4",
+   "start": 6.96,
+   "end": 8.59,
+   "cuts": 1
+  },
+  {
+   "video": true,
+   "tr": false,
+   "t": "아침엔 바다에서 뜨는 해까지 볼 수 있거든요.",
+   "img": "ai:5",
+   "start": 8.59,
+   "end": 10.82,
+   "cuts": 1
+  },
+  {
+   "video": true,
+   "tr": false,
+   "t": "침대에 누워도 바다가 보이고,",
+   "img": "ai:6",
+   "start": 10.82,
+   "end": 12.39,
+   "cuts": 1
+  },
+  {
+   "video": true,
+   "tr": false,
+   "t": "하얀 방에서 푹 쉬다가",
+   "img": "ai:7",
+   "start": 12.39,
+   "end": 13.76,
+   "cuts": 1
+  },
+  {
+   "video": true,
+   "tr": false,
+   "t": "사계절 쓰는 실내 온수풀에서 놀고,",
+   "img": "ai:8",
+   "start": 13.76,
+   "end": 15.64,
+   "cuts": 1
+  },
+  {
+   "video": true,
+   "tr": false,
+   "t": "거기다 루프탑엔 바다 보는 수영장까지 있어요.",
+   "img": "ai:9",
+   "start": 15.64,
+   "end": 18.07,
+   "cuts": 1
+  },
+  {
+   "video": true,
+   "tr": false,
+   "t": "수영장 물이 바다랑 이어진 것 같죠?",
+   "img": "ai:10",
+   "start": 18.07,
+   "end": 19.8,
+   "cuts": 1
+  },
+  {
+   "video": true,
+   "tr": false,
+   "t": "해가 지면 창마다 불이 켜지고,",
+   "img": "ai:11",
+   "start": 19.8,
+   "end": 21.61,
+   "cuts": 1
+  },
+  {
+   "video": true,
+   "tr": false,
+   "t": "멀리 안 가도 바다 보며 쉬기 딱 좋은 곳이에요.",
+   "img": "ai:12",
+   "start": 21.61,
+   "end": 24.99,
+   "cuts": 1
+  }
+ ],
+ "file": "reels/gyeongju-poetis-poolvilla/reel.mp4"
 }
