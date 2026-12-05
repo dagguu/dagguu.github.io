@@ -7,7 +7,7 @@
    "items": [{"slug": "...", "label": "마티에 부산하버시티 (부산)", "cuts": ["ai:3", "ai:7"] 또는 ["p:1", "p:4"]}],
    "intro": ["ai:3"] (선택, 제목 컷 — 없으면 첫 숙소 첫 컷), "caption": "..."}
   cuts: ai:N = insta 브랜치 video/*/<slug>/clip_aiN.mp4, vp:N = clip_pN.mp4 (Veo 장면 영상, 크레딧 0 재사용),
-        p:N = 감성숙소 json photos N 사진(천천히 확대, 영상이 없을 때).
+        p:N = 감성숙소 json photos N 사진(천천히 확대, 영상이 없을 때), img:N = insta img/*/<slug>/N_pro|N_edit.jpg AI 이미지(천천히 확대).
 결과 weekly_out/<날짜>/reel.mp4 + cover.jpg + 상태 scripts/weekly_status.json. 워크플로가 insta 브랜치 weekly/<날짜>/ 로 올린다.
 """
 import json, os, sys, glob, subprocess, urllib.request, argparse
@@ -50,6 +50,15 @@ def src_for(slug, cut):
                 with open(dst, "wb") as fo: subprocess.run(["git", "show", "origin/insta:" + path], stdout=fo)
                 return dst, "video"
         return None, None
+    if k == "img":  # img:N = insta 브랜치 img/*/<slug>/N_pro|N_edit.jpg (이미 만든 AI 이미지, 천천히 확대, 2026-12-06)
+        paths = subprocess.run(["git", "ls-tree", "-r", "--name-only", "origin/insta", "img/"], capture_output=True, text=True).stdout.split()
+        for suf in ("_pro.jpg", "_edit.jpg"):
+            for path in sorted(paths, reverse=True):
+                if path.endswith(f"/{slug}/{n}{suf}"):
+                    dst = os.path.join(tmp, f"{slug}_img{n}.jpg")
+                    with open(dst, "wb") as fo: subprocess.run(["git", "show", "origin/insta:" + path], stdout=fo)
+                    return dst, "photo"
+        st["errors"].append(f"{slug} {cut}: 없음"); return None, None
     P = json.load(open(os.path.join(ROOT, "scripts", "stays", slug + ".json"), encoding="utf-8"))
     src = P["photos"][int(n) - 1]["src"]
     dst = os.path.join(tmp, f"{slug}_p{n}.jpg")
