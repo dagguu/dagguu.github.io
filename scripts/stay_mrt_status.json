@@ -1,5 +1,5 @@
 {
- "at": "2026-12-05 17:14",
+ "at": "2026-12-05 19:51",
  "checkIn": "2026-12-12",
  "stays": {
   "boryeong-lava-poolvilla": {
@@ -66,7 +66,7 @@
       "page",
       "size"
      ],
-     "total": 1853
+     "total": 1855
     }
    ],
    "hit": "마티에 부산하버시티",
@@ -1155,6 +1155,40 @@
     "starRating"
    ]
   },
+  "seongju-nemonamu": {
+   "name": "성주 네모나무펜션",
+   "city": "성주",
+   "auto": [],
+   "pages": 0,
+   "tried": [
+    {
+     "kw": "성주",
+     "region": "성주",
+     "type": "CITY",
+     "pages": 1,
+     "n": 48,
+     "keys": [
+      "totalCount",
+      "page",
+      "size"
+     ],
+     "total": 79
+    }
+   ],
+   "hit": "성주 네모나무펜션",
+   "hitKeys": [
+    "deepLink",
+    "imageUrl",
+    "itemId",
+    "itemName",
+    "originalPrice",
+    "productUrl",
+    "reviewCount",
+    "reviewScore",
+    "salePrice",
+    "starRating"
+   ]
+  },
   "seonjae-seonjaedam": {
    "name": "선재담 글램핑&카라반 리조트",
    "city": "옹진",
@@ -1172,7 +1206,7 @@
       "page",
       "size"
      ],
-     "total": 2082
+     "total": 2083
     }
    ],
    "kept": true
