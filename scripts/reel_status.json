@@ -1,6 +1,6 @@
 {
- "at": "2026-12-04T08:38:17.917990",
- "name": "gyeongju-poetis-poolvilla",
+ "at": "2026-12-05T08:25:28.062341",
+ "name": "cheongdo-477-poolvilla",
  "font": "Jalnan",
  "fontInfo": {
   "error": [],
@@ -10,118 +10,118 @@
   "family": "Jalnan",
   "src": "https://cdn.jsdelivr.net/gh/projectnoonnu/noonfonts_four@1.2/JalnanOTF00.woff"
  },
- "gapCut": 3.08,
- "dur": 19.32,
- "cuts": 12,
+ "gapCut": 3.24,
+ "dur": 18.2,
+ "cuts": 16,
  "plan": [
   {
    "video": true,
    "tr": false,
-   "t": "바다 앞 언덕에 이런 게 있다고요?",
+   "t": "청도 산속에 하얀 집이?",
    "img": "ai:1",
    "start": 0.0,
-   "end": 2.54,
+   "end": 2.16,
    "cuts": 1
   },
   {
-   "video": true,
+   "video": false,
    "tr": false,
-   "t": "경주 오션뷰 독채 풀빌라인데요,",
+   "t": "통째로 쓰는 독채 숙소인데요,",
    "img": "ai:2",
-   "start": 2.54,
-   "end": 4.58,
-   "cuts": 1
+   "start": 2.16,
+   "end": 3.78,
+   "cuts": 2
   },
   {
-   "video": true,
+   "video": false,
    "tr": false,
-   "t": "테라스엔 동해가 쫙 펼쳐지고,",
+   "t": "테라스 밖은 온통 산이고,",
    "img": "ai:3",
-   "start": 4.58,
-   "end": 6.21,
-   "cuts": 1
+   "start": 3.78,
+   "end": 5.38,
+   "cuts": 2
   },
   {
-   "video": true,
+   "video": false,
    "tr": false,
-   "t": "거실에서도 바다가 보이고,",
+   "t": "통창 너머로 숲이 보이고,",
    "img": "ai:4",
-   "start": 6.21,
-   "end": 7.53,
+   "start": 5.38,
+   "end": 6.74,
    "cuts": 1
   },
   {
-   "video": true,
+   "video": false,
    "tr": false,
-   "t": "아침엔 뜨는 해까지 보여요.",
+   "t": "천장까지 이어진 창이라",
    "img": "ai:5",
-   "start": 7.53,
-   "end": 8.97,
+   "start": 6.74,
+   "end": 8.03,
    "cuts": 1
   },
   {
-   "video": true,
+   "video": false,
    "tr": false,
-   "t": "침대에서도 바다 보이고,",
+   "t": "거실이 정말 환해요.",
    "img": "ai:6",
-   "start": 8.97,
+   "start": 8.03,
+   "end": 9.23,
+   "cuts": 1
+  },
+  {
+   "video": false,
+   "tr": false,
+   "t": "소파에서 푹 쉬다가",
+   "img": "ai:7",
+   "start": 9.23,
    "end": 10.31,
    "cuts": 1
   },
   {
-   "video": true,
+   "video": false,
    "tr": false,
-   "t": "푹 쉬다가",
-   "img": "ai:7",
-   "start": 10.31,
-   "end": 11.03,
-   "cuts": 1
-  },
-  {
-   "video": true,
-   "tr": false,
-   "t": "실내 온수풀에서 놀고,",
+   "t": "테라스에선 바비큐,",
    "img": "ai:8",
-   "start": 11.03,
-   "end": 12.21,
+   "start": 10.31,
+   "end": 11.53,
    "cuts": 1
   },
   {
-   "video": true,
+   "video": false,
    "tr": false,
-   "t": "루프탑엔 수영장까지 있어요.",
+   "t": "실내 스파에서 몸 녹이고,",
    "img": "ai:9",
-   "start": 12.21,
-   "end": 13.85,
+   "start": 11.53,
+   "end": 12.77,
    "cuts": 1
   },
   {
-   "video": true,
+   "video": false,
    "tr": false,
-   "t": "바다랑 이어진 것 같죠?",
+   "t": "노을 지는 산 보면서",
    "img": "ai:10",
-   "start": 13.85,
-   "end": 14.97,
+   "start": 12.77,
+   "end": 13.75,
    "cuts": 1
   },
   {
-   "video": true,
+   "video": false,
    "tr": false,
-   "t": "밤엔 창마다 불이 켜지고,",
+   "t": "밤엔 노래방까지 있어요.",
    "img": "ai:11",
-   "start": 14.97,
-   "end": 16.57,
+   "start": 13.75,
+   "end": 15.07,
    "cuts": 1
   },
   {
-   "video": true,
+   "video": false,
    "tr": false,
-   "t": "바다 보며 쉬기 딱 좋은 곳이에요.",
+   "t": "멀리 안 가도 숲속에서 쉬기 좋은 곳이에요.",
    "img": "ai:12",
-   "start": 16.57,
-   "end": 19.32,
-   "cuts": 1
+   "start": 15.07,
+   "end": 18.2,
+   "cuts": 3
   }
  ],
- "file": "reels/gyeongju-poetis-poolvilla/reel.mp4"
+ "file": "reels/cheongdo-477-poolvilla/reel.mp4"
 }
