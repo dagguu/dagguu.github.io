@@ -371,7 +371,15 @@ for cat, cn in CATN.items():
     extra = ""
     if cat == "stay":
         top = sorted(REG.items(), key=lambda kv: -len(kv[1]))
-        extra = '<div class="tags">' + "".join(f'<a href="{e(rslug(k))}">{e(k)} {len(v)}</a>' for k, v in top) + "</div>"
+        # 2026-12-05 시온님 "너무 징그러워": 권역 한 줄 + 인기 지역 8개, 나머지는 접어 둠(링크는 HTML 에 그대로 → 검색 로봇용)
+        _RG = ["서울", "경기", "인천", "강원", "충청", "전라", "경상", "부산", "제주"]
+        _big = [(k, v) for k, v in top if k in _RG]; _sm = [(k, v) for k, v in top if k not in _RG]
+        _a = lambda L: "".join(f'<a href="{e(rslug(k))}">{e(k)} <small>{len(v)}</small></a>' for k, v in L)
+        extra = ('<style>.rgx{margin:12px 0 4px}.rgx b{display:block;font-size:12px;color:#888;font-weight:600;margin:12px 0 6px}.rgx .row{display:flex;gap:6px;overflow-x:auto;scrollbar-width:none;padding-bottom:2px}.rgx .row::-webkit-scrollbar{display:none}'
+                 '.rgx .row a,.rgx details .tags a{flex:0 0 auto;font-size:13px;text-decoration:none;border:1px solid #e5e5e8;border-radius:999px;padding:5px 11px;color:#333;white-space:nowrap}.rgx small{color:#9b8fc7;font-size:11px}'
+                 '.rgx details{margin-top:8px}.rgx summary{font-size:13px;color:#6a3fc8;cursor:pointer;list-style:none;padding:4px 0}.rgx summary::-webkit-details-marker{display:none}.rgx details[open] summary{color:#999}</style>'
+                 f'<div class="rgx"><b>권역</b><div class="row">{_a(_big)}</div><b>인기 지역</b><div class="row">{_a(_sm[:8])}</div>'
+                 + (f'<details><summary>지역 전체 보기 ({len(_sm)}곳) ›</summary><div class="tags">{_a(_sm[8:])}</div></details>' if len(_sm) > 8 else '') + '</div>')
     p = f"/c/{CATF[cat]}.html"
     alt = {"stay": "숙박·숙소 체험단 모음", "baby": "육아·육아용품 체험단 모음", "beauty": "뷰티·화장품 체험단 모음", "pet": "반려동물·강아지·고양이 체험단 모음"}.get(cat, f"{cn} 체험단 모음")
     hub(p, alt, f"지금 모집 중인 {cn} 체험단을 마감 빠른 순으로 모았어요. 매일 업데이트해요.", L, [("홈", "/"), (f"{cn} 체험단", None)], extra)
