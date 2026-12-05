@@ -1,5 +1,5 @@
 {
- "at": "2026-12-05 12:10",
+ "at": "2026-12-05 17:14",
  "checkIn": "2026-12-12",
  "stays": {
   "boryeong-lava-poolvilla": {
@@ -104,6 +104,40 @@
     }
    ],
    "hit": "창원 상남동 헤리티지 호텔",
+   "hitKeys": [
+    "deepLink",
+    "imageUrl",
+    "itemId",
+    "itemName",
+    "originalPrice",
+    "productUrl",
+    "reviewCount",
+    "reviewScore",
+    "salePrice",
+    "starRating"
+   ]
+  },
+  "cheongdo-477-poolvilla": {
+   "name": "청도 477풀빌라",
+   "city": "청도",
+   "auto": [],
+   "pages": 0,
+   "tried": [
+    {
+     "kw": "청도",
+     "region": "청도",
+     "type": "CITY",
+     "pages": 1,
+     "n": 47,
+     "keys": [
+      "totalCount",
+      "page",
+      "size"
+     ],
+     "total": 191
+    }
+   ],
+   "hit": "청도 477풀빌라",
    "hitKeys": [
     "deepLink",
     "imageUrl",
@@ -934,7 +968,7 @@
       "page",
       "size"
      ],
-     "total": 841
+     "total": 842
     }
    ],
    "hit": "포항 바이 더 씨 풀빌라",
@@ -968,7 +1002,7 @@
       "page",
       "size"
      ],
-     "total": 841
+     "total": 842
     }
    ],
    "hit": "데이토나 풀 빌라",
@@ -1002,7 +1036,7 @@
       "page",
       "size"
      ],
-     "total": 841
+     "total": 842
     }
    ],
    "hit": "포항 모딜레풀빌라",
@@ -1138,7 +1172,7 @@
       "page",
       "size"
      ],
-     "total": 2081
+     "total": 2082
     }
    ],
    "kept": true
