@@ -507,6 +507,8 @@ function homeView(){
   var h='';
   var hmA=function(m){ return '<a href="'+m[2]+'"'+(m[3]?' class="hmhot"':'')+'><span class="hmi">'+m[0]+(m[3]?'<i class="hmb">'+m[3]+'</i>':'')+'</span><span>'+m[1]+'</span></a>'; }, hmH=HOME_MENU.findIndex(function(m){ return m[1]==="숙박"; }); if(hmH<1) hmH=Math.ceil(HOME_MENU.length/2);
   h+='<nav class="hmenu hms" aria-label="바로가기"><div class="hmr">'+HOME_MENU.slice(0,hmH).map(hmA).join("")+'</div><div class="hmr">'+HOME_MENU.slice(hmH).map(hmA).join("")+'</div></nav>';
+  /* 2026-12-05 시온님: 인스타그램 체험단 맞팔 오픈채팅 띠 */
+  h+='<a class="igchat" href="https://open.kakao.com/o/ggT3dmPi" target="_blank" rel="noopener" onclick="try{gtag(\'event\',\'igchat_click\')}catch(e){}"><span class="igi">📷</span><span class="igt"><small>인스타그램 체험단</small><b>맞팔해요 단톡방 입장하기</b></span><span class="iga">›</span></a>';
   h+=aiBox(open);  /* 2026-12-02 시온님: 홈 메뉴를 스타일씨처럼 맨 위로, 그 아래 AI 추천 */
   var closingToday=open.filter(function(it){ return it.end===td; });
   var byNew=function(a,b){ return (b.createdAt||0)-(a.createdAt||0); };
