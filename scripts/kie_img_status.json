@@ -1,11 +1,11 @@
 {
- "at": "2026-12-05 19:51",
+ "at": "2026-12-05 19:57",
  "model": "google/nano-banana-edit",
  "res": "2K",
  "images": [
   {
    "n": 1,
-   "taskId": "6f3519be66052da865fa71dd26784f68",
+   "taskId": "05fcdca53b4af0fa033253fcb8097cba",
    "state": "success",
    "credits": 4.0,
    "src_url_is_input": false,
@@ -13,7 +13,7 @@
   },
   {
    "n": 2,
-   "taskId": "1afcb8f251a7cf4821d380dd37a976ee",
+   "taskId": "4e4365b61037b849ac0ec537103f4f80",
    "state": "success",
    "credits": 4.0,
    "src_url_is_input": false,
@@ -21,27 +21,9 @@
   },
   {
    "n": 3,
-   "taskId": "811f582b4236156d78aa60418fe3840d",
-   "state": "success",
-   "credits": 4.0,
-   "src_url_is_input": false,
-   "file": "img/2026-12-05/seongju-nemonamu/3_edit.jpg"
-  },
-  {
-   "n": 4,
-   "taskId": "3efce3a82fe33fa40a8808257f98c118",
-   "state": "success",
-   "credits": 4.0,
-   "src_url_is_input": false,
-   "file": "img/2026-12-05/seongju-nemonamu/4_edit.jpg"
-  },
-  {
-   "n": 5,
-   "taskId": "fd255112ef6dd2ffe101f1492b8a3d8d",
-   "state": "success",
-   "credits": 4.0,
-   "src_url_is_input": false,
-   "file": "img/2026-12-05/seongju-nemonamu/5_edit.jpg"
+   "taskId": null,
+   "state": "error",
+   "msg": "Credits insufficient : Your current balance isn’t enough to run this request. Please top up to continue."
   }
  ],
  "slug": "seongju-nemonamu"
