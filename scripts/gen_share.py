@@ -209,6 +209,7 @@ def sort_open(L):
 
 items = [it for it in d.get("items", []) if re.fullmatch(r"[A-Za-z0-9_-]+", str(it.get("id", "")))]
 open_items = [it for it in items if is_open(it)]
+BYID = {it["id"]: it for it in items}
 
 # 지역 모음: 숙박만, 권역(item.region) + 시·군(이름 괄호)
 REG = collections.defaultdict(list)
@@ -297,6 +298,9 @@ for it in items:
     meta = e(cn) + ("" if not chs else " · " + e(" · ".join(DCH.get(c, c) for c in chs)))
     sub = f'{e(src)}에서 모집' + (f' · {e(it["region"])}' if it.get("region") else '') + (f' · {e(it["worth"])} 상당' if it.get("worth") else '')
     body += f'<div class="dhd"><p class="dmeta">{meta}</p><div class="dttl"><h1>{e(name)}</h1><div class="dico"><button class="shb kk" aria-label="카카오톡으로 공유하기" data-sh="1">{KK}</button><button class="shb" id="shb" aria-label="공유하기">{SEND}</button></div></div><p class="dsub">{sub}</p>{pay_html}</div>'
+    _mv = BYID.get(it["id"] + "b") if not it["id"].endswith("b") else None
+    if _mv:  # 2026-12-01 id 겹침 고침: 이 주소에 있던 체험단이 …b 로 옮겨감 (검색 결과 제목이 옛 체험단일 수 있음)
+        body += f'<a class="dmoved" href="/s/{e(_mv["id"])}.html" style="display:block;margin:10px 0 0;padding:11px 14px;border-radius:12px;background:#f4f0ff;color:#3a1670;font-size:13.5px;line-height:1.5;text-decoration:none">🔎 혹시 <b>{e(_mv.get("name") or "")}</b> 체험단을 찾으셨나요? 그 체험단은 새 주소로 옮겼어요 ›</a>'
     if not endd:
         body += '<div class="dper"><div class="dpt"><b>모집 기간</b><span>상시 모집</span></div></div>'
     else:
