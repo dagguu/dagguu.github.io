@@ -1,5 +1,5 @@
 {
- "at": "2026-12-06 11:50",
+ "at": "2026-12-06 17:17",
  "checkIn": "2026-12-12",
  "stays": {
   "boryeong-lava-poolvilla": {
@@ -47,6 +47,40 @@
      ],
      "total": 1270
     }
+   ]
+  },
+  "buan-oceanvillage104": {
+   "name": "부안 오션빌리지104풀빌라",
+   "city": "부안",
+   "auto": [],
+   "pages": 0,
+   "tried": [
+    {
+     "kw": "부안",
+     "region": "부안",
+     "type": "CITY",
+     "pages": 1,
+     "n": 48,
+     "keys": [
+      "totalCount",
+      "page",
+      "size"
+     ],
+     "total": 246
+    }
+   ],
+   "hit": "부안 오션빌리지104풀빌라 펜션",
+   "hitKeys": [
+    "deepLink",
+    "imageUrl",
+    "itemId",
+    "itemName",
+    "originalPrice",
+    "productUrl",
+    "reviewCount",
+    "reviewScore",
+    "salePrice",
+    "starRating"
    ]
   },
   "busan-matie-harbor": {
