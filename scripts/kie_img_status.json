@@ -1,30 +1,80 @@
 {
- "at": "2026-12-05 19:57",
+ "at": "2026-12-06 17:17",
  "model": "google/nano-banana-edit",
  "res": "2K",
  "images": [
   {
    "n": 1,
-   "taskId": "05fcdca53b4af0fa033253fcb8097cba",
-   "state": "success",
-   "credits": 4.0,
-   "src_url_is_input": false,
-   "file": "img/2026-12-05/seongju-nemonamu/1_edit.jpg"
+   "taskId": null,
+   "state": "error",
+   "msg": "Credits insufficient : Your current balance isn’t enough to run this request. Please top up to continue."
   },
   {
    "n": 2,
-   "taskId": "4e4365b61037b849ac0ec537103f4f80",
-   "state": "success",
-   "credits": 4.0,
-   "src_url_is_input": false,
-   "file": "img/2026-12-05/seongju-nemonamu/2_edit.jpg"
+   "taskId": null,
+   "state": "error",
+   "msg": "Credits insufficient : Your current balance isn’t enough to run this request. Please top up to continue."
   },
   {
    "n": 3,
    "taskId": null,
    "state": "error",
    "msg": "Credits insufficient : Your current balance isn’t enough to run this request. Please top up to continue."
+  },
+  {
+   "n": 4,
+   "taskId": null,
+   "state": "error",
+   "msg": "Credits insufficient : Your current balance isn’t enough to run this request. Please top up to continue."
+  },
+  {
+   "n": 5,
+   "taskId": null,
+   "state": "error",
+   "msg": "Credits insufficient : Your current balance isn’t enough to run this request. Please top up to continue."
+  },
+  {
+   "n": 6,
+   "taskId": null,
+   "state": "error",
+   "msg": "Credits insufficient : Your current balance isn’t enough to run this request. Please top up to continue."
+  },
+  {
+   "n": 7,
+   "taskId": null,
+   "state": "error",
+   "msg": "Credits insufficient : Your current balance isn’t enough to run this request. Please top up to continue."
+  },
+  {
+   "n": 8,
+   "taskId": null,
+   "state": "error",
+   "msg": "Credits insufficient : Your current balance isn’t enough to run this request. Please top up to continue."
+  },
+  {
+   "n": 9,
+   "taskId": null,
+   "state": "error",
+   "msg": "Credits insufficient : Your current balance isn’t enough to run this request. Please top up to continue."
+  },
+  {
+   "n": 10,
+   "taskId": null,
+   "state": "error",
+   "msg": "Credits insufficient : Your current balance isn’t enough to run this request. Please top up to continue."
+  },
+  {
+   "n": 11,
+   "taskId": null,
+   "state": "error",
+   "msg": "Credits insufficient : Your current balance isn’t enough to run this request. Please top up to continue."
+  },
+  {
+   "n": 12,
+   "taskId": null,
+   "state": "error",
+   "msg": "Credits insufficient : Your current balance isn’t enough to run this request. Please top up to continue."
   }
  ],
- "slug": "seongju-nemonamu"
+ "slug": "buan-oceanvillage104"
 }
