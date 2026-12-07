@@ -51,6 +51,8 @@ var AGES=["임신 중","0~6개월","7~12개월","13~24개월","3~4세","5~7세",
 
 /* ---------- 로고: 클래식 D + 기념일 로고 ---------- */
 var D_PATH="M26 22H52C70 22 77 31.5 77 49.5C77 67.5 70 77 52 77H26Z M43 36H51.5C56 36 58 38 58 42.5V56.5C58 61 56 63 51.5 63H43Z";
+/* 2026-12-07 시온님: 다꾸체험단 로고를 ㅊㅎ/ㅅㅅ 초성으로(이름은 그대로, 다꾸파트너스는 D 유지) */
+var CH_PATH="M29.9 21.3V26.6H21.4V31.4H29.2C29.2 35 27.3 38.5 20 39.5L22.6 44.2C27.9 43.2 31.2 40.9 32.8 37.7C34.5 40.9 37.8 43.2 43.1 44.2L45.7 39.5C38.4 38.5 36.5 35 36.5 31.4H44.4V26.6H35.9V21.3ZM67.2 31.1C61.8 31.1 57.8 34 57.8 38.2C57.8 42.3 61.8 45.2 67.2 45.2C72.7 45.2 76.7 42.3 76.7 38.2C76.7 34 72.7 31.1 67.2 31.1ZM67.2 36.1C69.1 36.1 70.6 36.6 70.6 38.2C70.6 39.7 69.1 40.2 67.2 40.2C65.3 40.2 63.9 39.7 63.9 38.2C63.9 36.6 65.3 36.1 67.2 36.1ZM64.3 20.7V24.8H55.7V29.7H78.7V24.8H70.3V20.7ZM29.9 59V63.9C29.9 68.5 27.7 73 20 74.5L22.8 79.3C27.8 78.1 31 75.7 32.9 72.5C34.8 75.7 38 78.1 43 79.3L45.8 74.5C38.1 73 35.9 68.5 35.9 63.9V59ZM64.1 59V63.9C64.1 68.5 61.9 73 54.2 74.5L57 79.3C62 78.1 65.2 75.7 67.1 72.5C69 75.7 72.2 78.1 77.2 79.3L80 74.5C72.3 73 70.1 68.5 70.1 63.9V59Z";
 var LOGO_BASE={bg:"#6a3fc8",fg:"#ffffff",deco:"",name:""};
 var LOGO_EVENTS=[
   {m1:1,d1:1,m2:1,d2:3,bg:"#111111",fg:"#ffd84d",deco:"spark",name:"Happy New Year ✨"},
@@ -83,7 +85,7 @@ var LOGO=LOGO_BASE;
 function logoSvg(size){
   var L=LOGO, deco=(L.deco&&DECO[L.deco])?DECO[L.deco](L.fg):"";
   var border=(String(L.bg).toLowerCase()==="#ffffff")?' stroke="#e5e5e5"':'';
-  return '<svg class="logo-mark" width="'+size+'" height="'+size+'" viewBox="0 0 100 100" aria-hidden="true"><rect x="0.5" y="0.5" width="99" height="99" rx="23" fill="'+L.bg+'"'+border+'/><path fill="'+L.fg+'" fill-rule="evenodd" d="'+D_PATH+'"/>'+deco+'</svg>';
+  return '<svg class="logo-mark" width="'+size+'" height="'+size+'" viewBox="0 0 100 100" aria-hidden="true"><rect x="0.5" y="0.5" width="99" height="99" rx="23" fill="'+L.bg+'"'+border+'/><path fill="'+L.fg+'"'+((typeof PMODE!=="undefined"&&PMODE)?' fill-rule="evenodd" d="'+D_PATH:' d="'+CH_PATH)+'"/>'+deco+'</svg>';
 }
 function setFavicon(){
   try{ var href="data:image/svg+xml,"+encodeURIComponent(logoSvg(64).replace(' class="logo-mark"','').replace('aria-hidden="true"','xmlns="http://www.w3.org/2000/svg"'));
