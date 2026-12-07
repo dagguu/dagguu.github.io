@@ -78,6 +78,12 @@ REF = {"dog": "https://raw.githubusercontent.com/dagguu/dagguu.github.io/insta/i
 WHO = {"dog": " Add one small fluffy cream-and-light-orange Pomeranian dog that looks exactly like the dog in the second reference image (same fur color, round fluffy face, small pointed ears, plumed tail); the dog sits or trots naturally in the scene at a realistic small size. Use the second image only for the dog; keep the place from the first image unchanged.",
        "kid": " Add one Korean child about 4 years old with short black hair, seen fully from behind (back of the head only), face completely hidden, never facing the camera, wearing simple casual kids clothes suited to the season.",
        "dad": " Add one Korean man in his 30s with short black hair, seen from behind or from the side, face not visible and never facing the camera, wearing a plain white or light shirt and casual pants."}
+# 2026-12-07 시온님 "숙소 영상에 어울리는 체험단 제품도 같이 (식탁 위·침대 위 등)": kie_prompts 항목 "prop": {"id": 체험단 item id, "img": 제품 사진 주소, "where": "on the dining table"} → 제품 사진을 참고 이미지로 같이 보내 그 자리에 자연스럽게 놓음
+PROPS = {int(x["n"]): x["prop"] for x in PL if isinstance(x.get("prop"), dict) and x["prop"].get("img")}
+def prop_txt(p, k):
+    return (f" Place the product shown in reference image {k} ({p.get('what') or 'the product'}) naturally {p.get('where') or 'on a table'}, at a realistic real-world size, as if the guest brought it and set it there."
+            " Copy its shape, colors and packaging from that image as closely as possible; do not invent extra text, logos or labels, and do not add any other products."
+            f" Use image {k} only for this product; keep the place, furniture and view from the first image exactly unchanged.")
 WHOS = {int(x["n"]): [w.strip() for w in str(x["who"]).split(",") if w.strip() in WHO] for x in PL if x.get("who")}
 def body(prompt, src, tm="day", n=0):
     if "woman" in prompt.lower(): prompt = prompt + HUMAN + ((" Outfit: " + OUTF[n]) if n in OUTF else OUTFIT)  # 사람 없는 프롬프트(바다 채우기 등)엔 안 붙임
@@ -85,6 +91,8 @@ def body(prompt, src, tm="day", n=0):
     for w in WHOS.get(n, []):
         prompt += WHO[w]
         if w in REF: refs.append(REF[w])
+    if n in PROPS:
+        refs.append(PROPS[n]["img"]); prompt += prop_txt(PROPS[n], ["second", "third", "fourth"][len(refs) - 1])
     if "winter tone" not in prompt: prompt = prompt + TONE_T.get(tm, TONE) + SNAP
     if TODAY[5:7] == "12" and "Christmas" not in prompt: prompt = prompt + XMAS
     if "9:16" not in prompt: prompt = prompt + SIZE

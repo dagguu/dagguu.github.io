@@ -11,6 +11,20 @@ SITE = "https://www.dagguu.com"
 e = lambda s: html.escape(str(s or ""), quote=True)
 GA = re.search(r"^GA = '(.*?)'  #", open(os.path.join(ROOT, "scripts", "gen_share.py"), encoding="utf-8").read(), re.M).group(1)
 d = json.load(open(os.path.join(ROOT, "data.json"), encoding="utf-8"))
+def reel_props(slug):
+    """2026-12-07 영상 속 체험단 제품: kie_prompts/<slug>.json 의 prop.id 중 지금 모집 중인 것만"""
+    f = os.path.join(ROOT, "scripts", "kie_prompts", slug + ".json")
+    if not os.path.exists(f): return []
+    by = {it["id"]: it for it in d.get("items", [])}
+    out = []
+    for x in json.load(open(f, encoding="utf-8")):
+        pid = (x.get("prop") or {}).get("id") if isinstance(x.get("prop"), dict) else None
+        it = by.get(pid)
+        if not it or it.get("closed") or any(o["id"] == pid for o in out): continue
+        if it.get("end") and it["end"] < TODAY_: continue
+        out.append({"id": pid, "name": it.get("name", ""), "img": it.get("image", ""), "benefit": it.get("benefit", "")[:60]})
+    return out
+TODAY_ = datetime.datetime.now(datetime.timezone(datetime.timedelta(hours=9))).strftime("%Y-%m-%d")
 TODAY = datetime.datetime.now(datetime.timezone(datetime.timedelta(hours=9))).strftime("%Y-%m-%d")
 THEME = {"인기": "요즘 인기 숙소", "신기한": "신기한 숙소", "감성": "감성 숙소"}
 
@@ -299,7 +313,10 @@ def build(P, allP):
                "thumbnailUrl": [f"{SITE}/v/{slug}.jpg"], "contentUrl": f"{SITE}/v/{slug}.mp4", "uploadDate": P["date"] + "T17:00:00+09:00",
                "publisher": {"@type": "Organization", "name": "다꾸체험단", "url": SITE}}
         vid = (f'<section class="sec"><h2>영상으로 둘러보기</h2><video src="/v/{slug}.mp4" poster="/v/{slug}.jpg" controls playsinline preload="none" style="width:100%;max-width:420px;border-radius:14px;display:block;margin:0 auto;background:#000" aria-label="{e(vname)}"></video>'
-               f'<p class="src">숙소 사진으로 만든 소개 영상이에요 (AI 연출 장면 포함).</p></section><script type="application/ld+json">{json.dumps(ldv, ensure_ascii=False)}</script>')
+               f'<p class="src">숙소 사진으로 만든 소개 영상이에요 (AI 연출 장면 포함).</p>' + "".join(
+                   (f'<h3 style="font-size:15px;margin:14px 0 8px">영상 속 제품</h3>' if i == 0 else "") +
+                   f'<a href="/s/{e(q["id"])}.html" style="display:flex;gap:10px;align-items:center;padding:8px;border:1px solid #eee;border-radius:12px;margin-bottom:6px;color:inherit;text-decoration:none"><img src="{e(q["img"])}" alt="" style="width:52px;height:52px;border-radius:8px;object-fit:cover" referrerpolicy="no-referrer"><span style="flex:1;font-size:13px;line-height:1.4"><b>{e(q["name"])}</b><br><small style="color:#888">체험단 모집 중 · 자세히 보기 ›</small></span></a>'
+                   for i, q in enumerate(reel_props(slug))) + '<p class="src">영상 속 제품은 AI 로 연출해 넣은 것이며 숙소에서 제공하는 물건이 아니에요.</p>' * bool(reel_props(slug)) + f'</section><script type="application/ld+json">{json.dumps(ldv, ensure_ascii=False)}</script>')
     bar = f'<div class="bar"><a href="{e(u)}" target="_blank" rel="noopener noreferrer sponsored" id="go">객실·가격 보기</a></div>' if u else ""
     out = head(title, desc, canon, (SITE + "/images/og/m-" + slug + ".jpg" if os.path.exists("images/og/m-" + slug + ".jpg") else cov["src"])) + f'<script type="application/ld+json">{json.dumps(ld, ensure_ascii=False)}</script></head><body><div class="w">{TOP}' + f'''
 <section class="cov"><img src="{e(cov["src"])}" alt="{e(kw)} {e(cov.get("cap",""))}" referrerpolicy="no-referrer">{rbadge(camp_end(P))}<div class="tx"><small>No.{e(P.get("no",""))} · {e(THEME.get(P.get("theme"), "감성숙소 추천"))} · {e(P["area"])}</small><h1>{e(P["h1"][0])}<br>{e(P["h1"][1])}</h1></div></section>
@@ -337,6 +354,8 @@ if __name__ == "__main__":
         if not os.path.exists(os.path.join(ROOT, "v", x["slug"] + ".mp4")): continue
         r = {"slug": x["slug"], "no": x["no"], "name": "", "q": x.get("q", ""), "area": x["area"], "h": x["tl"], "campEnd": x.get("campEnd", ""),
              "v": "/v/" + x["slug"] + ".mp4", "img": "/v/" + x["slug"] + ".jpg"}
+        pp = reel_props(x["slug"])
+        if pp: r["props"] = [{"id": q["id"], "name": q["name"], "img": q["img"]} for q in pp]
         m, c = MRT.get(x["slug"]) or {}, CPP.get(x["slug"]) or {}
         opts = []
         PP = next((Q for Q in allP if Q["slug"] == x["slug"]), {})

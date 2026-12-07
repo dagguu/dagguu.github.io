@@ -1279,6 +1279,9 @@ function rfAds(){
   return out;
 }
 function rfWon(v){ var n=typeof v==="number"?v:parseInt(String(v||"").replace(/[^0-9]/g,""),10); return n?n.toLocaleString("ko-KR")+"원":""; }
+// 2026-12-07 시온님: 영상 속 체험단 제품(소품) 칩 → 사이트 상세(#/item)
+function rfProps(x){ var ps=(x.props||[]).slice(0,2); if(!ps.length) return "";
+  return '<div class="rfprops">'+ps.map(function(q){ return '<a class="rfprop" href="#/item?id='+encodeURIComponent(q.id)+'" onclick="try{gtag(\'event\',\'reel_prop_click\',{id:\''+esc(q.id)+'\'})}catch(e){}"><img src="'+esc(q.img)+'" alt="" loading="lazy" referrerpolicy="no-referrer"><span><small>영상 속 제품 · 체험단</small><b>'+esc(q.name)+'</b></span><i>›</i></a>'; }).join("")+'</div>'; }
 function rfReelSlide(x,i){
   var dl=x.campEnd?Math.round((Date.parse(x.campEnd+"T00:00:00+09:00")-Date.parse(ymd(today())+"T00:00:00+09:00"))/864e5):-1, ed=x.campEnd?new Date(x.campEnd+"T00:00:00+09:00"):null;
   var badge=dl>=0?(ed.getMonth()+1)+'/'+ed.getDate()+'('+"일월화수목금토"[ed.getDay()]+')까지 체험단 모집':'감성숙소 추천 ['+String(x.no||"").padStart(3,"0")+']';
@@ -1290,7 +1293,7 @@ function rfReelSlide(x,i){
   return '<section class="rfs" data-i="'+i+'"><video playsinline loop preload="none" poster="'+esc(x.img)+'" data-src="'+esc(x.v)+'"></video><div class="rfshade"></div>'+
     '<div class="rfbot"><em class="rfbadge'+(dl>=0?' hot':'')+'">'+esc(badge)+'</em>'+
     '<div class="rfti"><a href="/m/'+esc(x.slug)+'.html" data-rlgo="'+esc(x.slug)+'"><b>'+esc(stNm(x))+' ›</b>'+(x.name?'<small>'+esc((x.h||[]).join(" "))+'</small>':'')+'</a><button class="rfsh" data-rfshare="'+esc(x.slug)+'" aria-label="공유하기"><svg viewBox="0 0 24 24" width="18" height="18"><path d="'+I.share+'" fill="none" stroke="currentColor" stroke-width="1.8"/></svg></button></div>'+
-    '<div class="rfpick"><img src="/icons/icon-192.png" alt=""><span>다꾸 님이 추천해요!</span><em>다꾸 PICK ✓</em></div>'+card+'</div><div class="rfbar"><i></i></div></section>';
+    '<div class="rfpick"><img src="/icons/icon-192.png" alt=""><span>다꾸 님이 추천해요!</span><em>다꾸 PICK ✓</em></div>'+rfProps(x)+card+'</div><div class="rfbar"><i></i></div></section>';
 }
 function rfGold3(xs){
   var img=String(xs[0].img).replace("492x492ex","1000x1000ex");

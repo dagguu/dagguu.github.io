@@ -18,7 +18,9 @@ TAIL_P = " Keep the exact same Korean person from the image with the same face, 
 WHO_T = {"dog": " Keep the same small fluffy cream Pomeranian dog from the image; it moves naturally and gently (tail wagging, sniffing, trotting a few steps), stays the same size and look.",
          "kid": " Keep the same Korean child from the image seen from behind; the child never turns toward the camera, face never visible, moves naturally (walking, looking around).",
          "dad": " Keep the same Korean man from the image seen from behind or side; he never turns toward the camera, face never visible."}
+PROP_T = " Keep the same product on the same spot exactly as in the image - same shape, colors and packaging, no new text or logos; it does not move or change."  # 2026-12-07 체험단 제품 소품
 def who_tail(k):
+    if isinstance(k.get("prop"), dict) and k["prop"].get("img"): return who_tail({x: v for x, v in k.items() if x != "prop"}) + PROP_T
     ws = [w.strip() for w in str(k.get("who") or "").split(",") if w.strip() in WHO_T]
     if k.get("people"):
         base = TAIL_P.replace("(long white skirt)", "(" + k["outfit"] + ")") if k.get("outfit") else TAIL_P
