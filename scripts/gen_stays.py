@@ -269,7 +269,11 @@ def build(P, allP):
     u = link_of(P)
     mm, dd = int(P["date"][5:7]), int(P["date"][8:10])
     pts = "".join(f'<div><i>{e(a)}</i><span><b>{e(b)}</b>{e(c)}</span></div>' for a, b, c in P.get("points", []))
-    gal = "".join(f'<figure><img src="{e(x["src"])}" alt="{e(P["name"])} {e(x.get("cap",""))}" loading="lazy" referrerpolicy="no-referrer"><figcaption>{e(x.get("cap",""))}</figcaption></figure>' for x in ph[1:])
+    # 2026-12-07 시온님 "네이버 이미지·동영상 검색": 사진 설명은 이름 대신 "지역 + 숙소 유형 + 장면", 릴스 영상이 있으면 VideoObject·영상 칸·영상 사이트맵
+    _ar = re.sub(r"\(.*?\)", "", P.get("area", "")).split()
+    city = (_ar[0] if _ar[-1].endswith("구") and len(_ar) > 1 else _ar[-1]) if _ar else ""
+    kw = (city + " " + P.get("type", "숙소")).strip()
+    gal = "".join(f'<figure><img src="{e(x["src"])}" alt="{e(kw)} {e(x.get("cap",""))}" loading="lazy" referrerpolicy="no-referrer"><figcaption>{e(x.get("cap",""))}</figcaption></figure>' for x in ph[1:])
     inf = "".join(f'<tr><th>{e(a)}</th><td>{e(b)}</td></tr>' for a, b in P.get("info", []))
     fit = "".join(f'<span>{e(x)}</span>' for x in P.get("fit", []))
     guide = "".join(f'<section class="sec"><h2>{e(g["h"])}</h2>' + "".join(f"<p>{e(t)}</p>" for t in g["p"]) + "</section>" for g in P.get("guide", []))
@@ -288,14 +292,23 @@ def build(P, allP):
     ld = {"@context": "https://schema.org", "@type": "Article", "headline": " ".join(P["h1"]), "datePublished": P["date"], "image": [x["src"] for x in ph[:3]],
           "about": {"@type": "LodgingBusiness", "address": next((b for a, b in P.get("info", []) if a == "주소"), P["area"])},
           "publisher": {"@type": "Organization", "name": "다꾸체험단", "url": SITE}}
+    vid = ""
+    if os.path.exists(os.path.join(ROOT, "v", slug + ".mp4")):
+        vname = f'{kw} 영상 · {" ".join(P["h1"])}'
+        ldv = {"@context": "https://schema.org", "@type": "VideoObject", "name": vname, "description": desc,
+               "thumbnailUrl": [f"{SITE}/v/{slug}.jpg"], "contentUrl": f"{SITE}/v/{slug}.mp4", "uploadDate": P["date"] + "T17:00:00+09:00",
+               "publisher": {"@type": "Organization", "name": "다꾸체험단", "url": SITE}}
+        vid = (f'<section class="sec"><h2>영상으로 둘러보기</h2><video src="/v/{slug}.mp4" poster="/v/{slug}.jpg" controls playsinline preload="none" style="width:100%;max-width:420px;border-radius:14px;display:block;margin:0 auto;background:#000" aria-label="{e(vname)}"></video>'
+               f'<p class="src">숙소 사진으로 만든 소개 영상이에요 (AI 연출 장면 포함).</p></section><script type="application/ld+json">{json.dumps(ldv, ensure_ascii=False)}</script>')
     bar = f'<div class="bar"><a href="{e(u)}" target="_blank" rel="noopener noreferrer sponsored" id="go">객실·가격 보기</a></div>' if u else ""
     out = head(title, desc, canon, (SITE + "/images/og/m-" + slug + ".jpg" if os.path.exists("images/og/m-" + slug + ".jpg") else cov["src"])) + f'<script type="application/ld+json">{json.dumps(ld, ensure_ascii=False)}</script></head><body><div class="w">{TOP}' + f'''
-<section class="cov"><img src="{e(cov["src"])}" alt="{e(P["name"])}" referrerpolicy="no-referrer">{rbadge(camp_end(P))}<div class="tx"><small>No.{e(P.get("no",""))} · {e(THEME.get(P.get("theme"), "감성숙소 추천"))} · {e(P["area"])}</small><h1>{e(P["h1"][0])}<br>{e(P["h1"][1])}</h1></div></section>
+<section class="cov"><img src="{e(cov["src"])}" alt="{e(kw)} {e(cov.get("cap",""))}" referrerpolicy="no-referrer">{rbadge(camp_end(P))}<div class="tx"><small>No.{e(P.get("no",""))} · {e(THEME.get(P.get("theme"), "감성숙소 추천"))} · {e(P["area"])}</small><h1>{e(P["h1"][0])}<br>{e(P["h1"][1])}</h1></div></section>
 <p class="lead">{e(P["lead"])}</p>
 {stay_camp(P)}
 {deal_box(P)}
 <div class="pts">{pts}</div>
 <section class="gal"><h2>공간 둘러보기</h2>{gal}<p class="src">사진: 쿠팡트래블 숙소 정보</p></section>
+{vid}
 <section class="sec"><h2>기본 정보</h2><table class="inf">{inf}</table></section>
 {map_box(P)}
 {('<section class="sec"><h2>이런 여행에 어울려요</h2><div class="fit">'+fit+'</div></section>') if fit else ""}
@@ -366,9 +379,16 @@ if __name__ == "__main__":
     sm = os.path.join(ROOT, "sitemap.xml")
     if os.path.exists(sm):
         s = open(sm, encoding="utf-8").read()
-        add = "".join(f"<url><loc>{SITE}/m/{x['slug']}.html</loc><lastmod>{x['date']}</lastmod></url>" for x in done if f"/m/{x['slug']}.html" not in s)
+        def _v(x):
+            if not os.path.exists(os.path.join(ROOT, "v", x["slug"] + ".mp4")): return ""
+            t = x["t"].replace("&", "&amp;").replace("<", "")
+            return (f"<video:video><video:thumbnail_loc>{SITE}/v/{x['slug']}.jpg</video:thumbnail_loc><video:title>{t}</video:title>"
+                    f"<video:description>{x['area']} {t}</video:description><video:content_loc>{SITE}/v/{x['slug']}.mp4</video:content_loc>"
+                    f"<video:publication_date>{x['date']}T17:00:00+09:00</video:publication_date></video:video>")
+        add = "".join(f"<url><loc>{SITE}/m/{x['slug']}.html</loc><lastmod>{x['date']}</lastmod>{_v(x)}</url>" for x in done if f"/m/{x['slug']}.html" not in s)
+        if "xmlns:video" not in s: s = s.replace('xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"', 'xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:video="http://www.google.com/schemas/sitemap-video/1.1"', 1)
         if done and f"{SITE}/m/<" not in s: add = f"<url><loc>{SITE}/m/</loc></url>" + add
-        if add: open(sm, "w", encoding="utf-8").write(s.replace("</urlset>", add + "</urlset>"))
+        open(sm, "w", encoding="utf-8").write(s.replace("</urlset>", add + "</urlset>"))
     # 홈 인트로 사진 + 오늘의 감성숙소(슬라이드·띠 배너·팝업용)를 index.html 에 직접 넣는다(2026-10-25 시온님: 인트로 글씨는 그대로, 사진만 감성숙소로)
     ix = os.path.join(ROOT, "index.html")
     if done and os.path.exists(ix):
