@@ -81,9 +81,9 @@ WHO = {"dog": " Add one small fluffy cream-and-light-orange Pomeranian dog that 
 # 2026-12-07 시온님 "숙소 영상에 어울리는 체험단 제품도 같이 (식탁 위·침대 위 등)": kie_prompts 항목 "prop": {"id": 체험단 item id, "img": 제품 사진 주소, "where": "on the dining table"} → 제품 사진을 참고 이미지로 같이 보내 그 자리에 자연스럽게 놓음
 PROPS = {int(x["n"]): x["prop"] for x in PL if isinstance(x.get("prop"), dict) and x["prop"].get("img")}
 def prop_txt(p, k):
-    return (f" Place the product shown in reference image {k} ({p.get('what') or 'the product'}) naturally {p.get('where') or 'on a table'}, at a realistic real-world size, as if the guest brought it and set it there."
+    return (f" Place the product shown in the {k} reference image ({p.get('what') or 'the product'}) naturally {p.get('where') or 'on a table'}, at a realistic real-world size, as if the guest brought it and set it there."
             " Copy its shape, colors and packaging from that image as closely as possible; do not invent extra text, logos or labels, and do not add any other products."
-            f" Use image {k} only for this product; keep the place, furniture and view from the first image exactly unchanged.")
+            f" Use the {k} image only for this product; keep the place, furniture and view from the first image exactly unchanged.")
 WHOS = {int(x["n"]): [w.strip() for w in str(x["who"]).split(",") if w.strip() in WHO] for x in PL if x.get("who")}
 def body(prompt, src, tm="day", n=0):
     if "woman" in prompt.lower(): prompt = prompt + HUMAN + ((" Outfit: " + OUTF[n]) if n in OUTF else OUTFIT)  # 사람 없는 프롬프트(바다 채우기 등)엔 안 붙임
