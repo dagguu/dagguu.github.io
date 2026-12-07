@@ -88,6 +88,10 @@ def build(P):
     # 쿠팡 링크: 모집 중(또는 기록) 체험단의 수익 링크
     by_pid = [it for it in items if pid_of(it) in set(map(str, P.get("pids", []))) and (it.get("infUrl") or it.get("viewUrl"))]
     cpu = (by_pid[0].get("infUrl") or by_pid[0].get("viewUrl")) if by_pid else P.get("cpLink", "")
+    if not cpu:
+        mm = [it for it in camps if it.get("infUrl") or it.get("viewUrl")]
+        if mm: cpu = mm[0].get("infUrl") or mm[0].get("viewUrl")
+    if cpu and not P.get("cpLink") and not by_pid: P = dict(P, cpLink=cpu)
     b = f'<p class="bc"><a href="/">홈</a> › <a href="/i/">제품 정보</a> › {e(CATN.get(P.get("cat"), ""))}</p>'
     b += (f'<div class="hero"><img src="{e(P["img"])}" alt="{e(P["name"])}" referrerpolicy="no-referrer"><div><small>{e(P.get("brand"))} · {e(P.get("kind"))}</small>'
           f'<h1>{e(P["name"])}</h1><div class="mdl">모델명 {e(P.get("model"))}{(" (" + e(P.get("model","").replace(" ","")) + ")") if " " in P.get("model","") else ""}</div></div></div>')
@@ -110,10 +114,13 @@ def build(P):
         b += (f'<h2>가격</h2><div class="price"><span><b>{won(P["price"])}</b>{"<span class=rk>로켓배송</span>" if P.get("rocket") else ""}'
               f'<small>쿠팡 판매가 · {md(P.get("priceAt"))} 조회 기준, 바뀔 수 있어요</small></span>'
               f'<a href="{e(cpu)}" target="_blank" rel="noopener noreferrer sponsored" onclick="try{{gtag(\'event\',\'coupang_click\',{{place:\'product\'}})}}catch(e){{}}">제품 상세 보기 ↗</a></div>')
+    elif cpu:
+        b += (f'<h2>가격</h2><div class="price"><span><b style="font-size:15px">쿠팡 검색 결과</b><small>같은 이름으로 검색한 결과예요. 구성·가격은 판매처마다 달라요</small></span>'
+              f'<a href="{e(cpu)}" target="_blank" rel="noopener noreferrer sponsored" onclick="try{{gtag(\'event\',\'coupang_click\',{{place:\'product\'}})}}catch(e){{}}">검색 결과 보기 ↗</a></div>')
     if P.get("who"): b += '<h2>이런 분이 찾아요</h2><ul>' + "".join(f"<li>{e(x)}</li>" for x in P["who"]) + "</ul>"
     if P.get("tips"): b += '<h2>쓸 때 알아 두면 좋아요</h2><ul>' + "".join(f"<li>{e(x)}</li>" for x in P["tips"]) + "</ul>"
     if P.get("history"):
-        b += '<h2>지난 체험단 기록</h2><table>' + "".join(f'<tr><th>{md(s)}~{md(t)}</th><td>{e(site)} · {e(ch)} · {e(note)}</td></tr>' for s, t, site, ch, note in P["history"]) + '</table>'
+        b += '<h2>지난 체험단 기록</h2><table>' + "".join(f'<tr><th>{md(s)}~{md(t)}</th><td>{e(" · ".join(x for x in (site, ch, note) if x))}</td></tr>' for s, t, site, ch, note in P["history"]) + '</table>'
     if P.get("faq"): b += '<h2>자주 묻는 질문</h2>' + "".join(f'<details><summary>{e(q)}</summary><p>{e(a)}</p></details>' for q, a in P["faq"])
     sim = [it for it in items if live(it) and it.get("cat") == P.get("cat") and it not in camps][:6]
     if sim:
