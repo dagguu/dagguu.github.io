@@ -53,6 +53,14 @@ def ch_of(it):
 BAD_SIGUN = {"중구", "동구", "서구", "남구", "북구", "부산진구"}
 
 GA = '<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}(function(){var me=0;try{var q=location.search;if(/[?&]me=1/.test(q))localStorage.setItem("dakku-me","1");if(/[?&]me=0/.test(q))localStorage.removeItem("dakku-me");me=localStorage.getItem("dakku-me")==="1";}catch(e){}window.DAKKU_ME=me;if(me){window["ga-disable-G-NK2TCS1QHH"]=true;return;}var s=document.createElement("script");s.async=1;s.src="https://www.googletagmanager.com/gtag/js?id=G-NK2TCS1QHH";document.head.appendChild(s);gtag("js",new Date());gtag("config","G-NK2TCS1QHH");(function(c,l,a,r,i,t,y){c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);})(window,document,"clarity","script","yzkdp7btul");})();</script>'  # 구글 애널리틱스·클래리티(2026-10-18), ?me=1 로 들어온 기기(시온님)는 안 셈
+_PRODS = [json.load(open(_f, encoding="utf-8")) for _f in sorted(__import__("glob").glob(os.path.join(os.path.dirname(os.path.abspath(__file__)), "products", "*.json")))]
+def prod_of(it):
+    """체험단 → 제품 정보 페이지 slug (scripts/products/*.json 의 pids·match)"""
+    _m = re.search(r"/products/(\d+)", it.get("cpUrl") or ""); _pid = str(it.get("coupangPid") or (_m.group(1) if _m else ""))
+    _nm = (it.get("name") or "").replace(" ", "")
+    for P in _PRODS:
+        if _pid and _pid in map(str, P.get("pids", [])) or any(k.replace(" ", "") in _nm for k in P.get("match", []) if k): return P["slug"]
+    return ""
 def has_pay(it, w): return w in (it.get("pay") or []) or {"payback": "페이백", "review": "구매평"}[w] in str(it.get("benefit") or "")
 def reset(name):
     p = os.path.join(ROOT, name)
@@ -301,6 +309,9 @@ for it in items:
     _mv = BYID.get(it["id"] + "b") if not it["id"].endswith("b") else None
     if _mv:  # 2026-12-01 id 겹침 고침: 이 주소에 있던 체험단이 …b 로 옮겨감 (검색 결과 제목이 옛 체험단일 수 있음)
         body += f'<a class="dmoved" href="/s/{e(_mv["id"])}.html" style="display:block;margin:10px 0 0;padding:11px 14px;border-radius:12px;background:#f4f0ff;color:#3a1670;font-size:13.5px;line-height:1.5;text-decoration:none">🔎 혹시 <b>{e(_mv.get("name") or "")}</b> 체험단을 찾으셨나요? 그 체험단은 새 주소로 옮겼어요 ›</a>'
+    _pg = prod_of(it)
+    if _pg:  # 2026-12-07 제품 정보 페이지(i/, 마감 뒤에도 남음)로 연결
+        body += f'<a class="dmoved" href="/i/{e(_pg)}.html" style="display:block;margin:10px 0 0;padding:11px 14px;border-radius:12px;background:#f6f6f8;color:#333;font-size:13.5px;line-height:1.5;text-decoration:none">📦 이 제품 정보·가격·지난 체험단 기록 보기 ›</a>'
     if not endd:
         body += '<div class="dper"><div class="dpt"><b>모집 기간</b><span>상시 모집</span></div></div>'
     else:
@@ -490,6 +501,7 @@ try:
     subprocess.run([_s.executable, os.path.join(os.path.dirname(os.path.abspath(__file__)), "gen_picks.py")], check=False)  # 추천 모음 p/ (2026-10-20)
     subprocess.run([_s.executable, os.path.join(os.path.dirname(os.path.abspath(__file__)), "gen_rank.py")], check=False)
     subprocess.run([_s.executable, os.path.join(os.path.dirname(os.path.abspath(__file__)), "gen_stays.py")], check=False)
+    subprocess.run([_s.executable, os.path.join(os.path.dirname(os.path.abspath(__file__)), "gen_products.py")], check=False)  # 제품 정보 i/ (2026-12-07)
     subprocess.run([_s.executable, os.path.join(os.path.dirname(os.path.abspath(__file__)), "gen_deals.py")], check=False)  # 다꾸 숙박 특가 d/ (2026-11-06)
     subprocess.run([_s.executable, os.path.join(os.path.dirname(os.path.abspath(__file__)), "split_data.py")], check=False)  # 첫 화면용 data-live.json / 예전 마감 data-past.json (2026-10-27)
     subprocess.run([_s.executable, os.path.join(os.path.dirname(os.path.abspath(__file__)), "add_mv.py")], check=False)  # 매거진 조회수 (2026-10-25)  # 국내숙소추천 매거진 m/ (2026-10-24)  # 공구 탭 테마 랭킹 rank.json (2026-10-23)
