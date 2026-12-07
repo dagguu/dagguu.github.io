@@ -74,6 +74,20 @@ def open_cat(cat="baby", q="", n=6):
     L.sort(key=lambda it: -worth(it))
     return L[:n]
 
+
+# 2026-12-07 시온님 "사람들이 제품명·제품코드로 찾으니까 꼭 넣고 네이버 검색에 반영되게": 상품명에서 브랜드·모델명(예: WH-1000XM6, KAEP-6520)을 뽑는다
+MODEL_RE = re.compile(r"(?<![A-Za-z0-9])([A-Za-z]{1,6}[- ]?\d{2,}[A-Za-z0-9-]*|\d{2,}[A-Za-z]{1,4}\d*[A-Za-z0-9-]*)(?![A-Za-z0-9])")
+MODEL_BAD = re.compile(r"^(\d+(ml|l|kg|g|mm|cm|m|w|v|p|ea|gb|tb|hz|mah|인치)?|[a-z]{1,2}\d{1,2}|(no|vol|ver|type|size|pcs|set)\d*)$", re.I)
+def models_of(name):
+    nm = re.sub(r"\[[^\]]*\]|\([^)]*\)", " ", name or "")
+    brand = nm.strip().split(" ")[0].strip(",") if nm.strip() else ""
+    out = []
+    for m in MODEL_RE.findall(nm):
+        m = m.strip("-").replace(" ", "-")
+        if len(m) < 4 or MODEL_BAD.match(m) or not re.search(r"\d", m) or not re.search(r"[A-Za-z]", m): continue
+        if m.upper() not in [x.upper() for x in out]: out.append(m.upper())
+    return brand, out
+
 def card(x):
     img = x["img"]
     return (f'<a class="pc" href="{e(x["url"])}" target="_blank" rel="noopener noreferrer sponsored" data-k="{e(x["kind"])}" data-p="{e(str(x.get("pid") or ""))}">'
@@ -101,6 +115,18 @@ def build(path):
                 f'<a class="more" href="/#/list?cat={e(C.get("cat", "baby"))}">{e(C.get("more", "체험단 더 보기"))}</a></section>')
     faq = [tuple(x) for x in P.get("faq", [])] + [("가격은 정확한가요?", f"이 페이지의 가격은 {mm}월 {dd}일 쿠팡 검색 기준이에요. 할인·품절에 따라 바뀌니 구매 전에 쿠팡 화면에서 꼭 확인해 주세요.")]
     faqh = '<section class="faq"><h2>자주 묻는 질문</h2>' + "".join(f"<details><summary>{e(q)}</summary><p>{e(a)}</p></details>" for q, a in faq) + "</section>"
+    allx = []; [allx.append(x) for s_ in secs for x in s_["items"] if x.get("pid") not in [y.get("pid") for y in allx]]
+    mrows, kws = [], list(P.get("keywords") or [])
+    for x in allx:
+        b, ms = models_of(x["name"])
+        for m in ms:
+            vs = [m] + ([m.replace("-", "")] if "-" in m else [])
+            mrows.append((b, m, x)); kws += [f"{b} {m}", m] + vs[1:]
+    kws = list(dict.fromkeys(k for k in kws if k))[:40]
+    models = ("<section class=\"faq mdl\"><h2>이 글에 나온 제품 모델명</h2><p style=\"font-size:13px;color:#8a8999;margin:0 0 8px\">브랜드와 모델명으로 찾아오신 분을 위해 모았어요. 누르면 해당 상품으로 가요.</p><ul style=\"margin:0;padding-left:18px;font-size:14px;line-height:1.9\">"
+              + "".join(f'<li><a href="{e(x["url"])}" target="_blank" rel="noopener noreferrer sponsored">{e(b)} {e(m)}</a>' + (f' <span style="color:#aaa">({e(m.replace("-", ""))})</span>' if "-" in m else "") + f' · <span style="color:#8a8999">{e(x["name"])}</span></li>' for b, m, x in mrows)
+              + "</ul></section>") if mrows else ""
+    ld_items = {"@context": "https://schema.org", "@type": "ItemList", "name": P["h1"][0], "itemListElement": [{"@type": "ListItem", "position": i + 1, "name": x["name"]} for i, x in enumerate(allx[:30])]}
     ld = {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in faq]}
     tips = "".join(f'<li>{e(a)} <b>{e(b)}</b> · {e(c)}</li>' for a, b, c in P.get("tips", []))
     guide = "".join(f'<section class="tips gd"><h2>{e(g["h"])}</h2>' + "".join(f"<p>{e(t)}</p>" for t in g["p"]) + "</section>" for g in P.get("guide", []))
@@ -123,10 +149,10 @@ def build(path):
     out = f'''<!doctype html>
 <html lang="ko"><head><meta charset="utf-8">{GA}
 <meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no">
-<title>{e(title)}</title><meta name="description" content="{e(desc)}"><meta name="robots" content="index,follow"><link rel="canonical" href="{e(canon)}">
+<title>{e(title)}</title><meta name="description" content="{e(desc)}"><meta name="robots" content="index,follow"><link rel="canonical" href="{e(canon)}">{('<meta name="keywords" content="' + e(", ".join(kws)) + '">') if kws else ""}
 <meta property="og:type" content="article"><meta property="og:site_name" content="다꾸체험단"><meta property="og:title" content="{e(title)}"><meta property="og:description" content="{e(desc)}"><meta property="og:url" content="{e(canon)}"><meta property="og:image" content="{e(ogimg)}">{ogwh}<meta name="twitter:card" content="summary_large_image"><meta name="twitter:image" content="{e(ogimg)}">
 <link rel="icon" href="/icons/icon-192.png"><link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
-<style>{CSS}{NOTION_CSS if NOTION else ""}</style><script type="application/ld+json">{json.dumps(ld, ensure_ascii=False)}</script>
+<style>{CSS}{NOTION_CSS if NOTION else ""}</style><script type="application/ld+json">{json.dumps(ld, ensure_ascii=False)}</script><script type="application/ld+json">{json.dumps(ld_items, ensure_ascii=False)}</script>
 </head><body><div class="w">
 <p class="disc">이 페이지는 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.</p>
 <header><span class="hl"><button class="bk" type="button" aria-label="뒤로 가기" onclick="if(history.length>1&&document.referrer)history.back();else location.href='/'">‹</button><a class="logo" href="/">다꾸<i>체험단</i></a></span><a class="app" href="/">체험단 보러가기 ›</a></header>
@@ -139,6 +165,7 @@ def build(path):
 {guide}
 <p class="note">상품은 {mm}월 {dd}일 쿠팡 검색 결과에서 분류별로 골랐어요. 순위나 품질 평가가 아니며, 가격·배송은 쿠팡 화면을 기준으로 해 주세요.</p>
 {camp}
+{models}
 {faqh}
 {more_links(slug)}
 <footer>다꾸체험단 · 전국 체험단을 한눈에<br><a href="/">www.dagguu.com</a><br>{e(bizl)}</footer>
