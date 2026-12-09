@@ -1545,13 +1545,16 @@
   /* ---------- ⑬ 바잇미 느낌 전체 손질 (2026-11-13 시온님 "응 그렇게해줘") ----------
      맨 위 띠배너 밝은 노랑 + ✕(오늘 하루 숨김), 상단 글자 메뉴 굵고 크게·고른 칸 밑줄, 상품 카드 사진 정사각형·이름 2줄(상품명 뒤 검색어 꼬리는 화면에서만 뗌)·가격 크게,
      상세·장바구니 버튼 보라 둥글게. 카페24 상품명(검색용)은 그대로 둔다. */
-  /* 2026-12-09 시온님 "다꾸키즈 로고도 바꿔줘 ㄷㄲ / ㅋㅈ 이렇게": 상단 글자 로고를 두 줄 자음 로고로(스킨 header 의 span.dk-logo 를 화면에서 바꿈) */
+  /* 2026-12-09 시온님 "다꾸키즈 로고도 바꿔줘" → "다꾸체험단 로고랑 디자인 똑같게": 보라 둥근 네모(흰 ㄷㄲ/ㅋㅈ) + 굵은 검정 "다꾸키즈"(다꾸체험단 appbar 로고와 같은 모양) */
+  var KLOGO_D = "M23.98 36.65V40.84H43.75V36.65H29.33V28.00H43.52V23.81H23.98Z M53.97 23.88V28.07H60.50V40.80H65.71V23.88ZM67.00 23.88V28.07H72.74V40.80H77.99V23.88Z M24.54 58.51V62.70H38.73V66.07L23.62 66.66L24.21 71.15L38.73 70.13V76.10H44.08V58.51Z M56.28 58.51V62.70H63.54V62.84C63.54 66.99 61.52 70.95 55.12 72.31L57.53 76.33C61.85 75.24 64.62 73.00 66.18 70.00C67.73 73.00 70.50 75.24 74.82 76.33L77.23 72.31C70.83 70.95 68.82 66.99 68.82 62.84V62.70H76.34V58.51Z";
+  function klogoSvg(n){ return "<svg width='" + n + "' height='" + n + "' viewBox='0 0 100 100' aria-hidden='true' style='flex:0 0 auto;display:block'><rect x='.5' y='.5' width='99' height='99' rx='23' fill='#6a3fc8'/><path fill='#fff' d='" + KLOGO_D + "'/></svg>"; }
   function logoFix(){
     var ls = document.querySelectorAll(".dk-logo"); if (!ls.length) return;
     if (!document.getElementById("dk-logo2-css")) { var st = document.createElement("style"); st.id = "dk-logo2-css";
-      st.textContent = ".dk-logo.dk-l2{display:inline-flex!important;flex-direction:column;align-items:flex-start;font-size:26px!important;font-weight:900!important;line-height:1!important;letter-spacing:3px!important;gap:1px;color:#2a1b55!important;vertical-align:middle}.dk-logo.dk-l2 i{font-style:normal;display:block}.dk-logo.dk-l2 i+i{color:#6a3fc8}@media (max-width:1024px){html body .dk-logo.dk-l2{font-size:22px!important}}";
+      st.textContent = "html body .dk-logo.dk-l2{display:inline-flex!important;align-items:center;gap:8px;font-size:24px!important;font-weight:900!important;letter-spacing:-.04em!important;color:#111!important;line-height:1!important;vertical-align:middle}html body .dk-logo.dk-l2 svg{width:30px;height:30px}@media (max-width:1024px){html body .dk-logo.dk-l2{font-size:20px!important;gap:7px}html body .dk-logo.dk-l2 svg{width:26px;height:26px}}";
       document.head.appendChild(st); }
-    for (var i = 0; i < ls.length; i++) { var l = ls[i]; if (l.classList.contains("dk-l2")) continue; l.classList.add("dk-l2"); l.setAttribute("aria-label", "다꾸키즈"); l.innerHTML = "<i>ㄷㄲ</i><i>ㅋㅈ</i>"; }
+    for (var i = 0; i < ls.length; i++) { var l = ls[i]; if (l.classList.contains("dk-l2")) continue; l.classList.add("dk-l2"); l.setAttribute("aria-label", "다꾸키즈"); l.innerHTML = klogoSvg(30) + "<b style='font-weight:900'>다꾸키즈</b>"; }
+    try { var href = "data:image/svg+xml," + encodeURIComponent(klogoSvg(64).replace("aria-hidden='true'", "xmlns='http://www.w3.org/2000/svg'")); var fl = document.querySelectorAll("link[rel~='icon']"); if (fl.length) for (var k = 0; k < fl.length; k++) fl[k].href = href; else { var ln = document.createElement("link"); ln.rel = "icon"; ln.href = href; document.head.appendChild(ln); } } catch (e) {}
   }
   function bmStyle(){
     if (!document.getElementById("dk-bms-css")) {
