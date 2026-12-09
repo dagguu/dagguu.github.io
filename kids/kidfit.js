@@ -1972,7 +1972,7 @@
         if (CFX(x)) { var pim = document.getElementById("dkx-pim"); if (x.img) pim.src = x.img; else { var sp = document.createElement("span"); sp.style.cssText = "width:96px;height:96px;flex:0 0 96px;background:linear-gradient(135deg,#f3ecff,#ffe3f1);display:flex;align-items:center;justify-content:center;font-size:46px"; sp.textContent = "☕"; pim.parentNode.replaceChild(sp, pim); } } else api(x.q, x.no).then(function(p){ if (!p) return; document.getElementById("dkx-pim").src = p.list_image || p.detail_image; if (!x.brand) document.getElementById("dkx-pb").textContent = pbrand(p); document.getElementById("dkx-pt").textContent = title(x, p); });
         if (document.getElementById("f-zipb")) document.getElementById("f-zipb").onclick = function(){
           function open(){ new daum.Postcode({ oncomplete: function(r){ document.getElementById("f-zip").value = r.zonecode; document.getElementById("f-a1").value = r.roadAddress || r.jibunAddress; document.getElementById("f-a2").focus(); } }).open(); }
-          if (window.daum && daum.Postcode) open(); else { var sc = document.createElement("script"); sc.src = "https://t1.daumcdn.net/mapjsapi/bundle/postcode/prod/postcode.v2.js"; sc.onload = open; document.head.appendChild(sc); }
+          if (window.daum && daum.Postcode) open(); else { var sc = document.createElement("script"); sc.src = "https://t1.kakaocdn.net/mapjsapi/bundle/postcode/prod/postcode.v2.js"; sc.onload = open; document.head.appendChild(sc); }
         };
         if (document.getElementById("f-a1")) document.getElementById("f-a1").onclick = function(){ document.getElementById("f-zipb").click(); };
         document.getElementById("ck-more").onclick = function(e){ e.preventDefault(); var t = document.getElementById("ck-txt"); t.style.display = t.style.display === "none" ? "block" : "none"; };
@@ -2775,7 +2775,7 @@
         w.innerHTML = h;
         document.getElementById("gf-zb").onclick = function(e){ e.preventDefault();
           function open(){ new daum.Postcode({ oncomplete: function(r){ document.getElementById("gf-z").value = r.zonecode; document.getElementById("gf-a1").value = r.roadAddress || r.jibunAddress; document.getElementById("gf-a2").focus(); } }).open(); }
-          if (window.daum && daum.Postcode) open(); else { var sc = document.createElement("script"); sc.src = "https://t1.daumcdn.net/mapjsapi/bundle/postcode/prod/postcode.v2.js"; sc.onload = open; document.head.appendChild(sc); } };
+          if (window.daum && daum.Postcode) open(); else { var sc = document.createElement("script"); sc.src = "https://t1.kakaocdn.net/mapjsapi/bundle/postcode/prod/postcode.v2.js"; sc.onload = open; document.head.appendChild(sc); } };
         document.getElementById("gf-a1").onclick = function(){ document.getElementById("gf-zb").click(); };
         var sb = document.getElementById("gf-send");
         sb.onclick = function(e){ e.preventDefault();
