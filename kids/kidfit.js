@@ -1479,7 +1479,13 @@
         dkd = "<a class='ps' href='" + (logged ? "/myshop/coupon/coupon.html" : "/member/login.html") + "' style='background-image:url(" + PH2 + ")'><i class='s1'>🎁 12월 다꾸키즈데이</i><i class='s2'>12/7까지</i><span class='tx'><b>1만원 쿠폰 +<br>적립금 1만원 💜</b><small>" + (logged ? "쿠폰함에서 확인해 보세요" : "로그인하고 쿠폰함에서 확인해 보세요") + "</small></span></a>";
         first = dkd + first;
       }
-      var n = 1 + BM_BAN.length + (dkd ? 1 : 0);
+      /* 12월 체험단 당첨자(2026-12-09 시온님 "12월 당첨자 팝업으로", 이름·번호 가운데는 가림 — 원래 이름·번호는 저장소에 넣지 않음). 12/31까지 첫 장 */
+      var WIN = [["이**","010-****-8002"],["한**","010-****-8734"],["양**","010-****-2979"],["강**","010-****-5665"],["백**","010-****-5690"],["고**","010-****-9283"],["이**","010-****-9366"],["박**","010-****-1202"],["한**","010-****-1617"],["임**","010-****-0068"]], win = "";
+      if (kday >= "2026-12-09" && kday <= "2026-12-31") {
+        win = "<a class='ps win' href='/product/coffee.html?t=exp'><span class='wh'><i>🎉 당첨을 축하드려요</i><b>12월 다꾸키즈 체험단 당첨자</b><small>벙어리장갑 체험단 · " + WIN.length + "명</small></span><span class='wl'>" + WIN.map(function(w){ return "<span><b>" + w[0] + "</b>" + w[1] + "</span>"; }).join("") + "</span><span class='wf'>당첨되신 분께는 카카오톡으로 따로 안내드려요</span></a>";
+        first = win + first;
+      }
+      var n = 1 + BM_BAN.length + (dkd ? 1 : 0) + (win ? 1 : 0);
       var p = document.createElement("div"); p.id = "dk-pop";
       if (!document.getElementById("dk-pop2-css")) { var st = document.createElement("style"); st.id = "dk-pop2-css";
         st.textContent = "#dk-pop .pr{position:relative}#dk-pop .pt{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none}#dk-pop .pt::-webkit-scrollbar{display:none}" +
@@ -1488,6 +1494,7 @@
           "#dk-pop .ps[style*='kids/banner']:before{display:none}" +
           "#dk-pop .ps i{position:absolute;font-style:normal;font-size:13px;font-weight:700;border-radius:999px;padding:5px 12px;box-shadow:0 4px 12px rgba(0,0,0,.15)}#dk-pop .ps .s1{left:7%;top:36%;background:#6a3fc8;color:#fff}#dk-pop .ps .s2{right:7%;top:36%;background:#ffe94d;color:#2a1b55}" +
           "#dk-pop .ps .tx{position:absolute;left:0;right:0;bottom:9%;text-align:center;color:#fff;text-shadow:0 2px 4px rgba(0,0,0,.35),0 6px 20px rgba(0,0,0,.45)}#dk-pop .ps .tx b{display:block;font-size:clamp(20px,6vw,28px);font-weight:800;line-height:1.25;letter-spacing:-1px}#dk-pop .ps .tx small{display:block;margin-top:6px;font-size:12.5px;font-weight:500;opacity:.95}" +
+          "#dk-pop .ps.win{background:linear-gradient(160deg,#f6f0ff,#fff 55%,#fff6d9);display:flex;flex-direction:column;justify-content:center;padding:4% 6%;box-sizing:border-box;color:#2a1b55}#dk-pop .ps.win:before{display:none}#dk-pop .ps.win .wh{text-align:center}#dk-pop .ps.win .wh i{position:static;display:inline-block;box-shadow:none;background:#6a3fc8;color:#fff;font-size:11px;padding:3px 10px}#dk-pop .ps.win .wh b{display:block;font-size:clamp(15px,4.4vw,20px);font-weight:800;margin-top:5px;letter-spacing:-.5px}#dk-pop .ps.win .wh small{display:block;font-size:11.5px;color:#6a5a8a;margin-top:2px}#dk-pop .ps.win .wl{display:grid;grid-template-columns:1fr 1fr;gap:3px 10px;margin-top:7px;font-size:clamp(11px,3.1vw,13px);color:#444}#dk-pop .ps.win .wl span{display:flex;justify-content:space-between;gap:6px;background:rgba(255,255,255,.85);border-radius:8px;padding:2px 8px}#dk-pop .ps.win .wl b{color:#2a1b55}#dk-pop .ps.win .wf{text-align:center;font-size:10.5px;color:#8a7aa8;margin-top:6px}" +
           "#dk-pop .pc{position:absolute;right:12px;top:12px;background:rgba(0,0,0,.45);color:#fff;font-size:12px;font-weight:600;border-radius:999px;padding:4px 10px;pointer-events:none}";
         document.head.appendChild(st); }
       p.innerHTML = "<div class='pw'><div class='pr'><div class='pt'>" + first + bans + "</div><span class='pc'>1 / " + n + "</span></div><div class='pf'><a href='#none' class='h'>오늘 하루 보지 않기</a><a href='#none' class='c'>닫기</a></div></div>";
