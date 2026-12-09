@@ -272,7 +272,54 @@ def card_v4(c):
 <div class='tx'><div class='h' style='font-size:{fs}px'>{hs}</div><div class='sub'>{e(c.get('sub', ''))}</div></div>
 </div></body></html>"""
 
-def render(c): return card_v4(c) if c.get('style') == 'v4' else card_v3(c) if c.get('style') == 'v3' else card_v2(c) if c.get('style') == 'v2' else card(c)
+# v5 (2026-12-09 시온님이 안토 리조트 카카오 소식 카드 보여주며 "다꾸체험단 소식이미지 이런식으로"): 사진 꽉 채움 + 위쪽만 어둡게,
+# 맨 위 작은 줄(kicker) → 굵은 큰 제목 2줄(h, [[ ]] 로 감싼 부분은 노란색 — 가격·금액·지역 강조) → 작은 노란 주석(note),
+# 왼쪽 가운데 흰 동그라미 아이콘 + 흰 글씨 2줄 특징(chips 최대 3개: [이모지, 윗줄, 아랫줄]), 맨 아래 빨간 띠(band, 사실 한 줄: 마감일·인원·조회 날짜).
+CSS5 = f"""*{{margin:0;box-sizing:border-box}}
+body{{width:{W}px;height:{H}px;overflow:hidden;background:#111;font-family:'Pretendard','Noto Sans CJK KR',sans-serif;letter-spacing:-.04em}}
+.c{{position:relative;width:{W}px;height:{H}px;overflow:hidden;background:#1a1a1a}}
+.bg{{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;filter:brightness(.97) saturate(1.06)}}
+.bl{{position:absolute;inset:-40px;width:calc(100% + 80px);height:calc(100% + 80px);object-fit:cover;filter:blur(28px) brightness(.8)}}
+.pd{{position:absolute;left:50%;top:430px;transform:translateX(-50%);width:520px;height:520px;object-fit:contain;border-radius:28px;background:#fff;padding:30px}}
+.sh{{position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.72) 0%,rgba(0,0,0,.55) 22%,rgba(0,0,0,.18) 40%,rgba(0,0,0,0) 54%,rgba(0,0,0,0) 80%,rgba(0,0,0,.25) 100%)}}
+.sl{{position:absolute;left:0;top:0;bottom:0;width:60%;background:linear-gradient(90deg,rgba(0,0,0,.42),rgba(0,0,0,0))}}
+.tp{{position:absolute;left:52px;right:44px;top:50px;color:#fff;text-shadow:0 2px 12px rgba(0,0,0,.5)}}
+.k{{font-size:33px;font-weight:700;opacity:.96;margin-bottom:14px}}
+.h{{font-weight:900;line-height:1.2}}
+.h div{{white-space:nowrap}}
+.h b{{color:#ffe14d;font-weight:900}}
+.nt{{margin-top:12px;font-size:26px;font-weight:600;color:#ffe14d;text-align:right}}
+.ch{{position:absolute;left:52px;top:560px;display:flex;flex-direction:column;gap:30px}}
+.ci{{display:flex;align-items:center;gap:18px;color:#fff;text-shadow:0 2px 10px rgba(0,0,0,.65)}}
+.ci i{{flex:0 0 74px;width:74px;height:74px;border-radius:50%;background:#fff;display:flex;align-items:center;justify-content:center;font-style:normal;font-size:40px;box-shadow:0 4px 14px rgba(0,0,0,.25)}}
+.ci span{{font-size:31px;font-weight:800;line-height:1.28}}
+.ci small{{display:block;font-size:28px;font-weight:600;opacity:.95}}
+.bd{{position:absolute;left:0;right:0;bottom:0;height:92px;background:#e8251f;color:#fff;font-size:34px;font-weight:800;display:flex;align-items:center;justify-content:center;white-space:nowrap;letter-spacing:-.03em}}
+.hd{{position:absolute;right:30px;bottom:104px;color:rgba(255,255,255,.9);font-size:21px;font-weight:600;letter-spacing:0;text-shadow:0 1px 6px rgba(0,0,0,.6)}}
+"""
+def _hl(x):
+    return re.sub(r'\[\[(.+?)\]\]', lambda m: '<b>' + m.group(1) + '</b>', e(x))
+def card_v5(c):
+    lines = c.get('h') or [x for x in (c.get('l1'), c.get('l2')) if x]
+    raw = [re.sub(r'\[\[|\]\]', '', x) for x in lines]
+    fs = int(min(78, 790 / (max(len(x) for x in raw) * 0.98)))
+    src = c.get('bgimg') or c['tiles'][0]['img']
+    fit = c.get('fit') or ('cover' if c.get('bgimg') else c['tiles'][0].get('fit', 'cover'))
+    u = data_uri(src)
+    pst = " style='left:auto;right:40px;transform:none;width:430px;height:430px;top:480px'" if c.get('chips') else ''
+    pic = f"<img class='bg' src='{u}'>" if fit == 'cover' else f"<img class='bl' src='{u}'><img class='pd' src='{u}'{pst}>"
+    hs = ''.join(f'<div>{_hl(x)}</div>' for x in lines)
+    ch = ''.join(f"<div class='ci'><i>{e(x[0])}</i><span>{e(x[1])}{('<small>' + e(x[2]) + '</small>') if len(x) > 2 and x[2] else ''}</span></div>" for x in (c.get('chips') or [])[:3])
+    bd = c.get('band') or c.get('sub') or ''
+    bfs = int(min(34, 820 / max(1, len(bd) * 0.95)))
+    return f"""<html><head><meta charset='utf-8'><style>{CSS5}</style></head><body>
+<div class='c'>{pic}<div class='sh'></div>{"<div class='sl'></div>" if ch else ''}
+<div class='tp'>{('<div class=k>' + _hl(c['kicker']) + '</div>') if c.get('kicker') else ''}<div class='h' style='font-size:{fs}px'>{hs}</div>{('<div class=nt>' + e(c['note']) + '</div>') if c.get('note') else ''}</div>
+<div class='ch'>{ch}</div><div class='hd'>{e(c.get('handle', 'www.dagguu.com'))}</div>
+{('<div class=bd style=font-size:' + str(bfs) + 'px>' + _hl(bd) + '</div>') if bd else ''}
+</div></body></html>"""
+
+def render(c): return card_v5(c) if c.get('style') == 'v5' else card_v4(c) if c.get('style') == 'v4' else card_v3(c) if c.get('style') == 'v3' else card_v2(c) if c.get('style') == 'v2' else card(c)
 
 def text():
     raw = f"https://raw.githubusercontent.com/dagguu/dagguu.github.io/insta/kakao/{Q['date']}"
