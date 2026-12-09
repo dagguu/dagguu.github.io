@@ -109,7 +109,7 @@ def image_of(u):
         except Exception: _MAP = {}
     if _MAP.get(u): return _MAP[u]
     try:
-        h = get(u, 30)
+        h = get(u, 15)
     except Exception as e:
         return ''
     for pat in (r'<meta[^>]+property=["\']og:image["\'][^>]+content=["\']([^"\']+)', r'<meta[^>]+content=["\']([^"\']+)["\'][^>]+property=["\']og:image'):

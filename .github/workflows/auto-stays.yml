@@ -13,5 +13,22 @@ jobs:
       - run: python3 scripts/auto_stays.py ${{ inputs.since }}
       - run: |
           git config user.name "dagguu"; git config user.email "eun901002@gmail.com"
-          git add data.json scripts/auto_stays_last.json && git commit -qm "숙박 체험단 자동 등록 (인플렉서) $(TZ=Asia/Seoul date +%F)" || exit 0
-          for i in 1 2 3; do git pull -q --rebase && git push -q && break; sleep 5; done
+          git add data.json scripts/auto_stays_last.json
+          git diff --cached --quiet && exit 0
+          MSG="숙박 체험단 자동 등록 (인플렉서) $(TZ=Asia/Seoul date +%F)"
+          git commit -qm "$MSG"
+          git push -q && exit 0
+          # push 충돌(2026-12-09 새벽 숙박 등록이 다른 작업 push 와 부딪혀 통째로 사라짐) → 원격 최신에 이번 변경만 다시 넣는다
+          git show HEAD~1:data.json > /tmp/base.json; cp data.json /tmp/mine.json; cp scripts/merge_data.py /tmp/merge_data.py
+          mkdir -p /tmp/keep; for f in data.json scripts/auto_stays_last.json; do [ "$f" = data.json ] || cp "$f" /tmp/keep/; done
+          for i in 1 2 3 4 5; do
+            git fetch -q origin main && git reset -q --hard origin/main
+            python3 /tmp/merge_data.py /tmp/base.json /tmp/mine.json
+            for f in data.json scripts/auto_stays_last.json; do [ "$f" = data.json ] || cp /tmp/keep/$(basename $f) "$f"; done
+            git add data.json scripts/auto_stays_last.json
+            git diff --cached --quiet && exit 0
+            git commit -qm "$MSG"
+            git push -q && exit 0
+            sleep 7
+          done
+          exit 1
