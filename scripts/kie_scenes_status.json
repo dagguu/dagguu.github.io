@@ -1,13 +1,12 @@
 {
- "at": "2026-12-05T08:21:43.553626",
- "name": "cheongdo-477-poolvilla",
+ "at": "2026-12-09T03:10:46.133518",
+ "name": "seongju-nemonamu",
  "jobs": [
   {
    "img": "ai:1",
-   "taskId": "bdeda7ca9654e16a83fb81818cf4ae88",
-   "state": "success",
-   "credits": 35.0,
-   "file": "video/2026-12-05/cheongdo-477-poolvilla/clip_ai1.mp4"
+   "taskId": null,
+   "state": "error",
+   "msg": "Credits insufficient : Your current balance isn’t enough to run this request. Please top up to continue."
   },
   {
    "img": "ai:2",
@@ -32,49 +31,7 @@
    "taskId": null,
    "state": "error",
    "msg": "Credits insufficient : Your current balance isn’t enough to run this request. Please top up to continue."
-  },
-  {
-   "img": "ai:6",
-   "taskId": null,
-   "state": "error",
-   "msg": "Credits insufficient : Your current balance isn’t enough to run this request. Please top up to continue."
-  },
-  {
-   "img": "ai:7",
-   "taskId": null,
-   "state": "error",
-   "msg": "Credits insufficient : Your current balance isn’t enough to run this request. Please top up to continue."
-  },
-  {
-   "img": "ai:8",
-   "taskId": null,
-   "state": "error",
-   "msg": "Credits insufficient : Your current balance isn’t enough to run this request. Please top up to continue."
-  },
-  {
-   "img": "ai:9",
-   "taskId": null,
-   "state": "error",
-   "msg": "Credits insufficient : Your current balance isn’t enough to run this request. Please top up to continue."
-  },
-  {
-   "img": "ai:10",
-   "taskId": null,
-   "state": "error",
-   "msg": "Credits insufficient : Your current balance isn’t enough to run this request. Please top up to continue."
-  },
-  {
-   "img": "ai:11",
-   "taskId": null,
-   "state": "error",
-   "msg": "Credits insufficient : Your current balance isn’t enough to run this request. Please top up to continue."
-  },
-  {
-   "img": "ai:12",
-   "taskId": null,
-   "state": "error",
-   "msg": "Credits insufficient : Your current balance isn’t enough to run this request. Please top up to continue."
   }
  ],
- "credits_total": 35.0
+ "credits_total": 0
 }
