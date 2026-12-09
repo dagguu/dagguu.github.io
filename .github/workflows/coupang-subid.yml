@@ -6,6 +6,7 @@ on:
       pubkey: { description: "base64 공개 키(PEM)", required: true }
       days: { description: "최근 며칠", required: false, default: "30" }
 permissions: { contents: write }
+concurrency: { group: coupang, cancel-in-progress: false }
 jobs:
   r:
     runs-on: ubuntu-latest

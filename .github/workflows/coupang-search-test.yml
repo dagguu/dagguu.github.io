@@ -1,6 +1,7 @@
 name: 쿠팡 검색 API 시험
 on: { workflow_dispatch: {} }
 permissions: { contents: write }
+concurrency: { group: coupang, cancel-in-progress: false }
 jobs:
   test:
     runs-on: ubuntu-latest

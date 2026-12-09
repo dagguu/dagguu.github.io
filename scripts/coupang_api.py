@@ -32,7 +32,9 @@ def call(method, path, query="", body=None):
     req = urllib.request.Request(url, data=data, method=method, headers={"Authorization": auth, "Content-Type": "application/json;charset=UTF-8"})
     with urllib.request.urlopen(req, timeout=30) as r:
         out = json.loads(r.read().decode())
-    time.sleep(3.2)
+    # 2026-12-09 시온님: 쿠팡 파트너스 분당 50회 초과 경고 2회(3회면 이용 제한). 마트찍싸(zzicssa)와 같은 계정이라
+    # 다꾸는 분당 5회 이하로만 부른다(12초 간격). 줄이지 말 것.
+    time.sleep(12)
     if str(out.get("rCode")) not in ("0", "None") and out.get("rCode") is not None:
         raise RuntimeError(f"API 오류: {out.get('rCode')} {out.get('rMessage')}")
     return out.get("data")
