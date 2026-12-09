@@ -1549,7 +1549,7 @@
   function logoFix(){
     var ls = document.querySelectorAll(".dk-logo"); if (!ls.length) return;
     if (!document.getElementById("dk-logo2-css")) { var st = document.createElement("style"); st.id = "dk-logo2-css";
-      st.textContent = ".dk-logo.dk-l2{display:inline-flex!important;flex-direction:column;align-items:flex-start;font-size:21px!important;font-weight:900!important;line-height:.92!important;letter-spacing:1px!important;color:#2a1b55!important;vertical-align:middle}.dk-logo.dk-l2 i{font-style:normal;display:block}.dk-logo.dk-l2 i+i{color:#6a3fc8}@media (max-width:1024px){.dk-logo.dk-l2{font-size:17px!important}}";
+      st.textContent = ".dk-logo.dk-l2{display:inline-flex!important;flex-direction:column;align-items:flex-start;font-size:26px!important;font-weight:900!important;line-height:1!important;letter-spacing:3px!important;gap:1px;color:#2a1b55!important;vertical-align:middle}.dk-logo.dk-l2 i{font-style:normal;display:block}.dk-logo.dk-l2 i+i{color:#6a3fc8}@media (max-width:1024px){html body .dk-logo.dk-l2{font-size:22px!important}}";
       document.head.appendChild(st); }
     for (var i = 0; i < ls.length; i++) { var l = ls[i]; if (l.classList.contains("dk-l2")) continue; l.classList.add("dk-l2"); l.setAttribute("aria-label", "다꾸키즈"); l.innerHTML = "<i>ㄷㄲ</i><i>ㅋㅈ</i>"; }
   }
