@@ -507,3 +507,4 @@
 - 쿠팡 파트너스에서 "분당 50회 초과" 경고를 2번 받음. 3번이면 파트너스 이용 제한. 마트찍싸(zzicssa.com)와 같은 계정·한도를 나눠 씀.
 - 다꾸는 분당 5회 이하: scripts/coupang_api.py call() 의 12초 간격을 줄이지 말 것. 쿠팡 API를 부르는 워크플로는 모두 concurrency group "coupang" 으로 한 번에 하나만 돈다.
 - 새 스크립트에서 쿠팡 API를 직접 부르지 말고 coupang_api.call() 만 쓴다. 병렬 호출 금지.
+- 다음 웹마스터도구(2026-12-09): robots.txt 맨 위 #DaumWebMasterTool 핀코드 줄(시온님이 준 것, 지우지 않음). 다음 등록 = 네이트 검색에도 잡히게.
