@@ -300,9 +300,9 @@ function thumb(it,cls){
     (it.region?'<span class="rgs">📍 '+esc(it.region)+'</span>':'')+
     (isTodayEnd(it)?'<span class="cdst"><em>⏰ 오늘 마감</em><b data-cdx>'+clock(msToMidnight())+'</b></span>':(it.end||s.key==="closed"?'<span class="dd '+(s.key==="closed"?"off":(s.hot?"hot":""))+'">'+esc(s.dday)+'</span>':''))+
     (isPick(it)&&s.key!=="closed"?'<span class="pks">💜 추천</span>':'')+
-    (isNew?'<span class="nws" aria-label="새로 올라옴">✨</span>':'')+
+    
     (s.key==="closed"?'<a class="closedov" href="'+esc(kakaoUrl())+'" target="_blank" rel="noopener noreferrer"><b>모집 마감</b><span>🔔 다음 모집 알림받기</span></a>':'')+
-    '<button class="shb" data-ishare="'+esc(it.id)+'" aria-label="'+esc(it.name)+' 공유하기">'+ico(I.send)+'</button>'+
+    
     '<button class="fv'+(isFav(it.id)?" on":"")+'" data-fav="'+esc(it.id)+'" aria-label="찜하기" aria-pressed="'+isFav(it.id)+'">'+ico(I.heart)+'</button>'+
   '</div>';
 }
@@ -329,14 +329,14 @@ function miniCard(it,btns){
   var act='';
   if(btns){ var s=statusOf(it), view=safeUrl(it.infUrl||it.viewUrl), apply=safeUrl(it.refUrl||it.applyUrl), c=catInfo(catOf(it))||{};
     act=priceLink(it)?'<div class="act3">'+priceLink(it)+'</div>':''; }
-  return '<article class="mini">'+thumb(it)+chBadges(it)+'<h3><a class="tl" href="'+itemHref(it)+'">'+esc(it.name)+'</a></h3>'+worthLine(it)+'<p class="bn">🎁 '+esc(it.benefit)+'</p>'+cdLine(it)+apLine(it)+act+'</article>';
+  return '<article class="mini">'+thumb(it)+chBadges(it)+'<h3><a class="tl" href="'+itemHref(it)+'">'+esc(it.name)+'</a></h3>'+worthLine(it)+'<p class="bn">'+esc(it.benefit)+'</p>'+cdLine(it)+apLine(it)+act+'</article>';
 }
 function fullCard(it){
   var s=statusOf(it), view=safeUrl(it.infUrl||it.viewUrl), apply=safeUrl(it.refUrl||it.applyUrl), c=catInfo(catOf(it))||{};
   var closed=s.key==="closed";
   return '<article class="card'+(closed?" closed":"")+'">'+thumb(it)+
-    '<div class="body">'+chBadges(it)+'<h3><a class="tl" href="'+itemHref(it)+'">'+esc(it.name)+'</a></h3>'+worthLine(it)+'<p class="bn">🎁 '+esc(it.benefit)+'</p>'+cdLine(it)+apLine(it)+
-    '<p class="pd">🗓️ '+(it.end?(it.start?fmt(it.start)+' ':'')+'~ '+fmt(it.end)+' 모집':'상시 모집')+' · '+esc(it.source||"")+'</p>'+
+    '<div class="body">'+chBadges(it)+'<h3><a class="tl" href="'+itemHref(it)+'">'+esc(it.name)+'</a></h3>'+worthLine(it)+'<p class="bn">'+esc(it.benefit)+'</p>'+cdLine(it)+apLine(it)+
+    '<p class="pd">'+(it.end?(it.start?fmt(it.start)+' ':'')+'~ '+fmt(it.end)+' 모집':'상시 모집')+' · '+esc(it.source||"")+'</p>'+
     priceLink(it)+'</div></article>';
 }
 function babyDeals(){
@@ -440,7 +440,7 @@ function hcard(it){
   var t='<a href="'+itemHref(it)+'">'+esc(it.name)+'</a>';
   return '<article class="hc">'+thumb(it,"hth")+tags+
     (isTodayEnd(it)||!it.end?'':'<p class="hl"><b class="'+(d<=1?'hot':'')+'">'+leftText(it)+'</b></p>')+
-    chBadges(it)+'<h3>'+t+'</h3>'+(it.worth?'<p class="hw">💰 <b>'+esc(it.worth)+'</b> 상당</p>':'<p class="hbn">🎁 '+esc(it.benefit)+'</p>')+apLine(it)+hact(it)+'</article>';
+    chBadges(it)+'<h3>'+t+'</h3>'+(it.worth?'<p class="hw">💰 <b>'+esc(it.worth)+'</b> 상당</p>':'<p class="hbn">'+esc(it.benefit)+'</p>')+apLine(it)+hact(it)+'</article>';
 }
 function bizLine(){ var b=seed.biz; if(!b||!b.name) return ""; var x=[["상호",b.name],["대표",b.ceo],["사업자등록번호",b.regNo],["통신판매업 신고",b.mailOrder],["주소",b.addr],["이메일",b.email],["전화",b.tel]].filter(function(r){ return r[1]; });
   return '<p class="biz"><b>다꾸체험단 · 운영 '+esc(b.name)+'</b><br>'+x.map(function(r){ return '<span>'+r[0]+' '+esc(r[1])+'</span>'; }).join("")+'</p>'; }
