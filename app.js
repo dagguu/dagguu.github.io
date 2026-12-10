@@ -1224,9 +1224,9 @@ function mrtCpHtml(){   // 마이리얼트립 숙박세일 페스타 쿠폰 (dat
   return '<a class="mcp" href="'+esc(c.u)+'" target="_blank" rel="noopener noreferrer sponsored" onclick="window.gtag&&gtag(\'event\',\'mrt_click\',{place:\'mrt_coupon\'})"><span><small>마이리얼트립 할인 쿠폰'+(ud?' · '+ud:'')+'</small><b>'+esc(c.t||"")+'</b><em>'+esc(c.d||"")+'</em></span><i>쿠폰 다운받기 ↗</i></a>';
 }
 function yeogiCpHtml(){   // 여기어때 이달 국내숙소 쿠폰팩 (data.json yeogi 중 쿠폰팩, 2026-11-06 시온님)
-  var td=ymd(today()); var c=(seed.yeogi||[]).filter(function(x){ return x&&/쿠폰/.test(x.t||"")&&safeUrl(x.u)&&!(x.until&&x.until<td); })[0]; if(!c) return "";
+  var td=ymd(today()); var C=(seed.yeogi||[]).filter(function(x){ return x&&/쿠폰/.test(x.t||"")&&safeUrl(x.u)&&!(x.until&&x.until<td); }); if(!C.length) return ""; return C.map(function(c){
   var ud=c.until?(+c.until.slice(5,7))+"/"+(+c.until.slice(8,10))+"까지":"";
-  return '<a class="mcp ycp" href="'+esc(c.u)+'" target="_blank" rel="noopener noreferrer sponsored" onclick="window.gtag&&gtag(\'event\',\'yeogi_click\',{place:\'mag_coupon\'})"><span><small>여기어때 할인 쿠폰'+(ud?' · '+ud:'')+'</small><b>'+esc(c.t||"")+'</b><em>'+esc(c.d||"")+' (여기어때 공용 쿠폰이에요)</em></span><i>'+esc(c.b||"쿠폰팩 받기")+' ↗</i></a>';
+  return '<a class="mcp ycp" href="'+esc(c.u)+'" target="_blank" rel="noopener noreferrer sponsored" onclick="window.gtag&&gtag(\'event\',\'yeogi_click\',{place:\'mag_coupon\'})"><span><small>여기어때 할인 쿠폰'+(ud?' · '+ud:'')+'</small><b>'+esc(c.t||"")+'</b><em>'+esc(c.d||"")+' (여기어때 공용 쿠폰이에요)</em></span><i>'+esc(c.b||"쿠폰팩 받기")+' ↗</i></a>'; }).join("");
 }
 function tdHtml(lim){
   var L=tdList(); if(!L.length) return ""; var all=L.length; if(lim) L=L.slice(0,lim);
@@ -1244,7 +1244,7 @@ function soonHtml(){
   if(!S.length) return "";
   var kk=String(seed.kakao||"").replace(/^http:/,"https:"); if(!safeUrl(kk)) kk="";
   var md=function(v){ var t=new Date(v+"T00:00:00+09:00"); return (t.getMonth()+1)+'/'+t.getDate()+'('+"일월화수목금토"[t.getDay()]+')'; };
-  return '<section class="snsec"><div class="rlhd"><h2>알림 받고 놓치지 마세요</h2><small>여기어때 오픈런 특가 · 오픈하는 날 카카오톡 채널 소식으로 알려드려요</small></div><div class="sng">'+S.map(function(x){
+  return '<section class="snsec"><div class="rlhd"><h2>알림 받고 놓치지 마세요</h2><small>여기어때 오픈런 특가 · 오픈하는 날 카카오톡 채널 소식으로 알려드려요</small>'+(function(){ var o=(seed.yeogi||[]).filter(function(x){ return x&&x.pos==="openrun"&&safeUrl(x.u); })[0]; return o?'<a class="snall" '+ext(safeUrl(o.u))+' data-sngo="오픈런 전체" style="display:inline-block;margin-top:8px;font-size:13px;font-weight:700;color:var(--p,#6a3fc8)">'+esc(o.b||"오픈런 전체 보기")+' ↗</a>':''; })()+'</div><div class="sng">'+S.map(function(x){
     var on=x.start<=td, badge=on?'오픈 중 · '+md(x.end)+'까지':md(x.start)+' 오픈';
     var btn=on?(safeUrl(x.u)?'<a class="snb go" '+ext(safeUrl(x.u))+' data-sngo="'+esc(x.name)+'">특가 보러가기 ↗</a>':''):(kk?'<a class="snb" '+ext(kk)+' data-snk="'+esc(x.name)+'">🔔 알림받기</a>':'');
     return '<div class="snc"><div class="snim">'+(safeUrl(x.img)?'<img src="'+esc(x.img)+'" alt="" loading="lazy" referrerpolicy="no-referrer">':'')+'<em class="snbd'+(on?' on':'')+'">'+esc(badge)+'</em><span class="snk">'+esc(x.kind||"")+'</span></div>'+

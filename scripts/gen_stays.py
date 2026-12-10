@@ -220,7 +220,7 @@ def deal_box(P):
         rows.append(ota_row(P["slug"], "yanolja", "야놀자", yn, "yanoljago"))
     if x.get("yeogi"):   # 시온님이 여기어때 파트너센터에서 만든 이 숙소 링크
         rows.append(ota_row(P["slug"], "yeogi", "여기어때", x["yeogi"], "yeogigo"))
-    cp = next((y for y in (d.get("yeogi") or []) if "쿠폰" in (y.get("t") or "") and (y.get("until") or "9999") >= TODAY and y.get("u")), None)
+    cp = next((y for y in (d.get("yeogi") or []) if "쿠폰" in (y.get("t") or "") and "해외" not in (y.get("t") or "") and (y.get("until") or "9999") >= TODAY and y.get("u")), None)
     if cp:
         ut = f' · {int(cp["until"][5:7])}/{int(cp["until"][8:10])}까지' if cp.get("until") else ""
         rows.append(f'<div class="dr"><span class="dl"><small>여기어때 할인 쿠폰{ut}</small><span>{e(cp.get("t"))}</span></span><a class="yg" href="{e(cp["u"])}" target="_blank" rel="noopener noreferrer sponsored" id="yeogicp">쿠폰 받기</a></div>')
