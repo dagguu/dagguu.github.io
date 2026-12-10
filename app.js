@@ -598,7 +598,7 @@ function listView(){
   return '<div class="lv">'+
     '<label class="search">'+ico(I.search)+'<input id="q" type="search" placeholder="지역·숙소 이름 검색" value="'+esc(state.q)+'" autocomplete="off" aria-label="체험단 검색"></label><div id="rqbox" class="rqbox" hidden></div>'+
     '<div class="catrow">'+[{k:"all",t:"전체",em:"🌈"}].concat(CAT_ORDER.filter(function(m){ return isOpenCat(m.k); }),CAT_ORDER.filter(function(m){ return !isOpenCat(m.k); })).map(function(m){ var on=m.k===state.cat; return '<button class="cat'+(on?" on":"")+'" data-cat="'+m.k+'" aria-pressed="'+on+'"><span class="em">'+m.em+'</span>'+esc(m.t)+'</button>'; }).join("")+'</div>'+
-    (c?'<div class="chips hs">'+STATUSES.map(function(s){ return '<button class="chip'+(s[0]===state.status?" on":"")+'" data-status="'+s[0]+'">'+s[1]+'</button>'; }).join("")+'</div>'+
+    (c?'<div class="chips hs">'+STATUSES.map(function(s){ return '<button class="chip'+(s[0]===state.status?" on":"")+'" data-status="'+s[0]+'">'+s[1].replace(/^\S+\s/,"")+'</button>'; }).join("")+'</div>'+
       '<div class="fbrow"><div class="fbar" id="fbar">'+fbarHtml()+'</div>'+
         '<label class="sortsel sortpill"><span class="sr">정렬</span><select id="sort" aria-label="정렬 순서" style="width:'+sortW(state.sort)+'px">'+SORTS.map(function(o){ return '<option value="'+o[0]+'"'+(o[0]===state.sort?' selected':'')+'>'+o[1].replace(/^\S+\s/,"")+'</option>'; }).join("")+'</select></label></div>'+
       '<div id="toprows"></div>'+
