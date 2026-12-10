@@ -1,6 +1,6 @@
 {
- "at": "2026-12-05T08:25:28.062341",
- "name": "cheongdo-477-poolvilla",
+ "at": "2026-12-10T04:50:49.509759",
+ "name": "seoul-cave-ryokan",
  "font": "Jalnan",
  "fontInfo": {
   "error": [],
@@ -10,118 +10,127 @@
   "family": "Jalnan",
   "src": "https://cdn.jsdelivr.net/gh/projectnoonnu/noonfonts_four@1.2/JalnanOTF00.woff"
  },
- "gapCut": 3.24,
- "dur": 18.2,
- "cuts": 16,
+ "gapCut": 4.05,
+ "dur": 21.39,
+ "cuts": 13,
  "plan": [
   {
    "video": true,
    "tr": false,
-   "t": "청도 산속에 하얀 집이?",
+   "t": "서울 지하철역 바로 앞에",
    "img": "ai:1",
    "start": 0.0,
-   "end": 2.16,
+   "end": 2.14,
    "cuts": 1
   },
   {
-   "video": false,
+   "video": true,
    "tr": false,
-   "t": "통째로 쓰는 독채 숙소인데요,",
+   "t": "이런 문이 숨어 있다고요?",
    "img": "ai:2",
-   "start": 2.16,
-   "end": 3.78,
-   "cuts": 2
+   "start": 2.14,
+   "end": 3.2,
+   "cuts": 1
   },
   {
-   "video": false,
+   "video": true,
    "tr": false,
-   "t": "테라스 밖은 온통 산이고,",
+   "t": "문을 열면 동굴이 시작돼요.",
    "img": "ai:3",
-   "start": 3.78,
-   "end": 5.38,
-   "cuts": 2
+   "start": 3.2,
+   "end": 4.72,
+   "cuts": 1
   },
   {
-   "video": false,
+   "video": true,
    "tr": false,
-   "t": "통창 너머로 숲이 보이고,",
+   "t": "불빛 따라 걷는 어두운 복도,",
    "img": "ai:4",
-   "start": 5.38,
-   "end": 6.74,
+   "start": 4.72,
+   "end": 6.24,
    "cuts": 1
   },
   {
-   "video": false,
+   "video": true,
    "tr": false,
-   "t": "천장까지 이어진 창이라",
+   "t": "로비부터 조용한 료칸 느낌이고요.",
    "img": "ai:5",
-   "start": 6.74,
-   "end": 8.03,
+   "start": 6.24,
+   "end": 8.09,
    "cuts": 1
   },
   {
-   "video": false,
+   "video": true,
    "tr": false,
-   "t": "거실이 정말 환해요.",
+   "t": "객실은 둥근 아치 천장이라",
    "img": "ai:6",
-   "start": 8.03,
-   "end": 9.23,
+   "start": 8.09,
+   "end": 9.58,
    "cuts": 1
   },
   {
-   "video": false,
+   "video": true,
    "tr": false,
-   "t": "소파에서 푹 쉬다가",
+   "t": "동굴 속에 누운 기분이에요.",
    "img": "ai:7",
-   "start": 9.23,
-   "end": 10.31,
+   "start": 9.58,
+   "end": 10.92,
    "cuts": 1
   },
   {
-   "video": false,
+   "video": true,
    "tr": false,
-   "t": "테라스에선 바비큐,",
+   "t": "다다미 깔린 방도 있고",
    "img": "ai:8",
-   "start": 10.31,
-   "end": 11.53,
+   "start": 10.92,
+   "end": 12.1,
    "cuts": 1
   },
   {
-   "video": false,
+   "video": true,
    "tr": false,
-   "t": "실내 스파에서 몸 녹이고,",
+   "t": "큰 화면으로 영화 보는 방도 있어요.",
    "img": "ai:9",
-   "start": 11.53,
-   "end": 12.77,
+   "start": 12.1,
+   "end": 13.76,
    "cuts": 1
   },
   {
-   "video": false,
+   "video": true,
    "tr": false,
-   "t": "노을 지는 산 보면서",
+   "t": "스파 욕조에서 몸 녹이고,",
    "img": "ai:10",
-   "start": 12.77,
-   "end": 13.75,
+   "start": 13.76,
+   "end": 15.04,
    "cuts": 1
   },
   {
-   "video": false,
+   "video": true,
    "tr": false,
-   "t": "밤엔 노래방까지 있어요.",
+   "t": "후기에 제일 많은 말이 분위기래요.",
+   "img": "ai:10",
+   "start": 15.04,
+   "end": 16.79,
+   "cuts": 1
+  },
+  {
+   "video": true,
+   "tr": false,
+   "t": "호텔 안에 나무 사우나까지 있어요.",
    "img": "ai:11",
-   "start": 13.75,
-   "end": 15.07,
+   "start": 16.79,
+   "end": 18.53,
    "cuts": 1
   },
   {
-   "video": false,
+   "video": true,
    "tr": false,
-   "t": "멀리 안 가도 숲속에서 쉬기 좋은 곳이에요.",
+   "t": "멀리 안 가도 동굴에서 쉬기 좋은 곳이에요.",
    "img": "ai:12",
-   "start": 15.07,
-   "end": 18.2,
-   "cuts": 3
+   "start": 18.53,
+   "end": 21.39,
+   "cuts": 1
   }
  ],
- "file": "reels/cheongdo-477-poolvilla/reel.mp4"
+ "file": "reels/seoul-cave-ryokan/reel.mp4"
 }
