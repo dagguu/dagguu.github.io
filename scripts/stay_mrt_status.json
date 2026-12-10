@@ -1,5 +1,5 @@
 {
- "at": "2026-12-10 19:00",
+ "at": "2026-12-10 19:50",
  "checkIn": "2026-12-19",
  "stays": {
   "boryeong-lava-poolvilla": {
@@ -1264,6 +1264,40 @@
      ],
      "total": 2906
     }
+   ]
+  },
+  "taean-cashmere-hotel": {
+   "name": "태안 캐시미르 호텔",
+   "city": "태안",
+   "auto": [],
+   "pages": 0,
+   "tried": [
+    {
+     "kw": "태안",
+     "region": "태안",
+     "type": "CITY",
+     "pages": 1,
+     "n": 48,
+     "keys": [
+      "totalCount",
+      "page",
+      "size"
+     ],
+     "total": 1271
+    }
+   ],
+   "hit": "호텔 캐시미르",
+   "hitKeys": [
+    "deepLink",
+    "imageUrl",
+    "itemId",
+    "itemName",
+    "originalPrice",
+    "productUrl",
+    "reviewCount",
+    "reviewScore",
+    "salePrice",
+    "starRating"
    ]
   },
   "wanju-boheme-spa": {
