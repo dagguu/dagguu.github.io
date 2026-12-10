@@ -1,0 +1,43 @@
+[
+ {
+  "n": 1,
+  "time": "day",
+  "look": "warm",
+  "src": "https://image.coupangcdn.com/image/travelConnect/hotel/A00935655/59e514d2-6481-4a9b-9d83-b004ac4ea5d6.jpg",
+  "img": "Keep the room exactly as it is (same round grey padded chair, same long low sofa bench, same plain walls, same big square window with the pine forest view); do not add new buildings, furniture, signs, text or logos. Photorealistic. Vertical 9:16 frame: keep the original photo area unchanged and only extend naturally above (more plain ceiling) and below (more light floor). Never mirror or flip the image. No people.",
+  "prompt": "Very slow steady push forward toward the big window with the snowy pine forest outside, soft daylight falling on the round chair, string lights glowing softly; the room stays perfectly still."
+ },
+ {
+  "n": 2,
+  "time": "day",
+  "look": "day",
+  "src": "https://image.coupangcdn.com/image/travelConnect/hotel/A00935655/2cc65786-e214-4a62-aa67-db56a498b409.jpg",
+  "img": "Keep the place exactly as it is (same long infinity pool, same black lounge chairs, same concrete deck and wall, same pine trees and fields beyond); do not add new buildings, furniture, signs, text or logos. Photorealistic. Vertical 9:16 frame: keep the original photo area unchanged and only extend naturally above (more deep blue winter sky) and below (more pool deck). Never mirror or flip the image. No people.",
+  "prompt": "Very slow steady glide forward along the infinity pool toward the snowy pine trees, gentle steam and small ripples on the water, clouds drifting slowly; the trees stay still."
+ },
+ {
+  "n": 3,
+  "time": "sunset",
+  "look": "day",
+  "people": true,
+  "src": "https://image.coupangcdn.com/image/travelConnect/hotel/A00935655/4deae4d0-6072-42a3-9cd3-5e1f7122bb66.jpg",
+  "img": "Keep the place exactly as it is (same rooftop terrace, same black chairs and small table, same railing, same pool edge below and the pine forest view); do not add new buildings, furniture, signs, text or logos. Photorealistic. Vertical 9:16 frame: keep the original photo area unchanged and only extend naturally above (more sunset sky) and below (more terrace floor). Never mirror or flip the image. Add one Korean woman standing far away at the railing, seen only from behind, small in the frame, looking at the snowy forest, her face and profile completely hidden, not touching any furniture.",
+  "prompt": "Very slow gentle push forward; the woman in a long white skirt stands still at the railing looking at the snowy forest at sunset and never turns around; her hair moves slightly in the breeze."
+ },
+ {
+  "n": 4,
+  "time": "day",
+  "look": "warm",
+  "src": "https://image.coupangcdn.com/image/travelConnect/hotel/A00935655/ebe68cf6-2b41-4ebb-a5d6-1190158de5e1.jpg",
+  "img": "Keep the room exactly as it is (same bed and bedding, same sofa, same wooden slat wall with indirect light, same round mirror, same tall window and curtains); do not add new buildings, furniture, signs, text or logos. Photorealistic. Vertical 9:16 frame: keep the original photo area unchanged and only extend naturally above (more ceiling) and below (more floor). Never mirror or flip the image. No people.",
+  "prompt": "Very slow steady walk-through glide forward toward the window, warm indirect light glowing on the wooden wall, snowy trees outside; curtains stay still."
+ },
+ {
+  "n": 5,
+  "time": "night",
+  "look": "day",
+  "src": "https://image.coupangcdn.com/image/travelConnect/hotel/A00935655/d18191f5-f275-402b-8829-0a9c75176f67.jpg",
+  "img": "Keep the place exactly as it is (same pool shape seen from above, same deck, same pine forest and wide fields beyond); do not add new buildings, furniture, signs, text or logos. Photorealistic. Vertical 9:16 frame: keep the original photo area unchanged and only extend naturally above (more night sky) and below (more deck). Never mirror or flip the image. No people.",
+  "prompt": "Very slow steady push forward over the softly lit pool toward the snowy fields and forest at blue hour, gentle steam rising from the water; nothing else moves."
+ }
+]
