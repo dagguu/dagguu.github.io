@@ -144,7 +144,8 @@ BAN = [
     # 2026-12-12 시온님 "슬라이드배너에 바로배송상품 모아보기, 품절브랜드(피피) 배너는 빼고, 공구상품 모아보기"
     ("B2", 75, "🤝 공구", "다꾸키즈 단독", "엄마들이 찾는", "공구 상품 모아보기", "바로배송 · 프리오더 공구 상품"),
     ("B3", 76, "⚡ 바로배송", "1~3일 발송", "주문하면 바로", "바로배송 상품 모아보기", "배송예정일 주문 후 1~3일"),
-    ("B4", 49, "5만원↑ 무료배송", "NEW", "제니베이직 겨울 신상", "포근한 패딩 데일리룩", "제니베이직 아동복 모아보기"),
+    # 2026-12-12 시온님 "제니베이직 마음에 안 들어, 유아동복답게 0~7세 이미지로" → BABY(0~2세)
+    ("B4", 52, "BABY", "5만원↑ 무료배송", "0~2세 우리 아기", "포근한 겨울 데일리룩", "베이비 신상 모아보기"),
     ("B5", 47, "무료배송", "NEW", "아오스타 겨울 신상", "포근한 니트 코디 모음", "아오스타 아동복 모아보기"),
 ]
 # 2026-11-13 시온님 "모델 사진으로": 자동 얼굴 찾기는 사이즈표·어른 셀카를 잡아서, 사진은 Claude 가 상세 사진을 직접 보고 고른
@@ -188,6 +189,9 @@ def banner_html(theme, ps, W=1600, H=900):
     shade = ("<div style='position:absolute;inset:0;background:radial-gradient(ellipse 70% 55% at 50% 66%,rgba(0,0,0,.42),rgba(0,0,0,0) 72%),"
              "linear-gradient(180deg,rgba(0,0,0,.08) 0%,rgba(0,0,0,0) 30%,rgba(0,0,0,.10) 55%,rgba(0,0,0,.40) 100%)'></div>")
     k = W / 1600 if n == 3 else W / 1100
+    wide = W / H > 2.2  # PC 홈 배너 칸이 16:6 이라 그림도 1600x600 으로(2026-12-12 시온님 "PC 롤링 배너 글씨가 잘려")
+    if wide:
+        k *= .86
     fs = round(78 * k); pill = round(34 * k)
     def st(t, bg, fg, css):
         return (f"<div style='position:absolute;{css};padding:{round(pill*.32)}px {round(pill*.7)}px;border-radius:999px;background:{bg};color:{fg};"
@@ -195,11 +199,11 @@ def banner_html(theme, ps, W=1600, H=900):
     xm = TODAY <= XMAS_DECOR_END
     c1 = ("#c8102e", "#fff") if xm else ("#6a3fc8", "#fff")
     c2 = ("#1f7a4d", "#fff") if xm else ("#ffe94d", "#2a1b55")
-    stick = st(s1, c1[0], c1[1], f"left:{round(W*.17)}px;top:{round(H*.47)}px") + st(s2, c2[0], c2[1], f"right:{round(W*.17)}px;top:{round(H*.46)}px")
+    stick = st(s1, c1[0], c1[1], f"left:{round(W*.17)}px;top:{round(H*(.33 if wide else .47))}px") + st(s2, c2[0], c2[1], f"right:{round(W*.17)}px;top:{round(H*(.32 if wide else .46))}px")
     if xm:
         shade += xmas_decor(W, H)
     sh = "0 2px 4px rgba(0,0,0,.35),0 6px 24px rgba(0,0,0,.45)"
-    txt = (f"<div style='position:absolute;left:0;right:0;top:{round(H*.60)}px;text-align:center;color:#fff;font-weight:900;letter-spacing:-2px;text-shadow:{sh}'>"
+    txt = (f"<div style='position:absolute;left:0;right:0;top:{round(H*(.49 if wide else .60))}px;text-align:center;color:#fff;font-weight:900;letter-spacing:-2px;text-shadow:{sh}'>"
            f"<div style='font-size:{fs}px;line-height:1.18'>{e(l1)}</div>"
            f"<div style='font-size:{fs}px;line-height:1.18'>{e(l2)}</div>"
            f"<div style='margin-top:{round(14*k)}px;font-size:{round(30*k)}px;font-weight:700;letter-spacing:-.5px;opacity:.92'>{e(sub)}</div></div>")
@@ -298,7 +302,7 @@ def main():
         fx = [dict(alive[f["no"]], img=f["img"]) for f in fixed if f["no"] in alive]
         if len(fx) >= 2:
             ps = fx
-            bp[f"{th[0]}.jpg"] = (1600, 900, banner_html(th, ps, 1600, 900))
+            bp[f"{th[0]}.jpg"] = (1600, 600, banner_html(th, ps, 1600, 600))
             bp[f"{th[0]}m.jpg"] = (1200, 750, banner_html(th, ps, 1200, 750))
             continue
         cand = pick(pool, 30, used, maxb=4 if th[1] == 55 else 30)
@@ -314,7 +318,7 @@ def main():
         if len(ps) < 1:
             ps = pick(allp, 3, used)
         used |= {p["no"] for p in ps}  # 배너끼리 같은 사진 안 겹치게
-        bp[f"{th[0]}.jpg"] = (1600, 900, banner_html(th, ps, 1600, 900))
+        bp[f"{th[0]}.jpg"] = (1600, 600, banner_html(th, ps, 1600, 600))
         bp[f"{th[0]}m.jpg"] = (1200, 750, banner_html(th, ps, 1200, 750))
     shoot(bp, os.path.join(ROOT, "kids", "banner"))
     # 카드뉴스
