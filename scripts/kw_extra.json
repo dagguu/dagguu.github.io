@@ -1,7211 +1,6070 @@
 {
- "updated": "2026-12-11 13:16",
+ "updated": "2026-12-11 13:27",
  "hints": [
-  "서큘레이터",
-  "고양이정수기",
-  "빨래건조대",
-  "유모차",
-  "강아지자동급식기"
+  "리쥬파인",
+  "르꽁뚜아르뒤뱅",
+  "수피오다",
+  "리놀라",
+  "디그램",
+  "카인드스텝",
+  "텀블즈",
+  "세인트프랑",
+  "폴케이",
+  "이지앤프리",
+  "리피디스트",
+  "델레어",
+  "풀리",
+  "스튜디오뉴",
+  "하우스오브허",
+  "모다모다",
+  "정직한실험실",
+  "BAS",
+  "오플",
+  "루시아",
+  "라사본느리드니옹",
+  "디제이앤에이"
  ],
  "rows": [
   {
-   "kw": "공기청정기",
-   "vol": 98600,
+   "kw": "디퓨저",
+   "vol": 42900,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "빨래건조대",
-   "vol": 69000,
-   "comp": "높음",
-   "hint": true
-  },
-  {
-   "kw": "베이비페어",
-   "vol": 68700,
+   "kw": "라보에이치샴푸",
+   "vol": 30360,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "트립트랩",
-   "vol": 48900,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "카시트",
-   "vol": 39480,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "유모차",
-   "vol": 30160,
-   "comp": "높음",
-   "hint": true
-  },
-  {
-   "kw": "유팡젖병소독기",
-   "vol": 29060,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "트라이크",
-   "vol": 26880,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "포그내아기띠",
-   "vol": 26340,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "선풍기",
-   "vol": 26200,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "에이블트라이크",
-   "vol": 24940,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "브라이텍스카시트",
-   "vol": 24550,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "유팡",
-   "vol": 23770,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "리안드림콧",
-   "vol": 22140,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "부가부유모차",
-   "vol": 21610,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "휴대용유모차",
-   "vol": 21080,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "싸이벡스카시트",
-   "vol": 20420,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "웨건",
-   "vol": 19590,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "강아지유모차",
-   "vol": 18860,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "벽선반",
-   "vol": 16780,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "부가부드래곤플라이",
-   "vol": 16230,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "서큘레이터",
-   "vol": 16140,
+   "kw": "풀리",
+   "vol": 28950,
    "comp": "중간",
    "hint": true
   },
   {
-   "kw": "브라이텍스",
-   "vol": 13110,
+   "kw": "TS샴푸",
+   "vol": 25520,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "헤겐젖병",
-   "vol": 12940,
+   "kw": "엘지생활건강",
+   "vol": 24300,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "클램프",
+   "vol": 13740,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "조이카시트",
-   "vol": 12180,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "조이아이스핀360",
-   "vol": 11770,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "절충형유모차",
-   "vol": 11500,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "다이치카시트",
-   "vol": 11010,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "수원베이비페어",
-   "vol": 9670,
+   "kw": "밀폐용기",
+   "vol": 13350,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "싸이벡스제로나T",
-   "vol": 9270,
+   "kw": "모다모다샴푸",
+   "vol": 10790,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "그래핀",
-   "vol": 8810,
+   "kw": "히말라야핑크솔트",
+   "vol": 9640,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "베란다빨래건조대",
-   "vol": 8490,
+   "kw": "무소음벽시계",
+   "vol": 9430,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "다이치원픽스360",
-   "vol": 8360,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "유모차라이너",
-   "vol": 8340,
+   "kw": "반죽기",
+   "vol": 8950,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "디럭스유모차",
-   "vol": 8170,
+   "kw": "락앤락반찬통",
+   "vol": 8600,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "쌍둥이유모차",
-   "vol": 8080,
+   "kw": "융스위치",
+   "vol": 8250,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "화장실선반",
-   "vol": 7870,
+   "kw": "스텐밀폐용기",
+   "vol": 7730,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "에그유모차",
-   "vol": 7780,
+   "kw": "FULLY",
+   "vol": 7350,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "세인트프랑",
+   "vol": 7050,
+   "comp": "높음",
+   "hint": true
+  },
+  {
+   "kw": "힌지",
+   "vol": 6300,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "아귀포",
-   "vol": 7540,
+   "kw": "운동밴드",
+   "vol": 6220,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "싸이벡스유모차",
-   "vol": 7510,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "싸이벡스레모",
-   "vol": 7370,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "강아지밥그릇",
-   "vol": 7110,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "싸이벡스주니어카시트",
-   "vol": 7060,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "신일선풍기",
-   "vol": 7060,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "시크카시트",
-   "vol": 6940,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "자동급식기",
-   "vol": 6840,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "고양이정수기",
-   "vol": 6710,
+   "kw": "이지앤프리",
+   "vol": 5960,
    "comp": "중간",
    "hint": true
   },
   {
-   "kw": "고양이자동급식기",
-   "vol": 6620,
+   "kw": "스트레칭밴드",
+   "vol": 5860,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "INHERENT",
-   "vol": 6440,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "개모차",
-   "vol": 6310,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "브라이텍스듀얼픽스",
-   "vol": 6310,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "아기유모차",
-   "vol": 6230,
+   "kw": "가죽공예",
+   "vol": 5720,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "리안유모차",
-   "vol": 6210,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "건조대",
-   "vol": 6080,
+   "kw": "모공앰플",
+   "vol": 5710,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "탁상용선풍기",
-   "vol": 6060,
-   "comp": "중간",
+   "kw": "기초학력진단평가",
+   "vol": 5660,
+   "comp": "높음",
    "hint": false
   },
   {
-   "kw": "영통베이비하우스",
-   "vol": 5840,
-   "comp": "중간",
+   "kw": "레이저줄자",
+   "vol": 5560,
+   "comp": "높음",
    "hint": false
   },
   {
-   "kw": "접이식빨래건조대",
-   "vol": 5580,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "강아지자동급식기",
-   "vol": 5530,
-   "comp": "중간",
+   "kw": "루시아",
+   "vol": 5210,
+   "comp": "낮음",
    "hint": true
   },
   {
-   "kw": "신생아유모차",
-   "vol": 5490,
+   "kw": "락앤락밀폐용기",
+   "vol": 5100,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "쇼핑카트",
-   "vol": 5440,
+   "kw": "골판지",
+   "vol": 5050,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "뉴나",
-   "vol": 5430,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "부가부비6",
-   "vol": 5280,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "미니선풍기",
+   "kw": "롤러",
    "vol": 4980,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "줄즈",
-   "vol": 4970,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "아기용품",
-   "vol": 4840,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "실버크로스",
-   "vol": 4780,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "세탁실선반",
-   "vol": 4710,
+   "kw": "가죽",
+   "vol": 4240,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "트라이크유모차",
-   "vol": 4640,
+   "kw": "라텍스밴드",
+   "vol": 4170,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "슬라이딩레일",
+   "vol": 4130,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "카페인샴푸",
+   "vol": 4090,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "유압자키",
+   "vol": 3950,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "센카",
+   "vol": 3950,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "오이스터유모차",
-   "vol": 4510,
+   "kw": "모다모다",
+   "vol": 3790,
+   "comp": "중간",
+   "hint": true
+  },
+  {
+   "kw": "BUSH",
+   "vol": 3720,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "무선선풍기",
-   "vol": 4480,
+   "kw": "컨베이어벨트",
+   "vol": 3620,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "벽걸이선반",
-   "vol": 4460,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "브라이텍스듀얼픽스프로",
-   "vol": 4400,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "폴레드카시트",
-   "vol": 4280,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "폼포라웨건",
-   "vol": 4220,
+   "kw": "마이크로바이옴",
+   "vol": 3620,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "와이업",
-   "vol": 4200,
+   "kw": "동일고무벨트",
+   "vol": 3590,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "스쿨플랫",
+   "vol": 3570,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "전자석",
+   "vol": 3330,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "한일선풍기",
-   "vol": 4160,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "포그네아기띠",
-   "vol": 4140,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "건식반식욕기",
-   "vol": 4110,
+   "kw": "타이밍벨트",
+   "vol": 3200,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "고양이밥그릇",
-   "vol": 4070,
+   "kw": "휩드팩클렌저",
+   "vol": 3170,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "자동급수기",
-   "vol": 4060,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "에이블유모카플러스",
-   "vol": 4010,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "신일서큘레이터",
-   "vol": 4000,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "유팡소독기",
-   "vol": 3980,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "대형선풍기",
-   "vol": 3940,
+   "kw": "컨베이어",
+   "vol": 3000,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "써큘레이터",
-   "vol": 3740,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "전동빨래건조대",
-   "vol": 3700,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "유모차대여",
-   "vol": 3680,
+   "kw": "비눗방울",
+   "vol": 2720,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "브라이텍스듀얼픽스아이사이즈",
-   "vol": 3670,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "대형빨래건조대",
-   "vol": 3610,
+   "kw": "시큐리티",
+   "vol": 2620,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "고양이물그릇",
-   "vol": 3600,
+   "kw": "쇼바",
+   "vol": 2600,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "미마유모차",
-   "vol": 3500,
+   "kw": "고정클램프",
+   "vol": 2560,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "부가부폭스5",
-   "vol": 3490,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "소형빨래건조대",
-   "vol": 3340,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "리안솔로",
-   "vol": 3340,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "싸이벡스클라우드T",
-   "vol": 3320,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "에이블유모카",
-   "vol": 3300,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "스텐빨래건조대",
-   "vol": 3250,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "유모차컵홀더",
-   "vol": 3150,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "팬트리선반",
-   "vol": 3150,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "잉글레시나일렉타",
-   "vol": 3130,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "경량유모차",
-   "vol": 3090,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "열교환기",
-   "vol": 3070,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "소형선풍기",
-   "vol": 3060,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "강아지물그릇",
-   "vol": 3030,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "공동구매",
-   "vol": 2980,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "천장빨래건조대",
-   "vol": 2970,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "이동식빨래건조대",
-   "vol": 2960,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "원목빨래건조대",
-   "vol": 2890,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "저소음선풍기",
-   "vol": 2890,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "다용도선반",
-   "vol": 2890,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "수건건조대",
-   "vol": 2830,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "이불건조대",
-   "vol": 2780,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "쿨러",
-   "vol": 2730,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "펫유모차",
-   "vol": 2730,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "청주베이비페어",
-   "vol": 2690,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "사무실선풍기",
-   "vol": 2660,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "미니서큘레이터",
-   "vol": 2590,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "가정용선풍기",
-   "vol": 2590,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "대형서큘레이터",
-   "vol": 2570,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "디럭스유모차대여",
-   "vol": 2570,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "무선서큘레이터",
-   "vol": 2530,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "가성비선풍기",
-   "vol": 2530,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "타보유모차",
-   "vol": 2510,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "미니빨래건조대",
-   "vol": 2500,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "높이조절밥그릇",
-   "vol": 2490,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "잉글레시나앱티카",
+   "kw": "CPS",
    "vol": 2480,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "소형서큘레이터",
-   "vol": 2460,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "마이크로트라이크",
-   "vol": 2460,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "싸이벡스솔루션T",
-   "vol": 2450,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "저소음서큘레이터",
-   "vol": 2440,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "세라믹급수기",
+   "kw": "바이오틴탈모샴푸",
    "vol": 2430,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "다이치주니어카시트",
-   "vol": 2410,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "폴레드픽셀",
-   "vol": 2410,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "사무실서큘레이터",
-   "vol": 2395,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "원룸선풍기",
+   "kw": "전동카트",
    "vol": 2390,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "베이비하우스영통",
+   "kw": "BEARING",
    "vol": 2380,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "비세이프이지턴B",
-   "vol": 2370,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "킨즈웨건",
-   "vol": 2360,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "유모차추천",
+   "kw": "성분에디터앰플",
    "vol": 2310,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "뉴나피파넥스트",
-   "vol": 2290,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "브라이텍스듀얼픽스2",
-   "vol": 2280,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "강아지식기",
+   "kw": "세인트프랑쿠션",
    "vol": 2270,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "올스텐빨래건조대",
-   "vol": 2090,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "신생아바운서",
-   "vol": 2050,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "다용도실선반",
-   "vol": 2030,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "악스키드카시트",
-   "vol": 2010,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "유모차브랜드",
-   "vol": 1990,
+   "kw": "베지터블가죽",
+   "vol": 2120,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "줄즈유모차",
+   "kw": "이솝핸드밤",
+   "vol": 2110,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "탄력밴드",
+   "vol": 2110,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "무소음탁상시계",
+   "vol": 2100,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "루톤샴푸",
+   "vol": 2020,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "가방부자재",
+   "vol": 1950,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "3피스골프공",
    "vol": 1920,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "융콘센트",
+   "vol": 1910,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "리안휴대용유모차",
+   "kw": "조인트",
+   "vol": 1880,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "CLAMP",
    "vol": 1870,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "아기자전거",
-   "vol": 1750,
+   "kw": "루톤",
+   "vol": 1870,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "녹색인증",
+   "vol": 1840,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "가죽원단",
+   "vol": 1700,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "시세이도프로페셔널",
+   "vol": 1690,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "히말라야소금",
+   "vol": 1620,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "애견유모차",
-   "vol": 1720,
-   "comp": "중간",
+   "kw": "요가밴드",
+   "vol": 1590,
+   "comp": "높음",
    "hint": false
   },
   {
-   "kw": "베네피아몰",
-   "vol": 1710,
+   "kw": "서랍장레일",
+   "vol": 1540,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "스포츠밴드",
+   "vol": 1520,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "ALCOHOL",
+   "vol": 1520,
    "comp": "낮음",
    "hint": false
   },
   {
-   "kw": "고양이급수기",
-   "vol": 1690,
+   "kw": "흡착패드",
+   "vol": 1480,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "타보트라이크",
-   "vol": 1690,
+   "kw": "다가네",
+   "vol": 1480,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "고양이식기",
-   "vol": 1670,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "브라이텍스어드밴스픽스",
-   "vol": 1660,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "강아지정수기",
-   "vol": 1620,
+   "kw": "기계설비법",
+   "vol": 1470,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "휴대용유모차대여",
-   "vol": 1610,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "시크제로맥스360",
-   "vol": 1600,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "창틀선반",
-   "vol": 1580,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "잉글레시나유모차",
-   "vol": 1580,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "날개없는선풍기",
-   "vol": 1570,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "유모카",
-   "vol": 1550,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "대형견유모차",
-   "vol": 1500,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "온열빨래건조대",
-   "vol": 1490,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "고양이자동급수기",
+   "kw": "디제이앤에이",
    "vol": 1470,
    "comp": "중간",
-   "hint": false
+   "hint": true
   },
   {
-   "kw": "계단카트",
-   "vol": 1440,
+   "kw": "라사본느리드니옹",
+   "vol": 1450,
    "comp": "중간",
-   "hint": false
+   "hint": true
   },
   {
-   "kw": "튼튼한빨래건조대",
+   "kw": "자바라컨베이어",
    "vol": 1430,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "미마자리유모차",
-   "vol": 1400,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "수입유모차",
-   "vol": 1380,
+   "kw": "BAS",
+   "vol": 1430,
+   "comp": "높음",
+   "hint": true
+  },
+  {
+   "kw": "LM",
+   "vol": 1410,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "뉴나토들넥스트",
-   "vol": 1380,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "용인베이비하우스",
-   "vol": 1380,
-   "comp": "낮음",
-   "hint": false
-  },
-  {
-   "kw": "유모차가격",
-   "vol": 1370,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "이케아빨래건조대",
-   "vol": 1370,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "줄즈데이5",
-   "vol": 1350,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "싸이벡스코야",
-   "vol": 1350,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "줄즈에어플러스",
-   "vol": 1340,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "줄즈에어",
-   "vol": 1340,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "강아지급수기",
-   "vol": 1320,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "잉글레시나퀴드2",
-   "vol": 1320,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "유모차시트",
+   "kw": "계전기",
    "vol": 1310,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "유모차이너시트",
-   "vol": 1310,
+   "kw": "그린토마토모공앰플",
+   "vol": 1260,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "강아지물통",
-   "vol": 1290,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "초경량유모차",
-   "vol": 1290,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "행주건조대",
-   "vol": 1270,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "해밀턴유모차",
-   "vol": 1270,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "브라이텍스듀얼픽스플러스",
-   "vol": 1270,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "냉각기",
-   "vol": 1230,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "천장형빨래건조대",
-   "vol": 1230,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "베란다건조대",
-   "vol": 1230,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "포그내맥스플로우",
+   "kw": "전자파차단스티커",
    "vol": 1200,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "유모차디럭스",
-   "vol": 1180,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "악스키드",
+   "kw": "평와셔",
    "vol": 1180,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "실버크로스유모차",
-   "vol": 1180,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "접이식건조대",
+   "kw": "2피스골프공",
    "vol": 1170,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "가죽공예키트",
+   "vol": 1150,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "판형열교환기",
-   "vol": 1170,
-   "comp": "높음",
-   "hint": false
+   "kw": "오플",
+   "vol": 1140,
+   "comp": "중간",
+   "hint": true
   },
   {
-   "kw": "아기빨래건조대",
-   "vol": 1170,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "캠핑선풍기",
-   "vol": 1170,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "싸이벡스멜리오카본",
-   "vol": 1120,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "고양이유모차",
-   "vol": 1100,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "강아지자동급수기",
-   "vol": 1100,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "초경량휴대용유모차",
-   "vol": 1100,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "수원베이비하우스",
+   "kw": "논프라피스",
    "vol": 1090,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "포그내슬링",
+   "kw": "핸드쟈키",
    "vol": 1090,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "절충형유모차대여",
-   "vol": 1080,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "아기용품점",
-   "vol": 1080,
+   "kw": "사피아노가죽",
+   "vol": 1090,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "반려견유모차",
+   "kw": "수동지게차",
+   "vol": 1070,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "보안등",
    "vol": 1060,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "전동건조대",
-   "vol": 1030,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "CHILLER",
-   "vol": 1030,
+   "kw": "보론",
+   "vol": 1060,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "출산용품",
-   "vol": 1020,
+   "kw": "베어링종류",
+   "vol": 1050,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "아기카시트추천",
+   "kw": "전력량계",
    "vol": 1020,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "자동빨래건조대",
+   "kw": "V벨트",
    "vol": 1010,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "휴대용유모차추천",
-   "vol": 1010,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "시크유모차",
-   "vol": 1000,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "휴대용트라이크",
-   "vol": 1000,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "절충형유모차추천",
-   "vol": 990,
+   "kw": "컨베어",
+   "vol": 920,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "빨래걸이",
-   "vol": 970,
+   "kw": "NIST",
+   "vol": 920,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "주방정리선반",
-   "vol": 970,
+   "kw": "수제지갑",
+   "vol": 920,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "유모차절충형",
-   "vol": 960,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "기내반입유모차",
-   "vol": 940,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "천장건조대",
-   "vol": 940,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "탁상선풍기",
-   "vol": 930,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "와이업지니제로3",
+   "kw": "베어링규격",
    "vol": 910,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "기내용유모차",
-   "vol": 900,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "부가부디럭스유모차",
-   "vol": 900,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "고양이슬로우식기",
+   "kw": "양가죽",
    "vol": 870,
-   "comp": "중간",
+   "comp": "높음",
    "hint": false
   },
   {
-   "kw": "인히어런트",
+   "kw": "PLUNGER",
    "vol": 860,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "트라이크추천",
-   "vol": 860,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "짐수레",
+   "kw": "소가죽",
    "vol": 860,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "캠핑용선풍기",
-   "vol": 860,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "타보웨건",
-   "vol": 860,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "에이블유모차",
-   "vol": 850,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "빨래건조대대형",
-   "vol": 840,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "강아지사료통",
+   "kw": "TOGGLE",
    "vol": 840,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "편백나무큐브",
+   "kw": "사마륨",
    "vol": 840,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "신일써큘레이터",
-   "vol": 830,
+   "kw": "디퓨저선물",
+   "vol": 820,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "빨래대",
-   "vol": 810,
+   "kw": "풀리그린토마토",
+   "vol": 820,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "아베다탈모샴푸",
+   "vol": 820,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "오르빗유모차",
-   "vol": 800,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "원룸빨래건조대",
-   "vol": 780,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "강아지식탁",
+   "kw": "천연가죽",
    "vol": 780,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "다이치이지캐리2",
-   "vol": 780,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "잉글레시나트윈스케치",
-   "vol": 770,
+   "kw": "성분에디터그린토마토",
+   "vol": 760,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "개모차추천",
+   "kw": "핸드지게차",
+   "vol": 760,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "BEMS",
+   "vol": 760,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "솔벨브",
    "vol": 740,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "빨래건조대소형",
-   "vol": 730,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "와이업지니에스",
-   "vol": 730,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "냉동기",
+   "kw": "등산스카프",
    "vol": 720,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "고양이수반",
+   "kw": "COUPLING",
    "vol": 710,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "원목3단선반",
-   "vol": 710,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "아기유모차추천",
-   "vol": 710,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "광교베이비페어",
-   "vol": 710,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "비세이프이지플렉스",
-   "vol": 710,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "고양이그릇",
+   "kw": "시약",
    "vol": 700,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "2단미니선반",
-   "vol": 700,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "명품유모차",
+   "kw": "버블건",
    "vol": 690,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "강아지간식통",
-   "vol": 690,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "고양이급식기",
-   "vol": 680,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "시스템벽선반",
+   "kw": "CONVEYOR",
    "vol": 680,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "포그내맥스올인원",
-   "vol": 680,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "출산준비",
-   "vol": 680,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "진열선반",
+   "kw": "컨베어벨트",
    "vol": 670,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "공업용선풍기",
-   "vol": 670,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "고양이음수대",
+   "kw": "비닐커텐",
    "vol": 660,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "베란다천장건조대",
-   "vol": 660,
+   "kw": "컨베이어롤러",
+   "vol": 650,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "접이식선풍기",
+   "kw": "ROLLER",
    "vol": 640,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "빨래건조대추천",
-   "vol": 630,
+   "kw": "ABSORBER",
+   "vol": 640,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "토고가죽",
+   "vol": 640,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "베이비하우스광명",
-   "vol": 630,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "베란다철제선반",
+   "kw": "에너지절약",
    "vol": 630,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "실내빨래건조대",
+   "kw": "냉가망치",
+   "vol": 620,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "클램핑",
    "vol": 610,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "고양이식탁",
-   "vol": 610,
-   "comp": "중간",
+   "kw": "홈네트워크",
+   "vol": 600,
+   "comp": "높음",
    "hint": false
   },
   {
-   "kw": "고양이물",
-   "vol": 590,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "이불빨래건조대",
+   "kw": "FORKLIFT",
    "vol": 590,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "타보플렉스탭3",
-   "vol": 590,
+   "kw": "하우스오브허",
+   "vol": 580,
    "comp": "중간",
-   "hint": false
+   "hint": true
   },
   {
-   "kw": "김포베이비하우스",
-   "vol": 590,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "다이치원픽스360시즌2",
-   "vol": 590,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "다용도실수납선반",
-   "vol": 590,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "접이식유모차",
+   "kw": "볼베어링규격",
    "vol": 580,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "양말건조대",
-   "vol": 580,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "2단빨래건조대",
-   "vol": 580,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "대형견밥그릇",
-   "vol": 580,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "연년생유모차",
-   "vol": 580,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "액자레일설치",
-   "vol": 580,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "업소용선풍기",
-   "vol": 580,
+   "kw": "커플링가격",
+   "vol": 570,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "강아지물병",
-   "vol": 580,
+   "kw": "ABS모듈",
+   "vol": 570,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "베란다빨래걸이",
+   "kw": "천연가죽원단",
    "vol": 570,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "거실벽선반",
-   "vol": 570,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "강아지물",
+   "kw": "고무튜브",
    "vol": 560,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "BLDC선풍기",
-   "vol": 550,
+   "kw": "정직한실험실",
+   "vol": 560,
    "comp": "중간",
+   "hint": true
+  },
+  {
+   "kw": "유예지",
+   "vol": 560,
+   "comp": "낮음",
    "hint": false
   },
   {
-   "kw": "웰렉스빨래건조대",
-   "vol": 540,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "두돌아기자전거",
-   "vol": 540,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "아기세발자전거",
+   "kw": "30수수건",
    "vol": 540,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "스탠드선풍기",
-   "vol": 530,
+   "kw": "도규",
+   "vol": 540,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "사료통",
-   "vol": 530,
+   "kw": "쇽업쇼바",
+   "vol": 540,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "에그Z",
-   "vol": 530,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "스완두",
-   "vol": 530,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "자전거유모차",
-   "vol": 530,
+   "kw": "관붙이앵글밸브",
+   "vol": 540,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "개유모차",
+   "kw": "앙방",
+   "vol": 540,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "콘베어",
+   "vol": 530,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "가이드레일",
+   "vol": 530,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "NCM",
    "vol": 520,
-   "comp": "높음",
+   "comp": "중간",
    "hint": false
   },
   {
-   "kw": "빨래행거",
+   "kw": "동망치",
    "vol": 510,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "그래핀마스크",
-   "vol": 510,
-   "comp": "중간",
-   "hint": false
+   "kw": "리놀라",
+   "vol": 470,
+   "comp": "낮음",
+   "hint": true
   },
   {
-   "kw": "강아지유모차추천",
-   "vol": 500,
+   "kw": "주방설비",
+   "vol": 470,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "자동건조대",
-   "vol": 500,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "베이비하우스대전",
-   "vol": 500,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "리틀팩토리",
-   "vol": 500,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "천정형빨래건조대",
-   "vol": 490,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "베란다빨래건조대봉",
-   "vol": 490,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "요기펫물그릇",
-   "vol": 490,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "강아지그릇",
-   "vol": 490,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "대형건조대",
-   "vol": 480,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "창틀빨래건조대",
-   "vol": 480,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "빨래건조",
-   "vol": 480,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "베이비하우스수원",
-   "vol": 480,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "강아지급식기",
-   "vol": 460,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "선풍기추천",
-   "vol": 460,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "천정빨래건조대",
-   "vol": 460,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "유모차순위",
-   "vol": 460,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "급수기",
-   "vol": 450,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "아기트라이크",
+   "kw": "스마트홈구축",
    "vol": 450,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "캠핑서큘레이터",
-   "vol": 450,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "폼포라N2",
-   "vol": 450,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "강아지식기받침대",
-   "vol": 440,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "브릿지독식기",
+   "kw": "텀블즈",
    "vol": 440,
    "comp": "낮음",
-   "hint": false
+   "hint": true
   },
   {
-   "kw": "산업용선풍기",
-   "vol": 440,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "컨버터블카시트",
-   "vol": 440,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "싸이벡스제로나플러스",
+   "kw": "가이드롤러",
    "vol": 440,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "강아지밥그릇높이",
-   "vol": 430,
+   "kw": "고무벨트",
+   "vol": 440,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "다이치올인원360",
+   "kw": "LANCASTER",
+   "vol": 440,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "골프공2피스",
    "vol": 430,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "베란다빨래건조대설치",
+   "kw": "체인벨트",
+   "vol": 430,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "적산전력계",
+   "vol": 430,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "니들베어링",
    "vol": 420,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "실내건조대",
-   "vol": 420,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "보네이도서큘레이터",
-   "vol": 420,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "빨래건조대미니",
-   "vol": 420,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "캠핑캐리어",
-   "vol": 420,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "다이소코너선반",
-   "vol": 420,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "편백칩",
-   "vol": 420,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "에어서큘레이터",
+   "kw": "벨트풀리",
    "vol": 410,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "루미카시트",
+   "kw": "가죽공예도구",
    "vol": 410,
-   "comp": "중간",
+   "comp": "높음",
    "hint": false
   },
   {
-   "kw": "전기빨래건조대",
+   "kw": "보호계전기",
+   "vol": 410,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "베세이클램프",
    "vol": 400,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "천정건조대",
+   "kw": "사본느리비누",
    "vol": 400,
-   "comp": "높음",
+   "comp": "중간",
    "hint": false
   },
   {
-   "kw": "베란다빨래건조대줄",
-   "vol": 400,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "사료자동급식기",
+   "kw": "벽고정브라켓",
    "vol": 390,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "유아트라이크",
-   "vol": 390,
+   "kw": "카드거울",
+   "vol": 380,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "벽선반설치",
-   "vol": 390,
+   "kw": "타임벨트",
+   "vol": 380,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "베이비하우스뚝섬",
-   "vol": 390,
+   "kw": "모터풀리",
+   "vol": 380,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "여행용유모차",
-   "vol": 380,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "캠핑써큘레이터",
-   "vol": 380,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "고양이밥그릇높이",
-   "vol": 380,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "강아지높이조절식기",
-   "vol": 380,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "강아지실리콘식기",
-   "vol": 380,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "2인용유모차",
-   "vol": 380,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "POLED",
-   "vol": 380,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "강아지웨건",
+   "kw": "아이들러",
    "vol": 370,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "빨레건조대",
+   "kw": "논가스용접봉",
    "vol": 370,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "USB선풍기",
-   "vol": 370,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "미마자리맥스",
+   "kw": "가죽공예DIY",
    "vol": 370,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "모네트라이크",
-   "vol": 365,
-   "comp": "낮음",
+   "kw": "FEMS",
+   "vol": 370,
+   "comp": "높음",
    "hint": false
   },
   {
-   "kw": "무소음선풍기",
+   "kw": "롤러컨베이어",
+   "vol": 360,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "우레탄롤러",
+   "vol": 360,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "고무롤러",
+   "vol": 360,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "가야바쇼바",
    "vol": 360,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "벽걸이빨래건조대",
+   "kw": "도브샴푸바",
    "vol": 360,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "임산부의날",
-   "vol": 360,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "에그2",
-   "vol": 360,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "중형견유모차",
-   "vol": 350,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "베이비하우스명지",
-   "vol": 350,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "고양이체중계",
-   "vol": 350,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "겨울유모차라이너",
-   "vol": 350,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "스텐건조대",
-   "vol": 350,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "공냉쿨러",
-   "vol": 350,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "4살자전거",
-   "vol": 350,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "고양이자동급식기추천",
+   "kw": "디퓨저선물세트",
    "vol": 340,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "벽걸이수납",
+   "kw": "V밸트",
+   "vol": 340,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "모터커플링",
+   "vol": 340,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "타이밍풀리",
+   "vol": 340,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "메쉬벨트",
+   "vol": 340,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "더마프샴푸",
    "vol": 340,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "쥴즈",
+   "kw": "ROOTON",
+   "vol": 340,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "루톤헤어토닉",
+   "vol": 340,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "ERYTHROMYCIN",
    "vol": 340,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "공냉식칠러",
-   "vol": 330,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "강아지자동배식기",
-   "vol": 330,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "빨래건조대봉",
-   "vol": 330,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "신생아유모차추천",
+   "kw": "르꽁뚜아르뒤뱅",
    "vol": 330,
    "comp": "중간",
-   "hint": false
+   "hint": true
   },
   {
-   "kw": "아파트빨래건조대",
+   "kw": "카인드스텝",
    "vol": 330,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "베이비하우스동래",
-   "vol": 330,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "싸이벡스아노리스",
-   "vol": 330,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "수냉식칠러",
-   "vol": 320,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "애견자동급식기",
-   "vol": 320,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "창틀건조대",
-   "vol": 320,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "세탁건조대",
-   "vol": 320,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "에이블캠퍼",
-   "vol": 320,
    "comp": "낮음",
+   "hint": true
+  },
+  {
+   "kw": "4피스골프공",
+   "vol": 330,
+   "comp": "높음",
    "hint": false
   },
   {
-   "kw": "휴대용유모차순위",
+   "kw": "AI코스웨어",
+   "vol": 330,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "프로파일너트",
+   "vol": 330,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "리쥬파인",
+   "vol": 320,
+   "comp": "중간",
+   "hint": true
+  },
+  {
+   "kw": "V벨트풀리",
    "vol": 320,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "베이비하우스트립트랩",
+   "kw": "RW",
    "vol": 320,
-   "comp": "낮음",
+   "comp": "중간",
    "hint": false
   },
   {
-   "kw": "무풍선풍기",
+   "kw": "실크테라피본드앤리페어",
    "vol": 320,
-   "comp": "높음",
+   "comp": "중간",
    "hint": false
   },
   {
-   "kw": "사료보관통",
+   "kw": "균주",
    "vol": 320,
-   "comp": "높음",
+   "comp": "중간",
    "hint": false
   },
   {
-   "kw": "강아지식기매트",
+   "kw": "컨베어롤러",
    "vol": 310,
-   "comp": "중간",
+   "comp": "높음",
    "hint": false
   },
   {
-   "kw": "창문건조대",
+   "kw": "가죽DIY",
+   "vol": 310,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "콘베어벨트",
    "vol": 300,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "대형구르마",
+   "kw": "고무스토퍼",
    "vol": 300,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "강아지정수기추천",
-   "vol": 300,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "고양이사료통",
-   "vol": 300,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "강아지밥그릇물그릇",
+   "kw": "나일",
    "vol": 300,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "유모차렌탈",
+   "kw": "가죽공예재료",
    "vol": 300,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "유아용품할인매장",
-   "vol": 300,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "빨래건조대천장",
-   "vol": 290,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "베이비하우스전주",
-   "vol": 290,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "로봇물고기",
-   "vol": 290,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "애견밥그릇",
+   "kw": "진단평가",
    "vol": 290,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "길고양이밥그릇",
+   "kw": "타이어롤러",
    "vol": 290,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "실리콘식기",
-   "vol": 290,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "벽면선반",
+   "kw": "에어커텐",
    "vol": 290,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "타워형선풍기",
+   "kw": "가죽공예실",
+   "vol": 290,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "사본느리",
    "vol": 290,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "탁상용미니선풍기",
-   "vol": 290,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "국산빨래건조대",
+   "kw": "벨트컨베이어",
    "vol": 280,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "벽부착선반",
+   "kw": "전기계량기설치",
    "vol": 280,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "반려견그릇",
-   "vol": 275,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "강아지자동급식기추천",
+   "kw": "무지손수건",
    "vol": 270,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "벽걸이건조대",
+   "kw": "기초학력평가",
    "vol": 270,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "베이비하우스하남",
-   "vol": 270,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "실리콘밥그릇",
-   "vol": 270,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "강아지도자기식기",
-   "vol": 270,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "강아지밥그릇받침대",
-   "vol": 270,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "세탁실벽선반",
-   "vol": 270,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "스탠드형선풍기",
-   "vol": 270,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "진공사료통",
-   "vol": 270,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "신생아유모차대여",
-   "vol": 270,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "실링팬시공",
-   "vol": 270,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "설치맨닷컴",
-   "vol": 270,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "강아지사료보관통",
-   "vol": 270,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "수조냉각기",
-   "vol": 260,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "베란다천장빨래건조대",
-   "vol": 260,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "어린이유모차",
+   "kw": "떡볶이기계",
    "vol": 260,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "택배구르마",
-   "vol": 260,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "베이비하우스김해",
+   "kw": "캠팔로워",
    "vol": 260,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "아기선풍기",
+   "kw": "말굽센서",
    "vol": 260,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "뷔어웨건",
+   "kw": "LGC",
    "vol": 260,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "신설동가죽",
+   "vol": 260,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "파이프롤러",
+   "vol": 250,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "청소호스",
+   "vol": 250,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "힌지핀",
+   "vol": 250,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "라사본느리비누",
+   "vol": 250,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "브이벨트",
+   "vol": 240,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "UDT리프트",
+   "vol": 240,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "양면가죽",
+   "vol": 240,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "MODBUS",
+   "vol": 240,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "스트레칭로프",
+   "vol": 230,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "파워몰러",
+   "vol": 230,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "구동벨트",
+   "vol": 230,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "컨베이어밸트",
+   "vol": 230,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "FRL",
+   "vol": 230,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "가죽부자재",
+   "vol": 230,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "조명제어",
+   "vol": 230,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "홈IOT",
+   "vol": 230,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "배관밸브종류",
+   "vol": 220,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "JAC",
+   "vol": 220,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "MERK",
+   "vol": 220,
    "comp": "낮음",
    "hint": false
   },
   {
-   "kw": "허그파파다이얼핏프로",
-   "vol": 260,
+   "kw": "스크류캡",
+   "vol": 220,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "카시트할인",
-   "vol": 260,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "대형견자동급식기",
-   "vol": 250,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "고양이음수기",
-   "vol": 250,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "애견식기",
-   "vol": 250,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "링샷",
-   "vol": 250,
+   "kw": "델레어",
+   "vol": 210,
    "comp": "낮음",
-   "hint": false
+   "hint": true
   },
   {
-   "kw": "세탁실수납선반",
-   "vol": 250,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "식기매트",
-   "vol": 240,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "대형견식기",
-   "vol": 240,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "벽고정선반",
-   "vol": 240,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "양말걸이",
-   "vol": 240,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "리모컨선풍기",
-   "vol": 240,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "기내용유모차대여",
-   "vol": 240,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "강아지휴대용물통",
-   "vol": 240,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "시크맥스아이진",
-   "vol": 240,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "공기청정기미니",
-   "vol": 240,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "에어써큘레이터",
-   "vol": 230,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "빨래건조대설치",
-   "vol": 230,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "파세코써큘레이터",
-   "vol": 230,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "고양이도자기식기",
-   "vol": 230,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "일자선반",
-   "vol": 230,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "유리수반",
-   "vol": 230,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "FRESCO",
-   "vol": 230,
-   "comp": "낮음",
-   "hint": false
-  },
-  {
-   "kw": "강아지산책물통",
-   "vol": 230,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "옷건조대",
-   "vol": 220,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "원룸건조대",
-   "vol": 220,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "강아지음수대",
-   "vol": 220,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "반려동물정수기",
-   "vol": 220,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "강아지자율배식",
-   "vol": 220,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "워터베이스",
-   "vol": 220,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "천장형건조대",
-   "vol": 210,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "벽걸이철제선반",
+   "kw": "콘베어로라",
    "vol": 210,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "고양이음수량늘리기",
+   "kw": "로울러",
    "vol": 210,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "반려동물식기",
-   "vol": 210,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "2인유모차",
-   "vol": 210,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "고양이식기받침대",
-   "vol": 210,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "강아지자동정수기",
-   "vol": 210,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "책상선풍기",
+   "kw": "루브리케이터",
    "vol": 210,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "로제코자동급식기",
-   "vol": 210,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "베란다랙",
+   "kw": "저두볼트",
    "vol": 210,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "수냉식쿨러",
+   "kw": "무인경비시스템",
+   "vol": 210,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "그리드커플링",
    "vol": 200,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "버디두기",
+   "kw": "코스웨어",
    "vol": 200,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "유아유모차",
+   "kw": "성분에디터그린토마토앰플",
    "vol": 200,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "반려동물자동급식기",
+   "kw": "심테이프",
    "vol": 200,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "반려동물급수기",
+   "kw": "LGV",
    "vol": 200,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "휴대용쌍둥이유모차",
-   "vol": 200,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "기내반입유모차대여",
-   "vol": 200,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "탁상형선풍기",
-   "vol": 200,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "철선반",
-   "vol": 200,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "빼그빼레고북포투",
-   "vol": 200,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "튼튼한건조대",
+   "kw": "디퓨저세트",
    "vol": 190,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "애견급수기",
+   "kw": "로러",
    "vol": 190,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "발코니빨래건조대",
+   "kw": "우레탄벨트",
    "vol": 190,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "소형건조대",
+   "kw": "H벨트",
    "vol": 190,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "에이블트라이크유모차",
+   "kw": "회전축",
+   "vol": 190,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "배관부품",
+   "vol": 190,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "중고컨베이어",
+   "vol": 190,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "가죽공예부자재",
+   "vol": 190,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "대기전력차단",
+   "vol": 190,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "에어컨원격제어",
+   "vol": 190,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "MANGANESE",
    "vol": 190,
    "comp": "낮음",
    "hint": false
   },
   {
-   "kw": "파세코서큘레이터",
-   "vol": 190,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "맥시코시미카프로",
-   "vol": 190,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "전동식빨래건조대",
-   "vol": 180,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "계단수레",
+   "kw": "콘베이어",
    "vol": 180,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "폴레드레이서",
-   "vol": 180,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "육아용품점",
+   "kw": "타이밍벨트소리",
    "vol": 180,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "고양이정수기추천",
+   "kw": "산업용품",
+   "vol": 180,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "CO2레귤레이터",
+   "vol": 180,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "베어링규격표",
+   "vol": 180,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "롤러기",
+   "vol": 180,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "디월트부품",
+   "vol": 180,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "열쇠경첩",
+   "vol": 180,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "위치결정핀",
+   "vol": 180,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "스마트빌딩",
+   "vol": 180,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "배관용자재",
+   "vol": 175,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "카카오프렌즈텀블러",
    "vol": 170,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "베란다건조대설치",
+   "kw": "쁘리",
    "vol": 170,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "초등학생유모차",
+   "kw": "플라스틱벨트",
+   "vol": 170,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "밸브스템",
    "vol": 170,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "고양이정수기필터",
-   "vol": 170,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "육아용품매장",
+   "kw": "화학약품",
    "vol": 170,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "고양이자율급식",
+   "kw": "무인경비",
    "vol": 170,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "디럭스유모차추천",
-   "vol": 170,
-   "comp": "중간",
-   "hint": false
+   "kw": "리피디스트",
+   "vol": 160,
+   "comp": "낮음",
+   "hint": true
   },
   {
-   "kw": "인히어런트식기",
-   "vol": 170,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "고양이사료그릇",
-   "vol": 170,
+   "kw": "평벨트",
+   "vol": 160,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "대형견식탁",
-   "vol": 170,
+   "kw": "컨베이어종류",
+   "vol": 160,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "트윈유모차",
-   "vol": 170,
+   "kw": "접촉식온도센서",
+   "vol": 160,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "카트가방",
-   "vol": 170,
+   "kw": "풀림방지볼트",
+   "vol": 160,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "무선써큘레이터",
-   "vol": 170,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "아기바람선풍기",
-   "vol": 170,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "베이비하우스서울",
-   "vol": 170,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "워터배스",
-   "vol": 170,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "시크롤리팝2",
-   "vol": 170,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "어린이세발자전거",
-   "vol": 170,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "의정부베네피아",
-   "vol": 170,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "탕비실선반",
-   "vol": 170,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "대형견물그릇",
+   "kw": "BACKSTOP",
    "vol": 160,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "고양이물통",
+   "kw": "JUNSEI",
    "vol": 160,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "펫정수기",
-   "vol": 160,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "속옷건조대",
-   "vol": 160,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "원목코너선반",
-   "vol": 160,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "프리미엄유모차",
-   "vol": 160,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "에어뮤즈",
-   "vol": 160,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "고급유모차",
-   "vol": 160,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "7세유모차",
-   "vol": 160,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "베이비하우스카시트",
-   "vol": 160,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "6세유모차",
-   "vol": 160,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "급체방지식기",
-   "vol": 160,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "보국써큘레이터",
-   "vol": 160,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "신생아용품점",
-   "vol": 160,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "거실선풍기",
-   "vol": 160,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "에그2유모차",
-   "vol": 160,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "범프라이더커넥트3",
-   "vol": 160,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "3살자전거",
-   "vol": 160,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "페블펫자동급식기",
-   "vol": 160,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "철제5단선반",
-   "vol": 160,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "강아지밥그릇2구",
-   "vol": 155,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "신생아유모차시트",
-   "vol": 155,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "신일BLDC선풍기",
-   "vol": 150,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "고양이분수대",
+   "kw": "베어링롤러",
    "vol": 150,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "무선정수기",
-   "vol": 150,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "애견자동급수기",
-   "vol": 150,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "반자동빨래건조대",
-   "vol": 150,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "자동사료급여기",
-   "vol": 150,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "신생아선풍기",
-   "vol": 150,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "유아용품매장",
-   "vol": 150,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "라파엘산후조리원",
+   "kw": "IDLER",
    "vol": 150,
    "comp": "낮음",
    "hint": false
   },
   {
-   "kw": "아기용품매장",
+   "kw": "벨트종류",
    "vol": 150,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "국산유모차",
+   "kw": "농약교반기",
    "vol": 150,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "줄즈디럭스유모차",
+   "kw": "화학회사",
    "vol": 150,
-   "comp": "높음",
+   "comp": "중간",
    "hint": false
   },
   {
-   "kw": "뉴나데미그로우",
+   "kw": "금속경첩",
    "vol": 145,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "빨래너르미",
-   "vol": 140,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "고양이도자기정수기",
+   "kw": "스튜디오뉴",
    "vol": 140,
    "comp": "중간",
-   "hint": false
+   "hint": true
   },
   {
-   "kw": "미니써큘레이터",
-   "vol": 140,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "베이비하우스노시부",
-   "vol": 140,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "강아지밥그릇높이조절",
-   "vol": 140,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "강아지도자기밥그릇",
+   "kw": "희토류자석",
    "vol": 140,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "고양이간식그릇",
+   "kw": "V-BELT",
    "vol": 140,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "선풍기리모컨",
-   "vol": 140,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "스완두찰리",
+   "kw": "데크인서트",
    "vol": 140,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "조이파르셀",
+   "kw": "듀라카브",
    "vol": 140,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "반려동물음수대",
-   "vol": 135,
+   "kw": "이동식컨베이어",
+   "vol": 140,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "강아지물그릇높이",
-   "vol": 135,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "맥시코시아이오라",
-   "vol": 135,
+   "kw": "중앙커플링",
+   "vol": 140,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "스테인리스빨래건조대",
-   "vol": 130,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "하드웰선반",
-   "vol": 130,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "휴대형유모차",
-   "vol": 130,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "고양이사료자동급식기",
-   "vol": 130,
+   "kw": "소형베어링",
+   "vol": 140,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "자동급여기",
+   "kw": "보타닉샴푸",
+   "vol": 140,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "가죽구매",
+   "vol": 140,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "스마트월패드",
+   "vol": 140,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "실리콘롤러",
    "vol": 130,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "퀴드2",
+   "kw": "콤베어",
    "vol": 130,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "높이조절식기",
-   "vol": 130,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "고양이높이조절식기",
+   "kw": "구동축",
    "vol": 130,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "서큐레이터",
-   "vol": 130,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "좁은집빨래건조대",
-   "vol": 130,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "다운라이트시공",
-   "vol": 130,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "유모차매장",
+   "kw": "문짝경첩",
    "vol": 130,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "BABYHAUS",
-   "vol": 130,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "카오스클랩",
+   "kw": "링벨트",
    "vol": 130,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "옷걸이건조대",
+   "kw": "ACCUSTANDARD",
+   "vol": 130,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "OPCUA",
+   "vol": 130,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "부러우먼샴푸",
+   "vol": 130,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "전류센서",
+   "vol": 130,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "자동버블건",
    "vol": 120,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "고양이세라믹정수기",
-   "vol": 120,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "무소음써큘레이터",
+   "kw": "면벨트",
    "vol": 120,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "택배수레",
+   "kw": "롤러카페트",
    "vol": 120,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "유아용품브랜드",
+   "kw": "힌지경첩",
    "vol": 120,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "강아지사료그릇",
-   "vol": 120,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "길냥이밥그릇",
-   "vol": 120,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "강아지무선정수기",
+   "kw": "체인컨베이어",
    "vol": 120,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "우드빨래건조대",
+   "kw": "공압소음기",
    "vol": 120,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "한일서큘레이터",
+   "kw": "3인치캐스터",
    "vol": 120,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "카시트매장",
-   "vol": 120,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "빼그빼레고쌍둥이유모차",
+   "kw": "건물에너지관리시스템",
    "vol": 120,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "실버크로스클릭",
-   "vol": 120,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "싸이벡스제트픽스플러스",
-   "vol": 120,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "애견물그릇",
+   "kw": "인콕",
    "vol": 110,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "고양이자동정수기",
+   "kw": "V풀리",
    "vol": 110,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "가벼운유모차",
+   "kw": "미니컨베이어벨트",
    "vol": 110,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "베이비하우스유모차",
+   "kw": "자바라콘베어",
    "vol": 110,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "자동배식기",
+   "kw": "테프론벨트",
    "vol": 110,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "반려견식기",
+   "kw": "커플링종류",
    "vol": 110,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "유모차명품",
+   "kw": "헬리컬",
    "vol": 110,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "애견정수기",
-   "vol": 110,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "강아지원목식탁",
-   "vol": 110,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "고양이습식그릇",
-   "vol": 110,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "강아지식기세트",
-   "vol": 110,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "캠핑용써큘레이터",
-   "vol": 110,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "책상2단선반",
-   "vol": 110,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "충전식선풍기",
-   "vol": 110,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "고양이사료보관",
+   "kw": "원터치호스",
    "vol": 110,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "수원아기용품",
+   "kw": "쇼크업쇼바",
    "vol": 110,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "한일벽걸이선풍기",
+   "kw": "로빈엔진",
+   "vol": 110,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "티백제작",
    "vol": 110,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "강아지자동급식기급수기",
+   "kw": "MODAMODA",
    "vol": 110,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "다용도랙",
+   "kw": "모다샴푸",
+   "vol": 110,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "올리브영모다모다",
    "vol": 110,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "캠핑선풍기추천",
-   "vol": 105,
-   "comp": "높음",
+   "kw": "자동제어시스템",
+   "vol": 110,
+   "comp": "낮음",
    "hint": false
   },
   {
-   "kw": "고양이급수대",
-   "vol": 100,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "사각빨래건조대",
-   "vol": 100,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "독일유모차",
-   "vol": 100,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "양대면유모차",
+   "kw": "MR롤러",
    "vol": 100,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "계단운반카트",
-   "vol": 100,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "보국에어젯",
-   "vol": 100,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "고양이식기매트",
+   "kw": "아이들롤러",
    "vol": 100,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "책상용선풍기",
+   "kw": "산업용벨트",
    "vol": 100,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "고양이투명물그릇",
+   "kw": "2인치캐스터",
    "vol": 100,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "탁상용무선선풍기",
-   "vol": 100,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "캠핑용서큘레이터",
-   "vol": 100,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "애견물통",
-   "vol": 100,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "디럭스유모차순위",
-   "vol": 100,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "무소음탁상선풍기",
-   "vol": 100,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "신일선풍기가격",
-   "vol": 100,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "뉴나째즈",
-   "vol": 100,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "브라이텍스키드픽스아이사이즈",
-   "vol": 100,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "실버크로스파이오니어",
+   "kw": "타이밍벨트풀리",
    "vol": 100,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "전동빨래건조대리모컨",
-   "vol": 95,
+   "kw": "미쯔보시",
+   "vol": 100,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "펫급수기",
+   "kw": "쇽업쇼버",
+   "vol": 100,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "테프론실",
+   "vol": 100,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "대나무톱",
+   "vol": 100,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "남경대패",
+   "vol": 100,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "JEOL",
+   "vol": 100,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "조명제어시스템",
+   "vol": 100,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "디그램",
+   "vol": 90,
+   "comp": "낮음",
+   "hint": true
+  },
+  {
+   "kw": "코멕스밀폐용기",
    "vol": 90,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "스테인리스건조대",
+   "kw": "실리콘벨트",
    "vol": 90,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "베란다자동빨래건조대",
-   "vol": 90,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "천장빨래건조대설치",
+   "kw": "체인연결핀",
    "vol": 90,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "고양이유리물그릇",
-   "vol": 90,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "중형견밥그릇",
-   "vol": 90,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "유모차라이너추천",
+   "kw": "콘베어롤러",
    "vol": 90,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "고양이물급수기",
-   "vol": 85,
+   "kw": "1인치바퀴",
+   "vol": 90,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "르쿠르제강아지",
-   "vol": 85,
+   "kw": "BEARINGS",
+   "vol": 90,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "우레탄바퀴3인치",
+   "vol": 90,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "압쇼바",
+   "vol": 90,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "다이치바구니",
-   "vol": 85,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "리안뮤즈",
-   "vol": 85,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "폼포라N",
-   "vol": 85,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "서큘레이터선풍기",
-   "vol": 80,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "냉각장치",
-   "vol": 80,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "예쁜빨래건조대",
-   "vol": 80,
+   "kw": "철경첩",
+   "vol": 90,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "국민유모차",
-   "vol": 80,
+   "kw": "소형롤러",
+   "vol": 90,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "BUSING",
+   "vol": 90,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "고압호스제작",
+   "vol": 90,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "필름접착기",
+   "vol": 90,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "오플펫",
+   "vol": 90,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "전류측정",
+   "vol": 90,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "천장빨래걸이",
+   "kw": "폴케이",
+   "vol": 80,
+   "comp": "낮음",
+   "hint": true
+  },
+  {
+   "kw": "벨트콘베어",
    "vol": 80,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "고양이급수기추천",
+   "kw": "벨트컨베어",
    "vol": 80,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "대형이불건조대",
+   "kw": "무쏘체인",
    "vol": 80,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "급식기",
+   "kw": "콘베어종류",
    "vol": 80,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "써큐레이터",
-   "vol": 80,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "강아지식기높이",
+   "kw": "프리롤러",
    "vol": 80,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "강아지밥그릇추천",
-   "vol": 80,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "고양이세라믹식기",
-   "vol": 80,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "웰렉스건조대",
-   "vol": 80,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "한일써큘레이터",
+   "kw": "자바라롤러",
    "vol": 80,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "고양이유리수반",
+   "kw": "컨베어로라",
    "vol": 80,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "사료보관",
+   "kw": "라운드벨트",
+   "vol": 80,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "마끼다부품",
    "vol": 80,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "한일대형선풍기",
+   "kw": "구슬바퀴",
    "vol": 80,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "강아지산책물병",
+   "kw": "자동컨베어",
    "vol": 80,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "모지예삐",
+   "kw": "스텐롤러",
+   "vol": 80,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "캠플로워",
+   "vol": 80,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "유량조절기",
+   "vol": 80,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "밸브의종류",
+   "vol": 80,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "닥트가위",
    "vol": 80,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "무선고양이정수기",
+   "kw": "록너트",
+   "vol": 80,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "파렛트카",
+   "vol": 80,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "블랙셀",
+   "vol": 80,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "가죽판매",
+   "vol": 80,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "코멕스반찬통",
    "vol": 75,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "차박선풍기",
-   "vol": 75,
+   "kw": "타이밍벨트규격",
+   "vol": 70,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "한일아기바람선풍기",
-   "vol": 75,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "에그유모차대여",
-   "vol": 75,
+   "kw": "타이밍밸트",
+   "vol": 70,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "차박용선풍기",
-   "vol": 75,
+   "kw": "TIMINGBELT",
+   "vol": 70,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "자바라컨베어",
+   "vol": 70,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "동용접토치",
+   "vol": 70,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "컨베어밸트",
+   "vol": 70,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "사각환봉",
+   "vol": 70,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "소형컨베이어",
+   "vol": 70,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "미니컨베이어",
+   "vol": 70,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "타이밍풀리규격",
+   "vol": 70,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "스러스트베어링규격",
+   "vol": 70,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "피팅종류",
+   "vol": 70,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "CONVEYORBELT",
+   "vol": 70,
    "comp": "낮음",
    "hint": false
   },
   {
-   "kw": "맥시코시스톤아이사이즈",
-   "vol": 75,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "강아지식수대",
+   "kw": "전동컨베이어",
    "vol": 70,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "소형칠러",
+   "kw": "가변저항노브",
    "vol": 70,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "산업용냉각기",
+   "kw": "컨베이어벨트종류",
    "vol": 70,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "사료급식기",
+   "kw": "물류시스템",
    "vol": 70,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "BLDC서큘레이터",
-   "vol": 70,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "펫자동급식기",
-   "vol": 70,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "빨래자동건조대",
-   "vol": 70,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "고양이사료급식기",
-   "vol": 70,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "스마트자동급식기",
-   "vol": 70,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "고양이물정수기",
-   "vol": 70,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "4세유모차",
-   "vol": 70,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "고양이자동물그릇",
-   "vol": 70,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "2단구르마",
-   "vol": 70,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "BLDC써큘레이터",
-   "vol": 70,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "강아지음수기",
-   "vol": 70,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "보국서큘레이터",
-   "vol": 70,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "아기고양이밥그릇",
-   "vol": 70,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "고양이식기높이",
-   "vol": 70,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "반려견밥그릇",
-   "vol": 70,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "높이조절강아지밥그릇",
-   "vol": 70,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "강아지세라믹식기",
-   "vol": 70,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "탁상용서큘레이터",
-   "vol": 70,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "충전선풍기",
-   "vol": 70,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "캠핑무선선풍기",
-   "vol": 70,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "스텐드선풍기",
-   "vol": 70,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "아기유모차대여",
-   "vol": 70,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "폴딩팬",
-   "vol": 70,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "테이블선풍기",
-   "vol": 70,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "강아지사료보관",
-   "vol": 70,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "국민젖병소독기",
-   "vol": 70,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "펫테크",
-   "vol": 70,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "강아지휴대용물그릇",
-   "vol": 70,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "에이블플러스유모카",
-   "vol": 65,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "가정용쇼핑카트",
-   "vol": 65,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "캠핑용선풍기추천",
-   "vol": 65,
    "comp": "낮음",
    "hint": false
   },
   {
-   "kw": "광주베이비",
-   "vol": 65,
+   "kw": "MITSUBOSHI",
+   "vol": 70,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "볼너트",
+   "vol": 70,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "의정부아기용품",
-   "vol": 65,
+   "kw": "지그핀",
+   "vol": 70,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "고무판제작",
+   "vol": 70,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "전선포설",
+   "vol": 70,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "빌딩자동제어",
+   "vol": 70,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "EPMA",
+   "vol": 70,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "워터칠러",
-   "vol": 60,
+   "kw": "가죽재료",
+   "vol": 70,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "가죽공예용품",
+   "vol": 70,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "가죽공예가죽",
+   "vol": 70,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "리모트스위치",
+   "vol": 70,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "빨래걸이대",
-   "vol": 60,
+   "kw": "OMRONPLC",
+   "vol": 70,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "수직빨래건조대",
-   "vol": 60,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "4살유모차",
-   "vol": 60,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "천정형건조대",
-   "vol": 60,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "무소음서큘레이터",
-   "vol": 60,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "저소음써큘레이터",
-   "vol": 60,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "고양이자동급식",
-   "vol": 60,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "베이비하우스하남미사점",
-   "vol": 60,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "고양이밥그릇추천",
-   "vol": 60,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "강아지도자기그릇",
-   "vol": 60,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "고양이도자기밥그릇",
-   "vol": 60,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "낮은선풍기",
-   "vol": 60,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "선풍기종류",
+   "kw": "테이퍼부쉬풀리",
    "vol": 60,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "스마트선풍기",
-   "vol": 60,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "폴딩선풍기",
-   "vol": 60,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "선풍기가격",
-   "vol": 60,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "선풍기타이머",
-   "vol": 60,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "탁상용무소음선풍기",
+   "kw": "테이퍼부쉬",
    "vol": 60,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "무소음탁상용선풍기",
+   "kw": "타이밍벨트가격",
    "vol": 60,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "신일스탠드선풍기",
+   "kw": "컨베이어제작",
+   "vol": 60,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "캠플로워베어링",
    "vol": 60,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "무선탁상용선풍기",
+   "kw": "타이밍벨트세트",
+   "vol": 60,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "반도벨트",
+   "vol": 60,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "건조기벨트",
+   "vol": 60,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "PVC벨트",
+   "vol": 60,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "CAMFOLLOWER",
    "vol": 60,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "작은선풍기",
+   "kw": "컨베이어벨트제작",
    "vol": 60,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "베란다방범창",
+   "kw": "레바손잡이",
    "vol": 60,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "대형선풍기30인치",
+   "kw": "고무로라",
    "vol": 60,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "싸이벡스솔루션티",
+   "kw": "캐리어롤러",
    "vol": 60,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "솔러스에어선풍기",
+   "kw": "컨베이어시스템",
    "vol": 60,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "스텐레스빨래건조대",
-   "vol": 55,
+   "kw": "자동문벨트",
+   "vol": 60,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "베란다이불건조대",
-   "vol": 55,
+   "kw": "컨베이어풀리",
+   "vol": 60,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "강아지자율급식",
-   "vol": 55,
+   "kw": "베어링홀더",
+   "vol": 60,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "동용접기",
+   "vol": 60,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "강아지물그릇추천",
-   "vol": 55,
+   "kw": "자바라컨베이어벨트",
+   "vol": 60,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "강아지밥통",
-   "vol": 55,
+   "kw": "무인경비업체",
+   "vol": 60,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "강아지높은밥그릇",
-   "vol": 55,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "강아지식기2구",
-   "vol": 55,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "무선자동급식기",
-   "vol": 55,
+   "kw": "스마트홈IOT",
+   "vol": 60,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "충전식캠핑선풍기",
-   "vol": 55,
-   "comp": "높음",
+   "kw": "에너지절감",
+   "vol": 60,
+   "comp": "중간",
    "hint": false
   },
   {
-   "kw": "아기용품할인매장",
-   "vol": 55,
-   "comp": "높음",
+   "kw": "표준용액",
+   "vol": 60,
+   "comp": "중간",
    "hint": false
   },
   {
-   "kw": "신일선풍기추천",
-   "vol": 55,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "AXKID",
-   "vol": 55,
+   "kw": "표준품",
+   "vol": 60,
    "comp": "낮음",
    "hint": false
   },
   {
-   "kw": "반려견자동급식기",
+   "kw": "성분에디터모공앰플",
+   "vol": 55,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "그린토마토모공",
+   "vol": 55,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "제비꽃샴푸",
+   "vol": 55,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "마그네틱세퍼레이터",
+   "vol": 50,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "우레탄로라",
+   "vol": 50,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "산업용롤러",
+   "vol": 50,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "디스크카플링",
    "vol": 50,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "소형냉동기",
+   "kw": "산업용타이밍벨트",
    "vol": 50,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "서큘레이터추천",
+   "kw": "디스크판",
    "vol": 50,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "전자동빨래건조대",
+   "kw": "V벨트풀리규격",
+   "vol": 50,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "스프라켓규격",
+   "vol": 50,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "스가츠네경첩",
    "vol": 50,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "자취방빨래건조대",
-   "vol": 50,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "베란다빨래",
+   "kw": "대명TS",
    "vol": 50,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "천장빨래건조대봉",
+   "kw": "벨트수리",
+   "vol": 50,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "자동컨베이어",
+   "vol": 50,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "평밸트",
    "vol": 50,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "강아지급수대",
-   "vol": 50,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "강아지사료급식기",
-   "vol": 50,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "자율급식기",
+   "kw": "미터링밸브",
    "vol": 50,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "강아지자동급식",
+   "kw": "스토퍼볼트",
    "vol": 50,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "스탠드써큘레이터",
+   "kw": "이물질흡입기",
    "vol": 50,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "고양이자율급식기",
-   "vol": 50,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "소형견밥그릇",
+   "kw": "우레탄휠",
    "vol": 50,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "강아지높이조절밥그릇",
-   "vol": 50,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "강아지식기추천",
+   "kw": "메쉬컨베이어",
    "vol": 50,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "중형견식기",
+   "kw": "곡물세척기",
    "vol": 50,
-   "comp": "중간",
+   "comp": "높음",
    "hint": false
   },
   {
-   "kw": "송중기유모차",
+   "kw": "디지털선도학교",
    "vol": 50,
    "comp": "낮음",
    "hint": false
   },
   {
-   "kw": "프로시온",
+   "kw": "시약구매",
+   "vol": 50,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "MBH",
    "vol": 50,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "접이식무선선풍기",
-   "vol": 50,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "가정용캐리어",
-   "vol": 50,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "서큘레이터선풍기차이",
-   "vol": 50,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "유모차직구",
-   "vol": 50,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "초미풍선풍기",
-   "vol": 50,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "키큰선풍기",
-   "vol": 50,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "강아지진공사료통",
+   "kw": "아큐스탠다드",
    "vol": 50,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "한일전기선풍기",
-   "vol": 50,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "자동급식기카메라",
-   "vol": 50,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "수납정리선반",
-   "vol": 50,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "조립식수납선반",
+   "kw": "KNX",
    "vol": 50,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "천안아산베이비페어",
+   "kw": "PLC프로그래밍",
    "vol": 50,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "MODBUSTCP",
+   "vol": 50,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "호텔키텍",
+   "vol": 50,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "우레탄바퀴캐스터",
+   "vol": 45,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "에너지절약전문기업",
+   "vol": 45,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "웰빙스트레칭",
+   "vol": 40,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "테이퍼풀리",
+   "vol": 40,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "그리드카플링",
+   "vol": 40,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "후렌지카플링",
+   "vol": 40,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "기계벨트",
+   "vol": 40,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "메가다인",
+   "vol": 40,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "롤러컨베어",
+   "vol": 40,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "MEGADYNE",
+   "vol": 40,
    "comp": "낮음",
    "hint": false
   },
   {
-   "kw": "화장실선반설치",
-   "vol": 50,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "아산베이비페어",
-   "vol": 50,
-   "comp": "낮음",
-   "hint": false
-  },
-  {
-   "kw": "반려견물그릇",
-   "vol": 45,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "스마트펫급식기",
-   "vol": 45,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "애견급식기",
-   "vol": 45,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "애기유모차",
-   "vol": 45,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "빨래건조대교체",
-   "vol": 45,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "전동건조대설치",
-   "vol": 45,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "소형써큘레이터",
-   "vol": 45,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "베이비하우스군포",
-   "vol": 45,
-   "comp": "낮음",
-   "hint": false
-  },
-  {
-   "kw": "고양이자동급수기추천",
-   "vol": 45,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "쿠쿠넬로급수기",
-   "vol": 45,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "고양이도자기그릇",
-   "vol": 45,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "강아지높은식기",
-   "vol": 45,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "강아지도자기물그릇",
-   "vol": 45,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "애견식탁",
-   "vol": 45,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "인히어런트정수기",
-   "vol": 45,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "베란다벽걸이선반",
-   "vol": 45,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "수레장바구니",
-   "vol": 45,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "유모차렌트",
-   "vol": 45,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "무소음무선선풍기",
-   "vol": 45,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "맥시코시타이탄프로아이사이즈",
-   "vol": 45,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "한일선풍기날개",
-   "vol": 45,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "레카로살리아",
-   "vol": 45,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "하남베이비플러스",
-   "vol": 45,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "하남육아용품",
-   "vol": 45,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "냉동칠러",
-   "vol": 40,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "판넬쿨러",
-   "vol": 40,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "반려견자동급수기",
-   "vol": 40,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "아파트베란다빨래건조대",
-   "vol": 40,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "전동빨래건조대설치",
+   "kw": "동일V벨트",
    "vol": 40,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "강아지자동급여기",
+   "kw": "다목적스트리퍼",
+   "vol": 40,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "V벨트교체",
+   "vol": 40,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "방진볼트",
    "vol": 40,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "자동급식기추천",
+   "kw": "캐스터5인치",
    "vol": 40,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "트래블LX",
-   "vol": 40,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "반자동건조대",
+   "kw": "부싱규격",
    "vol": 40,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "고양이식수대",
+   "kw": "케블라실",
    "vol": 40,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "탁상용써큘레이터",
+   "kw": "컨베어벨트제작",
    "vol": 40,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "경량대차",
-   "vol": 40,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "바디보스",
-   "vol": 40,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "이동구루마",
-   "vol": 40,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "고양이분수",
-   "vol": 40,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "고양이식기추천",
+   "kw": "긴경첩",
    "vol": 40,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "요기물그릇",
+   "kw": "에어호스커플링",
+   "vol": 40,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "올덤커플링",
+   "vol": 40,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "우레탄캐스터바퀴",
    "vol": 40,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "보네이도써큘레이터",
+   "kw": "중량경첩",
    "vol": 40,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "사료그릇",
+   "kw": "앵글플레이트",
    "vol": 40,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "아기강아지밥그릇",
+   "kw": "미싱벨트",
    "vol": 40,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "반려동물밥그릇",
+   "kw": "압력제어밸브",
    "vol": 40,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "발터치선풍기",
+   "kw": "공장자동화시스템",
    "vol": 40,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "강아지급수기추천",
+   "kw": "공장자동화설비",
    "vol": 40,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "시원한선풍기",
+   "kw": "대화컨베어",
    "vol": 40,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "국산선풍기",
+   "kw": "타이어로라",
+   "vol": 40,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "BACNET",
+   "vol": 40,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "표준물질",
+   "vol": 40,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "L-CYSTEINE",
    "vol": 40,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "키높이선풍기",
-   "vol": 40,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "선풍기서큘레이터",
-   "vol": 40,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "날없는선풍기",
-   "vol": 40,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "공기청정선풍기",
-   "vol": 40,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "유선선풍기",
-   "vol": 40,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "유모차선물",
-   "vol": 40,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "유모차할인",
-   "vol": 40,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "써큘레이터선풍기",
+   "kw": "모공줄이는앰플",
    "vol": 35,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "런닝유모차",
+   "kw": "스프라켓롤러",
+   "vol": 35,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "KSB1336",
    "vol": 35,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "자동빨래건조대리모컨",
-   "vol": 35,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "강아지자율급식기",
-   "vol": 35,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "고양이자동배식기",
-   "vol": 35,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "스마트급식기",
-   "vol": 35,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "대형견급수기",
-   "vol": 35,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "자취방건조대",
-   "vol": 35,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "고정식빨래건조대",
-   "vol": 35,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "고양이무선정수기",
-   "vol": 35,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "먼치킨밥그릇",
-   "vol": 35,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "강아지원목밥그릇",
-   "vol": 35,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "철제구루마",
-   "vol": 35,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "씨투엠뉴에이블유모카",
-   "vol": 35,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "베이비하우스울산점",
-   "vol": 35,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "개물그릇",
-   "vol": 35,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "강아지수반",
-   "vol": 35,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "강아지도자기",
-   "vol": 35,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "강아지세라믹밥그릇",
-   "vol": 35,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "실리콘강아지밥그릇",
-   "vol": 35,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "펫식기",
-   "vol": 35,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "고양이물그릇추천",
-   "vol": 35,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "냥쌤투명수반",
-   "vol": 35,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "양말빨래집게",
-   "vol": 35,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "무소음써큘레이터선풍기",
-   "vol": 35,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "에어선풍기",
-   "vol": 35,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "충전용선풍기",
-   "vol": 35,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "큰선풍기",
-   "vol": 35,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "한일BLDC선풍기",
-   "vol": 35,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "캠핑용무선선풍기",
-   "vol": 35,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "타워선풍기",
-   "vol": 35,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "고양이물건",
-   "vol": 35,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "냉선풍기",
-   "vol": 35,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "컨투어스유모차",
-   "vol": 35,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "얼음선풍기",
-   "vol": 35,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "하남카시트",
+   "kw": "연흥",
    "vol": 35,
    "comp": "낮음",
    "hint": false
   },
   {
-   "kw": "실내선반",
+   "kw": "아카셀",
    "vol": 35,
-   "comp": "높음",
+   "comp": "낮음",
    "hint": false
   },
   {
-   "kw": "화장실선반수납",
-   "vol": 35,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "강아지물컵",
-   "vol": 35,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "선풍기써큘레이터",
+   "kw": "LED선풍기",
    "vol": 30,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "써큘레이터추천",
+   "kw": "GRIDCOUPLING",
+   "vol": 30,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "콘베이어벨트",
    "vol": 30,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "위싱빨래건조대",
-   "vol": 30,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "수냉식냉각기",
-   "vol": 30,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "산업용냉동기",
-   "vol": 30,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "360도선풍기",
-   "vol": 30,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "서큘레이트",
-   "vol": 30,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "접이식서큘레이터",
-   "vol": 30,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "에어컨서큘레이터",
+   "kw": "컨베이어벨트만들기",
    "vol": 30,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "웰렉스전동빨래건조대",
+   "kw": "졸탑",
    "vol": 30,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "접이식써큘레이터",
+   "kw": "컨베이어벨트롤러",
    "vol": 30,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "넬로급수기",
+   "kw": "롤러제작",
    "vol": 30,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "공장선풍기",
-   "vol": 30,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "웰렉스전동건조대",
+   "kw": "폴리벨트",
    "vol": 30,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "무엽선풍기",
+   "kw": "원형벨트",
    "vol": 30,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "이동식선풍기",
+   "kw": "CONTITECH",
+   "vol": 30,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "구동롤러",
    "vol": 30,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "공기청정기선풍기",
+   "kw": "컨베이어롤러제작",
+   "vol": 30,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "드리프트핀",
    "vol": 30,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "업소용대형선풍기",
+   "kw": "미쯔보시벨트",
    "vol": 30,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "의정부카시트",
+   "kw": "상하차컨베이어",
    "vol": 30,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "다용도실철제선반",
+   "kw": "사다리컨베이어",
    "vol": 30,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "욕실수납용품",
+   "kw": "벨트풀리규격",
    "vol": 30,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "고급빨래건조대",
-   "vol": 25,
+   "kw": "열처리연마봉규격",
+   "vol": 30,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "6902ZZ",
+   "vol": 30,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "리니어가이드레일",
+   "vol": 30,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "세탁물건조대",
+   "kw": "바퀴롤러",
+   "vol": 30,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "방향제어밸브",
+   "vol": 30,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "한창벨트",
+   "vol": 30,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "경사컨베이어",
+   "vol": 30,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "아다치벨트",
+   "vol": 30,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "레지본",
+   "vol": 30,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "스프링캐스터",
+   "vol": 30,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "용접경첩규격",
+   "vol": 30,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "주물경첩",
+   "vol": 30,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "중하중용캐스터",
+   "vol": 30,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "캐스터스토퍼",
+   "vol": 30,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "커플링조인트",
+   "vol": 30,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "우레탄타이밍벨트",
+   "vol": 30,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "우레탄볼트",
+   "vol": 30,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "테이퍼롤러",
+   "vol": 30,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "BELTCONVEYOR",
+   "vol": 30,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "컨베이어벨트수리",
+   "vol": 30,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "핀치롤",
+   "vol": 30,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "기계체인",
+   "vol": 30,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "파렛트대차",
+   "vol": 30,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "아다치컨베이어",
+   "vol": 30,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "플렉시블컨베이어",
+   "vol": 30,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "칩컨베어",
+   "vol": 30,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "컨베이어부품",
+   "vol": 30,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "칩콘베어",
+   "vol": 30,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "조립라인",
+   "vol": 30,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "전력제어",
+   "vol": 30,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "태양광콘트롤러",
+   "vol": 30,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "ASPERGILLUSBRASILIENSIS",
+   "vol": 30,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "모텔키텍",
+   "vol": 30,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "스트레칭줄넘기",
    "vol": 25,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "자취생빨래건조대",
+   "kw": "와전류선별기",
    "vol": 25,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "튼튼한빨래건조대추천",
+   "kw": "자석공장",
+   "vol": 25,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "성분에디터그린토마토모공앰플",
+   "vol": 25,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "네오디움자석파는곳",
    "vol": 25,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "자동빨래건조대설치",
+   "kw": "컨베이어로라",
+   "vol": 25,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "카페트롤러",
    "vol": 25,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "천장전동빨래건조대",
+   "kw": "옵티벨트",
    "vol": 25,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "미마문하이체어",
+   "kw": "베어링로라",
+   "vol": 25,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "TIMMINGBELT",
+   "vol": 25,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "대전롤러",
+   "vol": 25,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "밸트컨베이어",
+   "vol": 25,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "360도회전바퀴",
+   "vol": 25,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "방화셔터가이드레일",
+   "vol": 25,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "흡착홀더",
+   "vol": 25,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "경첩도면",
+   "vol": 25,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "스톱경첩",
+   "vol": 25,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "엔젤경첩",
+   "vol": 25,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "커플링판매",
+   "vol": 25,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "고추건조",
+   "vol": 25,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "PVC롤러",
+   "vol": 25,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "고무카플링",
+   "vol": 25,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "셔틀컨베이어",
+   "vol": 25,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "ML-CP",
+   "vol": 25,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "보쉬컨베이어",
+   "vol": 25,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "김포베어링",
+   "vol": 25,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "KINZO",
    "vol": 25,
    "comp": "낮음",
    "hint": false
   },
   {
-   "kw": "대형견급식기",
-   "vol": 25,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "반려동물급식기",
-   "vol": 25,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "저렴한유모차",
+   "kw": "모다모다삼푸",
    "vol": 25,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "베란다빨래대",
+   "kw": "스마트PDU",
    "vol": 25,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "천정빨래건조대설치",
+   "kw": "사무실보안",
    "vol": 25,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "베란다빨래건조대교체",
-   "vol": 25,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "스마트유모차",
-   "vol": 25,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "고양이도자기물그릇",
-   "vol": 25,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "고양이식수",
+   "kw": "KANSO",
    "vol": 25,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "선풍기BLDC",
+   "kw": "미생물시험",
    "vol": 25,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "에어뮤즈선풍기",
-   "vol": 25,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "XPEDE",
-   "vol": 25,
+   "kw": "수피오다",
+   "vol": 20,
    "comp": "중간",
-   "hint": false
+   "hint": true
   },
   {
-   "kw": "세라믹정수기",
-   "vol": 25,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "강아지사료기계",
-   "vol": 25,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "자동급식기강아지",
-   "vol": 25,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "건조대설치",
-   "vol": 25,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "베이비페어베이비하우스",
-   "vol": 25,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "베이비하우스전주점",
-   "vol": 25,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "중형견물그릇",
-   "vol": 25,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "반려견급수기",
-   "vol": 25,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "럭셔리유모차",
-   "vol": 25,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "대형써큘레이터",
-   "vol": 25,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "NPET",
-   "vol": 25,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "애견그릇",
-   "vol": 25,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "새끼강아지밥그릇",
-   "vol": 25,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "고양이밥그릇높이조절",
-   "vol": 25,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "고양이높이조절밥그릇",
-   "vol": 25,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "대형견그릇",
-   "vol": 25,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "두잇식기",
-   "vol": 25,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "강아지유리밥그릇",
-   "vol": 25,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "고양이원목식기",
-   "vol": 25,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "강아지식기테이블",
-   "vol": 25,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "고양이사기그릇",
-   "vol": 25,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "기내반입유모카",
-   "vol": 25,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "강아지물건",
-   "vol": 25,
-   "comp": "낮음",
-   "hint": false
-  },
-  {
-   "kw": "투명수반",
-   "vol": 25,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "WELLEX",
-   "vol": 25,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "무선접이식선풍기",
-   "vol": 25,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "웰렉스반자동빨래건조대",
-   "vol": 25,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "웰렉스자동빨래건조대",
-   "vol": 25,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "야외선풍기",
-   "vol": 25,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "예쁜선풍기",
-   "vol": 25,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "펫급식기",
-   "vol": 25,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "리모콘선풍기",
-   "vol": 25,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "중형선풍기",
-   "vol": 25,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "스토케유모차대여",
-   "vol": 25,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "휴대용유모차렌탈",
-   "vol": 25,
-   "comp": "낮음",
-   "hint": false
-  },
-  {
-   "kw": "선풍기공기청정기",
-   "vol": 25,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "팬없는선풍기",
-   "vol": 25,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "천안유모차",
-   "vol": 25,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "공장용선풍기",
-   "vol": 25,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "고양이물컵",
-   "vol": 25,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "서울육아용품",
-   "vol": 25,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "무소음미니선풍기",
-   "vol": 25,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "아기용품전문점",
-   "vol": 25,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "해밀턴X1플러스",
-   "vol": 25,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "동탄유모차",
-   "vol": 25,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "용인유모차",
-   "vol": 25,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "5세세발자전거",
-   "vol": 25,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "어드밴스픽스아이사이즈",
-   "vol": 25,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "다묘자동급식기",
-   "vol": 25,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "자동급식기2구",
-   "vol": 25,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "리빙박스선반",
-   "vol": 25,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "강아지휴대용간식통",
-   "vol": 25,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "칠러냉동기",
+   "kw": "컵받침주문제작",
    "vol": 20,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "반려견정수기",
-   "vol": 20,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "베란다천정빨래건조대",
-   "vol": 20,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "대연웰렉스",
+   "kw": "후렌지커플링",
    "vol": 20,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "14인치선풍기",
+   "kw": "콘베어부품",
    "vol": 20,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "조용한선풍기",
+   "kw": "우레탄밸트",
    "vol": 20,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "DC선풍기",
+   "kw": "코팅롤러",
    "vol": 20,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "신일14인치선풍기",
+   "kw": "특수벨트",
    "vol": 20,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "강아지산책용물통",
+   "kw": "다목적기계유",
    "vol": 20,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "밀당빨래건조대",
+   "kw": "롤러콘베어",
+   "vol": 20,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "모터풀리규격",
+   "vol": 20,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "벨트풀리종류",
+   "vol": 20,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "베어링핀",
+   "vol": 20,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "프로파일용너트",
+   "vol": 20,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "수지벨트",
+   "vol": 20,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "리턴롤러",
+   "vol": 20,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "깃대경첩",
+   "vol": 20,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "다이캐스팅경첩",
+   "vol": 20,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "원터치경첩",
+   "vol": 20,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "미니컨베어",
+   "vol": 20,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "콘티넨탈벨트",
+   "vol": 20,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "캠플로어",
+   "vol": 20,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "환벨트",
+   "vol": 20,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "크라운롤러",
+   "vol": 20,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "AC필터",
+   "vol": 20,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "메쉬콘베어",
+   "vol": 20,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "타이밍기어",
+   "vol": 20,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "RT벨트",
+   "vol": 20,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "상승컨베이어",
+   "vol": 20,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "쇽압쇼바",
+   "vol": 20,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "계단컨베이어",
+   "vol": 20,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "캐리어로라",
+   "vol": 20,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "CVJOINT",
+   "vol": 20,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "반도V벨트",
+   "vol": 20,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "컨베이어수리",
+   "vol": 20,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "컨베어제작",
+   "vol": 20,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "콘베어제작",
+   "vol": 20,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "식품세척기",
+   "vol": 20,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "체인기어규격",
+   "vol": 20,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "중국식품수입",
+   "vol": 20,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "스파이럴스프링",
+   "vol": 20,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "플렉시블컨베어",
+   "vol": 20,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "체인컨베어",
+   "vol": 20,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "라운드컨베이어",
+   "vol": 20,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "이송장치",
+   "vol": 20,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "발효탱크",
+   "vol": 20,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "인증표준물질",
+   "vol": 20,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "시약회사",
+   "vol": 20,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "건물보안",
+   "vol": 20,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "테프론용기",
+   "vol": 20,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "통합SI",
+   "vol": 20,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "1-PROPANOL",
+   "vol": 20,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "PLC제어사",
+   "vol": 20,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "객실관리",
+   "vol": 20,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "핑크소금세트",
    "vol": 15,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "밀당건조대",
+   "kw": "포켓섬유향수",
    "vol": 15,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "위싱밀당빨래건조대",
+   "kw": "와류선별기",
    "vol": 15,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "강아지음수",
+   "kw": "자석선별기",
    "vol": 15,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "고양이스텐정수기",
-   "vol": 15,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "냉각기칠러",
-   "vol": 15,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "전자동건조대",
-   "vol": 15,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "기숙사건조대",
-   "vol": 15,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "강아지배식기",
+   "kw": "수학코스웨어",
    "vol": 15,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "강아지사료급여기",
-   "vol": 15,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "반려견급식기",
-   "vol": 15,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "베란다스텐빨래건조대",
-   "vol": 15,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "빨래건조대천정형",
-   "vol": 15,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "빨래천장건조대",
-   "vol": 15,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "천정빨래걸이",
+   "kw": "부쉬풀리",
    "vol": 15,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "강아지사료자동급식기",
+   "kw": "풀리가공",
    "vol": 15,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "반려견음수대",
+   "kw": "그린토마토포어리프팅앰플플러스",
    "vol": 15,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "스탠드서큘레이터",
-   "vol": 15,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "강아지자동배식",
+   "kw": "토마토모공",
    "vol": 15,
    "comp": "낮음",
    "hint": false
   },
   {
-   "kw": "써큘레이터날개",
+   "kw": "네오디움자석규격",
    "vol": 15,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "세바퀴카트",
+   "kw": "열전대종류",
+   "vol": 15,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "V-PULLEY",
+   "vol": 15,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "FLANGECOUPLING",
+   "vol": 15,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "고무컨베이어벨트",
+   "vol": 15,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "산업용컨베이어벨트",
+   "vol": 15,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "롤러가공",
+   "vol": 15,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "링크벨트",
+   "vol": 15,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "우레탄코팅롤러",
+   "vol": 15,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "립벨트",
    "vol": 15,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "자동사료공급기",
-   "vol": 15,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "강아지밥주는기계",
-   "vol": 15,
-   "comp": "낮음",
-   "hint": false
-  },
-  {
-   "kw": "쿠쿠자동급식기",
-   "vol": 15,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "펫피더",
-   "vol": 15,
-   "comp": "낮음",
-   "hint": false
-  },
-  {
-   "kw": "탁상서큘레이터",
-   "vol": 15,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "고양이유리밥그릇",
-   "vol": 15,
-   "comp": "낮음",
-   "hint": false
-  },
-  {
-   "kw": "브랜드유모차",
-   "vol": 15,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "고양이음수대추천",
-   "vol": 15,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "베란다천정건조대",
-   "vol": 15,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "자동사료기",
-   "vol": 15,
-   "comp": "낮음",
-   "hint": false
-  },
-  {
-   "kw": "보국에어젯써큘레이터",
-   "vol": 15,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "스타일리스서큘레이터",
-   "vol": 15,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "세라믹고양이정수기",
-   "vol": 15,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "고양이자동배식",
-   "vol": 15,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "고양이자동급여기",
-   "vol": 15,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "반려동물그릇",
-   "vol": 15,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "애완견밥그릇",
+   "kw": "벨트장력",
    "vol": 15,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "강아지식기높이조절",
+   "kw": "내경나사홀더",
    "vol": 15,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "강아지보울",
+   "kw": "두현ENG",
    "vol": 15,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "애견식기매트",
+   "kw": "디더블유안전",
    "vol": 15,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "개그릇",
+   "kw": "라운드크리너",
+   "vol": 15,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "라쳇푸셔",
    "vol": 15,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "강아지실리콘그릇",
+   "kw": "벨트콘베이어",
    "vol": 15,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "반려견식탁",
+   "kw": "식품용컨베이어벨트",
    "vol": 15,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "DC모터선풍기",
+   "kw": "V풀리규격",
    "vol": 15,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "반려동물식탁",
+   "kw": "대전타이밍벨트",
    "vol": 15,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "유모차핫딜",
+   "kw": "롤러핀",
    "vol": 15,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "유아선풍기",
+   "kw": "벨트규격",
    "vol": 15,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "냉방선풍기",
+   "kw": "회전부품",
    "vol": 15,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "360도회전선풍기",
+   "kw": "O링단자",
    "vol": 15,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "여름필수템",
+   "kw": "S3M",
    "vol": 15,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "선풍기세일",
+   "kw": "S5M",
    "vol": 15,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "무선충전선풍기",
-   "vol": 15,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "웰렉스선반",
+   "kw": "S5M타이밍벨트",
    "vol": 15,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "웰렉스창틀선반",
-   "vol": 15,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "휴대용장바구니캐리어",
-   "vol": 15,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "BLDC무선선풍기",
-   "vol": 15,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "솔러스에어탁상용선풍기",
+   "kw": "가이드레일클램프",
    "vol": 15,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "탁상써큘레이터",
+   "kw": "부싱종류",
    "vol": 15,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "보국제로닷",
+   "kw": "스테인레스튜브규격",
    "vol": 15,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "12인치선풍기",
+   "kw": "스프라켓종류",
    "vol": 15,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "무음선풍기",
-   "vol": 15,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "사무실용선풍기",
-   "vol": 15,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "컬러선풍기",
-   "vol": 15,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "BLDC모터선풍기",
-   "vol": 15,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "타워팬선풍기",
-   "vol": 15,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "디럭스유모차렌탈",
-   "vol": 15,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "무소음휴대용선풍기",
-   "vol": 15,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "인테리어선풍기",
-   "vol": 15,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "디자인선풍기",
-   "vol": 15,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "고양이자동밥그릇",
-   "vol": 15,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "자율배식기",
-   "vol": 15,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "한일무소음선풍기",
-   "vol": 15,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "고급선풍기",
-   "vol": 15,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "유모차임대",
-   "vol": 15,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "낚시선풍기",
-   "vol": 15,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "날개없는선풍기추천",
-   "vol": 15,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "아기방선풍기",
-   "vol": 15,
-   "comp": "낮음",
-   "hint": false
-  },
-  {
-   "kw": "베이비플러스부평",
-   "vol": 15,
-   "comp": "낮음",
-   "hint": false
-  },
-  {
-   "kw": "무선소형선풍기",
-   "vol": 15,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "서울유아용품",
-   "vol": 15,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "고양이투명수반",
-   "vol": 15,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "유모차할인매장",
-   "vol": 15,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "악스키드에어셀",
-   "vol": 15,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "유럽유모차",
-   "vol": 15,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "3살세발자전거",
-   "vol": 15,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "5살세발자전거",
-   "vol": 15,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "맥시코시네스타",
-   "vol": 15,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "출산용품할인매장",
-   "vol": 15,
-   "comp": "낮음",
-   "hint": false
-  },
-  {
-   "kw": "신일써큘레이터선풍기",
-   "vol": 15,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "신일전자서큘레이터",
-   "vol": 15,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "신일전자써큘레이터",
-   "vol": 15,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "신일선풍기써큘레이터",
-   "vol": 15,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "반려견물병",
-   "vol": 15,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "신일서큘레이터선풍기",
-   "vol": 15,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "김포카시트",
-   "vol": 15,
-   "comp": "낮음",
-   "hint": false
-  },
-  {
-   "kw": "HT-P003",
+   "kw": "조정볼트",
    "vol": 15,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "PETCME",
+   "kw": "지주고정클램프",
    "vol": 15,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "PETWIZ",
+   "kw": "진공패드홀더",
    "vol": 15,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "강아지자동급식기카메라",
-   "vol": 15,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "듀얼자동급식기",
-   "vol": 15,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "캠핑냉풍기",
+   "kw": "책상손잡이",
    "vol": 15,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "베이비세븐강북",
-   "vol": 15,
-   "comp": "낮음",
-   "hint": false
-  },
-  {
-   "kw": "무타공욕실용품",
+   "kw": "철와샤",
    "vol": 15,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "제로나ZI",
+   "kw": "브이벨트규격",
    "vol": 15,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "강아지산책물그릇",
+   "kw": "반도타이밍벨트",
    "vol": 15,
-   "comp": "낮음",
+   "comp": "중간",
    "hint": false
   },
   {
-   "kw": "휴대용강아지물병",
-   "vol": 15,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "진공냉각기",
+   "kw": "테프론메쉬벨트",
    "vol": 15,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "인천육아용품",
+   "kw": "산업용컨베이어",
    "vol": 15,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "전기온열건조대",
+   "kw": "내열실",
+   "vol": 15,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "고압커플링",
+   "vol": 15,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "공업용경첩",
+   "vol": 15,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "공진경첩",
+   "vol": 15,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "서보모터커플링",
+   "vol": 15,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "스토퍼캐스터",
+   "vol": 15,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "죠커플링규격",
+   "vol": 15,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "커플링싼곳",
+   "vol": 15,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "플랜지커플링규격",
+   "vol": 15,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "해머캐스터",
+   "vol": 15,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "컨베이어설치",
+   "vol": 15,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "플랫벨트",
+   "vol": 15,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "글로벌가스텍",
+   "vol": 15,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "CCS-1800",
+   "vol": 15,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "캠플로어베어링",
+   "vol": 15,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "컨베어설치",
+   "vol": 15,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "체인콘베어",
+   "vol": 15,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "베어링도면",
+   "vol": 15,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "버켓컨베이어",
+   "vol": 15,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "중고콘베어",
+   "vol": 15,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "중고콘베어벨트",
+   "vol": 15,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "콘베어벨트종류",
+   "vol": 15,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "롤러임대",
+   "vol": 15,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "타이밍폴리",
+   "vol": 15,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "TIMINGPULLEY",
+   "vol": 15,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "로라임대",
+   "vol": 15,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "보쉬컨베어",
+   "vol": 15,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "628ZZ",
+   "vol": 15,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "실리콘로라",
+   "vol": 15,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "프로파일컨베어",
+   "vol": 15,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "아라미드실",
+   "vol": 15,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "NJL베어링",
+   "vol": 15,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "컨베이어제작업체",
+   "vol": 15,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "미스미스프링",
+   "vol": 15,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "물류롤러",
+   "vol": 15,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "어큠롤러",
+   "vol": 15,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "퇴식컨베이어",
+   "vol": 15,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "커브컨베이어",
+   "vol": 15,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "파레트카트",
+   "vol": 15,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "스크류컨베이어제작",
+   "vol": 15,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "콤비롤러임대",
+   "vol": 15,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "컨베이어업체",
+   "vol": 15,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "숙련도평가",
+   "vol": 15,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "국제숙련도",
+   "vol": 15,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "BASKOREA",
+   "vol": 15,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "시약판매",
+   "vol": 15,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "호텔객실관리",
+   "vol": 15,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "전력모니터링",
+   "vol": 15,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "전력시스템",
+   "vol": 15,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "원룸보안",
+   "vol": 15,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "KT스마트홈",
+   "vol": 15,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "RACKPDU",
+   "vol": 15,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "전력절감기",
+   "vol": 15,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "IMIQUIMOD",
+   "vol": 15,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "JOHNSONMATTHEY",
+   "vol": 15,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "프로직스",
+   "vol": 15,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "HOMEIOT",
+   "vol": 15,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "전력감시시스템",
+   "vol": 15,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "HEXAVALENTCHROMIUM",
+   "vol": 15,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "전기절감",
+   "vol": 15,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "숙련도시험",
+   "vol": 15,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "캡웨어",
+   "vol": 15,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "스텐콕",
    "vol": 10,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "옥상빨랫대",
+   "kw": "왕부채제작",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "써모스텀블러제작",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "대량풍선",
    "vol": 10,
    "comp": "낮음",
    "hint": false
   },
   {
-   "kw": "위싱건조대",
+   "kw": "비철선별기",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "비철금속선별기",
    "vol": 10,
    "comp": "낮음",
    "hint": false
   },
   {
-   "kw": "애견음수대",
+   "kw": "자력선별",
+   "vol": 10,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "가변풀리",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "VPULLEY",
    "vol": 10,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "2024일렉타",
-   "vol": 10,
-   "comp": "낮음",
-   "hint": false
-  },
-  {
-   "kw": "고양이자동물",
-   "vol": 10,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "고양이스마트정수기",
-   "vol": 10,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "써큘레이터형선풍기",
-   "vol": 10,
-   "comp": "낮음",
-   "hint": false
-  },
-  {
-   "kw": "에어뮤즈서큘레이터",
-   "vol": 10,
-   "comp": "낮음",
-   "hint": false
-  },
-  {
-   "kw": "애완견자동급식기",
+   "kw": "브이풀리",
    "vol": 10,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "가성비써큘레이터",
+   "kw": "미니콘베어",
    "vol": 10,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "거실서큘레이터",
-   "vol": 10,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "서큘레이터360도",
+   "kw": "소형콘베어",
    "vol": 10,
    "comp": "낮음",
    "hint": false
   },
   {
-   "kw": "서큘레이터무소음",
-   "vol": 10,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "써큘레이터1+1",
-   "vol": 10,
-   "comp": "낮음",
-   "hint": false
-  },
-  {
-   "kw": "써큘레이터BLDC무소음",
-   "vol": 10,
-   "comp": "낮음",
-   "hint": false
-  },
-  {
-   "kw": "아기방서큘레이터",
-   "vol": 10,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "홈쇼핑써큘레이터",
-   "vol": 10,
-   "comp": "낮음",
-   "hint": false
-  },
-  {
-   "kw": "업카트",
-   "vol": 10,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "에어서큘레이터추천",
-   "vol": 10,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "조용한서큘레이터",
-   "vol": 10,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "강아지사료자동",
-   "vol": 10,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "신일S10",
-   "vol": 10,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "원격급식기",
-   "vol": 10,
-   "comp": "낮음",
-   "hint": false
-  },
-  {
-   "kw": "사무실써큘레이터",
-   "vol": 10,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "플렉스탭",
-   "vol": 10,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "디럭스형유모차",
-   "vol": 10,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "NW-A10W",
-   "vol": 10,
-   "comp": "낮음",
-   "hint": false
-  },
-  {
-   "kw": "넬로펫스마트급수기",
+   "kw": "그리드카프링",
    "vol": 10,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "쿠쿠급수기",
-   "vol": 10,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "반려묘자동급식기",
-   "vol": 10,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "무선써큘레이터추천",
-   "vol": 10,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "무선접이식서큘레이터",
+   "kw": "BRECOFLEX",
    "vol": 10,
    "comp": "낮음",
    "hint": false
   },
   {
-   "kw": "무선접이식써큘레이터",
+   "kw": "산업용V벨트",
    "vol": 10,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "벽걸이선풍기가격",
+   "kw": "산업용고무벨트",
    "vol": 10,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "고양이급체방지식기",
+   "kw": "변속벨트",
    "vol": 10,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "각도조절식기",
+   "kw": "라텍스벨트",
    "vol": 10,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "조용한써큘레이터",
+   "kw": "SYNCHROFLEX",
    "vol": 10,
    "comp": "낮음",
    "hint": false
   },
   {
-   "kw": "BLDC서큘레이터추천",
+   "kw": "ELATECH",
    "vol": 10,
    "comp": "낮음",
    "hint": false
   },
   {
-   "kw": "애완동물밥그릇",
+   "kw": "공업용롤러",
    "vol": 10,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "애완동물정수기",
+   "kw": "기어롤러",
    "vol": 10,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "높이조절강아지식기",
+   "kw": "드라이브롤러",
    "vol": 10,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "고양이자동식기",
+   "kw": "헤드드럼",
    "vol": 10,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "강아지접이식그릇",
+   "kw": "스프링커플링",
    "vol": 10,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "애완견식기",
+   "kw": "MITSUBOSHIBELT",
    "vol": 10,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "BLDC써큘레이터추천",
-   "vol": 10,
-   "comp": "낮음",
-   "hint": false
-  },
-  {
-   "kw": "신일무소음서큘레이터",
-   "vol": 10,
-   "comp": "낮음",
-   "hint": false
-  },
-  {
-   "kw": "신일무소음써큘레이터",
-   "vol": 10,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "무소음선풍기써큘레이터",
-   "vol": 10,
-   "comp": "낮음",
-   "hint": false
-  },
-  {
-   "kw": "2층침대선풍기",
-   "vol": 10,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "선풍기무소음",
-   "vol": 10,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "선풍기비교",
-   "vol": 10,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "이쁜선풍기",
-   "vol": 10,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "BDF-708SC",
-   "vol": 10,
-   "comp": "낮음",
-   "hint": false
-  },
-  {
-   "kw": "써큘레이터선풍기추천",
-   "vol": 10,
-   "comp": "낮음",
-   "hint": false
-  },
-  {
-   "kw": "소음없는선풍기",
-   "vol": 10,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "사무실선풍기추천",
-   "vol": 10,
-   "comp": "낮음",
-   "hint": false
-  },
-  {
-   "kw": "접이식탁상선풍기",
-   "vol": 10,
-   "comp": "낮음",
-   "hint": false
-  },
-  {
-   "kw": "무선선풍기추천",
-   "vol": 10,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "빨래건조집게",
-   "vol": 10,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "선풍기써큘레이터추천",
-   "vol": 10,
-   "comp": "낮음",
-   "hint": false
-  },
-  {
-   "kw": "여름상품",
-   "vol": 10,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "저소음선풍기추천",
-   "vol": 10,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "1등급선풍기",
-   "vol": 10,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "BLDC무선선풍기추천",
-   "vol": 10,
-   "comp": "낮음",
-   "hint": false
-  },
-  {
-   "kw": "선풍기특가",
-   "vol": 10,
-   "comp": "낮음",
-   "hint": false
-  },
-  {
-   "kw": "선풍기할인",
-   "vol": 10,
-   "comp": "낮음",
-   "hint": false
-  },
-  {
-   "kw": "원룸선풍기추천",
-   "vol": 10,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "무선BLDC선풍기",
-   "vol": 10,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "가정용선풍기추천",
-   "vol": 10,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "웰렉스베란다빨래건조대",
-   "vol": 10,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "웰렉스자동건조대",
+   "kw": "NITTABELT",
    "vol": 10,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "무선스탠드선풍기",
+   "kw": "동력전달벨트",
    "vol": 10,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "BLDC선풍기추천",
+   "kw": "메가다인벨트",
    "vol": 10,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "엘지날개없는선풍기",
+   "kw": "고무코팅롤러",
    "vol": 10,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "AIR601TFG",
-   "vol": 10,
-   "comp": "낮음",
-   "hint": false
-  },
-  {
-   "kw": "AIR601TFW",
-   "vol": 10,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "책상써큘레이터",
-   "vol": 10,
-   "comp": "낮음",
-   "hint": false
-  },
-  {
-   "kw": "탁자용선풍기",
-   "vol": 10,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "무선캠핑선풍기",
-   "vol": 10,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "캠핑용냉풍기",
-   "vol": 10,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "아이브리즈선풍기",
-   "vol": 10,
-   "comp": "낮음",
-   "hint": false
-  },
-  {
-   "kw": "이중날개선풍기",
-   "vol": 10,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "야외용선풍기",
-   "vol": 10,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "무소음선풍기추천",
-   "vol": 10,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "거실용선풍기",
-   "vol": 10,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "선풍기구매",
-   "vol": 10,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "고양이사료자동",
-   "vol": 10,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "인기선풍기",
-   "vol": 10,
-   "comp": "낮음",
-   "hint": false
-  },
-  {
-   "kw": "아기있는집선풍기",
-   "vol": 10,
-   "comp": "낮음",
-   "hint": false
-  },
-  {
-   "kw": "저렴한선풍기",
-   "vol": 10,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "거실선풍기추천",
-   "vol": 10,
-   "comp": "낮음",
-   "hint": false
-  },
-  {
-   "kw": "날개없는써큘레이터",
-   "vol": 10,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "유무선선풍기",
-   "vol": 10,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "24년형선풍기",
-   "vol": 10,
-   "comp": "낮음",
-   "hint": false
-  },
-  {
-   "kw": "24년형신일선풍기",
-   "vol": 10,
-   "comp": "낮음",
-   "hint": false
-  },
-  {
-   "kw": "신일거실선풍기",
-   "vol": 10,
-   "comp": "낮음",
-   "hint": false
-  },
-  {
-   "kw": "최신형선풍기",
-   "vol": 10,
-   "comp": "낮음",
-   "hint": false
-  },
-  {
-   "kw": "LG날개없는선풍기",
-   "vol": 10,
-   "comp": "낮음",
-   "hint": false
-  },
-  {
-   "kw": "샤오미날개없는선풍기",
-   "vol": 10,
-   "comp": "낮음",
-   "hint": false
-  },
-  {
-   "kw": "삼성날개없는선풍기",
+   "kw": "단두고사이비트",
    "vol": 10,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "부평베이비플러스",
+   "kw": "도끼곡괭이",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "리버스밸브",
    "vol": 10,
    "comp": "낮음",
    "hint": false
   },
   {
-   "kw": "미니회전선풍기",
-   "vol": 10,
-   "comp": "낮음",
-   "hint": false
-  },
-  {
-   "kw": "소형무소음선풍기",
-   "vol": 10,
-   "comp": "낮음",
-   "hint": false
-  },
-  {
-   "kw": "조용한탁상선풍기",
+   "kw": "경사컨베어",
    "vol": 10,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "책상밑선풍기",
-   "vol": 10,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "책상용무소음선풍기",
-   "vol": 10,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "책상용미니선풍기",
-   "vol": 10,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "탁상용회전선풍기",
-   "vol": 10,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "신형선풍기",
-   "vol": 10,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "반려묘인테리어",
+   "kw": "코너컨베이어",
    "vol": 10,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "애견산책물통",
-   "vol": 10,
-   "comp": "낮음",
-   "hint": false
-  },
-  {
-   "kw": "유모차쿨라이너",
-   "vol": 10,
-   "comp": "낮음",
-   "hint": false
-  },
-  {
-   "kw": "초소형칠러",
-   "vol": 10,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "레이저칠러",
-   "vol": 10,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "레카로마코엘리트",
+   "kw": "퇴식컨베어",
    "vol": 10,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "오르빗G5블랙라벨",
+   "kw": "퇴식콘베어",
    "vol": 10,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "한일리모컨선풍기",
+   "kw": "콘베아",
    "vol": 10,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "한일산업용선풍기",
-   "vol": 10,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "가정용무선선풍기",
-   "vol": 10,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "유선선풍기추천",
-   "vol": 10,
-   "comp": "낮음",
-   "hint": false
-  },
-  {
-   "kw": "레카로마코엘리트2",
+   "kw": "콘베이어로라",
    "vol": 10,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "저온냉각기",
+   "kw": "GATESBELT",
    "vol": 10,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "뉴퀴드2",
+   "kw": "TIMMINGPULLEY",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "청주로라",
    "vol": 10,
    "comp": "낮음",
    "hint": false
   },
   {
-   "kw": "베네피아의정부점",
+   "kw": "엘라텍",
+   "vol": 10,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "대형컨베이어",
+   "vol": 10,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "셔틀컨베어",
+   "vol": 10,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "인클라인컨베이어",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "평벨트컨베이어",
    "vol": 10,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "캣링크자동급식기",
+   "kw": "V벨트풀리종류",
    "vol": 10,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "신일저소음선풍기",
+   "kw": "고무벨트규격",
    "vol": 10,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "산책용품",
+   "kw": "고무타이밍벨트",
    "vol": 10,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "하남유아용품",
+   "kw": "벨트구매",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "벨트식무단변속기",
    "vol": 10,
    "comp": "낮음",
    "hint": false
   },
   {
-   "kw": "초저온냉각기",
+   "kw": "연마봉가격",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "힌지샤프트",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "BANDOBELT",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "BANDO벨트",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "5V근접센서",
    "vol": 10,
    "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "6306ZZC3",
+   "vol": 10,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "F686ZZ",
+   "vol": 10,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "F688ZZ",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "S3M타이밍벨트",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "S5M풀리",
+   "vol": 10,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "S8M벨트",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "S8M타이밍벨트",
+   "vol": 10,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "S8M풀리",
+   "vol": 10,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "고무호스제작",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "레귤레이터종류",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "배관자재도면",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "베어링누름핀",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "조정나사",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "클램핑스크류",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "타이밍벨트길이계산",
+   "vol": 10,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "타이밍풀리S8M",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "파워로크",
+   "vol": 10,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "GATES벨트",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "컨베이어가격",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "어태치먼트벨트",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "부산타이밍벨트",
+   "vol": 10,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "갈매기벨트",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "박스제작기계",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "버켓콘베어",
+   "vol": 10,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "스크랩컨베어",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "콤베아",
+   "vol": 10,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "기아체인",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "라운드컨베어",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "MB벨트",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "프레스벨트",
+   "vol": 10,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "14MGT",
+   "vol": 10,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "3V벨트",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "5V벨트",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "BELTCONVEYER",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "HTD14M",
+   "vol": 10,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "MEGAFLEX",
+   "vol": 10,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "PJ벨트",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "SB벨트",
+   "vol": 10,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "SYNCHROBELT",
+   "vol": 10,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "대명벨트",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "반도스퀴지",
+   "vol": 10,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "PK벨트",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "식품컨베어",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "엔드리스벨트",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "케블라벨트",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "HTD벨트",
+   "vol": 10,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "양면타이밍벨트",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "STS경첩",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "경첩의종류",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "고정커플링",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "공업용캐스터",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "공업용커플링",
+   "vol": 10,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "높낮이캐스터",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "리니어볼베어링",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "벨로즈커플링",
+   "vol": 10,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "복열앵귤러볼베어링",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "볼베어링도면",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "볼베어링사이즈",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "볼베어링수명",
+   "vol": 10,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "볼베어링유니트",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "볼캐스터규격",
+   "vol": 10,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "브리클캐스터",
+   "vol": 10,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "슬릿커플링",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "우레탄튜브규격",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "중량용경첩",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "캐스터볼트",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "커플링선정",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "커플링업체",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "커플링자재",
+   "vol": 10,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "플라스틱캐스터",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "플랜지볼베어링",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "회전커플링",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "YONGLI",
+   "vol": 10,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "허치슨벨트",
+   "vol": 10,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "부싱제작",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "8MGT",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "엘라테크",
+   "vol": 10,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "식품용벨트",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "SYNCHRONOUSBELT",
+   "vol": 10,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "반도화학",
+   "vol": 10,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "우레탄컨베이어벨트",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "콘티넨탈콘티테크",
+   "vol": 10,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "콘티벨트",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "테프론망",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "ELEKTROPHYSIK",
+   "vol": 10,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "커브컨베어",
+   "vol": 10,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "산업용볼트",
+   "vol": 10,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "산업롤",
+   "vol": 10,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "수지롤러",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "우레탄롤러제작",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "로라컨베이어",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "NOK벨트",
+   "vol": 10,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "컨베이어벨트설치",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "폴리브이벨트",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "공압노즐",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "냉간단조품",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "타이밍풀리가공",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "건조컨베이어",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "수평컨베이어",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "식품용컨베어벨트",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "전동콘베어",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "중고벨트컨베어",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "컨베이어벨트부품",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "타공벨트",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "프리플로우컨베이어",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "중고벨트컨베이어",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "자동화컨베이어",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "파렛트컨베이어",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "경하중용캐스터",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "콘베이어제작",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "RINGFEDER",
+   "vol": 10,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "가스켓제조",
+   "vol": 10,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "컨베어벨트수리",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "내열벨트",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "상하차콘베어",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "컨베어업체",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "로텍스카플링",
+   "vol": 10,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "메쉬컨베어",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "DISCCOUPLING",
+   "vol": 10,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "컨베어시스템",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "체인구동",
+   "vol": 10,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "TSCHAN",
+   "vol": 10,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "컨베이어드럼",
+   "vol": 10,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "힌지핀규격",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "CNC자작",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "NOK씰",
+   "vol": 10,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "PEEKBEARING",
+   "vol": 10,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "TC리데나",
+   "vol": 10,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "모노펌프스테이터",
+   "vol": 10,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "컨베어제작업체",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "플렉시블콘베어",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "JACCOUPLING",
+   "vol": 10,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "KBC볼베어링",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "한성쇼바",
+   "vol": 10,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "파레트컨베이어",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "다몬롤러",
+   "vol": 10,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "ACE쇼바",
+   "vol": 10,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "후렉시블컨베이어",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "후렉시블컨베어",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "라운드콘베어",
+   "vol": 10,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "스크랩콘베어",
+   "vol": 10,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "마그네틱컨베이어",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "퇴식구컨베이어",
+   "vol": 10,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "롤러대여",
+   "vol": 10,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "식품컨베이어",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "고무판제조",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "식품용컨베이어",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "LYNX2100",
+   "vol": 10,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "진동로라대여",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "스티로폼테이핑기",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "필름부착기",
+   "vol": 10,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "도로포장롤러",
+   "vol": 10,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "첨단중기",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "포장자동화기계",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "가우징절단기",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "중기임대",
+   "vol": 10,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "포장중기",
+   "vol": 10,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "포장기계업체",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "사다리콘베어",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "FLEXLINK",
+   "vol": 10,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "AI수학코스웨어",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "매쓰플랫학교",
+   "vol": 10,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "빌딩자동제어시스템",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "흑연블럭",
+   "vol": 10,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "BRAMMER",
+   "vol": 10,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "표준시약",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "ICP표준용액",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "솔금",
+   "vol": 10,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "빌딩자동화",
+   "vol": 10,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "BACNETGATEWAY",
+   "vol": 10,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "유럽형배선기구",
+   "vol": 10,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "대기전력차단시스템",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "전력감시",
+   "vol": 10,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "전력관리시스템",
+   "vol": 10,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "NETIO",
+   "vol": 10,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "소비전력측정",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "원격전원관리",
+   "vol": 10,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "전력설계",
+   "vol": 10,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "매장보안",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "원룸방범",
+   "vol": 10,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "스마트홈업체",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "KTAI아파트",
+   "vol": 10,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "전력스카다",
+   "vol": 10,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "UYEG",
+   "vol": 10,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "스마트EOCR",
+   "vol": 10,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "전력절감",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "SPEXCERTIPREP",
+   "vol": 10,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "CALCIUMFORMATE",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "CALCIUMSULFATEDIHYDRATE",
+   "vol": 10,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "DECANAL",
+   "vol": 10,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "DIALLYLDISULFIDE",
+   "vol": 10,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "N-BUTYLLITHIUM",
+   "vol": 10,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "표준시료",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "보안게이트웨이",
+   "vol": 10,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "MODLINK",
+   "vol": 10,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "스마트팜원격제어",
+   "vol": 10,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "컨트롤러개발",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "PECTINASE",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "PANREACAPPLICHEM",
+   "vol": 10,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "검사시약",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "수질검사시약",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "정량균주",
+   "vol": 10,
+   "comp": "중간",
    "hint": false
   }
  ]
