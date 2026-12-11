@@ -1360,7 +1360,7 @@
     var logged = isLogged();
     var bc = logged
       ? "<a class='bc' href='/myshop/index.html#dk-invite'><i>💌</i><span style='min-width:0'><b>친구 초대하고 1,000원 적립</b><span>친구가 내 초대 링크로 가입하면 둘 다 적립금 1,000원</span></span><em>초대하기</em></a>"
-      : "<a class='bc' href='/member/login.html?dkkakao=1'><i>🎁</i><span style='min-width:0'><b>1초 가입하면 1만원 쿠폰</b><span>5만원 이상 주문 · 수신 동의 시 적립금 1,000원</span></span><em>가입하기</em></a>";
+      : "<a class='bc' href='/member/login.html?dkkakao=1'><i>🎁</i><span style='min-width:0'><b>1초 가입하면 1만원 쿠폰</b><span>10만원 이상 주문 · 수신 동의 시 적립금 1,000원</span></span><em>가입하기</em></a>";
     var day = new Date(Date.now() + 9 * 3600000).toISOString().slice(0, 10), sfx = bmMobile() ? "m" : "";
     var bn = "<div class='bn'><div class='bnr'>" + BM_BAN.map(function(b, i){ return "<a href='" + b[1] + "'><img src='https://www.dagguu.com/kids/banner/B" + b[0] + sfx + ".jpg?d=" + day + "v4' alt='' " + (i ? "loading='lazy'" : "") + "></a>"; }).join("") + "</div><span class='bnc'>1 / " + BM_BAN.length + "</span></div>";
     var ic = "<div class='ic'>" + BM_ICONS.map(function(x){ return "<a href='" + x[2] + "'><span style='background:" + x[3] + "'>" + x[0] + "</span>" + x[1] + "</a>"; }).join("") + "</div>";
@@ -1502,7 +1502,7 @@
       var PH2 = "https://ecimg.cafe24img.com/pg3599b80335735046/dagguu/web/upload/NNEditor/20261111/9b57e1866ba44d2bf1be89f7bb018101.jpg";
       var first = logged
         ? "<a class='ps' href='/product/coffee.html' style='background-image:url(" + PH2 + ")'><i class='s1'>☕ 커피 이벤트</i><i class='s2'>상시 10명</i><span class='tx'><b>@dagguu.kids 태그하고<br>커피 받아가세요</b><small>우리 아이 코디 사진에 태그만 하면 돼요</small></span></a>"
-        : "<a class='ps' href='/member/agreement.html' style='background-image:url(" + PH1 + ")'><i class='s1'>🎁 첫 가입 혜택</i><i class='s2'>바로 지급</i><span class='tx'><b>1초 가입하면<br>1만원 쿠폰!</b><small>5만원 이상 주문 시 · 수신 동의하면 적립금 1,000원도</small></span></a>";
+        : "<a class='ps' href='/member/agreement.html' style='background-image:url(" + PH1 + ")'><i class='s1'>🎁 첫 가입 혜택</i><i class='s2'>바로 지급</i><span class='tx'><b>1초 가입하면<br>1만원 쿠폰!</b><small>10만원 이상 주문 시 · 수신 동의하면 적립금 1,000원도</small></span></a>";
       var dd = new Date(Date.now() + 9 * 3600000).toISOString().slice(0, 10).replace(/-/g, "");
       var bans = BM_BAN.map(function(x){ return "<a class='ps' href='" + x[1] + "' style='background-image:url(https://www.dagguu.com/kids/banner/B" + x[0] + "m.jpg?d=" + dd + "v4)'></a>"; }).join("");
       /* 12월 다꾸키즈데이(2026-12-01 시온님 "1일부터 7일까지 메인 팝업"): 12/1 기준 회원(가족·지인 제외 38명)에게 1만원 쿠폰(5만원 이상)+적립금 1만원, 12/7까지 사용, 안 쓴 적립금 12/8 회수. 12/8 0시(한국)부터 자동으로 안 보임 */
@@ -2522,7 +2522,7 @@
   function nsRateWatch(){ if (NSR) { nsRate(); return; } NSR = 1; nsRate(); var n = 0, iv = setInterval(function(){ nsRate(); if (++n > 20) clearInterval(iv); }, 1000); var t = 0; try { new MutationObserver(function(){ if (t) return; t = setTimeout(function(){ t = 0; nsRate(); }, 300); }).observe(document.body, { childList: true, subtree: true }); } catch(e){} }
   /* 친구 초대 적립금 1,000원(2026-11-16): 스킨에 박힌 "500원" 초대 문구를 화면에서 바꿈 */
   function inv1000(){ var els = document.querySelectorAll("a.dk-invite, #dk-invite, .myshop_recommender, p, span, b"); for (var i = 0; i < els.length; i++) { var el = els[i]; if (el.children.length > 3) continue; var t = el.innerHTML; if (t.indexOf("500원") < 0) continue; if (!/친구|초대|추천/.test(el.textContent + (el.parentNode ? el.parentNode.textContent : ""))) continue; var n = t.replace(/(^|[^0-9,])500원/g, function(m, a){ return a + "1,000원"; }); if (n !== t) el.innerHTML = n; } }
-  /* 1초 가입 1만원 쿠폰 안내(2026-11-16 시온님, 젝시믹스 참고): 비회원에게 휴대폰 MY 탭 위 노란 말풍선 + PC 머리글 빨간 알약. 누르면 카카오 1초 가입. 쿠폰은 8만원 이상 주문에 사용 */
+  /* 1초 가입 1만원 쿠폰 안내(2026-11-16 시온님, 젝시믹스 참고): 비회원에게 휴대폰 MY 탭 위 노란 말풍선 + PC 머리글 빨간 알약. 누르면 카카오 1초 가입. 쿠폰은 10만원 이상 주문에 사용(2026-12-12) */
   var JOIN10 = "/member/login.html?dkkakao=1";
   function join10(){
     if (isLogged() || !dkHome() || document.getElementById("dk-j10css")) return;
@@ -2532,7 +2532,7 @@
       "@media(max-width:1024px){body.dk-j10 #dk-kfab{bottom:132px!important}}";
     document.head.appendChild(st);
     var tab = document.getElementById("dk-tab");
-    if (tab && getComputedStyle(tab).display !== "none") { var a = document.createElement("a"); a.id = "dk-j10tip"; a.href = JOIN10; a.innerHTML = "1초 가입 시 1만원 쿠폰!"; document.body.appendChild(a); document.body.classList.add("dk-j10"); }
+    if (tab && getComputedStyle(tab).display !== "none") { var a = document.createElement("a"); a.id = "dk-j10tip"; a.href = JOIN10; a.innerHTML = "1초 가입 시 1만원 쿠폰! <small>10만원↑</small>"; document.body.appendChild(a); document.body.classList.add("dk-j10"); }
     /* PC 알약은 메뉴 줄과 겹쳐서 뺌(2026-11-16) */
   }
   /* ㉒ 모델 코디 세트(2026-11-18 시온님 "코디 세트로 사면 할인, 한 번에 담기 — 시범으로 고유"): 다꾸 kids/coordi_sets.json
