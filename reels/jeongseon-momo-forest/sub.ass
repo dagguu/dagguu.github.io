@@ -1,0 +1,43 @@
+[Script Info]
+ScriptType: v4.00+
+WrapStyle: 2
+PlayResX: 1080
+PlayResY: 1920
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, OutlineColour, BackColour, Bold, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV
+Style: D,Jalnan,80,&H00FFFFFF,&H00000000,&H64000000,1,1,6,3,5,60,60,0
+Style: T,Jalnan,118,&H00FFFFFF,&H00000000,&H90000000,1,1,6,5,8,50,50,330
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 1,0:00:00.00,0:00:00.80,T,,0,0,0,,{\fad(0,120)}{\fs94}겨울에{\fnNoto Sans CJK KR Black} {\fnJalnan}숨어들기{\fnNoto Sans CJK KR Black} {\fnJalnan}좋은\N{\c&H00FFFF&}숲{\fnNoto Sans CJK KR Black} {\fnJalnan}속{\fnNoto Sans CJK KR Black} {\fnJalnan}마지막{\fnNoto Sans CJK KR Black} {\fnJalnan}집
+Dialogue: 0,0:00:00.80,0:00:01.87,D,,0,0,0,,{\i1\pos(540,830)}강원도{\fnNoto Sans CJK KR Black} {\fnJalnan}{\c&H0080FF&}산속{\c&HFFFFFF&}
+Dialogue: 0,0:00:01.87,0:00:02.50,D,,0,0,0,,{\i1\pos(540,830)}맨{\fnNoto Sans CJK KR Black} {\fnJalnan}끝에
+Dialogue: 0,0:00:02.55,0:00:03.21,D,,0,0,0,,{\i1\pos(540,830)}딱{\fnNoto Sans CJK KR Black} {\fnJalnan}{\c&H0080FF&}한{\fnNoto Sans CJK KR Black} {\fnJalnan}채{\c&HFFFFFF&}만
+Dialogue: 0,0:00:03.21,0:00:03.92,D,,0,0,0,,{\i1\pos(540,830)}있는{\fnNoto Sans CJK KR Black} {\fnJalnan}집이에요
+Dialogue: 0,0:00:03.97,0:00:05.03,D,,0,0,0,,{\i1\pos(540,830)}소개부터{\fnNoto Sans CJK KR Black} {\fnJalnan}숲{\fnNoto Sans CJK KR Black} {\fnJalnan}속
+Dialogue: 0,0:00:05.03,0:00:05.90,D,,0,0,0,,{\i1\pos(540,830)}{\c&H0080FF&}마지막{\fnNoto Sans CJK KR Black} {\fnJalnan}집{\c&HFFFFFF&}이래요
+Dialogue: 0,0:00:05.95,0:00:06.77,D,,0,0,0,,{\i1\pos(540,830)}안은{\fnNoto Sans CJK KR Black} {\fnJalnan}온통
+Dialogue: 0,0:00:06.77,0:00:07.75,D,,0,0,0,,{\i1\pos(540,830)}{\c&H0080FF&}나무{\c&HFFFFFF&}로{\fnNoto Sans CJK KR Black} {\fnJalnan}된{\fnNoto Sans CJK KR Black} {\fnJalnan}집이고요
+Dialogue: 0,0:00:07.80,0:00:08.62,D,,0,0,0,,{\i1\pos(540,830)}하얀{\fnNoto Sans CJK KR Black} {\fnJalnan}침구에
+Dialogue: 0,0:00:08.62,0:00:09.63,D,,0,0,0,,{\i1\pos(540,830)}포근한{\fnNoto Sans CJK KR Black} {\fnJalnan}{\c&H0080FF&}침실{\c&HFFFFFF&}
+Dialogue: 0,0:00:09.68,0:00:10.36,D,,0,0,0,,{\i1\pos(540,830)}거기다{\fnNoto Sans CJK KR Black} {\fnJalnan}무쇠
+Dialogue: 0,0:00:10.36,0:00:11.21,D,,0,0,0,,{\i1\pos(540,830)}{\c&H0080FF&}난로{\c&HFFFFFF&}가{\fnNoto Sans CJK KR Black} {\fnJalnan}있거든요
+Dialogue: 0,0:00:11.26,0:00:12.16,D,,0,0,0,,{\i1\pos(540,830)}연말엔{\fnNoto Sans CJK KR Black} {\fnJalnan}이{\fnNoto Sans CJK KR Black} {\fnJalnan}난로
+Dialogue: 0,0:00:12.16,0:00:13.03,D,,0,0,0,,{\i1\pos(540,830)}앞이{\fnNoto Sans CJK KR Black} {\fnJalnan}{\c&H0080FF&}명당{\c&HFFFFFF&}이에요
+Dialogue: 0,0:00:13.08,0:00:13.60,D,,0,0,0,,{\i1\pos(540,830)}{\c&H0080FF&}이불{\c&HFFFFFF&}{\fnNoto Sans CJK KR Black} {\fnJalnan}덮는
+Dialogue: 0,0:00:13.60,0:00:14.38,D,,0,0,0,,{\i1\pos(540,830)}좌식{\fnNoto Sans CJK KR Black} {\fnJalnan}테이블까지
+Dialogue: 0,0:00:14.38,0:00:14.71,D,,0,0,0,,{\i1\pos(540,830)}있어서
+Dialogue: 0,0:00:14.76,0:00:15.44,D,,0,0,0,,{\i1\pos(540,830)}{\c&H0080FF&}겨울{\c&HFFFFFF&}에{\fnNoto Sans CJK KR Black} {\fnJalnan}머물기
+Dialogue: 0,0:00:15.44,0:00:15.97,D,,0,0,0,,{\i1\pos(540,830)}딱{\fnNoto Sans CJK KR Black} {\fnJalnan}좋아요
+Dialogue: 0,0:00:16.02,0:00:16.94,D,,0,0,0,,{\i1\pos(540,830)}데크에선{\fnNoto Sans CJK KR Black} {\fnJalnan}{\c&H0080FF&}바비큐{\c&HFFFFFF&}도
+Dialogue: 0,0:00:16.94,0:00:17.43,D,,0,0,0,,{\i1\pos(540,830)}할{\fnNoto Sans CJK KR Black} {\fnJalnan}수{\fnNoto Sans CJK KR Black} {\fnJalnan}있고
+Dialogue: 0,0:00:17.48,0:00:18.02,D,,0,0,0,,{\i1\pos(540,830)}밤이{\fnNoto Sans CJK KR Black} {\fnJalnan}되면
+Dialogue: 0,0:00:18.02,0:00:18.36,D,,0,0,0,,{\i1\pos(540,830)}숲{\fnNoto Sans CJK KR Black} {\fnJalnan}속에
+Dialogue: 0,0:00:18.36,0:00:18.84,D,,0,0,0,,{\i1\pos(540,830)}이렇게{\fnNoto Sans CJK KR Black} {\fnJalnan}{\c&H0080FF&}불{\c&HFFFFFF&}이
+Dialogue: 0,0:00:18.84,0:00:19.23,D,,0,0,0,,{\i1\pos(540,830)}켜져요
+Dialogue: 0,0:00:19.28,0:00:20.01,D,,0,0,0,,{\i1\pos(540,830)}멀리{\fnNoto Sans CJK KR Black} {\fnJalnan}안{\fnNoto Sans CJK KR Black} {\fnJalnan}가도
+Dialogue: 0,0:00:20.01,0:00:20.71,D,,0,0,0,,{\i1\pos(540,830)}숲에{\fnNoto Sans CJK KR Black} {\fnJalnan}{\c&H0080FF&}숨어서{\c&HFFFFFF&}
+Dialogue: 0,0:00:20.71,0:00:21.19,D,,0,0,0,,{\i1\pos(540,830)}쉬기{\fnNoto Sans CJK KR Black} {\fnJalnan}좋은
+Dialogue: 0,0:00:21.19,0:00:22.35,D,,0,0,0,,{\i1\pos(540,830)}곳이에요
