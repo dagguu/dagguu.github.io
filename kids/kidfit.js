@@ -13,7 +13,7 @@
   var S = [["베베","12M","70",65,75,9],["3호","XS","80",75,85,12],["5호","S","90",85,95,14],["7호","M","100",95,105,17],["9호","L","110",105,115,20],["11호","XL","120",115,125,24],["13호","JS","130",125,135,29],["15호","JM","140",135,145,35],["17호","JL","150",145,155,42]];
   var AVG = { b: [50,76,87,96,103,110,116,122,128,133,139,145,151], g: [49,74,86,95,102,109,115,121,127,133,139,145,151] };
   var R = { 1: [1, 0], 4: [2, 0], 2: [3, 0], 3: [5, 0], 5: [1, 0], 6: [1, 0], 7: [1, 0] };  /* 7 엘리프회원(2026-12-11) */  /* 2026-11-14 시온님: 기본 1·다꾸 2·VIP 3·VVIP 5% (모나마켓과 같게, 금액 조건 없음) */
-  var GP = { 5: 0.7647, 6: 0.8235 };
+  var GP = { 5: 0.7647, 6: 0.8235, 7: 0.8824 };  /* 7 엘리프회원 = 도매가 1.5배(2026-12-12 시온님) */
   function won(n){ return String(n).replace(/(?=(?:[0-9]{3})+$)(?!^)/g, ",") + "원"; }
   function esc(s){ return String(s || "").replace(/[&<>"']/g, ""); }
   function kids(){
@@ -609,7 +609,7 @@
         b.style.left = (big ? 12 + k * 58 : 8 + k * 42) + "px"; th.appendChild(b);
       }
       /* 2026-11-20 시온님 "다꾸회원·VIP·VVIP·지인·가족은 % 딱지도": 가족·지인 = 회원가 할인율, 다꾸·VIP·VVIP = 할인이 없어서 적립률 딱지 */
-      var GT = { 5: ["가족 " + Math.floor((1 - GP[5]) * 100) + "% 할인", ""], 6: ["지인 " + Math.floor((1 - GP[6]) * 100) + "% 할인", ""], 4: ["💎2% 적립", "ye"], 2: ["VIP 3% 적립", "sv"], 3: ["VVIP 5% 적립", "sv"] }[grp()];
+      var GT = { 5: ["가족 " + Math.floor((1 - GP[5]) * 100) + "% 할인", ""], 6: ["지인 " + Math.floor((1 - GP[6]) * 100) + "% 할인", ""], 7: ["🏡 엘리프 회원가", ""], 4: ["💎2% 적립", "ye"], 2: ["VIP 3% 적립", "sv"], 3: ["VVIP 5% 적립", "sv"] }[grp()];
       function gtag(th, big){ if (!GT || th.querySelector(".dk-gtag")) return; if (getComputedStyle(th).position === "static") th.style.position = "relative";
         var b = document.createElement("span"); b.className = "dk-gtag " + GT[1] + (big ? " big" : ""); b.textContent = GT[0]; th.appendChild(b); }
       [].forEach.call(document.querySelectorAll("ul.prdList > li, .dk-hdbox li, #dk-all li"), function(li){
@@ -1253,6 +1253,8 @@
     [BM_SVGI.ribbon, "기획상품", "/product/search.html?keyword=%EA%B8%B0%ED%9A%8D", "#ffeef4"],
     [BM_SVGI.tag, "브랜드별", "#dk-brand", "#f1ecff"],
     [BM_SVGI.ruler, "사이즈표", "/product/brand_size.html", "#fff8d9"],
+    [bmCp("공구", "#e0245e", 15), "공구", "/product/list.html?cate_no=75", "#ffeef3"],
+    [BM_SVGI.truck, "바로배송", "/product/list.html?cate_no=76", "#eaf6ec"],
     [BM_SVGI.tree, "크리스마스", "/product/search.html?keyword=%ED%81%AC%EB%A6%AC%EC%8A%A4%EB%A7%88%EC%8A%A4", "#eaf6ec"],
     [BM_SVGI.truck, "무료배송", "/product/list.html?cate_no=56", "#e8f7f4"],
     [bmCp("5%", "#7a4fe0", 18), "신상5%", "/product/list.html?cate_no=54", "#f1ecff"],
@@ -1282,7 +1284,7 @@
       "#dk-bm .bnr a{flex:0 0 100%;height:100%;scroll-snap-align:start}#dk-bm .bnr img{width:100%;height:100%;object-fit:cover;display:block}" +
       "#dk-bm .bnc{position:absolute;right:12px;bottom:12px;background:rgba(0,0,0,.45);color:#fff;font-size:12px;font-weight:700;border-radius:999px;padding:4px 10px}" +
       "@media(min-width:1025px){#dk-bm .bn{aspect-ratio:16/6}}" +
-      "#dk-bm .ic{display:grid;grid-template-columns:repeat(5,1fr);gap:14px 8px;margin:20px 0 6px}@media(min-width:1025px){#dk-bm .ic{grid-template-columns:repeat(10,1fr)}}" +
+      "#dk-bm .ic{display:grid;grid-template-columns:repeat(6,1fr);gap:14px 4px;margin:20px 0 6px}#dk-bm .ic a{font-size:12px!important;letter-spacing:-.3px}@media(min-width:1025px){#dk-bm .ic{grid-template-columns:repeat(12,1fr)}#dk-bm .ic a{font-size:13px!important}}" +
       "#dk-bm .ic a{display:flex;flex-direction:column;align-items:center;text-decoration:none;color:#222;font-size:13px;font-weight:400;text-align:center;line-height:1.3;word-break:keep-all}" +
       "#dk-bm .ic span{width:100%;max-width:72px;aspect-ratio:1;border-radius:16px;display:flex;align-items:center;justify-content:center;margin-bottom:7px;overflow:hidden}#dk-bm .ic span svg{display:block}" +
       "#dk-bm .dl{margin-top:22px}#dk-bm .hd{display:flex;align-items:center;justify-content:space-between;margin-bottom:12px}#dk-bm .hd h3{font-size:20px;font-weight:700;margin:0;color:#111}#dk-bm .hd a{font-size:20px;color:#bbb;text-decoration:none;line-height:1}" +
@@ -1391,11 +1393,15 @@
       if (!all.length) return;
       all.sort(function(a, b){ return b.product_no - a.product_no; });
       var css = "<style>#dk-solo .sr{display:flex;gap:10px;overflow-x:auto;scrollbar-width:none;padding-bottom:4px}#dk-solo .sr::-webkit-scrollbar{display:none}#dk-solo .sc{flex:0 0 38%;max-width:170px;text-decoration:none;color:#222}#dk-solo .sc .im{position:relative;aspect-ratio:4/5;border-radius:8px;overflow:hidden;background:#f2f2f2}#dk-solo .sc img{width:100%;height:100%;object-fit:cover;object-position:center top;display:block}#dk-solo .sc i{position:absolute;left:6px;top:6px;font-style:normal;background:#e0245e;color:#fff;font-size:11px;font-weight:700;border-radius:4px;padding:3px 6px}#dk-solo .sc .nm{font-size:13px;line-height:1.4;margin-top:6px;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}#dk-solo .sc .pr{font-size:15px;font-weight:800;margin-top:3px}@media(min-width:1025px){#dk-solo .sc{flex-basis:170px}}</style>";
-      box.innerHTML = css + "<div class='hd'><h3>🔥 단독 · 공구 특가</h3></div><div class='sr'>" + all.slice(0, 20).map(function(x){
+      box.innerHTML = css + "<style>#dk-solo .hd{display:flex;align-items:center;justify-content:space-between}#dk-solo .hd .mr{display:flex;align-items:center;gap:6px}#dk-solo .hd .mr a{font-size:13px;color:#888;text-decoration:none;white-space:nowrap}#dk-solo .hd .mr button{display:none;width:30px;height:30px;border-radius:50%;border:1px solid #ddd;background:#fff;color:#333;font-size:16px;line-height:1;cursor:pointer;padding:0}@media(min-width:1025px){#dk-solo .hd .mr button{display:inline-block}}</style><div class='hd'><h3>🔥 단독 · 공구 특가</h3><div class='mr'><button type='button' data-d='-1' aria-label='이전'>‹</button><button type='button' data-d='1' aria-label='다음'>›</button><a href='/product/list.html?cate_no=75'>더 보기 ›</a></div></div><div class='sr'>" + all.slice(0, 20).map(function(x){
         var nm = x.product_name || "", m = nm.match(/^\[([^\]]+)\]\s*/), tag = m ? m[1].replace(/\//g, "·") : (/공구/.test(nm) ? "공구" : "단독");
         return "<a class='sc' href='/product/detail.html?product_no=" + x.product_no + "'><div class='im'><img src='" + (x.list_image || "") + "' alt='' loading='lazy'><i>" + tag + "</i></div><div class='nm'>" + nm.replace(/^\[[^\]]+\]\s*/, "") + "</div><div class='pr'>" + won(Math.round(parseFloat(x.price) || 0)) + "</div></a>";
       }).join("") + "</div>";
       box.style.display = "";
+      /* 2026-12-12 시온님 "옆으로 옮겨지지가 않아": PC 는 ‹ › 버튼·마우스 휠로 넘김 */
+      var sr = box.querySelector(".sr");
+      [].forEach.call(box.querySelectorAll(".hd button"), function(b){ b.onclick = function(){ sr.scrollBy({ left: +b.getAttribute("data-d") * sr.clientWidth * .8, behavior: "smooth" }); }; });
+      sr.addEventListener("wheel", function(e){ if (Math.abs(e.deltaY) > Math.abs(e.deltaX) && sr.scrollWidth > sr.clientWidth) { var x = sr.scrollLeft; sr.scrollLeft += e.deltaY; if (sr.scrollLeft !== x) e.preventDefault(); } }, { passive: false });
     });
   }
   var BM_SVG = {
@@ -2418,6 +2424,13 @@
       if (document.hidden || dkBusy()) return;
       [].forEach.call(document.querySelectorAll("[data-dkend]"), function(e){ e.setAttribute("data-dkend2", e.getAttribute("data-dkend")); e.removeAttribute("data-dkend"); });
       var vh = window.innerHeight, now = Date.now();
+      /* 2026-12-12 시온님 "384일 신상할인 종료시? 빼줘": 공구 쿠폰 막기 혜택(기간할인 1년)에도 신상할인 시계가 붙어서, 4일 넘게 남은 할인은 시계를 숨김 */
+      [].forEach.call(document.querySelectorAll("[data-dkend2]:not([data-dklong])"), function(e){
+        if (+e.getAttribute("data-dkend2") - now < 4 * 86400000) return;
+        e.setAttribute("data-dklong", "1");
+        var ov = e.closest(".dk-nsov"); if (ov) { ov.style.display = "none"; return; }
+        var bx = e.parentNode; if (bx && bx.closest(".dk-nsd")) bx.style.display = "none";
+      });
       [].forEach.call(document.querySelectorAll("[data-dkend2]"), function(e){
         var b = e.getBoundingClientRect(); if (b.bottom < -50 || b.top > vh + 50) return;
         var r = Math.max(0, Math.floor((+e.getAttribute("data-dkend2") - now) / 1000)), dd = Math.floor(r / 86400);
