@@ -1,7211 +1,7211 @@
 {
- "updated": "2026-12-11 09:16",
+ "updated": "2026-12-11 13:16",
  "hints": [
-  "전기밥솥추천",
-  "헤어드라이기추천",
-  "커피머신추천",
-  "블렌더추천",
-  "무선청소기추천"
+  "서큘레이터",
+  "고양이정수기",
+  "빨래건조대",
+  "유모차",
+  "강아지자동급식기"
  ],
  "rows": [
   {
-   "kw": "무선청소기",
-   "vol": 123600,
+   "kw": "공기청정기",
+   "vol": 98600,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "커피머신",
-   "vol": 90500,
+   "kw": "빨래건조대",
+   "vol": 69000,
+   "comp": "높음",
+   "hint": true
+  },
+  {
+   "kw": "베이비페어",
+   "vol": 68700,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "트립트랩",
+   "vol": 48900,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "카시트",
+   "vol": 39480,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "유모차",
+   "vol": 30160,
+   "comp": "높음",
+   "hint": true
+  },
+  {
+   "kw": "유팡젖병소독기",
+   "vol": 29060,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "청소기",
-   "vol": 86500,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "드라이기",
-   "vol": 68200,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "믹서기",
-   "vol": 57500,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "압력밥솥",
-   "vol": 51400,
+   "kw": "트라이크",
+   "vol": 26880,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "밥솥",
-   "vol": 50200,
+   "kw": "포그내아기띠",
+   "vol": 26340,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "선풍기",
+   "vol": 26200,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "전기밥솥",
-   "vol": 36230,
+   "kw": "에이블트라이크",
+   "vol": 24940,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "고데기",
-   "vol": 35840,
+   "kw": "브라이텍스카시트",
+   "vol": 24550,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "유팡",
+   "vol": 23770,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "리안드림콧",
+   "vol": 22140,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "물걸레청소기",
-   "vol": 29680,
+   "kw": "부가부유모차",
+   "vol": 21610,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "샤크청소기",
-   "vol": 27350,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "차량용청소기",
-   "vol": 26800,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "캡슐커피머신",
-   "vol": 26540,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "필립스커피머신",
-   "vol": 25010,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "저당밥솥",
-   "vol": 23340,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "휘슬러압력밥솥",
-   "vol": 21070,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "일리커피머신",
-   "vol": 20930,
+   "kw": "휴대용유모차",
+   "vol": 21080,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "착즙기",
-   "vol": 20570,
+   "kw": "싸이벡스카시트",
+   "vol": 20420,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "압력솥",
-   "vol": 19860,
+   "kw": "웨건",
+   "vol": 19590,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "헤어드라이기",
-   "vol": 19450,
+   "kw": "강아지유모차",
+   "vol": 18860,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "원두커피",
-   "vol": 19050,
+   "kw": "벽선반",
+   "vol": 16780,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "부가부드래곤플라이",
+   "vol": 16230,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "유선청소기",
-   "vol": 18420,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "드라이기거치대",
-   "vol": 15230,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "커피메이커",
-   "vol": 12270,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "에스프레소머신",
-   "vol": 12240,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "바이타믹스",
-   "vol": 11310,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "무선청소기추천",
-   "vol": 11170,
+   "kw": "서큘레이터",
+   "vol": 16140,
    "comp": "중간",
    "hint": true
   },
   {
-   "kw": "헤어드라이어",
-   "vol": 11100,
+   "kw": "브라이텍스",
+   "vol": 13110,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "봉고데기",
-   "vol": 11100,
+   "kw": "헤겐젖병",
+   "vol": 12940,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "조이카시트",
+   "vol": 12180,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "소형믹서기",
-   "vol": 10810,
+   "kw": "조이아이스핀360",
+   "vol": 11770,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "핸디청소기",
-   "vol": 10740,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "소형청소기",
-   "vol": 10540,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "전자동커피머신",
-   "vol": 10170,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "전기압력밥솥",
-   "vol": 9370,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "미니청소기",
-   "vol": 8910,
+   "kw": "절충형유모차",
+   "vol": 11500,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "가정용커피머신",
-   "vol": 8800,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "일렉트로룩스무선청소기",
-   "vol": 8600,
+   "kw": "다이치카시트",
+   "vol": 11010,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "대형믹서기",
-   "vol": 8270,
+   "kw": "수원베이비페어",
+   "vol": 9670,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "싸이벡스제로나T",
+   "vol": 9270,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "그래핀",
+   "vol": 8810,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "진공청소기",
-   "vol": 8270,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "미니믹서기",
-   "vol": 8090,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "무선드라이기",
-   "vol": 7980,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "푸드프로세서",
-   "vol": 7830,
+   "kw": "베란다빨래건조대",
+   "vol": 8490,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "빗고데기",
-   "vol": 7740,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "원룸청소기",
-   "vol": 7660,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "드라이기추천",
-   "vol": 7360,
+   "kw": "다이치원픽스360",
+   "vol": 8360,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "청소기추천",
-   "vol": 6930,
+   "kw": "유모차라이너",
+   "vol": 8340,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "디럭스유모차",
+   "vol": 8170,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "핸드블렌더",
+   "kw": "쌍둥이유모차",
+   "vol": 8080,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "화장실선반",
+   "vol": 7870,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "에그유모차",
+   "vol": 7780,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "아귀포",
+   "vol": 7540,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "싸이벡스유모차",
+   "vol": 7510,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "싸이벡스레모",
+   "vol": 7370,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "강아지밥그릇",
+   "vol": 7110,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "싸이벡스주니어카시트",
+   "vol": 7060,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "신일선풍기",
+   "vol": 7060,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "시크카시트",
+   "vol": 6940,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "자동급식기",
+   "vol": 6840,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "고양이정수기",
+   "vol": 6710,
+   "comp": "중간",
+   "hint": true
+  },
+  {
+   "kw": "고양이자동급식기",
    "vol": 6620,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "믹서기추천",
-   "vol": 6600,
+   "kw": "INHERENT",
+   "vol": 6440,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "전기밥솥6인용",
-   "vol": 6540,
+   "kw": "개모차",
+   "vol": 6310,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "브라이텍스듀얼픽스",
+   "vol": 6310,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "아기유모차",
+   "vol": 6230,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "미니드라이기",
-   "vol": 6450,
+   "kw": "리안유모차",
+   "vol": 6210,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "미니밥솥",
-   "vol": 6450,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "커피머신기",
-   "vol": 6340,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "판고데기",
-   "vol": 6270,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "믹서",
+   "kw": "건조대",
    "vol": 6080,
-   "comp": "중간",
+   "comp": "높음",
    "hint": false
   },
   {
-   "kw": "초퍼",
+   "kw": "탁상용선풍기",
    "vol": 6060,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "무선물걸레청소기",
-   "vol": 6040,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "전기밥솥3인용",
-   "vol": 5980,
+   "kw": "영통베이비하우스",
+   "vol": 5840,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "커피자판기",
-   "vol": 5850,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "자동커피머신",
-   "vol": 5750,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "원두커피머신",
-   "vol": 5730,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "BLENDER",
-   "vol": 5690,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "친구생일선물",
-   "vol": 5670,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "프리볼트드라이기",
+   "kw": "접이식빨래건조대",
    "vol": 5580,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "강아지자동급식기",
+   "vol": 5530,
+   "comp": "중간",
+   "hint": true
+  },
+  {
+   "kw": "신생아유모차",
+   "vol": 5490,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "쇼핑카트",
+   "vol": 5440,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "뉴나",
+   "vol": 5430,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "차이슨무선청소기",
-   "vol": 5270,
+   "kw": "부가부비6",
+   "vol": 5280,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "아기드라이기",
-   "vol": 5270,
+   "kw": "미니선풍기",
+   "vol": 4980,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "줄즈",
+   "vol": 4970,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "아기용품",
+   "vol": 4840,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "실버크로스",
+   "vol": 4780,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "전기밥솥10인용",
-   "vol": 5200,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "헤어스타일러",
-   "vol": 5180,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "커피머신렌탈",
-   "vol": 5150,
+   "kw": "세탁실선반",
+   "vol": 4710,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "청소기가격",
-   "vol": 5120,
+   "kw": "트라이크유모차",
+   "vol": 4640,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "뿌리볼륨고데기",
-   "vol": 5110,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "청소기비교",
-   "vol": 5050,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "자취필수템",
-   "vol": 4950,
+   "kw": "오이스터유모차",
+   "vol": 4510,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "테팔무선청소기",
-   "vol": 4940,
+   "kw": "무선선풍기",
+   "vol": 4480,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "무선핸디청소기",
-   "vol": 4940,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "BLDC드라이기",
-   "vol": 4890,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "휴대용드라이기",
-   "vol": 4880,
+   "kw": "벽걸이선반",
+   "vol": 4460,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "드립커피머신",
-   "vol": 4870,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "반자동커피머신",
-   "vol": 4750,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "저렴한청소기",
-   "vol": 4690,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "1인용밥솥",
-   "vol": 4620,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "신일무선청소기",
-   "vol": 4410,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "휴대용청소기",
+   "kw": "브라이텍스듀얼픽스프로",
    "vol": 4400,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "홈리아",
-   "vol": 4370,
+   "kw": "폴레드카시트",
+   "vol": 4280,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "헤어드라이기추천",
-   "vol": 4340,
-   "comp": "중간",
-   "hint": true
-  },
-  {
-   "kw": "매직기",
-   "vol": 4340,
+   "kw": "폼포라웨건",
+   "vol": 4220,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "대용량믹서기",
-   "vol": 4270,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "청소기순위",
-   "vol": 4100,
+   "kw": "와이업",
+   "vol": 4200,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "사무실청소기",
-   "vol": 3960,
+   "kw": "한일선풍기",
+   "vol": 4160,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "차량청소기",
-   "vol": 3730,
+   "kw": "포그네아기띠",
+   "vol": 4140,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "사무실커피머신",
-   "vol": 3660,
+   "kw": "건식반식욕기",
+   "vol": 4110,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "물결고데기",
-   "vol": 3650,
+   "kw": "고양이밥그릇",
+   "vol": 4070,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "자동급수기",
+   "vol": 4060,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "에이블유모카플러스",
+   "vol": 4010,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "신일서큘레이터",
+   "vol": 4000,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "유팡소독기",
+   "vol": 3980,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "대형선풍기",
+   "vol": 3940,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "미니무선청소기",
-   "vol": 3580,
+   "kw": "써큘레이터",
+   "vol": 3740,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "가성비청소기",
-   "vol": 3570,
+   "kw": "전동빨래건조대",
+   "vol": 3700,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "녹즙기",
-   "vol": 3540,
+   "kw": "유모차대여",
+   "vol": 3680,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "미니블렌더",
-   "vol": 3480,
+   "kw": "브라이텍스듀얼픽스아이사이즈",
+   "vol": 3670,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "차이슨",
-   "vol": 3440,
+   "kw": "대형빨래건조대",
+   "vol": 3610,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "여행용드라이기",
-   "vol": 3430,
+   "kw": "고양이물그릇",
+   "vol": 3600,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "가정용청소기",
-   "vol": 3420,
+   "kw": "미마유모차",
+   "vol": 3500,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "부가부폭스5",
+   "vol": 3490,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "에어브러쉬",
-   "vol": 3390,
+   "kw": "소형빨래건조대",
+   "vol": 3340,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "압력밥솥10인용",
-   "vol": 3180,
+   "kw": "리안솔로",
+   "vol": 3340,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "압력밥솥6인용",
-   "vol": 3170,
+   "kw": "싸이벡스클라우드T",
+   "vol": 3320,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "에이블유모카",
+   "vol": 3300,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "미용실드라이기",
-   "vol": 3140,
+   "kw": "스텐빨래건조대",
+   "vol": 3250,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "미니핸디청소기",
-   "vol": 3140,
+   "kw": "유모차컵홀더",
+   "vol": 3150,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "팬트리선반",
+   "vol": 3150,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "볼륨고데기",
+   "kw": "잉글레시나일렉타",
+   "vol": 3130,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "경량유모차",
    "vol": 3090,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "SWING",
-   "vol": 3080,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "전문가용드라이기",
+   "kw": "열교환기",
+   "vol": 3070,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "소형선풍기",
    "vol": 3060,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "가정용믹서기",
-   "vol": 2990,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "고데기추천",
+   "kw": "강아지물그릇",
+   "vol": 3030,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "공동구매",
+   "vol": 2980,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "천장빨래건조대",
+   "vol": 2970,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "이동식빨래건조대",
    "vol": 2960,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "LEGATO",
-   "vol": 2950,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "무선진공청소기",
-   "vol": 2910,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "고대기",
-   "vol": 2910,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "차량용무선청소기",
-   "vol": 2820,
+   "kw": "원목빨래건조대",
+   "vol": 2890,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "올스텐전기밥솥",
-   "vol": 2820,
+   "kw": "저소음선풍기",
+   "vol": 2890,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "가성비드라이기",
-   "vol": 2810,
+   "kw": "다용도선반",
+   "vol": 2890,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "차량용핸디청소기",
-   "vol": 2790,
-   "comp": "높음",
+   "kw": "수건건조대",
+   "vol": 2830,
+   "comp": "중간",
    "hint": false
   },
   {
-   "kw": "무선미니청소기",
+   "kw": "이불건조대",
    "vol": 2780,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "초경량드라이기",
-   "vol": 2770,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "올스텐압력밥솥",
-   "vol": 2770,
+   "kw": "쿨러",
+   "vol": 2730,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "차이슨청소기",
+   "kw": "펫유모차",
    "vol": 2730,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "소형커피머신",
-   "vol": 2730,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "미니차량용청소기",
-   "vol": 2670,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "저소음청소기",
-   "vol": 2650,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "COFFEEMACHINE",
-   "vol": 2600,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "신일청소기",
+   "kw": "청주베이비페어",
+   "vol": 2690,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "사무실선풍기",
+   "vol": 2660,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "미니서큘레이터",
    "vol": 2590,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "무선청소기순위",
-   "vol": 2580,
+   "kw": "가정용선풍기",
+   "vol": 2590,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "샤오미청소기",
-   "vol": 2560,
+   "kw": "대형서큘레이터",
+   "vol": 2570,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "가정용에스프레소머신",
+   "kw": "디럭스유모차대여",
+   "vol": 2570,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "무선서큘레이터",
+   "vol": 2530,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "가성비선풍기",
+   "vol": 2530,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "타보유모차",
+   "vol": 2510,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "미니빨래건조대",
+   "vol": 2500,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "높이조절밥그릇",
+   "vol": 2490,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "잉글레시나앱티카",
+   "vol": 2480,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "소형서큘레이터",
+   "vol": 2460,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "마이크로트라이크",
+   "vol": 2460,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "싸이벡스솔루션T",
    "vol": 2450,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "커피머신추천",
+   "kw": "저소음서큘레이터",
    "vol": 2440,
-   "comp": "중간",
-   "hint": true
+   "comp": "높음",
+   "hint": false
   },
   {
-   "kw": "업소용커피머신",
+   "kw": "세라믹급수기",
+   "vol": 2430,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "다이치주니어카시트",
    "vol": 2410,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "수동커피머신",
-   "vol": 2400,
+   "kw": "폴레드픽셀",
+   "vol": 2410,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "IH압력밥솥",
-   "vol": 2330,
+   "kw": "사무실서큘레이터",
+   "vol": 2395,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "커피자판기렌탈",
-   "vol": 2300,
+   "kw": "원룸선풍기",
+   "vol": 2390,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "전기압력밥솥6인용",
+   "kw": "베이비하우스영통",
+   "vol": 2380,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "비세이프이지턴B",
+   "vol": 2370,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "킨즈웨건",
+   "vol": 2360,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "유모차추천",
+   "vol": 2310,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "뉴나피파넥스트",
    "vol": 2290,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "결혼축하선물",
-   "vol": 2260,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "믹스커피자판기",
-   "vol": 2240,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "테팔청소기",
-   "vol": 2220,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "자동차청소기",
-   "vol": 2190,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "키보드청소",
-   "vol": 2120,
+   "kw": "브라이텍스듀얼픽스2",
+   "vol": 2280,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "차량용청소기추천",
-   "vol": 2060,
+   "kw": "강아지식기",
+   "vol": 2270,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "20만원대선물",
+   "kw": "올스텐빨래건조대",
+   "vol": 2090,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "신생아바운서",
+   "vol": 2050,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "다용도실선반",
    "vol": 2030,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "캡슐머신",
-   "vol": 2020,
+   "kw": "악스키드카시트",
+   "vol": 2010,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "유모차브랜드",
+   "vol": 1990,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "원두커피기계",
-   "vol": 1940,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "롤드라이기",
+   "kw": "줄즈유모차",
    "vol": 1920,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "믹서분쇄기",
-   "vol": 1860,
+   "kw": "리안휴대용유모차",
+   "vol": 1870,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "강아지드라이기",
-   "vol": 1850,
+   "kw": "아기자전거",
+   "vol": 1750,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "샤오미드라이기",
-   "vol": 1850,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "무인창업",
-   "vol": 1810,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "무선핸드청소기",
-   "vol": 1730,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "멀티자판기",
-   "vol": 1720,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "휴대용커피머신",
+   "kw": "애견유모차",
    "vol": 1720,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "롤고데기",
-   "vol": 1700,
-   "comp": "중간",
+   "kw": "베네피아몰",
+   "vol": 1710,
+   "comp": "낮음",
    "hint": false
   },
   {
-   "kw": "밥솥추천",
-   "vol": 1680,
+   "kw": "고양이급수기",
+   "vol": 1690,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "자동먼지비움청소기",
+   "kw": "타보트라이크",
+   "vol": 1690,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "고양이식기",
    "vol": 1670,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "가정용커피머신기",
-   "vol": 1650,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "무선소형청소기",
-   "vol": 1650,
+   "kw": "브라이텍스어드밴스픽스",
+   "vol": 1660,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "드라이어",
-   "vol": 1640,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "신혼집집들이선물",
+   "kw": "강아지정수기",
    "vol": 1620,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "새차선물",
-   "vol": 1620,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "유선청소기추천",
+   "kw": "휴대용유모차대여",
    "vol": 1610,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "커피용품",
+   "kw": "시크제로맥스360",
    "vol": 1600,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "고양이털제거기",
-   "vol": 1600,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "헤어드라이어추천",
-   "vol": 1590,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "가정용커피머신추천",
+   "kw": "창틀선반",
    "vol": 1580,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "착즙기추천",
+   "kw": "잉글레시나유모차",
+   "vol": 1580,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "날개없는선풍기",
    "vol": 1570,
-   "comp": "높음",
+   "comp": "중간",
    "hint": false
   },
   {
-   "kw": "캡슐커피머신추천",
+   "kw": "유모카",
    "vol": 1550,
-   "comp": "높음",
+   "comp": "중간",
    "hint": false
   },
   {
-   "kw": "무인카페창업비용",
-   "vol": 1540,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "미용실드라이",
-   "vol": 1540,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "10인용밥솥",
-   "vol": 1510,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "핸드청소기",
+   "kw": "대형견유모차",
    "vol": 1500,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "BLDC무선청소기",
-   "vol": 1460,
+   "kw": "온열빨래건조대",
+   "vol": 1490,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "핸디형청소기",
-   "vol": 1450,
+   "kw": "고양이자동급수기",
+   "vol": 1470,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "전기밥솥추천",
-   "vol": 1420,
-   "comp": "높음",
-   "hint": true
+   "kw": "계단카트",
+   "vol": 1440,
+   "comp": "중간",
+   "hint": false
   },
   {
-   "kw": "헤어드라이기거치대",
+   "kw": "튼튼한빨래건조대",
+   "vol": 1430,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "미마자리유모차",
    "vol": 1400,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "가정용원두커피머신",
-   "vol": 1400,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "커피머신브랜드",
-   "vol": 1360,
+   "kw": "수입유모차",
+   "vol": 1380,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "가벼운무선청소기",
+   "kw": "뉴나토들넥스트",
+   "vol": 1380,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "용인베이비하우스",
+   "vol": 1380,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "유모차가격",
+   "vol": 1370,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "이케아빨래건조대",
+   "vol": 1370,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "줄즈데이5",
    "vol": 1350,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "판고데기추천",
+   "kw": "싸이벡스코야",
    "vol": 1350,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "저소음드라이기",
-   "vol": 1330,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "자동물걸레청소기",
+   "kw": "줄즈에어플러스",
+   "vol": 1340,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "줄즈에어",
+   "vol": 1340,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "강아지급수기",
+   "vol": 1320,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "잉글레시나퀴드2",
+   "vol": 1320,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "유모차시트",
+   "vol": 1310,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "유모차이너시트",
+   "vol": 1310,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "강아지물통",
    "vol": 1290,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "커피기계",
-   "vol": 1280,
+   "kw": "초경량유모차",
+   "vol": 1290,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "전기압력솥",
-   "vol": 1280,
+   "kw": "행주건조대",
+   "vol": 1270,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "미용실고데기",
-   "vol": 1260,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "전기압력밥솥10인용",
-   "vol": 1260,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "원룸청소",
-   "vol": 1250,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "압력밥솥추천",
-   "vol": 1250,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "전기보온밥솥",
-   "vol": 1240,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "휴대용에스프레소머신",
-   "vol": 1240,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "캡슐커피추천",
-   "vol": 1190,
+   "kw": "해밀턴유모차",
+   "vol": 1270,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "무선헤어드라이기",
-   "vol": 1190,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "신혼선물",
-   "vol": 1190,
+   "kw": "브라이텍스듀얼픽스플러스",
+   "vol": 1270,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "유리믹서기",
+   "kw": "냉각기",
+   "vol": 1230,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "천장형빨래건조대",
+   "vol": 1230,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "베란다건조대",
+   "vol": 1230,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "포그내맥스플로우",
+   "vol": 1200,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "유모차디럭스",
+   "vol": 1180,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "악스키드",
+   "vol": 1180,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "실버크로스유모차",
+   "vol": 1180,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "접이식건조대",
    "vol": 1170,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "여행용미니드라이기",
-   "vol": 1150,
+   "kw": "판형열교환기",
+   "vol": 1170,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "소형무선청소기",
-   "vol": 1150,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "레몬착즙기",
-   "vol": 1150,
+   "kw": "아기빨래건조대",
+   "vol": 1170,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "한경희청소기",
-   "vol": 1110,
-   "comp": "중간",
+   "kw": "캠핑선풍기",
+   "vol": 1170,
+   "comp": "높음",
    "hint": false
   },
   {
-   "kw": "헤어롤드라이기",
+   "kw": "싸이벡스멜리오카본",
+   "vol": 1120,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "고양이유모차",
+   "vol": 1100,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "강아지자동급수기",
+   "vol": 1100,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "초경량휴대용유모차",
+   "vol": 1100,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "수원베이비하우스",
    "vol": 1090,
-   "comp": "높음",
+   "comp": "중간",
    "hint": false
   },
   {
-   "kw": "헤어드라이",
+   "kw": "포그내슬링",
+   "vol": 1090,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "절충형유모차대여",
    "vol": 1080,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "커피얼음정수기",
+   "kw": "아기용품점",
    "vol": 1080,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "봉고데기추천",
-   "vol": 1070,
+   "kw": "반려견유모차",
+   "vol": 1060,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "센스있는집들이선물",
-   "vol": 1070,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "블렌더추천",
-   "vol": 1060,
-   "comp": "중간",
-   "hint": true
-  },
-  {
-   "kw": "LG코드제로청소기",
-   "vol": 1060,
+   "kw": "전동건조대",
+   "vol": 1030,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "업소용커피머신렌탈",
-   "vol": 1050,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "밥솥10인용",
-   "vol": 1040,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "스팀로봇청소기",
+   "kw": "CHILLER",
    "vol": 1030,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "홈쇼핑무선청소기",
-   "vol": 980,
+   "kw": "출산용품",
+   "vol": 1020,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "레몬스퀴저",
+   "kw": "아기카시트추천",
+   "vol": 1020,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "자동빨래건조대",
+   "vol": 1010,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "휴대용유모차추천",
+   "vol": 1010,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "시크유모차",
+   "vol": 1000,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "휴대용트라이크",
+   "vol": 1000,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "절충형유모차추천",
+   "vol": 990,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "빨래걸이",
    "vol": 970,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "주방정리선반",
+   "vol": 970,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "유모차절충형",
+   "vol": 960,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "기내반입유모차",
+   "vol": 940,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "천장건조대",
+   "vol": 940,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "항공모터드라이기",
-   "vol": 940,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "밥솥6인용",
-   "vol": 940,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "차량용진공청소기",
-   "vol": 940,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "유선진공청소기",
+   "kw": "탁상선풍기",
    "vol": 930,
-   "comp": "높음",
+   "comp": "중간",
    "hint": false
   },
   {
-   "kw": "수동착즙기",
-   "vol": 930,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "가벼운청소기",
+   "kw": "와이업지니제로3",
    "vol": 910,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "가정용솥밥",
-   "vol": 910,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "차량용품선물",
-   "vol": 910,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "가성비무선청소기",
+   "kw": "기내용유모차",
    "vol": 900,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "카페커피머신",
-   "vol": 890,
+   "kw": "부가부디럭스유모차",
+   "vol": 900,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "보온밥솥",
+   "kw": "고양이슬로우식기",
    "vol": 870,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "커피캡슐머신",
+   "kw": "인히어런트",
    "vol": 860,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "매직기추천",
-   "vol": 860,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "김장용믹서기",
-   "vol": 860,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "테팔블렌더",
+   "kw": "트라이크추천",
    "vol": 860,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "청소기렌탈",
-   "vol": 850,
+   "kw": "짐수레",
+   "vol": 860,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "진공물걸레청소기",
-   "vol": 850,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "음이온드라이기",
-   "vol": 810,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "김장믹서기",
-   "vol": 810,
+   "kw": "캠핑용선풍기",
+   "vol": 860,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "무인커피머신",
+   "kw": "타보웨건",
+   "vol": 860,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "에이블유모차",
+   "vol": 850,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "빨래건조대대형",
+   "vol": 840,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "강아지사료통",
+   "vol": 840,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "편백나무큐브",
+   "vol": 840,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "신일써큘레이터",
+   "vol": 830,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "빨래대",
+   "vol": 810,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "오르빗유모차",
    "vol": 800,
-   "comp": "높음",
+   "comp": "중간",
    "hint": false
   },
   {
-   "kw": "무인커피숍",
-   "vol": 790,
-   "comp": "높음",
+   "kw": "원룸빨래건조대",
+   "vol": 780,
+   "comp": "중간",
    "hint": false
   },
   {
-   "kw": "펫드라이기",
-   "vol": 790,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "디베아청소기",
-   "vol": 790,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "소형진공청소기",
+   "kw": "강아지식탁",
    "vol": 780,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "일렉트로룩스에르고라피도",
+   "kw": "다이치이지캐리2",
+   "vol": 780,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "잉글레시나트윈스케치",
    "vol": 770,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "전기압력밥솥추천",
-   "vol": 760,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "캡슐커피머신호환",
-   "vol": 750,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "머리카락청소기",
-   "vol": 750,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "무선청소기비교",
+   "kw": "개모차추천",
    "vol": 740,
-   "comp": "중간",
+   "comp": "높음",
    "hint": false
   },
   {
-   "kw": "흡입력좋은청소기",
+   "kw": "빨래건조대소형",
    "vol": 730,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "고양이털",
+   "kw": "와이업지니에스",
+   "vol": 730,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "냉동기",
    "vol": 720,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "진공청소기추천",
-   "vol": 710,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "가정용자동커피머신",
+   "kw": "고양이수반",
    "vol": 710,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "사무실커피머신렌탈",
-   "vol": 700,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "원룸무선청소기",
-   "vol": 700,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "스텐밥솥",
-   "vol": 700,
+   "kw": "원목3단선반",
+   "vol": 710,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "애견드라이기",
+   "kw": "아기유모차추천",
+   "vol": 710,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "광교베이비페어",
+   "vol": 710,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "비세이프이지플렉스",
+   "vol": 710,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "고양이그릇",
+   "vol": 700,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "2단미니선반",
+   "vol": 700,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "명품유모차",
+   "vol": 690,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "강아지간식통",
    "vol": 690,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "전자동커피머신추천",
-   "vol": 680,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "아파트청소",
-   "vol": 680,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "스텐믹서기",
+   "kw": "고양이급식기",
    "vol": 680,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "무소음드라이기",
+   "kw": "시스템벽선반",
+   "vol": 680,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "포그내맥스올인원",
+   "vol": 680,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "출산준비",
+   "vol": 680,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "진열선반",
    "vol": 670,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "청소기필터",
+   "kw": "공업용선풍기",
    "vol": 670,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "믹서기분쇄기",
+   "kw": "고양이음수대",
    "vol": 660,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "자동청소기",
+   "kw": "베란다천장건조대",
    "vol": 660,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "차량무선청소기",
-   "vol": 660,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "홈카페머신",
-   "vol": 660,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "무선걸레청소기",
-   "vol": 650,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "책상청소기",
+   "kw": "접이식선풍기",
    "vol": 640,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "진공블렌더",
+   "kw": "빨래건조대추천",
+   "vol": 630,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "베이비하우스광명",
+   "vol": 630,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "베란다철제선반",
    "vol": 630,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "소형믹서기추천",
-   "vol": 630,
+   "kw": "실내빨래건조대",
+   "vol": 610,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "6인용압력밥솥",
-   "vol": 630,
-   "comp": "높음",
+   "kw": "고양이식탁",
+   "vol": 610,
+   "comp": "중간",
    "hint": false
   },
   {
-   "kw": "에스프레소커피머신",
-   "vol": 620,
-   "comp": "높음",
+   "kw": "고양이물",
+   "vol": 590,
+   "comp": "중간",
    "hint": false
   },
   {
-   "kw": "물걸레청소",
-   "vol": 620,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "드라이기전문가용",
-   "vol": 615,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "무선청소기가격비교",
-   "vol": 600,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "커피내리는기계",
-   "vol": 600,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "에소프레소머신",
-   "vol": 600,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "가정용반자동커피머신",
-   "vol": 600,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "집들이선물세트",
+   "kw": "이불빨래건조대",
    "vol": 590,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "가벼운드라이기",
-   "vol": 580,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "커피자동머신",
-   "vol": 580,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "걸레청소기",
-   "vol": 580,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "업소용에스프레소머신",
-   "vol": 570,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "커피머신캡슐",
-   "vol": 570,
+   "kw": "타보플렉스탭3",
+   "vol": 590,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "소형드라이기",
+   "kw": "김포베이비하우스",
+   "vol": 590,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "다이치원픽스360시즌2",
+   "vol": 590,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "다용도실수납선반",
+   "vol": 590,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "접이식유모차",
+   "vol": 580,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "양말건조대",
+   "vol": 580,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "2단빨래건조대",
+   "vol": 580,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "대형견밥그릇",
+   "vol": 580,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "연년생유모차",
+   "vol": 580,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "액자레일설치",
+   "vol": 580,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "업소용선풍기",
+   "vol": 580,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "강아지물병",
+   "vol": 580,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "베란다빨래걸이",
    "vol": 570,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "전기밥통",
+   "kw": "거실벽선반",
    "vol": 570,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "볼륨드라이기",
+   "kw": "강아지물",
    "vol": 560,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "단발고데기",
+   "kw": "BLDC선풍기",
    "vol": 550,
-   "comp": "높음",
+   "comp": "중간",
    "hint": false
   },
   {
-   "kw": "원두커피머신렌탈",
+   "kw": "웰렉스빨래건조대",
    "vol": 540,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "C40WGY",
+   "kw": "두돌아기자전거",
    "vol": 540,
-   "comp": "높음",
+   "comp": "중간",
    "hint": false
   },
   {
-   "kw": "사무실무선청소기",
+   "kw": "아기세발자전거",
    "vol": 540,
-   "comp": "높음",
+   "comp": "중간",
    "hint": false
   },
   {
-   "kw": "에어드라이기",
+   "kw": "스탠드선풍기",
+   "vol": 530,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "사료통",
    "vol": 530,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "이사집선물",
+   "kw": "에그Z",
    "vol": 530,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "무인카페창업",
+   "kw": "스완두",
+   "vol": 530,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "자전거유모차",
+   "vol": 530,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "개유모차",
+   "vol": 520,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "빨래행거",
    "vol": 510,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "업소용전자동커피머신",
-   "vol": 510,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "전문가용헤어드라이기",
-   "vol": 510,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "청소기헤드",
+   "kw": "그래핀마스크",
    "vol": 510,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "CUCHEN밥솥",
-   "vol": 510,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "LG진공청소기",
+   "kw": "강아지유모차추천",
    "vol": 500,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "핸디무선청소기",
+   "kw": "자동건조대",
    "vol": 500,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "ZB3511DB",
+   "kw": "베이비하우스대전",
    "vol": 500,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "4인용밥솥",
+   "kw": "리틀팩토리",
    "vol": 500,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "자취방청소기",
-   "vol": 490,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "강아지털청소기",
+   "kw": "천정형빨래건조대",
    "vol": 490,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "차량청소기추천",
+   "kw": "베란다빨래건조대봉",
    "vol": 490,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "무인커피",
+   "kw": "요기펫물그릇",
+   "vol": 490,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "강아지그릇",
+   "vol": 490,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "대형건조대",
    "vol": 480,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "전기보온밥통",
+   "kw": "창틀빨래건조대",
    "vol": 480,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "중고자판기",
-   "vol": 470,
+   "kw": "빨래건조",
+   "vol": 480,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "물걸레청소기로봇",
-   "vol": 470,
-   "comp": "높음",
+   "kw": "베이비하우스수원",
+   "vol": 480,
+   "comp": "중간",
    "hint": false
   },
   {
-   "kw": "WQ61-1OGG",
-   "vol": 470,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "ILLY커피머신",
+   "kw": "강아지급식기",
    "vol": 460,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "송년회경품",
+   "kw": "선풍기추천",
    "vol": 460,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "천정빨래건조대",
+   "vol": 460,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "유모차순위",
+   "vol": 460,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "급수기",
+   "vol": 450,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "쥬서기",
+   "kw": "아기트라이크",
    "vol": 450,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "틴도우",
-   "vol": 450,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "핸디형무선청소기",
+   "kw": "캠핑서큘레이터",
    "vol": 450,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "커피머신중고",
+   "kw": "폼포라N2",
+   "vol": 450,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "강아지식기받침대",
    "vol": 440,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "인덕션밥솥",
+   "kw": "브릿지독식기",
    "vol": 440,
-   "comp": "높음",
+   "comp": "낮음",
    "hint": false
   },
   {
-   "kw": "무선물걸레",
+   "kw": "산업용선풍기",
    "vol": 440,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "테팔청소기AS",
+   "kw": "컨버터블카시트",
+   "vol": 440,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "싸이벡스제로나플러스",
+   "vol": 440,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "강아지밥그릇높이",
    "vol": 430,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "초고속블렌더",
+   "kw": "다이치올인원360",
+   "vol": 430,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "베란다빨래건조대설치",
    "vol": 420,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "먼지비움청소기",
+   "kw": "실내건조대",
    "vol": 420,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "걸레로봇청소기",
+   "kw": "보네이도서큘레이터",
    "vol": 420,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "가성비무선청소기추천",
+   "kw": "빨래건조대미니",
+   "vol": 420,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "캠핑캐리어",
+   "vol": 420,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "다이소코너선반",
+   "vol": 420,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "편백칩",
+   "vol": 420,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "에어서큘레이터",
    "vol": 410,
-   "comp": "높음",
+   "comp": "중간",
    "hint": false
   },
   {
-   "kw": "원두머신",
+   "kw": "루미카시트",
    "vol": 410,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "미니진공청소기",
+   "kw": "전기빨래건조대",
    "vol": 400,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "무선청소기물걸레",
+   "kw": "천정건조대",
    "vol": 400,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "스팀진공청소기",
+   "kw": "베란다빨래건조대줄",
    "vol": 400,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "진공블랜더",
+   "kw": "사료자동급식기",
    "vol": 390,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "가정용전자동커피머신",
+   "kw": "유아트라이크",
    "vol": 390,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "드라이어거치대",
+   "kw": "벽선반설치",
    "vol": 390,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "BLDC헤어드라이기",
+   "kw": "베이비하우스뚝섬",
    "vol": 390,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "이유식블렌더",
-   "vol": 390,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "가정용무선청소기",
+   "kw": "여행용유모차",
    "vol": 380,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "헤파필터청소기",
+   "kw": "캠핑써큘레이터",
    "vol": 380,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "틈새청소기",
+   "kw": "고양이밥그릇높이",
    "vol": 380,
-   "comp": "중간",
+   "comp": "높음",
    "hint": false
   },
   {
-   "kw": "습건식청소기",
+   "kw": "강아지높이조절식기",
    "vol": 380,
-   "comp": "중간",
+   "comp": "높음",
    "hint": false
   },
   {
-   "kw": "김장믹서기추천",
+   "kw": "강아지실리콘식기",
    "vol": 380,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "2인용유모차",
+   "vol": 380,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "POLED",
+   "vol": 380,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "강아지웨건",
+   "vol": 370,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "빨레건조대",
+   "vol": 370,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "USB선풍기",
+   "vol": 370,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "미니헤어드라이기",
+   "kw": "미마자리맥스",
    "vol": 370,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "테팔에어포스360",
-   "vol": 370,
-   "comp": "높음",
+   "kw": "모네트라이크",
+   "vol": 365,
+   "comp": "낮음",
    "hint": false
   },
   {
-   "kw": "유선스틱청소기",
-   "vol": 370,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "홈쇼핑청소기",
-   "vol": 370,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "사무실음료",
-   "vol": 370,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "스트레이트너",
-   "vol": 370,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "녹즙기추천",
-   "vol": 360,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "카페커피머신기",
-   "vol": 360,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "유선물걸레청소기",
-   "vol": 360,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "커피머신종류",
-   "vol": 360,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "에스프레소추출기",
+   "kw": "무소음선풍기",
    "vol": 360,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "커피머신기렌탈",
+   "kw": "벽걸이빨래건조대",
+   "vol": 360,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "임산부의날",
+   "vol": 360,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "에그2",
+   "vol": 360,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "중형견유모차",
    "vol": 350,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "소형블렌더",
+   "kw": "베이비하우스명지",
    "vol": 350,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "먼지청소기",
+   "kw": "고양이체중계",
+   "vol": 350,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "겨울유모차라이너",
+   "vol": 350,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "스텐건조대",
+   "vol": 350,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "공냉쿨러",
    "vol": 350,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "보다나드라이기",
-   "vol": 350,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "창틀청소기",
+   "kw": "4살자전거",
    "vol": 350,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "자동차무선청소기",
-   "vol": 350,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "캠핑커피머신",
-   "vol": 350,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "사내카페",
-   "vol": 350,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "진공믹서기",
+   "kw": "고양이자동급식기추천",
    "vol": 340,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "데이노바",
+   "kw": "벽걸이수납",
    "vol": 340,
-   "comp": "높음",
+   "comp": "중간",
    "hint": false
   },
   {
-   "kw": "스틱청소기",
+   "kw": "쥴즈",
    "vol": 340,
-   "comp": "높음",
+   "comp": "중간",
    "hint": false
   },
   {
-   "kw": "압력전기밥솥",
-   "vol": 340,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "가정용청소기추천",
+   "kw": "공냉식칠러",
    "vol": 330,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "미니핸드청소기",
+   "kw": "강아지자동배식기",
    "vol": 330,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "가정용믹서기추천",
+   "kw": "빨래건조대봉",
    "vol": 330,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "6인용전기밥솥",
-   "vol": 330,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "스테인리스밥솥",
+   "kw": "신생아유모차추천",
    "vol": 330,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "원두커피자판기",
+   "kw": "아파트빨래건조대",
+   "vol": 330,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "베이비하우스동래",
+   "vol": 330,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "싸이벡스아노리스",
+   "vol": 330,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "수냉식칠러",
    "vol": 320,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "흡입력좋은무선청소기",
-   "vol": 310,
+   "kw": "애견자동급식기",
+   "vol": 320,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "업소용드라이기",
-   "vol": 310,
+   "kw": "창틀건조대",
+   "vol": 320,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "미용실헤어드라이기",
-   "vol": 310,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "무선청소기배터리",
-   "vol": 310,
+   "kw": "세탁건조대",
+   "vol": 320,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "내려먹는커피",
-   "vol": 310,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "물걸레겸용청소기",
-   "vol": 310,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "청소기물걸레",
-   "vol": 310,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "업소용블렌더",
-   "vol": 300,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "중단발고데기",
-   "vol": 300,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "올인원청소기",
-   "vol": 300,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "물걸레진공청소기",
-   "vol": 300,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "키보드청소기",
-   "vol": 300,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "휴대용무선청소기",
-   "vol": 300,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "휴대용에스프레소",
-   "vol": 300,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "전기청소기",
-   "vol": 300,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "맷돌믹서기",
-   "vol": 300,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "커피머신대여",
-   "vol": 290,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "헤어드라이어거치대",
-   "vol": 290,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "미니믹서기추천",
-   "vol": 290,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "무선청소기흡입력",
-   "vol": 290,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "필립스청소기",
-   "vol": 290,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "원룸청소기추천",
-   "vol": 290,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "핸디형진공청소기",
-   "vol": 290,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "반자동에스프레소머신",
-   "vol": 290,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "자동차실내청소기",
-   "vol": 290,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "주서기",
-   "vol": 280,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "로봇커피",
-   "vol": 280,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "미니믹서",
-   "vol": 280,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "스타일링드라이기",
-   "vol": 280,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "청소기배터리",
-   "vol": 280,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "한일드라이기",
-   "vol": 280,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "스윙청소기",
-   "vol": 280,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "라떼머신",
-   "vol": 280,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "커피전자동머신",
-   "vol": 280,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "커피머신가정용",
-   "vol": 280,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "카페블렌더",
-   "vol": 270,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "무인카페머신",
-   "vol": 270,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "커피자판기중고",
-   "vol": 270,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "업소용커피머신기",
-   "vol": 270,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "홈커피머신",
-   "vol": 270,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "VC33M4151L4",
-   "vol": 270,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "일반전기밥솥",
-   "vol": 270,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "물걸레전용로봇청소기",
-   "vol": 270,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "커피머신가격",
-   "vol": 260,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "미니커피자판기",
-   "vol": 260,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "캡슐커피머신기",
-   "vol": 260,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "무선진공청소기추천",
-   "vol": 260,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "호텔드라이기",
-   "vol": 260,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "원두기계",
-   "vol": 260,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "전자동에스프레소머신",
-   "vol": 260,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "라떼커피머신",
-   "vol": 260,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "무인커피자판기",
-   "vol": 250,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "유리블렌더",
-   "vol": 250,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "미용실드라이기추천",
-   "vol": 250,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "무쇠밥솥",
-   "vol": 250,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "청소기브랜드",
-   "vol": 250,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "짧은머리고데기",
-   "vol": 250,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "IH밥솥",
-   "vol": 250,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "3인용전기압력밥솥",
-   "vol": 250,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "커피렌탈",
-   "vol": 240,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "고압청소기",
-   "vol": 240,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "테팔무선청소기배터리",
-   "vol": 240,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "삼성소형청소기",
-   "vol": 240,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "청소기흡입력",
-   "vol": 240,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "일반밥솥",
-   "vol": 240,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "차량용무선청소기추천",
-   "vol": 240,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "카페믹서기",
-   "vol": 230,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "블렌더믹서기",
-   "vol": 230,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "저소음헤어드라이기",
-   "vol": 230,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "분쇄기믹서기",
-   "vol": 230,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "진공청소기가격비교",
-   "vol": 230,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "테팔청소기배터리",
-   "vol": 230,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "손청소기",
-   "vol": 230,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "VS20C954AQB",
-   "vol": 230,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "청소기무선",
-   "vol": 230,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "일렉트로닉스무선청소기",
-   "vol": 230,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "고속블랜더",
-   "vol": 225,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "AX9604WE",
-   "vol": 220,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "무선청소기가성비",
-   "vol": 220,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "드라이어기",
-   "vol": 220,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "CATCHWELL",
-   "vol": 220,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "국산무선청소기",
-   "vol": 220,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "소형유선청소기",
-   "vol": 220,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "일렉트로룩스핸디청소기",
-   "vol": 220,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "머리카락청소",
-   "vol": 220,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "과일주스믹서기",
-   "vol": 220,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "압력밥솥4인용",
-   "vol": 220,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "WELLQ6",
-   "vol": 220,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "스텐전기밥솥",
-   "vol": 220,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "삼성무선청소기추천",
-   "vol": 220,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "항공드라이기",
-   "vol": 210,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "벽걸이드라이기",
-   "vol": 210,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "남자드라이기",
-   "vol": 210,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "자취청소기",
-   "vol": 210,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "LG코드제로물걸레",
-   "vol": 210,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "밥솥4인용",
-   "vol": 210,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "물걸레무선청소기",
-   "vol": 210,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "회전걸레",
-   "vol": 210,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "전기밥솥4인용",
-   "vol": 210,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "후드믹서기",
-   "vol": 210,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "1인전기압력밥솥",
-   "vol": 210,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "무선청소기흡입력비교",
-   "vol": 210,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "무인카페기계",
-   "vol": 200,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "과일믹서기",
-   "vol": 200,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "커피머신업소용",
-   "vol": 200,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "광주커피머신",
-   "vol": 200,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "LG무선청소기추천",
-   "vol": 200,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "전동청소기",
-   "vol": 200,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "흡입청소기",
-   "vol": 200,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "핸디청소기추천",
-   "vol": 200,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "충전청소기",
-   "vol": 200,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "스무디믹서기",
-   "vol": 200,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "커피메이커추천",
-   "vol": 200,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "반자동커피머신추천",
-   "vol": 200,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "캡슐커피머신비교",
-   "vol": 200,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "커피머신기추천",
-   "vol": 200,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "가성비커피머신",
-   "vol": 200,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "에스프레소기계",
-   "vol": 200,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "커피머신반자동",
-   "vol": 200,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "6인용전기압력밥솥",
-   "vol": 200,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "전자동커피머신렌탈",
-   "vol": 190,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "저소음믹서기",
-   "vol": 190,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "로봇커피머신",
-   "vol": 190,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "업소용물걸레청소기",
-   "vol": 190,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "커피머신전자동",
-   "vol": 190,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "10인용전기밥솥",
-   "vol": 190,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "홈카페커피머신",
-   "vol": 190,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "무선청소기일렉트로룩스",
-   "vol": 190,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "쿠쿠핸디청소기",
-   "vol": 190,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "자동차용청소기",
-   "vol": 190,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "일렉트로룩스WELLQ7",
-   "vol": 190,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "블랜더추천",
-   "vol": 180,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "국산믹서기",
-   "vol": 180,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "사무실용커피머신",
-   "vol": 180,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "경량드라이기",
-   "vol": 180,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "저소음드라이기추천",
-   "vol": 180,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "소형가전선물",
-   "vol": 180,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "무소음청소기",
-   "vol": 180,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "가정용진공청소기",
-   "vol": 180,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "사무실음료수",
-   "vol": 180,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "개털청소기",
-   "vol": 180,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "가정용블렌더",
-   "vol": 180,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "일렉트로룩스Q7",
-   "vol": 180,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "데이노바드라이기",
-   "vol": 170,
+   "kw": "에이블캠퍼",
+   "vol": 320,
    "comp": "낮음",
    "hint": false
   },
   {
-   "kw": "무인커피머신렌탈",
+   "kw": "휴대용유모차순위",
+   "vol": 320,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "베이비하우스트립트랩",
+   "vol": 320,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "무풍선풍기",
+   "vol": 320,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "사료보관통",
+   "vol": 320,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "강아지식기매트",
+   "vol": 310,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "창문건조대",
+   "vol": 300,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "대형구르마",
+   "vol": 300,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "강아지정수기추천",
+   "vol": 300,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "고양이사료통",
+   "vol": 300,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "강아지밥그릇물그릇",
+   "vol": 300,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "유모차렌탈",
+   "vol": 300,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "유아용품할인매장",
+   "vol": 300,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "빨래건조대천장",
+   "vol": 290,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "베이비하우스전주",
+   "vol": 290,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "로봇물고기",
+   "vol": 290,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "애견밥그릇",
+   "vol": 290,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "길고양이밥그릇",
+   "vol": 290,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "실리콘식기",
+   "vol": 290,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "벽면선반",
+   "vol": 290,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "타워형선풍기",
+   "vol": 290,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "탁상용미니선풍기",
+   "vol": 290,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "국산빨래건조대",
+   "vol": 280,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "벽부착선반",
+   "vol": 280,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "반려견그릇",
+   "vol": 275,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "강아지자동급식기추천",
+   "vol": 270,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "벽걸이건조대",
+   "vol": 270,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "베이비하우스하남",
+   "vol": 270,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "실리콘밥그릇",
+   "vol": 270,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "강아지도자기식기",
+   "vol": 270,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "강아지밥그릇받침대",
+   "vol": 270,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "세탁실벽선반",
+   "vol": 270,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "스탠드형선풍기",
+   "vol": 270,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "진공사료통",
+   "vol": 270,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "신생아유모차대여",
+   "vol": 270,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "실링팬시공",
+   "vol": 270,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "설치맨닷컴",
+   "vol": 270,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "강아지사료보관통",
+   "vol": 270,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "수조냉각기",
+   "vol": 260,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "베란다천장빨래건조대",
+   "vol": 260,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "어린이유모차",
+   "vol": 260,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "택배구르마",
+   "vol": 260,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "베이비하우스김해",
+   "vol": 260,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "아기선풍기",
+   "vol": 260,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "뷔어웨건",
+   "vol": 260,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "허그파파다이얼핏프로",
+   "vol": 260,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "카시트할인",
+   "vol": 260,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "대형견자동급식기",
+   "vol": 250,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "고양이음수기",
+   "vol": 250,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "애견식기",
+   "vol": 250,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "링샷",
+   "vol": 250,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "세탁실수납선반",
+   "vol": 250,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "식기매트",
+   "vol": 240,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "대형견식기",
+   "vol": 240,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "벽고정선반",
+   "vol": 240,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "양말걸이",
+   "vol": 240,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "리모컨선풍기",
+   "vol": 240,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "기내용유모차대여",
+   "vol": 240,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "강아지휴대용물통",
+   "vol": 240,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "시크맥스아이진",
+   "vol": 240,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "공기청정기미니",
+   "vol": 240,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "에어써큘레이터",
+   "vol": 230,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "빨래건조대설치",
+   "vol": 230,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "파세코써큘레이터",
+   "vol": 230,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "고양이도자기식기",
+   "vol": 230,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "일자선반",
+   "vol": 230,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "유리수반",
+   "vol": 230,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "FRESCO",
+   "vol": 230,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "강아지산책물통",
+   "vol": 230,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "옷건조대",
+   "vol": 220,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "원룸건조대",
+   "vol": 220,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "강아지음수대",
+   "vol": 220,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "반려동물정수기",
+   "vol": 220,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "강아지자율배식",
+   "vol": 220,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "워터베이스",
+   "vol": 220,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "천장형건조대",
+   "vol": 210,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "벽걸이철제선반",
+   "vol": 210,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "고양이음수량늘리기",
+   "vol": 210,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "반려동물식기",
+   "vol": 210,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "2인유모차",
+   "vol": 210,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "고양이식기받침대",
+   "vol": 210,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "강아지자동정수기",
+   "vol": 210,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "책상선풍기",
+   "vol": 210,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "로제코자동급식기",
+   "vol": 210,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "베란다랙",
+   "vol": 210,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "수냉식쿨러",
+   "vol": 200,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "버디두기",
+   "vol": 200,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "유아유모차",
+   "vol": 200,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "반려동물자동급식기",
+   "vol": 200,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "반려동물급수기",
+   "vol": 200,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "휴대용쌍둥이유모차",
+   "vol": 200,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "기내반입유모차대여",
+   "vol": 200,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "탁상형선풍기",
+   "vol": 200,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "철선반",
+   "vol": 200,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "빼그빼레고북포투",
+   "vol": 200,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "튼튼한건조대",
+   "vol": 190,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "애견급수기",
+   "vol": 190,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "발코니빨래건조대",
+   "vol": 190,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "소형건조대",
+   "vol": 190,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "에이블트라이크유모차",
+   "vol": 190,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "파세코서큘레이터",
+   "vol": 190,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "맥시코시미카프로",
+   "vol": 190,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "전동식빨래건조대",
+   "vol": 180,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "계단수레",
+   "vol": 180,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "폴레드레이서",
+   "vol": 180,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "육아용품점",
+   "vol": 180,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "고양이정수기추천",
    "vol": 170,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "카페머신",
+   "kw": "베란다건조대설치",
    "vol": 170,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "야채믹서기",
+   "kw": "초등학생유모차",
    "vol": 170,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "고양이모래청소기",
-   "vol": 170,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "자취방무선청소기",
+   "kw": "고양이정수기필터",
    "vol": 170,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "진공무선청소기",
+   "kw": "육아용품매장",
    "vol": 170,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "대형믹서기추천",
+   "kw": "고양이자율급식",
    "vol": 170,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "스윙물걸레청소기",
-   "vol": 170,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "회전물걸레",
-   "vol": 170,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "이유식믹서기추천",
-   "vol": 170,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "차량실내청소기",
-   "vol": 170,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "캡슐머신추천",
+   "kw": "디럭스유모차추천",
    "vol": 170,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "가정용원두커피기계",
+   "kw": "인히어런트식기",
+   "vol": 170,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "고양이사료그릇",
    "vol": 170,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "휴대용캡슐머신",
+   "kw": "대형견식탁",
    "vol": 170,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "자동에스프레소머신",
+   "kw": "트윈유모차",
    "vol": 170,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "가정용캡슐커피머신",
+   "kw": "카트가방",
    "vol": 170,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "홈쇼핑믹서기",
+   "kw": "무선써큘레이터",
+   "vol": 170,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "아기바람선풍기",
+   "vol": 170,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "베이비하우스서울",
+   "vol": 170,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "워터배스",
+   "vol": 170,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "시크롤리팝2",
+   "vol": 170,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "어린이세발자전거",
    "vol": 170,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "무인카페커피머신",
+   "kw": "의정부베네피아",
+   "vol": 170,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "탕비실선반",
+   "vol": 170,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "대형견물그릇",
+   "vol": 160,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "고양이물통",
    "vol": 160,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "커피캡슐추천",
-   "vol": 160,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "스무디블렌더",
+   "kw": "펫정수기",
    "vol": 160,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "사무실탕비실",
+   "kw": "속옷건조대",
    "vol": 160,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "헤어드라이어기",
+   "kw": "원목코너선반",
    "vol": 160,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "CJR-PM0610RHW",
-   "vol": 160,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "홈쇼핑물걸레청소기",
+   "kw": "프리미엄유모차",
    "vol": 160,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "곱슬머리매직",
-   "vol": 160,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "핸드무선청소기",
+   "kw": "에어뮤즈",
    "vol": 160,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "전자동머신",
-   "vol": 160,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "레몬짜개",
-   "vol": 160,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "에르고라피도청소기",
+   "kw": "고급유모차",
    "vol": 160,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "커피머신라떼",
+   "kw": "7세유모차",
+   "vol": 160,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "베이비하우스카시트",
    "vol": 160,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "캡슐커피머신렌탈",
-   "vol": 150,
+   "kw": "6세유모차",
+   "vol": 160,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "급체방지식기",
+   "vol": 160,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "보국써큘레이터",
+   "vol": 160,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "레이트드라이기",
+   "kw": "신생아용품점",
+   "vol": 160,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "거실선풍기",
+   "vol": 160,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "에그2유모차",
+   "vol": 160,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "범프라이더커넥트3",
+   "vol": 160,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "3살자전거",
+   "vol": 160,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "페블펫자동급식기",
+   "vol": 160,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "철제5단선반",
+   "vol": 160,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "강아지밥그릇2구",
+   "vol": 155,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "신생아유모차시트",
+   "vol": 155,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "신일BLDC선풍기",
    "vol": 150,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "쥬스믹서기",
+   "kw": "고양이분수대",
    "vol": 150,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "커피기계렌탈",
+   "kw": "무선정수기",
    "vol": 150,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "회사커피머신",
+   "kw": "애견자동급수기",
    "vol": 150,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "얼음믹서기",
-   "vol": 150,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "조용한드라이기",
-   "vol": 150,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "뿌리볼륨드라이기",
-   "vol": 150,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "드라이기브랜드",
+   "kw": "반자동빨래건조대",
    "vol": 150,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "초강력드라이기",
-   "vol": 150,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "무선청소기가격",
-   "vol": 150,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "헤어스타일링기",
-   "vol": 150,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "반려동물청소기",
-   "vol": 150,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "양념믹서기",
-   "vol": 150,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "WELLQ7",
+   "kw": "자동사료급여기",
    "vol": 150,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "초소형청소기",
+   "kw": "신생아선풍기",
    "vol": 150,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "작은청소기",
+   "kw": "유아용품매장",
    "vol": 150,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "미니에스프레소머신",
+   "kw": "라파엘산후조리원",
+   "vol": 150,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "아기용품매장",
    "vol": 150,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "전동물걸레청소기",
-   "vol": 150,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "일렉트로룩스무선청소기필터",
-   "vol": 150,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "미니밥솥추천",
+   "kw": "국산유모차",
    "vol": 150,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "6인용밥솥추천",
+   "kw": "줄즈디럭스유모차",
    "vol": 150,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "영업용믹서기",
-   "vol": 140,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "커피로봇",
-   "vol": 140,
+   "kw": "뉴나데미그로우",
+   "vol": 145,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "IH전기압력밥솥",
-   "vol": 140,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "카페창업패키지",
-   "vol": 140,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "LG청소기물걸레",
-   "vol": 140,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "모발건조기",
-   "vol": 140,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "A9청소기",
+   "kw": "빨래너르미",
    "vol": 140,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "CJR-PK1010RHW",
+   "kw": "고양이도자기정수기",
    "vol": 140,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "사무실청소기추천",
-   "vol": 140,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "진공스팀청소기",
-   "vol": 140,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "충전식청소기",
+   "kw": "미니써큘레이터",
    "vol": 140,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "회사휴게실",
+   "kw": "베이비하우스노시부",
+   "vol": 140,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "강아지밥그릇높이조절",
+   "vol": 140,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "강아지도자기밥그릇",
    "vol": 140,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "자동커피머신추천",
+   "kw": "고양이간식그릇",
    "vol": 140,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "무선물청소기",
+   "kw": "선풍기리모컨",
    "vol": 140,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "에스프레소캡슐머신",
+   "kw": "스완두찰리",
    "vol": 140,
-   "comp": "높음",
+   "comp": "중간",
    "hint": false
   },
   {
-   "kw": "커피머신자동",
+   "kw": "조이파르셀",
    "vol": 140,
-   "comp": "높음",
+   "comp": "중간",
    "hint": false
   },
   {
-   "kw": "캡슐커피기계",
-   "vol": 140,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "전기압력밥솥4인용",
-   "vol": 140,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "고양이털청소",
-   "vol": 140,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "원적외선드라이기",
+   "kw": "반려동물음수대",
    "vol": 135,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "회사커피머신렌탈",
-   "vol": 130,
+   "kw": "강아지물그릇높이",
+   "vol": 135,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "맥시코시아이오라",
+   "vol": 135,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "초고속믹서기",
-   "vol": 130,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "가정용드라이기",
-   "vol": 130,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "먼지비움무선청소기",
-   "vol": 130,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "괴물청소기",
-   "vol": 130,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "무선스팀물걸레청소기",
-   "vol": 130,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "믹서기칼날",
+   "kw": "스테인리스빨래건조대",
    "vol": 130,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "일렉무선청소기",
+   "kw": "하드웰선반",
+   "vol": 130,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "휴대형유모차",
+   "vol": 130,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "고양이사료자동급식기",
    "vol": 130,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "가정커피머신",
+   "kw": "자동급여기",
    "vol": 130,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "스텐내솥밥솥",
+   "kw": "퀴드2",
    "vol": 130,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "소형전기압력밥솥",
+   "kw": "높이조절식기",
+   "vol": 130,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "고양이높이조절식기",
    "vol": 130,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "드라이기가성비",
-   "vol": 125,
+   "kw": "서큐레이터",
+   "vol": 130,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "업소용블랜더",
+   "kw": "좁은집빨래건조대",
+   "vol": 130,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "다운라이트시공",
+   "vol": 130,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "유모차매장",
+   "vol": 130,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "BABYHAUS",
+   "vol": 130,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "카오스클랩",
+   "vol": 130,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "옷걸이건조대",
+   "vol": 120,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "고양이세라믹정수기",
+   "vol": 120,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "무소음써큘레이터",
    "vol": 120,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "강력청소기",
+   "kw": "택배수레",
    "vol": 120,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "무압밥솥",
+   "kw": "유아용품브랜드",
    "vol": 120,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "전기밥솥6인용추천",
-   "vol": 120,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "초경량헤어드라이기",
-   "vol": 120,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "고속블렌더",
-   "vol": 120,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "BLDC헤어드라이어",
+   "kw": "강아지사료그릇",
    "vol": 120,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "가벼운무선청소기추천",
-   "vol": 120,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "INIC청소기",
+   "kw": "길냥이밥그릇",
    "vol": 120,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "가벼운유선청소기",
+   "kw": "강아지무선정수기",
    "vol": 120,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "엘지코드제로물걸레",
-   "vol": 120,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "BLDC드라이기추천",
+   "kw": "우드빨래건조대",
    "vol": 120,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "삼성무선청소기물걸레",
-   "vol": 120,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "카페청소기",
+   "kw": "한일서큘레이터",
    "vol": 120,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "커피캡슐기계",
+   "kw": "카시트매장",
    "vol": 120,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "소형청소기추천",
-   "vol": 120,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "믹서기브랜드",
-   "vol": 120,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "펫청소기",
-   "vol": 120,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "고양이털관리",
+   "kw": "빼그빼레고쌍둥이유모차",
    "vol": 120,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "전기밥솥가격",
-   "vol": 115,
+   "kw": "실버크로스클릭",
+   "vol": 120,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "싸이벡스제트픽스플러스",
+   "vol": 120,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "고성능드라이기",
-   "vol": 115,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "믹서기가격",
-   "vol": 115,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "무인카페자판기",
+   "kw": "애견물그릇",
    "vol": 110,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "작은믹서기",
+   "kw": "고양이자동정수기",
    "vol": 110,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "강력드라이기",
+   "kw": "가벼운유모차",
    "vol": 110,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "국산헤어드라이기",
+   "kw": "베이비하우스유모차",
    "vol": 110,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "에어메이드드라이기",
+   "kw": "자동배식기",
    "vol": 110,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "4인용전기밥솥",
+   "kw": "반려견식기",
    "vol": 110,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "아지아드라이기",
+   "kw": "유모차명품",
+   "vol": 110,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "애견정수기",
+   "vol": 110,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "강아지원목식탁",
+   "vol": 110,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "고양이습식그릇",
+   "vol": 110,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "강아지식기세트",
+   "vol": 110,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "캠핑용써큘레이터",
+   "vol": 110,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "책상2단선반",
+   "vol": 110,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "충전식선풍기",
+   "vol": 110,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "고양이사료보관",
    "vol": 110,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "유무선청소기",
-   "vol": 110,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "RATE드라이기",
+   "kw": "수원아기용품",
    "vol": 110,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "사무용청소기",
+   "kw": "한일벽걸이선풍기",
    "vol": 110,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "무선진공물걸레청소기",
+   "kw": "강아지자동급식기급수기",
    "vol": 110,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "밥솥IH",
+   "kw": "다용도랙",
    "vol": 110,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "중형믹서기",
-   "vol": 110,
+   "kw": "캠핑선풍기추천",
+   "vol": 105,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "분쇄믹서기",
-   "vol": 110,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "주스믹서기",
-   "vol": 110,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "소형핸디청소기",
-   "vol": 110,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "책상용청소기",
-   "vol": 110,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "원두커피머신기",
-   "vol": 110,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "원두커피머신추천",
-   "vol": 110,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "일렉트로무선청소기",
-   "vol": 110,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "멀티자판기렌탈",
+   "kw": "고양이급수대",
    "vol": 100,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "AS9202WD",
+   "kw": "사각빨래건조대",
    "vol": 100,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "온도조절드라이기",
+   "kw": "독일유모차",
    "vol": 100,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "LG청소기추천",
+   "kw": "양대면유모차",
    "vol": 100,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "남자헤어드라이기",
+   "kw": "계단운반카트",
    "vol": 100,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "주서믹서기",
+   "kw": "보국에어젯",
    "vol": 100,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "캠핑드라이기",
-   "vol": 100,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "빨리마르는드라이기",
-   "vol": 100,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "자취생청소기",
-   "vol": 100,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "저소음무선청소기",
-   "vol": 100,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "일반청소기",
-   "vol": 100,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "사무실원두",
-   "vol": 100,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "초강력무선청소기",
-   "vol": 100,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "자동물걸레",
-   "vol": 100,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "가성비믹서기",
-   "vol": 100,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "대용량블렌더",
-   "vol": 100,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "카펫트청소기",
-   "vol": 100,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "대용량믹서기추천",
+   "kw": "고양이식기매트",
    "vol": 100,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "일렉트로룩스Q9",
+   "kw": "책상용선풍기",
+   "vol": 100,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "고양이투명물그릇",
+   "vol": 100,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "탁상용무선선풍기",
+   "vol": 100,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "캠핑용서큘레이터",
+   "vol": 100,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "애견물통",
+   "vol": 100,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "디럭스유모차순위",
+   "vol": 100,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "무소음탁상선풍기",
+   "vol": 100,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "신일선풍기가격",
+   "vol": 100,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "뉴나째즈",
+   "vol": 100,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "브라이텍스키드픽스아이사이즈",
+   "vol": 100,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "실버크로스파이오니어",
    "vol": 100,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "1인용커피머신",
-   "vol": 100,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "가정용커피메이커",
-   "vol": 100,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "주스기",
-   "vol": 100,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "드라이기저소음",
-   "vol": 95,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "미용드라이기",
-   "vol": 95,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "CUCKOO청소기",
+   "kw": "전동빨래건조대리모컨",
    "vol": 95,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "파워믹서기",
-   "vol": 95,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "만능믹서기",
-   "vol": 95,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "블랜더믹서기",
+   "kw": "펫급수기",
    "vol": 90,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "강력믹서기",
+   "kw": "스테인리스건조대",
    "vol": 90,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "사무실커피머신추천",
-   "vol": 90,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "여행용드라이기추천",
-   "vol": 90,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "슬림무선청소기",
-   "vol": 90,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "AS920CWD",
+   "kw": "베란다자동빨래건조대",
    "vol": 90,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "10인용전기압력밥솥",
+   "kw": "천장빨래건조대설치",
    "vol": 90,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "미니청소기추천",
+   "kw": "고양이유리물그릇",
    "vol": 90,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "다용도믹서기",
+   "kw": "중형견밥그릇",
+   "vol": 90,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "유모차라이너추천",
    "vol": 90,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "로봇걸레청소기",
-   "vol": 90,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "저소음블렌더",
-   "vol": 90,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "WQ71-2BSWF",
-   "vol": 90,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "강아지로봇청소기",
-   "vol": 90,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "WQ71-2OIB",
-   "vol": 90,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "사무실진공청소기",
-   "vol": 90,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "에스프레소머신추천",
-   "vol": 90,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "커피머신비교",
-   "vol": 90,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "5인용밥솥",
-   "vol": 90,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "얼음분쇄기",
-   "vol": 90,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "오브제청소기",
-   "vol": 90,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "트라이탄믹서기",
+   "kw": "고양이물급수기",
    "vol": 85,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "레몬즙짜는기계",
+   "kw": "르쿠르제강아지",
+   "vol": 85,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "다이치바구니",
    "vol": 85,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "개털제거",
+   "kw": "리안뮤즈",
    "vol": 85,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "자동커피머신렌탈",
+   "kw": "폼포라N",
+   "vol": 85,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "서큘레이터선풍기",
    "vol": 80,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "초고속블랜더",
+   "kw": "냉각장치",
    "vol": 80,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "AX9884WE",
-   "vol": 80,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "소형블랜더",
+   "kw": "예쁜빨래건조대",
    "vol": 80,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "무소음믹서기",
-   "vol": 80,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "밥통10인용",
-   "vol": 80,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "가성비좋은무선청소기",
-   "vol": 80,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "가벼운드라이기추천",
-   "vol": 80,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "리퍼청소기",
-   "vol": 80,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "가벼운청소기추천",
-   "vol": 80,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "헤어드라이기BLDC",
+   "kw": "국민유모차",
    "vol": 80,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "탕비실커피",
+   "kw": "천장빨래걸이",
+   "vol": 80,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "고양이급수기추천",
+   "vol": 80,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "대형이불건조대",
+   "vol": 80,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "급식기",
+   "vol": 80,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "써큐레이터",
    "vol": 80,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "JMW전문가용드라이기",
+   "kw": "강아지식기높이",
+   "vol": 80,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "강아지밥그릇추천",
+   "vol": 80,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "고양이세라믹식기",
+   "vol": 80,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "웰렉스건조대",
    "vol": 80,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "유리믹서기추천",
-   "vol": 80,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "원룸무선청소기추천",
-   "vol": 80,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "강아지청소기",
-   "vol": 80,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "노마드무선드라이기",
+   "kw": "한일써큘레이터",
    "vol": 80,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "가정용커피머신기추천",
+   "kw": "고양이유리수반",
    "vol": 80,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "바리스타커피머신",
-   "vol": 80,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "WQ81-3OMBF",
+   "kw": "사료보관",
    "vol": 80,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "쿠쿠미니청소기",
+   "kw": "한일대형선풍기",
    "vol": 80,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "식당솥밥",
-   "vol": 75,
+   "kw": "강아지산책물병",
+   "vol": 80,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "모지예삐",
+   "vol": 80,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "간편믹서기",
+   "kw": "무선고양이정수기",
    "vol": 75,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "압력밥솥가격",
+   "kw": "차박선풍기",
    "vol": 75,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "차실내청소기",
+   "kw": "한일아기바람선풍기",
+   "vol": 75,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "에그유모차대여",
    "vol": 75,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "무인커피기계",
+   "kw": "차박용선풍기",
+   "vol": 75,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "맥시코시스톤아이사이즈",
+   "vol": 75,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "강아지식수대",
    "vol": 70,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "원두커피렌탈",
+   "kw": "소형칠러",
    "vol": 70,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "파워블렌더",
+   "kw": "산업용냉각기",
    "vol": 70,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "믹서기블렌더",
+   "kw": "사료급식기",
    "vol": 70,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "무압취사",
+   "kw": "BLDC서큘레이터",
    "vol": 70,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "IH압력밥솥10인용",
+   "kw": "펫자동급식기",
    "vol": 70,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "무선청소기흡입력순위",
+   "kw": "빨래자동건조대",
    "vol": 70,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "냉풍드라이기",
-   "vol": 70,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "가성비좋은청소기",
-   "vol": 70,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "파워드라이기",
-   "vol": 70,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "신혼밥솥",
+   "kw": "고양이사료급식기",
    "vol": 70,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "강력무선청소기",
+   "kw": "스마트자동급식기",
    "vol": 70,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "강아지털제거",
+   "kw": "고양이물정수기",
    "vol": 70,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "물걸레청소기걸레",
+   "kw": "4세유모차",
+   "vol": 70,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "고양이자동물그릇",
+   "vol": 70,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "2단구르마",
    "vol": 70,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "얼음갈리는믹서기",
+   "kw": "BLDC써큘레이터",
    "vol": 70,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "고급커피머신",
-   "vol": 70,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "가정용머신기",
+   "kw": "강아지음수기",
    "vol": 70,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "자동원두커피머신",
+   "kw": "보국서큘레이터",
    "vol": 70,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "캡슐커피머신종류",
+   "kw": "아기고양이밥그릇",
    "vol": 70,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "행사경품",
+   "kw": "고양이식기높이",
    "vol": 70,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "휴대용캡슐커피머신",
+   "kw": "반려견밥그릇",
    "vol": 70,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "가정용물걸레",
+   "kw": "높이조절강아지밥그릇",
    "vol": 70,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "커피캡슐머신추천",
+   "kw": "강아지세라믹식기",
    "vol": 70,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "WQ61-10GG",
-   "vol": 70,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "캡슐머신기",
+   "kw": "탁상용서큘레이터",
    "vol": 70,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "찬바람드라이기",
+   "kw": "충전선풍기",
+   "vol": 70,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "캠핑무선선풍기",
+   "vol": 70,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "스텐드선풍기",
+   "vol": 70,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "아기유모차대여",
+   "vol": 70,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "폴딩팬",
+   "vol": 70,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "테이블선풍기",
+   "vol": 70,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "강아지사료보관",
+   "vol": 70,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "국민젖병소독기",
+   "vol": 70,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "펫테크",
+   "vol": 70,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "강아지휴대용물그릇",
+   "vol": 70,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "에이블플러스유모카",
+   "vol": 65,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "가정용쇼핑카트",
    "vol": 65,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "전문가드라이기",
+   "kw": "캠핑용선풍기추천",
    "vol": 65,
-   "comp": "높음",
+   "comp": "낮음",
    "hint": false
   },
   {
-   "kw": "제로블랭크",
-   "vol": 65,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "믹서기종류",
-   "vol": 65,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "다지기믹서기",
-   "vol": 65,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "조용한믹서기",
+   "kw": "광주베이비",
    "vol": 65,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "푸드프로세스",
+   "kw": "의정부아기용품",
    "vol": 65,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "스팀커피머신",
-   "vol": 65,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "고속믹서기",
-   "vol": 60,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "초고속진공블렌더",
-   "vol": 60,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "엘지무선청소기추천",
-   "vol": 60,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "IH압력밥솥6인용",
-   "vol": 60,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "IH전기압력밥솥6인용",
-   "vol": 60,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "홈쇼핑드라이기",
-   "vol": 60,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "10인용밥솥추천",
+   "kw": "워터칠러",
    "vol": 60,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "BLCD드라이기",
+   "kw": "빨래걸이대",
    "vol": 60,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "실내청소기",
+   "kw": "수직빨래건조대",
    "vol": 60,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "저렴한무선청소기",
+   "kw": "4살유모차",
    "vol": 60,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "학원청소기",
-   "vol": 60,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "AI스팀",
-   "vol": 60,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "음이온헤어드라이기",
-   "vol": 60,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "LG무선진공청소기",
-   "vol": 60,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "강력한청소기",
-   "vol": 60,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "무선청소기렌탈",
-   "vol": 60,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "사무실원두커피머신",
-   "vol": 60,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "물걸레로봇",
-   "vol": 60,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "분말믹서기",
-   "vol": 60,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "전동착즙기",
-   "vol": 60,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "SAMSEA",
+   "kw": "천정형건조대",
    "vol": 60,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "아메리카노커피머신",
+   "kw": "무소음서큘레이터",
    "vol": 60,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "EFS71423",
+   "kw": "저소음써큘레이터",
    "vol": 60,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "가정용반자동커피머신추천",
+   "kw": "고양이자동급식",
    "vol": 60,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "가정용캡슐커피머신추천",
+   "kw": "베이비하우스하남미사점",
    "vol": 60,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "아메리카노머신",
+   "kw": "고양이밥그릇추천",
    "vol": 60,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "홈커피머신추천",
-   "vol": 60,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "전자동원두커피머신",
+   "kw": "강아지도자기그릇",
    "vol": 60,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "물걸레자동청소기",
-   "vol": 60,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "전기밥솥스텐",
-   "vol": 60,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "더치커피머신",
-   "vol": 60,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "1인용밥솥추천",
+   "kw": "고양이도자기밥그릇",
    "vol": 60,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "엘지청소기추천",
-   "vol": 55,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "컬링드라이기",
-   "vol": 55,
+   "kw": "낮은선풍기",
+   "vol": 60,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "누룽지전기밥솥",
+   "kw": "선풍기종류",
+   "vol": 60,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "스마트선풍기",
+   "vol": 60,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "폴딩선풍기",
+   "vol": 60,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "선풍기가격",
+   "vol": 60,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "선풍기타이머",
+   "vol": 60,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "탁상용무소음선풍기",
+   "vol": 60,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "무소음탁상용선풍기",
+   "vol": 60,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "신일스탠드선풍기",
+   "vol": 60,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "무선탁상용선풍기",
+   "vol": 60,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "작은선풍기",
+   "vol": 60,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "베란다방범창",
+   "vol": 60,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "대형선풍기30인치",
+   "vol": 60,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "싸이벡스솔루션티",
+   "vol": 60,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "솔러스에어선풍기",
+   "vol": 60,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "스텐레스빨래건조대",
    "vol": 55,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "BLDC모터드라이기",
+   "kw": "베란다이불건조대",
    "vol": 55,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "1~2인용전기밥솥",
+   "kw": "강아지자율급식",
    "vol": 55,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "밥솥미니",
+   "kw": "강아지물그릇추천",
+   "vol": 55,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "강아지밥통",
    "vol": 55,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "로봇물청소기",
+   "kw": "강아지높은밥그릇",
    "vol": 55,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "카페블렌더추천",
-   "vol": 50,
+   "kw": "강아지식기2구",
+   "vol": 55,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "렌탈커피머신",
-   "vol": 50,
+   "kw": "무선자동급식기",
+   "vol": 55,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "충전식캠핑선풍기",
+   "vol": 55,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "AX9984WE",
-   "vol": 50,
+   "kw": "아기용품할인매장",
+   "vol": 55,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "차이슨무선청소기추천",
-   "vol": 50,
+   "kw": "신일선풍기추천",
+   "vol": 55,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "만능밥솥",
-   "vol": 50,
-   "comp": "높음",
+   "kw": "AXKID",
+   "vol": 55,
+   "comp": "낮음",
    "hint": false
   },
   {
-   "kw": "밥솥비교",
+   "kw": "반려견자동급식기",
    "vol": 50,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "혈당밥솥",
+   "kw": "소형냉동기",
    "vol": 50,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "가성비헤어드라이기",
+   "kw": "서큘레이터추천",
    "vol": 50,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "여행용드라이어",
-   "vol": 50,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "드라이어추천",
-   "vol": 50,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "10만원대무선청소기",
-   "vol": 50,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "10만원대청소기",
+   "kw": "전자동빨래건조대",
    "vol": 50,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "진공청소기흡입력",
+   "kw": "자취방빨래건조대",
+   "vol": 50,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "베란다빨래",
    "vol": 50,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "BLDC항공모터드라이기",
-   "vol": 50,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "항공모터헤어드라이기",
-   "vol": 50,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "업소용헤어드라이기",
-   "vol": 50,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "조용한청소기",
-   "vol": 50,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "홈쇼핑무선물걸레청소기",
-   "vol": 50,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "커피원두판매",
-   "vol": 50,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "흡입력좋은무선청소기추천",
-   "vol": 50,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "6인용압력밥솥추천",
-   "vol": 50,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "무선핸디청소기추천",
-   "vol": 50,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "쿠쿠파워클론미니",
-   "vol": 50,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "물걸레청소기비교",
-   "vol": 50,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "브러쉬청소기",
+   "kw": "천장빨래건조대봉",
    "vol": 50,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "견과류믹서기",
+   "kw": "강아지급수대",
    "vol": 50,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "고기믹서기",
+   "kw": "강아지사료급식기",
    "vol": 50,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "유리용기믹서기",
-   "vol": 50,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "죽믹서기",
+   "kw": "자율급식기",
    "vol": 50,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "EFS71436",
+   "kw": "강아지자동급식",
    "vol": 50,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "방청소기",
+   "kw": "스탠드써큘레이터",
    "vol": 50,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "저렴한커피머신",
+   "kw": "고양이자율급식기",
    "vol": 50,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "홈카페만들기",
-   "vol": 50,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "커피머신호환",
-   "vol": 50,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "EFP71522",
+   "kw": "소형견밥그릇",
    "vol": 50,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "매장커피머신",
+   "kw": "강아지높이조절밥그릇",
+   "vol": 50,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "강아지식기추천",
    "vol": 50,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "동물털청소기",
+   "kw": "중형견식기",
+   "vol": 50,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "송중기유모차",
+   "vol": 50,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "프로시온",
+   "vol": 50,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "접이식무선선풍기",
    "vol": 50,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "AX9674WE",
+   "kw": "가정용캐리어",
+   "vol": 50,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "서큘레이터선풍기차이",
+   "vol": 50,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "유모차직구",
+   "vol": 50,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "초미풍선풍기",
+   "vol": 50,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "키큰선풍기",
+   "vol": 50,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "강아지진공사료통",
+   "vol": 50,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "한일전기선풍기",
+   "vol": 50,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "자동급식기카메라",
+   "vol": 50,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "수납정리선반",
+   "vol": 50,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "조립식수납선반",
+   "vol": 50,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "천안아산베이비페어",
+   "vol": 50,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "화장실선반설치",
+   "vol": 50,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "아산베이비페어",
+   "vol": 50,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "반려견물그릇",
    "vol": 45,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "기숙사드라이기",
-   "vol": 45,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "드라이추천",
+   "kw": "스마트펫급식기",
    "vol": 45,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "긴머리드라이기",
+   "kw": "애견급식기",
+   "vol": 45,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "애기유모차",
+   "vol": 45,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "빨래건조대교체",
    "vol": 45,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "가벼운헤어드라이어",
+   "kw": "전동건조대설치",
    "vol": 45,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "머리드라이기",
-   "vol": 45,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "창문틀청소기",
-   "vol": 45,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "미세먼지진공청소기",
-   "vol": 45,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "소형무선청소기추천",
-   "vol": 45,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "미용실헤어드라이",
-   "vol": 45,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "자동물걸레로봇청소기",
-   "vol": 45,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "2인전기밥솥",
-   "vol": 45,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "잘갈리는믹서기",
-   "vol": 45,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "무선물걸레겸용청소기",
-   "vol": 45,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "유리블랜더",
-   "vol": 45,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "전기믹서기",
-   "vol": 45,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "예쁜밥솥",
-   "vol": 45,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "글라스믹서기",
-   "vol": 45,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "대용량스텐믹서기",
-   "vol": 45,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "믹서기대형",
-   "vol": 45,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "착즙믹서기",
-   "vol": 45,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "초강력믹서기",
-   "vol": 45,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "초강력핸디청소기",
+   "kw": "소형써큘레이터",
    "vol": 45,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "캡슐커피머신라떼",
+   "kw": "베이비하우스군포",
+   "vol": 45,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "고양이자동급수기추천",
    "vol": 45,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "일렉트로룩스무선청소기비교",
+   "kw": "쿠쿠넬로급수기",
    "vol": 45,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "압력밥솥스텐",
+   "kw": "고양이도자기그릇",
    "vol": 45,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "원두커피기계렌탈",
+   "kw": "강아지높은식기",
+   "vol": 45,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "강아지도자기물그릇",
+   "vol": 45,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "애견식탁",
+   "vol": 45,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "인히어런트정수기",
+   "vol": 45,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "베란다벽걸이선반",
+   "vol": 45,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "수레장바구니",
+   "vol": 45,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "유모차렌트",
+   "vol": 45,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "무소음무선선풍기",
+   "vol": 45,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "맥시코시타이탄프로아이사이즈",
+   "vol": 45,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "한일선풍기날개",
+   "vol": 45,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "레카로살리아",
+   "vol": 45,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "하남베이비플러스",
+   "vol": 45,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "하남육아용품",
+   "vol": 45,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "냉동칠러",
    "vol": 40,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "AX9884TE",
+   "kw": "판넬쿨러",
    "vol": 40,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "드라이기비교",
+   "kw": "반려견자동급수기",
    "vol": 40,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "강아지드라이기추천",
+   "kw": "아파트베란다빨래건조대",
    "vol": 40,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "강풍드라이기",
-   "vol": 40,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "샤오미헤어드라이어",
-   "vol": 40,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "여행용헤어드라이어",
-   "vol": 40,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "20만원대청소기",
-   "vol": 40,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "미용실용드라이기",
-   "vol": 40,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "AX927BWE",
-   "vol": 40,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "TY6831KO",
-   "vol": 40,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "타워청소기",
-   "vol": 40,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "남성드라이기",
-   "vol": 40,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "무선청소기브랜드",
-   "vol": 40,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "충전용청소기",
-   "vol": 40,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "무선스팀진공청소기",
-   "vol": 40,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "물걸레추천",
-   "vol": 40,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "흡입력강한청소기",
-   "vol": 40,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "사무실전자동커피머신",
-   "vol": 40,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "탕비실커피머신",
-   "vol": 40,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "쉐이크믹서기",
-   "vol": 40,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "두피케어드라이기",
-   "vol": 40,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "간이청소기",
+   "kw": "전동빨래건조대설치",
    "vol": 40,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "무선휴대용청소기",
-   "vol": 40,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "신혼밥솥추천",
-   "vol": 40,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "일렉트로룩스무선청소기추천",
-   "vol": 40,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "가정용커피기계",
-   "vol": 40,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "소형에스프레소머신",
-   "vol": 40,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "집에서커피",
+   "kw": "강아지자동급여기",
    "vol": 40,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "캡슐커피메이커",
+   "kw": "자동급식기추천",
    "vol": 40,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "커피머신세트",
-   "vol": 40,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "EFS71425WH",
+   "kw": "트래블LX",
    "vol": 40,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "WELLQ8",
+   "kw": "반자동건조대",
    "vol": 40,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "최신청소기",
+   "kw": "고양이식수대",
+   "vol": 40,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "탁상용써큘레이터",
    "vol": 40,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "VS15A680AEG",
+   "kw": "경량대차",
    "vol": 40,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "자동차청소기추천",
+   "kw": "바디보스",
    "vol": 40,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "사무실커피머신기",
+   "kw": "이동구루마",
    "vol": 40,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "초고속블렌더추천",
+   "kw": "고양이분수",
+   "vol": 40,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "고양이식기추천",
+   "vol": 40,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "요기물그릇",
+   "vol": 40,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "보네이도써큘레이터",
+   "vol": 40,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "사료그릇",
+   "vol": 40,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "아기강아지밥그릇",
+   "vol": 40,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "반려동물밥그릇",
+   "vol": 40,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "발터치선풍기",
+   "vol": 40,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "강아지급수기추천",
+   "vol": 40,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "시원한선풍기",
+   "vol": 40,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "국산선풍기",
+   "vol": 40,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "키높이선풍기",
+   "vol": 40,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "선풍기서큘레이터",
+   "vol": 40,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "날없는선풍기",
+   "vol": 40,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "공기청정선풍기",
+   "vol": 40,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "유선선풍기",
+   "vol": 40,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "유모차선물",
+   "vol": 40,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "유모차할인",
+   "vol": 40,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "써큘레이터선풍기",
    "vol": 35,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "레이트데이노바",
+   "kw": "런닝유모차",
    "vol": 35,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "미용실드라이어",
+   "kw": "자동빨래건조대리모컨",
+   "vol": 35,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "강아지자율급식기",
+   "vol": 35,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "고양이자동배식기",
    "vol": 35,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "해독주스기",
+   "kw": "스마트급식기",
+   "vol": 35,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "대형견급수기",
+   "vol": 35,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "자취방건조대",
+   "vol": 35,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "고정식빨래건조대",
+   "vol": 35,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "고양이무선정수기",
+   "vol": 35,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "먼치킨밥그릇",
+   "vol": 35,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "강아지원목밥그릇",
+   "vol": 35,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "철제구루마",
+   "vol": 35,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "씨투엠뉴에이블유모카",
+   "vol": 35,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "베이비하우스울산점",
+   "vol": 35,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "개물그릇",
+   "vol": 35,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "강아지수반",
+   "vol": 35,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "강아지도자기",
+   "vol": 35,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "강아지세라믹밥그릇",
+   "vol": 35,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "실리콘강아지밥그릇",
+   "vol": 35,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "펫식기",
+   "vol": 35,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "고양이물그릇추천",
+   "vol": 35,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "냥쌤투명수반",
+   "vol": 35,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "양말빨래집게",
+   "vol": 35,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "무소음써큘레이터선풍기",
+   "vol": 35,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "에어선풍기",
+   "vol": 35,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "충전용선풍기",
+   "vol": 35,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "큰선풍기",
+   "vol": 35,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "한일BLDC선풍기",
+   "vol": 35,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "캠핑용무선선풍기",
+   "vol": 35,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "타워선풍기",
+   "vol": 35,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "고양이물건",
+   "vol": 35,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "냉선풍기",
+   "vol": 35,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "컨투어스유모차",
+   "vol": 35,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "얼음선풍기",
+   "vol": 35,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "하남카시트",
    "vol": 35,
    "comp": "낮음",
    "hint": false
   },
   {
-   "kw": "터보드라이기",
+   "kw": "실내선반",
    "vol": 35,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "CJH-PC1020RHW",
+   "kw": "화장실선반수납",
    "vol": 35,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "명품드라이기",
+   "kw": "강아지물컵",
    "vol": 35,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "LG핸디스틱청소기",
-   "vol": 35,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "IH밥솥6인용",
-   "vol": 35,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "전기밥솥IH",
-   "vol": 35,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "JMW미용실드라이기",
-   "vol": 35,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "물걸레청소기홈쇼핑",
-   "vol": 35,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "고성능믹서기",
-   "vol": 35,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "침대용청소기",
-   "vol": 35,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "국산물걸레청소기",
-   "vol": 35,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "곱게갈리는믹서기",
-   "vol": 35,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "국산블렌더",
-   "vol": 35,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "몬스터블렌더",
-   "vol": 35,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "믹서기스텐",
-   "vol": 35,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "이유식유리믹서기",
-   "vol": 35,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "진공믹서기추천",
-   "vol": 35,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "가벼운핸디청소기",
-   "vol": 35,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "소형핸드청소기",
-   "vol": 35,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "핸드미니청소기",
-   "vol": 35,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "소형커피메이커",
-   "vol": 35,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "커피기계종류",
-   "vol": 35,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "ZB3424BL",
-   "vol": 35,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "침구브러쉬",
-   "vol": 35,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "캡슐커피머신기추천",
-   "vol": 35,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "고양이털세탁",
-   "vol": 35,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "파워블랜더",
-   "vol": 35,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "가열블렌더",
-   "vol": 35,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "대형블렌더",
-   "vol": 35,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "개드라이기",
-   "vol": 35,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "진공블렌더추천",
-   "vol": 30,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "사무실커피머신임대",
-   "vol": 30,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "얼음블렌더",
-   "vol": 30,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "AX9988WE",
-   "vol": 30,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "IH전기압력밥솥10인용",
-   "vol": 30,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "타워형무선청소기",
-   "vol": 30,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "핸디진공청소기",
-   "vol": 30,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "남자드라이기추천",
-   "vol": 30,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "VS30D973HRG",
-   "vol": 30,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "항공모터",
-   "vol": 30,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "대용량믹서",
+   "kw": "선풍기써큘레이터",
    "vol": 30,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "(주)스윙",
+   "kw": "써큘레이터추천",
+   "vol": 30,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "위싱빨래건조대",
+   "vol": 30,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "수냉식냉각기",
+   "vol": 30,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "산업용냉동기",
+   "vol": 30,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "360도선풍기",
+   "vol": 30,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "서큘레이트",
+   "vol": 30,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "접이식서큘레이터",
+   "vol": 30,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "에어컨서큘레이터",
    "vol": 30,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "사무용커피머신",
+   "kw": "웰렉스전동빨래건조대",
+   "vol": 30,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "접이식써큘레이터",
    "vol": 30,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "커피머신회사",
+   "kw": "넬로급수기",
    "vol": 30,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "주식회사스윙",
+   "kw": "공장선풍기",
    "vol": 30,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "고양이털로봇청소기",
+   "kw": "웰렉스전동건조대",
+   "vol": 30,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "무엽선풍기",
    "vol": 30,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "흡입건",
+   "kw": "이동식선풍기",
    "vol": 30,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "신혼집커피머신",
+   "kw": "공기청정기선풍기",
    "vol": 30,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "전자동에스프레소커피머신",
+   "kw": "업소용대형선풍기",
    "vol": 30,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "캡슐형커피머신",
+   "kw": "의정부카시트",
    "vol": 30,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "EFP91813",
+   "kw": "다용도실철제선반",
    "vol": 30,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "아이스커피머신",
+   "kw": "욕실수납용품",
    "vol": 30,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "강화유리믹서기",
+   "kw": "고급빨래건조대",
    "vol": 25,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "AS9272WD",
+   "kw": "세탁물건조대",
+   "vol": 25,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "자취생빨래건조대",
+   "vol": 25,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "튼튼한빨래건조대추천",
    "vol": 25,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "AU9402WD",
+   "kw": "자동빨래건조대설치",
    "vol": 25,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "LG청소기종류",
+   "kw": "천장전동빨래건조대",
+   "vol": 25,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "미마문하이체어",
    "vol": 25,
    "comp": "낮음",
    "hint": false
   },
   {
-   "kw": "펫전용청소기",
+   "kw": "대형견급식기",
    "vol": 25,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "드라이디퓨저",
+   "kw": "반려동물급식기",
    "vol": 25,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "스타일드라이기",
-   "vol": 25,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "음이온드라이기추천",
-   "vol": 25,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "가벼운헤어드라이기",
-   "vol": 25,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "가성비헤어드라이어",
-   "vol": 25,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "강력한드라이기",
-   "vol": 25,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "경량헤어드라이기",
-   "vol": 25,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "펫드라이기추천",
-   "vol": 25,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "휴대용드라이어",
-   "vol": 25,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "투룸청소기",
-   "vol": 25,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "보다나헤어드라이기",
-   "vol": 25,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "6인용IH밥솥",
-   "vol": 25,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "흡입력강한유선청소기",
-   "vol": 25,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "BESPOKE제트220W",
-   "vol": 25,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "삼성진공청소기배터리",
+   "kw": "저렴한유모차",
    "vol": 25,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "전자파차단드라이기",
+   "kw": "베란다빨래대",
    "vol": 25,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "싸이클론유선청소기",
+   "kw": "천정빨래건조대설치",
    "vol": 25,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "가정용물걸레청소기",
+   "kw": "베란다빨래건조대교체",
    "vol": 25,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "애견청소기",
+   "kw": "스마트유모차",
    "vol": 25,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "헤어드라이기전문가용",
+   "kw": "고양이도자기물그릇",
    "vol": 25,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "걸레로봇",
+   "kw": "고양이식수",
    "vol": 25,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "반려견청소기",
+   "kw": "선풍기BLDC",
    "vol": 25,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "얼음잘갈리는믹서기",
+   "kw": "에어뮤즈선풍기",
    "vol": 25,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "스윙물걸레청소포",
+   "kw": "XPEDE",
+   "vol": 25,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "세라믹정수기",
    "vol": 25,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "가정청소기",
+   "kw": "강아지사료기계",
    "vol": 25,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "물걸레전용청소기",
+   "kw": "자동급식기강아지",
    "vol": 25,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "소형청소기무선",
+   "kw": "건조대설치",
    "vol": 25,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "캡슐에스프레소머신",
+   "kw": "베이비페어베이비하우스",
+   "vol": 25,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "베이비하우스전주점",
+   "vol": 25,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "중형견물그릇",
+   "vol": 25,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "반려견급수기",
    "vol": 25,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "멀티블렌더",
+   "kw": "럭셔리유모차",
    "vol": 25,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "렌탈청소기",
+   "kw": "대형써큘레이터",
    "vol": 25,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "고급믹서기",
+   "kw": "NPET",
+   "vol": 25,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "애견그릇",
    "vol": 25,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "콩국수믹서기",
+   "kw": "새끼강아지밥그릇",
+   "vol": 25,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "고양이밥그릇높이조절",
+   "vol": 25,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "고양이높이조절밥그릇",
+   "vol": 25,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "대형견그릇",
+   "vol": 25,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "두잇식기",
+   "vol": 25,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "강아지유리밥그릇",
+   "vol": 25,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "고양이원목식기",
+   "vol": 25,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "강아지식기테이블",
+   "vol": 25,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "고양이사기그릇",
+   "vol": 25,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "기내반입유모카",
+   "vol": 25,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "강아지물건",
    "vol": 25,
    "comp": "낮음",
    "hint": false
   },
   {
-   "kw": "다기능믹서기",
-   "vol": 25,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "솔러스에어청소기",
-   "vol": 25,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "무선청소기브러쉬",
-   "vol": 25,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "3인용IH압력밥솥",
-   "vol": 25,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "1L믹서기",
-   "vol": 25,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "2L믹서기",
-   "vol": 25,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "스텐블렌더",
-   "vol": 25,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "얼음가는믹서기",
-   "vol": 25,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "유리믹서",
-   "vol": 25,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "무아스플라즈마헤어드라이기",
-   "vol": 25,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "LED드라이기",
-   "vol": 25,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "기숙사청소기",
-   "vol": 25,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "차무선청소기",
-   "vol": 25,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "간편청소기",
-   "vol": 25,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "전기물걸레청소기",
-   "vol": 25,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "EFP91825",
+   "kw": "투명수반",
    "vol": 25,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "가정용에스프레소커피머신",
-   "vol": 25,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "미니원두커피머신",
-   "vol": 25,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "신혼부부커피머신",
-   "vol": 25,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "자취커피머신",
-   "vol": 25,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "작은커피머신",
-   "vol": 25,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "캡슐머신비교",
-   "vol": 25,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "캡슐커피머신브랜드",
-   "vol": 25,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "호환캡슐머신",
+   "kw": "WELLEX",
    "vol": 25,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "홈카페커피머신추천",
+   "kw": "무선접이식선풍기",
    "vol": 25,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "일렉트로룩스무선청소기부품",
+   "kw": "웰렉스반자동빨래건조대",
+   "vol": 25,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "웰렉스자동빨래건조대",
+   "vol": 25,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "야외선풍기",
    "vol": 25,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "집들이커피머신",
+   "kw": "예쁜선풍기",
    "vol": 25,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "ZB3323BO",
+   "kw": "펫급식기",
+   "vol": 25,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "리모콘선풍기",
    "vol": 25,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "스텐레스전기밥솥",
+   "kw": "중형선풍기",
    "vol": 25,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "6인용전기밥솥추천",
+   "kw": "스토케유모차대여",
+   "vol": 25,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "휴대용유모차렌탈",
+   "vol": 25,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "선풍기공기청정기",
    "vol": 25,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "자취생커피머신",
+   "kw": "팬없는선풍기",
    "vol": 25,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "캡슐커피렌탈",
+   "kw": "천안유모차",
+   "vol": 25,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "공장용선풍기",
+   "vol": 25,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "고양이물컵",
+   "vol": 25,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "서울육아용품",
+   "vol": 25,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "무소음미니선풍기",
+   "vol": 25,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "아기용품전문점",
+   "vol": 25,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "해밀턴X1플러스",
+   "vol": 25,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "동탄유모차",
+   "vol": 25,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "용인유모차",
+   "vol": 25,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "5세세발자전거",
+   "vol": 25,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "어드밴스픽스아이사이즈",
+   "vol": 25,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "다묘자동급식기",
+   "vol": 25,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "자동급식기2구",
+   "vol": 25,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "리빙박스선반",
+   "vol": 25,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "강아지휴대용간식통",
+   "vol": 25,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "칠러냉동기",
    "vol": 20,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "AU937CWD",
+   "kw": "반려견정수기",
    "vol": 20,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "강아지털로봇청소기",
+   "kw": "베란다천정빨래건조대",
    "vol": 20,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "헤어드라이어BLDC",
+   "kw": "대연웰렉스",
    "vol": 20,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "AU9882WD",
+   "kw": "14인치선풍기",
    "vol": 20,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "사무실자판기",
+   "kw": "조용한선풍기",
    "vol": 20,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "사무실캡슐커피",
+   "kw": "DC선풍기",
    "vol": 20,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "자동급수커피머신",
+   "kw": "신일14인치선풍기",
    "vol": 20,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "원두커피머신대여",
-   "vol": 20,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "사내카페테리아",
+   "kw": "강아지산책용물통",
    "vol": 20,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "진공믹서",
-   "vol": 20,
+   "kw": "밀당빨래건조대",
+   "vol": 15,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "ZB6214IGM",
-   "vol": 20,
+   "kw": "밀당건조대",
+   "vol": 15,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "위싱밀당빨래건조대",
+   "vol": 15,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "강아지음수",
+   "vol": 15,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "고양이스텐정수기",
+   "vol": 15,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "냉각기칠러",
+   "vol": 15,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "전자동건조대",
+   "vol": 15,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "기숙사건조대",
+   "vol": 15,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "강아지배식기",
+   "vol": 15,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "차량용청소기비교",
-   "vol": 20,
+   "kw": "강아지사료급여기",
+   "vol": 15,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "웨딩프로모션",
-   "vol": 20,
+   "kw": "반려견급식기",
+   "vol": 15,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "베란다스텐빨래건조대",
+   "vol": 15,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "빨래건조대천정형",
+   "vol": 15,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "빨래천장건조대",
+   "vol": 15,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "천정빨래걸이",
+   "vol": 15,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "커피머신패키지",
-   "vol": 20,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "로봇청소기AI",
-   "vol": 20,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "저소음헤어드라이어",
+   "kw": "강아지사료자동급식기",
    "vol": 15,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "AX9674TE",
-   "vol": 15,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "AX9984GE",
+   "kw": "반려견음수대",
    "vol": 15,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "AU9472WD",
+   "kw": "스탠드서큘레이터",
    "vol": 15,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "밥솥구매",
-   "vol": 15,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "스팀밥솥",
+   "kw": "강아지자동배식",
    "vol": 15,
    "comp": "낮음",
    "hint": false
   },
   {
-   "kw": "저렴한밥솥",
+   "kw": "써큘레이터날개",
    "vol": 15,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "전기밥솥10인",
-   "vol": 15,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "전기밥솥구매",
-   "vol": 15,
-   "comp": "낮음",
-   "hint": false
-  },
-  {
-   "kw": "전기밥솥비교",
-   "vol": 15,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "쾌속밥솥",
-   "vol": 15,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "현미밥밥솥",
-   "vol": 15,
-   "comp": "낮음",
-   "hint": false
-  },
-  {
-   "kw": "화이트밥솥",
-   "vol": 15,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "저소음드라이어",
-   "vol": 15,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "1600W드라이기",
-   "vol": 15,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "6인용IH압력밥솥",
+   "kw": "세바퀴카트",
    "vol": 15,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "가정용헤어드라이기추천",
+   "kw": "자동사료공급기",
+   "vol": 15,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "강아지밥주는기계",
+   "vol": 15,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "쿠쿠자동급식기",
+   "vol": 15,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "펫피더",
+   "vol": 15,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "탁상서큘레이터",
+   "vol": 15,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "고양이유리밥그릇",
+   "vol": 15,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "브랜드유모차",
+   "vol": 15,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "고양이음수대추천",
+   "vol": 15,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "베란다천정건조대",
+   "vol": 15,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "자동사료기",
+   "vol": 15,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "보국에어젯써큘레이터",
+   "vol": 15,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "스타일리스서큘레이터",
+   "vol": 15,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "세라믹고양이정수기",
+   "vol": 15,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "고양이자동배식",
+   "vol": 15,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "고양이자동급여기",
+   "vol": 15,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "반려동물그릇",
+   "vol": 15,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "애완견밥그릇",
    "vol": 15,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "CBD-AHD10BG",
+   "kw": "강아지식기높이조절",
+   "vol": 15,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "강아지보울",
+   "vol": 15,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "애견식기매트",
+   "vol": 15,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "개그릇",
+   "vol": 15,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "강아지실리콘그릇",
+   "vol": 15,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "반려견식탁",
+   "vol": 15,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "DC모터선풍기",
+   "vol": 15,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "반려동물식탁",
+   "vol": 15,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "유모차핫딜",
    "vol": 15,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "강력한헤어드라이기",
+   "kw": "유아선풍기",
+   "vol": 15,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "냉방선풍기",
+   "vol": 15,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "360도회전선풍기",
+   "vol": 15,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "여름필수템",
+   "vol": 15,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "선풍기세일",
+   "vol": 15,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "무선충전선풍기",
+   "vol": 15,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "웰렉스선반",
    "vol": 15,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "남자헤어드라이기추천",
+   "kw": "웰렉스창틀선반",
    "vol": 15,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "맛있는밥솥",
-   "vol": 15,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "해독쥬스기",
-   "vol": 15,
-   "comp": "낮음",
-   "hint": false
-  },
-  {
-   "kw": "미용실헤어드라이어",
+   "kw": "휴대용장바구니캐리어",
    "vol": 15,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "휴대용드라이기추천",
+   "kw": "BLDC무선선풍기",
    "vol": 15,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "파워클론",
-   "vol": 15,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "20만원대로봇청소기",
-   "vol": 15,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "30만원대로봇청소기",
-   "vol": 15,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "제로블랭크드라이기",
+   "kw": "솔러스에어탁상용선풍기",
    "vol": 15,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "머리안상하는드라이기",
+   "kw": "탁상써큘레이터",
    "vol": 15,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "초강력헤어드라이기",
+   "kw": "보국제로닷",
    "vol": 15,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "TY1132KO",
+   "kw": "12인치선풍기",
+   "vol": 15,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "무음선풍기",
+   "vol": 15,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "사무실용선풍기",
+   "vol": 15,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "컬러선풍기",
+   "vol": 15,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "BLDC모터선풍기",
+   "vol": 15,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "타워팬선풍기",
+   "vol": 15,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "디럭스유모차렌탈",
+   "vol": 15,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "무소음휴대용선풍기",
+   "vol": 15,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "인테리어선풍기",
+   "vol": 15,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "디자인선풍기",
+   "vol": 15,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "고양이자동밥그릇",
+   "vol": 15,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "자율배식기",
+   "vol": 15,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "한일무소음선풍기",
+   "vol": 15,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "고급선풍기",
+   "vol": 15,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "유모차임대",
+   "vol": 15,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "낚시선풍기",
+   "vol": 15,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "날개없는선풍기추천",
+   "vol": 15,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "아기방선풍기",
+   "vol": 15,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "베이비플러스부평",
+   "vol": 15,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "무선소형선풍기",
+   "vol": 15,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "서울유아용품",
+   "vol": 15,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "고양이투명수반",
+   "vol": 15,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "유모차할인매장",
+   "vol": 15,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "악스키드에어셀",
+   "vol": 15,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "유럽유모차",
+   "vol": 15,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "3살세발자전거",
+   "vol": 15,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "5살세발자전거",
+   "vol": 15,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "맥시코시네스타",
+   "vol": 15,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "출산용품할인매장",
+   "vol": 15,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "신일써큘레이터선풍기",
+   "vol": 15,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "신일전자서큘레이터",
+   "vol": 15,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "신일전자써큘레이터",
+   "vol": 15,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "신일선풍기써큘레이터",
+   "vol": 15,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "반려견물병",
+   "vol": 15,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "신일서큘레이터선풍기",
+   "vol": 15,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "김포카시트",
+   "vol": 15,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "HT-P003",
    "vol": 15,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "KEHEAL",
+   "kw": "PETCME",
    "vol": 15,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "머리잘마르는드라이기",
-   "vol": 15,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "보다나드라이어",
-   "vol": 15,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "CJR-PH1040RHW",
-   "vol": 15,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "쿠첸CJR-PK1010RHW",
+   "kw": "PETWIZ",
    "vol": 15,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "청소기세일",
-   "vol": 15,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "남성헤어드라이기",
-   "vol": 15,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "충전식무선청소기",
-   "vol": 15,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "청소기특가",
-   "vol": 15,
-   "comp": "낮음",
-   "hint": false
-  },
-  {
-   "kw": "수입청소기",
+   "kw": "강아지자동급식기카메라",
    "vol": 15,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "LG전자물걸레청소기",
-   "vol": 15,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "청소기출시",
-   "vol": 15,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "가성비좋은드라이기",
-   "vol": 15,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "항공모터드라이기추천",
-   "vol": 15,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "VS30D973HRK",
-   "vol": 15,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "JONR무선물걸레청소기",
-   "vol": 15,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "무선청소기할인",
-   "vol": 15,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "아파트청소가격",
-   "vol": 15,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "물청소로봇",
-   "vol": 15,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "스윙무선청소기",
-   "vol": 15,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "4인전기밥솥",
-   "vol": 15,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "성능좋은믹서기",
-   "vol": 15,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "주방믹서기",
-   "vol": 15,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "가성비좋은믹서기",
-   "vol": 15,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "무선듀얼물걸레진공청소기",
-   "vol": 15,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "무선듀얼물걸레청소기",
-   "vol": 15,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "스윙물걸레",
-   "vol": 15,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "파워스윙청소기",
-   "vol": 15,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "잡곡밥솥",
-   "vol": 15,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "기업커피머신",
-   "vol": 15,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "사무실자동커피머신",
-   "vol": 15,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "사무실커피메이커",
+   "kw": "듀얼자동급식기",
    "vol": 15,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "쿠첸6인용IH압력밥솥",
+   "kw": "캠핑냉풍기",
    "vol": 15,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "코드리스청소기",
-   "vol": 15,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "4L믹서기",
-   "vol": 15,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "가성비믹서기추천",
-   "vol": 15,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "멀티블랜더",
-   "vol": 15,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "몬스터블랜더",
-   "vol": 15,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "믹서기1L",
+   "kw": "베이비세븐강북",
    "vol": 15,
    "comp": "낮음",
    "hint": false
   },
   {
-   "kw": "믹서기2L",
-   "vol": 15,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "믹서블렌더",
-   "vol": 15,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "주스믹서기추천",
-   "vol": 15,
-   "comp": "낮음",
-   "hint": false
-  },
-  {
-   "kw": "주스블렌더",
-   "vol": 15,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "칼날분리믹서기",
-   "vol": 15,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "레몬착즙기추천",
-   "vol": 15,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "블렌더브랜드",
-   "vol": 15,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "차이슨슈퍼소닉드라이기",
-   "vol": 15,
-   "comp": "낮음",
-   "hint": false
-  },
-  {
-   "kw": "개털로봇청소기",
-   "vol": 15,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "가성비차량용청소기",
-   "vol": 15,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "강력한차량용청소기",
-   "vol": 15,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "건타입청소기",
+   "kw": "무타공욕실용품",
    "vol": 15,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "강력소형청소기",
-   "vol": 15,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "무선손청소기",
-   "vol": 15,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "자동차휴대용청소기",
-   "vol": 15,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "믹서기분쇄",
-   "vol": 15,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "에스프레소캡슐커피머신",
-   "vol": 15,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "에스프레소커피머신기",
-   "vol": 15,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "캡슐커피머신가격",
-   "vol": 15,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "호환캡슐커피머신",
-   "vol": 15,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "WQ71-2OIBF",
-   "vol": 15,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "EFP91835",
+   "kw": "제로나ZI",
    "vol": 15,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "WQ81-3BSWF",
-   "vol": 15,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "일렉트로룩스무선청소기노즐",
+   "kw": "강아지산책물그릇",
    "vol": 15,
    "comp": "낮음",
    "hint": false
   },
   {
-   "kw": "미세먼지청소기",
+   "kw": "휴대용강아지물병",
    "vol": 15,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "사무실캡슐커피머신",
+   "kw": "진공냉각기",
    "vol": 15,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "물걸래청소기",
+   "kw": "인천육아용품",
+   "vol": 15,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "전기온열건조대",
    "vol": 10,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "AO57W-MOWT",
+   "kw": "옥상빨랫대",
    "vol": 10,
    "comp": "낮음",
    "hint": false
   },
   {
-   "kw": "AT9100SA",
+   "kw": "위싱건조대",
    "vol": 10,
-   "comp": "높음",
+   "comp": "낮음",
    "hint": false
   },
   {
-   "kw": "AU9202WD",
-   "vol": 10,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "AX9804WE",
-   "vol": 10,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "AX9884GE",
+   "kw": "애견음수대",
    "vol": 10,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "AX9888WE",
+   "kw": "2024일렉타",
+   "vol": 10,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "고양이자동물",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "고양이스마트정수기",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "써큘레이터형선풍기",
+   "vol": 10,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "에어뮤즈서큘레이터",
+   "vol": 10,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "애완견자동급식기",
    "vol": 10,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "AX988W-MOW",
-   "vol": 10,
-   "comp": "낮음",
-   "hint": false
-  },
-  {
-   "kw": "AU9272WD",
+   "kw": "가성비써큘레이터",
    "vol": 10,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "AX9974WE",
+   "kw": "거실서큘레이터",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "서큘레이터360도",
+   "vol": 10,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "서큘레이터무소음",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "써큘레이터1+1",
+   "vol": 10,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "써큘레이터BLDC무소음",
+   "vol": 10,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "아기방서큘레이터",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "홈쇼핑써큘레이터",
+   "vol": 10,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "업카트",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "에어서큘레이터추천",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "조용한서큘레이터",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "강아지사료자동",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "신일S10",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "원격급식기",
+   "vol": 10,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "사무실써큘레이터",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "플렉스탭",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "디럭스형유모차",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "NW-A10W",
+   "vol": 10,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "넬로펫스마트급수기",
    "vol": 10,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "AX9874WE",
+   "kw": "쿠쿠급수기",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "반려묘자동급식기",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "무선써큘레이터추천",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "무선접이식서큘레이터",
    "vol": 10,
    "comp": "낮음",
    "hint": false
   },
   {
-   "kw": "AU9572WD",
+   "kw": "무선접이식써큘레이터",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "벽걸이선풍기가격",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "고양이급체방지식기",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "각도조절식기",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "조용한써큘레이터",
+   "vol": 10,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "BLDC서큘레이터추천",
+   "vol": 10,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "애완동물밥그릇",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "애완동물정수기",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "높이조절강아지식기",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "고양이자동식기",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "강아지접이식그릇",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "애완견식기",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "BLDC써큘레이터추천",
+   "vol": 10,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "신일무소음서큘레이터",
+   "vol": 10,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "신일무소음써큘레이터",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "무소음선풍기써큘레이터",
+   "vol": 10,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "2층침대선풍기",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "선풍기무소음",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "선풍기비교",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "이쁜선풍기",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "BDF-708SC",
+   "vol": 10,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "써큘레이터선풍기추천",
+   "vol": 10,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "소음없는선풍기",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "사무실선풍기추천",
+   "vol": 10,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "접이식탁상선풍기",
+   "vol": 10,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "무선선풍기추천",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "빨래건조집게",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "선풍기써큘레이터추천",
+   "vol": 10,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "여름상품",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "저소음선풍기추천",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "1등급선풍기",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "BLDC무선선풍기추천",
+   "vol": 10,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "선풍기특가",
+   "vol": 10,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "선풍기할인",
+   "vol": 10,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "원룸선풍기추천",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "무선BLDC선풍기",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "가정용선풍기추천",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "웰렉스베란다빨래건조대",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "웰렉스자동건조대",
    "vol": 10,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "2기압밥솥",
+   "kw": "무선스탠드선풍기",
    "vol": 10,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "IH밥솥추천",
+   "kw": "BLDC선풍기추천",
    "vol": 10,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "밥솥1등급",
+   "kw": "엘지날개없는선풍기",
    "vol": 10,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "전기밥솥1등급",
+   "kw": "AIR601TFG",
+   "vol": 10,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "AIR601TFW",
    "vol": 10,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "예쁜드라이기",
+   "kw": "책상써큘레이터",
+   "vol": 10,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "탁자용선풍기",
    "vol": 10,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "헤어드라이어저소음",
+   "kw": "무선캠핑선풍기",
    "vol": 10,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "제트블로우",
+   "kw": "캠핑용냉풍기",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "아이브리즈선풍기",
+   "vol": 10,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "이중날개선풍기",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "야외용선풍기",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "무소음선풍기추천",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "거실용선풍기",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "선풍기구매",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "고양이사료자동",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "인기선풍기",
+   "vol": 10,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "아기있는집선풍기",
+   "vol": 10,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "저렴한선풍기",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "거실선풍기추천",
+   "vol": 10,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "날개없는써큘레이터",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "유무선선풍기",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "24년형선풍기",
+   "vol": 10,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "24년형신일선풍기",
+   "vol": 10,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "신일거실선풍기",
+   "vol": 10,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "최신형선풍기",
+   "vol": 10,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "LG날개없는선풍기",
+   "vol": 10,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "샤오미날개없는선풍기",
+   "vol": 10,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "삼성날개없는선풍기",
    "vol": 10,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "CBD-AHD10BLW",
+   "kw": "부평베이비플러스",
    "vol": 10,
    "comp": "낮음",
    "hint": false
   },
   {
-   "kw": "경량헤어드라이어",
+   "kw": "미니회전선풍기",
+   "vol": 10,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "소형무소음선풍기",
+   "vol": 10,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "조용한탁상선풍기",
    "vol": 10,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "10인용IH압력밥솥",
+   "kw": "책상밑선풍기",
    "vol": 10,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "근적외선드라이기",
+   "kw": "책상용무소음선풍기",
    "vol": 10,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "헤어드라이어브랜드",
+   "kw": "책상용미니선풍기",
    "vol": 10,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "바이니헤어드라이기",
+   "kw": "탁상용회전선풍기",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "신형선풍기",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "반려묘인테리어",
    "vol": 10,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "타워무선청소기",
-   "vol": 10,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "CJR-SPH0600RH",
+   "kw": "애견산책물통",
    "vol": 10,
    "comp": "낮음",
    "hint": false
   },
   {
-   "kw": "쿨에어무선청소기",
+   "kw": "유모차쿨라이너",
    "vol": 10,
    "comp": "낮음",
    "hint": false
   },
   {
-   "kw": "남자헤어드라이어",
+   "kw": "초소형칠러",
    "vol": 10,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "AX98W-MOW",
-   "vol": 10,
-   "comp": "낮음",
-   "hint": false
-  },
-  {
-   "kw": "프리미엄항공모터드라이기",
-   "vol": 10,
-   "comp": "낮음",
-   "hint": false
-  },
-  {
-   "kw": "차이슨비브르",
-   "vol": 10,
-   "comp": "낮음",
-   "hint": false
-  },
-  {
-   "kw": "로보락S8MAXVULTRA렌탈",
-   "vol": 10,
-   "comp": "낮음",
-   "hint": false
-  },
-  {
-   "kw": "VS20B956D2CE",
+   "kw": "레이저칠러",
    "vol": 10,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "VS20B957D4E",
-   "vol": 10,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "무선청소기특가",
-   "vol": 10,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "전기압력밥솥IH",
-   "vol": 10,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "1인가구청소기추천",
-   "vol": 10,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "차이슨물걸레",
-   "vol": 10,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "펜션청소기",
+   "kw": "레카로마코엘리트",
    "vol": 10,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "PC방커피",
+   "kw": "오르빗G5블랙라벨",
    "vol": 10,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "사내무인카페",
+   "kw": "한일리모컨선풍기",
    "vol": 10,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "사무실용전자동커피머신",
+   "kw": "한일산업용선풍기",
    "vol": 10,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "사무실용커피머신추천",
+   "kw": "가정용무선선풍기",
    "vol": 10,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "커피머신원두렌탈",
-   "vol": 10,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "업소용드라이어",
+   "kw": "유선선풍기추천",
    "vol": 10,
    "comp": "낮음",
    "hint": false
   },
   {
-   "kw": "전문가용헤어드라이어",
-   "vol": 10,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "초고속블랜더추천",
-   "vol": 10,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "아현전자",
-   "vol": 10,
-   "comp": "낮음",
-   "hint": false
-  },
-  {
-   "kw": "SWING청소기",
-   "vol": 10,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "사무실용원두커피머신",
-   "vol": 10,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "사무실용캡슐커피머신",
-   "vol": 10,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "사무실용커피머신기",
-   "vol": 10,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "사무실원두커피기계",
-   "vol": 10,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "커피머신견적",
-   "vol": 10,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "커피머신사무실용",
-   "vol": 10,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "회사커피머신기",
-   "vol": 10,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "회사커피머신추천",
+   "kw": "레카로마코엘리트2",
    "vol": 10,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "VS25C970D2CS",
+   "kw": "저온냉각기",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "뉴퀴드2",
    "vol": 10,
    "comp": "낮음",
    "hint": false
   },
   {
-   "kw": "청소기로봇청소기",
+   "kw": "베네피아의정부점",
    "vol": 10,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "3L믹서기",
-   "vol": 10,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "고기믹서",
+   "kw": "캣링크자동급식기",
    "vol": 10,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "몬스터블렌더익스트림",
+   "kw": "신일저소음선풍기",
    "vol": 10,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "빙수믹서기",
+   "kw": "산책용품",
    "vol": 10,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "신혼믹서기",
-   "vol": 10,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "양방향믹서기",
-   "vol": 10,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "조용한블렌더",
+   "kw": "하남유아용품",
    "vol": 10,
    "comp": "낮음",
    "hint": false
   },
   {
-   "kw": "크로스컷블렌더",
-   "vol": 10,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "착즙기브랜드",
-   "vol": 10,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "데오아헤어드라이기",
+   "kw": "초저온냉각기",
    "vol": 10,
    "comp": "낮음",
-   "hint": false
-  },
-  {
-   "kw": "커피메이커렌탈",
-   "vol": 10,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "에르고라피도무선청소기",
-   "vol": 10,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "소형먼지청소기",
-   "vol": 10,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "아이오랩무선청소기",
-   "vol": 10,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "아이오랩청소기",
-   "vol": 10,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "아이오랩클린라이너",
-   "vol": 10,
-   "comp": "낮음",
-   "hint": false
-  },
-  {
-   "kw": "차량휴대용청소기",
-   "vol": 10,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "클린라이너",
-   "vol": 10,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "클린라이너무선청소기",
-   "vol": 10,
-   "comp": "낮음",
-   "hint": false
-  },
-  {
-   "kw": "기업커피머신렌탈",
-   "vol": 10,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "잡곡밥밥솥",
-   "vol": 10,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "VS20B956D2CG",
-   "vol": 10,
-   "comp": "낮음",
-   "hint": false
-  },
-  {
-   "kw": "VS25C970D2CH",
-   "vol": 10,
-   "comp": "낮음",
-   "hint": false
-  },
-  {
-   "kw": "물걸레로봇청소기자동세척",
-   "vol": 10,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "커피머신기임대",
-   "vol": 10,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "EFP91824BU",
-   "vol": 10,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "PQ92-3OBF",
-   "vol": 10,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "무선청소기일렉트로",
-   "vol": 10,
-   "comp": "낮음",
-   "hint": false
-  },
-  {
-   "kw": "일렉트로룩스얼티밋홈700무선청소기",
-   "vol": 10,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "벽걸이헤어드라이어",
-   "vol": 10,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "애완동물털청소기",
-   "vol": 10,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "NNB-200K",
-   "vol": 10,
-   "comp": "낮음",
-   "hint": false
-  },
-  {
-   "kw": "물걸레세척로봇청소기",
-   "vol": 10,
-   "comp": "낮음",
-   "hint": false
-  },
-  {
-   "kw": "커피머신렌탈관리",
-   "vol": 10,
-   "comp": "중간",
    "hint": false
   }
  ]
