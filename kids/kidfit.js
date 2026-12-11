@@ -1628,10 +1628,10 @@
     var c1 = document.createElement("a"); c1.href = dl; c1.innerHTML = "🎁 친구에게 선물해보세요! <b>선물하기 쿠폰받기 ›</b>";
     var c2 = document.createElement("a"); c2.href = "/product/list.html?cate_no=66"; c2.innerHTML = "💜 선물하기 시 추가할인! <b>3만원 이상 3,000원 ›</b>";
     var c3 = c0.cloneNode(true); /* 끝에서 처음으로 자연스럽게 */
-    [c0, c1, c2, c3].forEach(function(x){ inner.appendChild(x); });
-    [c1, c2].forEach(function(x){ x.onclick = function(){ try { gtag("event", "gift_banner_click", { to: x === c1 ? "coupon" : "category" }); } catch(e){} }; });
+    [c0, c1, c3].forEach(function(x){ inner.appendChild(x); });
+    [c1].forEach(function(x){ x.onclick = function(){ try { gtag("event", "gift_banner_click", { to: x === c1 ? "coupon" : "category" }); } catch(e){} }; });
     w.appendChild(inner); a0.style.display = "none"; box.appendChild(w);
-    var i = 0, n = 3;
+    var i = 0, n = 2;
     setInterval(function(){
       if (document.hidden) return;
       i++; inner.style.transition = "transform .45s ease"; inner.style.transform = "translateY(-" + (i * 1.6) + "em)";
@@ -2403,9 +2403,25 @@
     var bx = document.getElementById("dk-brands");
     if (bx && !document.getElementById("dk-brall")) { var hh = bx.querySelector("h2, h3, .dk-tit, strong"); var l = document.createElement("a"); l.id = "dk-brall"; l.href = "/product/coffee.html?t=brands"; l.textContent = "전체 브랜드 보기 ›"; l.style.cssText = "display:block;margin:12px auto 0;max-width:360px;text-align:center;border:1px solid #d9d0ee;border-radius:22px;padding:10px 0;font-size:14px;font-weight:600;color:#6a3fc8;text-decoration:none;background:#faf8ff"; bx.appendChild(l); }
   }
+  var MNAV2_CSS = "@media(max-width:1024px){html body .dk-mnav{display:flex!important;flex-wrap:wrap!important;overflow:hidden!important;max-height:72px;padding:4px 64px 4px 10px!important;position:relative;row-gap:0}html body .dk-mnav.dk-open{max-height:none;padding-right:10px!important}html body .dk-mnav a{flex:0 0 auto!important;margin:0 9px 0 0!important;padding:8px 0 7px!important;font-size:13.5px!important;line-height:20px!important;white-space:nowrap}html body .dk-mnav a:first-child{margin-left:0!important}.dk-mnav .dk-mmore{position:absolute;right:6px;top:4px;height:28px;padding:0 9px;border:1px solid #ddd;border-radius:14px;background:#fff;font-size:12px;color:#555;line-height:26px;cursor:pointer;z-index:2}.dk-mnav.dk-open .dk-mmore{position:static;margin:6px 0 4px}}";
+  /* 2026-12-12 08:25 시온님 "상단메뉴 슬라이딩 말고 메뉴 두 줄로": 휴대폰 글자 메뉴를 옆으로 미는 대신 줄바꿈 두 줄 + 더보기 ▾ 로 나머지 펼침 */
+  function mnav2(){
+    if (window.innerWidth > 1024) return;
+    if (!document.getElementById("dk-mnav2")) { var st = document.createElement("style"); st.id = "dk-mnav2"; st.textContent = MNAV2_CSS; document.head.appendChild(st); }
+    [].forEach.call(document.querySelectorAll(".dk-mnav"), function(nav){
+      if (nav.querySelector(".dk-mmore")) return;
+      var b = document.createElement("span"); b.className = "dk-mmore"; b.setAttribute("role", "button"); b.textContent = "더보기 ▾";
+      b.onclick = function(e){ e.preventDefault(); var o = nav.classList.toggle("dk-open"); b.textContent = o ? "접기 ▴" : "더보기 ▾"; try { var hd = document.getElementById("header"); if (hd) document.documentElement.style.setProperty("--dkhh", hd.offsetHeight + "px"); } catch(x){} };
+      nav.appendChild(b);
+      var cur = nav.querySelector("a.dk-n");
+      if (cur && cur.offsetTop > 40) { nav.classList.add("dk-open"); b.textContent = "접기 ▴"; }
+      setTimeout(function(){ if (nav.scrollHeight <= nav.clientHeight + 2 && !nav.classList.contains("dk-open")) b.style.display = "none"; }, 300);
+    });
+  }
   function mnavMerge(){
     try { mnavBuild(); } catch(e){}
     try { brLinks(); } catch(e){}
+    setTimeout(function(){ try { mnav2(); } catch(e){} }, 120);
     var nav = document.querySelector("nav.dk-mnav, .dk-mnav"), hd = document.getElementById("header");
     if (!nav || !hd || hd.contains(nav) || window.innerWidth > 1024) return;
     nav.style.setProperty("position", "static", "important");
