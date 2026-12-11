@@ -2166,6 +2166,13 @@
     for (i = 0; i < a.length; i++) { w = document.createTreeWalker(a[i], NodeFilter.SHOW_TEXT, null); while ((n = w.nextNode())) { if (n.nodeValue.indexOf("신상품") >= 0) n.nodeValue = n.nodeValue.replace(/💜?신상품💜?/, "⏰타임특가"); } }
     if (location.search.indexOf("cate_no=54") >= 0) { var hs = document.querySelectorAll(".xans-product-headcategory h2, .xans-product-headcategory h3, .titleArea h2, .title h2"); for (i = 0; i < hs.length; i++) if (hs[i].textContent.indexOf("신상품") >= 0 && !hs[i].children.length) hs[i].textContent = "⏰타임특가"; }
     setTimeout(pcMenu2, 50);
+    /* 스킨 홈의 휴대폰 글자 메뉴(1+1 칸이 data-dkm 으로 막혀 있음)에도 새 메뉴를 선물하기 뒤에 넣음(2026-12-12) */
+    var nv = document.querySelectorAll(".dk-mnav");
+    for (i = 0; i < nv.length; i++) {
+      var g = nv[i].querySelector("a[href*='cate_no=66']"), at = g;
+      if (!g) continue;
+      MENU_ADD.forEach(function(m){ if (!/cate_no=7[2-6]/.test(m[1]) || nv[i].querySelector("a[href='" + m[1] + "']")) return; var x = document.createElement("a"); x.href = m[1]; x.textContent = m[0]; if (m[2]) x.style.color = m[2]; at.parentNode.insertBefore(x, at.nextSibling); at = x; });
+    }
     var ones = document.querySelectorAll("a[href*='keyword=1%2B1'], a[href*='keyword=1+1']");
     for (i = 0; i < ones.length; i++) {
       var o = ones[i]; if (o.closest("#dk-bm, #dk-cat, .dk-sug, .xans-product-listnormal, .prdList")) continue;
