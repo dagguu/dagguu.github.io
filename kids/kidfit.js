@@ -2258,11 +2258,17 @@
     var m = location.search.match(/product_no=([0-9]+)/) || location.pathname.match(/\/([0-9]+)\/(category|display|$)/); if (!m) return;
     var no = m[1];
     function show(){
+      /* 2026-12-11 시온님 "엘리프회원한테는 합배송 가능": 등급 7 이면 초록 안내 */
+      var el = grp() == 7;
       var act = document.querySelector(".infoArea .productAction");
+      var o1 = document.getElementById("dk-nobd"), o2 = document.getElementById("dk-nobd2");
+      if (o1 && o1.getAttribute("data-el") !== String(el)) { o1.remove(); if (o2) o2.remove(); }
       if (act && !document.getElementById("dk-nobd")) {
         var d = document.createElement("div"); d.id = "dk-nobd";
         d.style.cssText = "margin:0 0 10px;padding:10px 14px;border-radius:10px;background:#fff4f2;border:1px solid #ffd0c7;font-size:13.5px;color:#c0392b;line-height:1.5";
+        d.setAttribute("data-el", String(el));
         d.innerHTML = "📦 <b>합배송 불가 상품이에요</b><span style='display:block;font-size:12px;color:#a45a4f'>거래처에서 따로 보내는 상품이라 다른 상품과 함께 배송되지 않아요 · 배송비 3,500원이 따로 붙고 5만원 이상 무료배송에 포함되지 않아요</span>";
+        if (el) { d.style.background = "#eefbf2"; d.style.borderColor = "#bfe8cc"; d.style.color = "#1a7f37"; d.innerHTML = "🏡 <b>엘리프회원은 합배송 가능해요</b><span style='display:block;font-size:12px;color:#5a8f6a'>다꾸키즈가 받아서 다른 상품과 같이 전달해 드려요</span>"; }
         act.parentNode.insertBefore(d, act);
       }
       var n = 0, t = setInterval(function(){
@@ -2271,18 +2277,19 @@
           var p2 = document.createElement("div"); p2.id = "dk-nobd2";
           p2.style.cssText = "margin:16px auto 0;max-width:420px;padding:12px 16px;border-radius:12px;background:#fff4f2;border:1px solid #ffd0c7;font-size:14px;color:#c0392b;line-height:1.55;text-align:center";
           p2.innerHTML = "<b>📦 합배송 불가</b><br>이 상품은 거래처에서 따로 보내요. 다른 상품과 같이 주문해도 따로 배송되고, 배송비 3,500원이 따로 붙어요.";
+          if (grp() == 7) { p2.style.background = "#eefbf2"; p2.style.borderColor = "#bfe8cc"; p2.style.color = "#1a7f37"; p2.innerHTML = "<b>🏡 엘리프회원은 합배송 가능</b><br>다꾸키즈가 받아서 다른 상품과 같이 전달해 드려요."; }
           box.appendChild(p2);
         }
         if (document.getElementById("dk-nobd2") || ++n > 20) clearInterval(t);
       }, 500);
     }
     var key = "dk_nobd71";
-    try { var c = JSON.parse(sessionStorage.getItem(key) || "null"); if (c && Date.now() - c.t < 1800000) { if (c.l.indexOf(+no) >= 0) show(); return; } } catch(e){}
+    try { var c = JSON.parse(sessionStorage.getItem(key) || "null"); if (c && Date.now() - c.t < 1800000) { if (c.l.indexOf(+no) >= 0) { show(); setTimeout(show, 2500); setTimeout(show, 6000); } return; } } catch(e){}
     fetch("https://dagguu.cafe24api.com/api/v2/products?category=71&limit=100&fields=product_no", { headers: { "X-Cafe24-Client-Id": CID } })
       .then(function(r){ return r.json(); }).then(function(j){
         var l = (j.products || []).map(function(x){ return x.product_no; });
         try { sessionStorage.setItem(key, JSON.stringify({ t: Date.now(), l: l })); } catch(e){}
-        if (l.indexOf(+no) >= 0) show();
+        if (l.indexOf(+no) >= 0) { show(); setTimeout(show, 2500); setTimeout(show, 6000); }
       }).catch(function(){});
   }
   function shipFix(){
