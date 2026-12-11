@@ -13,7 +13,7 @@
   var S = [["베베","12M","70",65,75,9],["3호","XS","80",75,85,12],["5호","S","90",85,95,14],["7호","M","100",95,105,17],["9호","L","110",105,115,20],["11호","XL","120",115,125,24],["13호","JS","130",125,135,29],["15호","JM","140",135,145,35],["17호","JL","150",145,155,42]];
   var AVG = { b: [50,76,87,96,103,110,116,122,128,133,139,145,151], g: [49,74,86,95,102,109,115,121,127,133,139,145,151] };
   var R = { 1: [1, 0], 4: [2, 0], 2: [3, 0], 3: [5, 0], 5: [1, 0], 6: [1, 0], 7: [1, 0] };  /* 7 엘리프회원(2026-12-11) */  /* 2026-11-14 시온님: 기본 1·다꾸 2·VIP 3·VVIP 5% (모나마켓과 같게, 금액 조건 없음) */
-  var GP = { 5: 0.7647, 6: 0.8235, 7: 0.8824 };  /* 7 엘리프회원 = 도매가 1.5배(2026-12-12 시온님) */
+  var GP = { 5: 0.7647, 6: 0.8235, 7: 0.9 };  /* 7 엘리프회원 = 판매가 10% 할인(2026-12-12 시온님) */
   function won(n){ return String(n).replace(/(?=(?:[0-9]{3})+$)(?!^)/g, ",") + "원"; }
   function esc(s){ return String(s || "").replace(/[&<>"']/g, ""); }
   function kids(){
@@ -609,7 +609,7 @@
         b.style.left = (big ? 12 + k * 58 : 8 + k * 42) + "px"; th.appendChild(b);
       }
       /* 2026-11-20 시온님 "다꾸회원·VIP·VVIP·지인·가족은 % 딱지도": 가족·지인 = 회원가 할인율, 다꾸·VIP·VVIP = 할인이 없어서 적립률 딱지 */
-      var GT = { 5: ["가족 " + Math.floor((1 - GP[5]) * 100) + "% 할인", ""], 6: ["지인 " + Math.floor((1 - GP[6]) * 100) + "% 할인", ""], 7: ["🏡 엘리프 회원가", ""], 4: ["💎2% 적립", "ye"], 2: ["VIP 3% 적립", "sv"], 3: ["VVIP 5% 적립", "sv"] }[grp()];
+      var GT = { 5: ["가족 " + Math.floor((1 - GP[5]) * 100) + "% 할인", ""], 6: ["지인 " + Math.floor((1 - GP[6]) * 100) + "% 할인", ""], 7: ["🏡 엘리프 10% 할인", ""], 4: ["💎2% 적립", "ye"], 2: ["VIP 3% 적립", "sv"], 3: ["VVIP 5% 적립", "sv"] }[grp()];
       function gtag(th, big){ if (!GT || th.querySelector(".dk-gtag")) return; if (getComputedStyle(th).position === "static") th.style.position = "relative";
         var b = document.createElement("span"); b.className = "dk-gtag " + GT[1] + (big ? " big" : ""); b.textContent = GT[0]; th.appendChild(b); }
       [].forEach.call(document.querySelectorAll("ul.prdList > li, .dk-hdbox li, #dk-all li"), function(li){
@@ -2167,11 +2167,57 @@
     var b = ul.querySelector("a[href*='cate_no=52']"); b = b && b.closest("li"); if (!b || b.parentNode !== ul) return;
     var br = document.createElement("li"); br.className = "dk-br"; br.setAttribute("aria-hidden", "true"); ul.insertBefore(br, b);
   }
+
+  /* ㉓ PC 상단 메뉴 펼침 판(2026-12-12 시온님이 모나마켓 메뉴 보여주며 "너무 똑같지는 않게, 저런 식으로 볼 수 있게"):
+     분류 메뉴에 마우스를 올리면 머리글 아래로 '브랜드 + 종류별 세부 검색어' 카드 판이 펼쳐짐. 여아·남아처럼 자체 펼침(.dk-sub)이 있는 칸은 그대로. */
+  var MEGA = [
+    ["🧥", "아우터", 24, ["패딩", "점퍼", "가디건", "집업", "조끼", "코트", "후리스", "바람막이"]],
+    ["👕", "상의", 25, ["티셔츠", "맨투맨", "후드", "니트", "폴라", "블라우스", "셔츠", "베스트"]],
+    ["👖", "하의", 27, ["팬츠", "조거", "레깅스", "데님", "스커트", "기모", "멜빵"]],
+    ["👗", "원피스", 26, ["원피스", "점프수트", "슈트"]],
+    ["🧸", "세트", 70, ["상하세트", "셋업", "실내복", "내복", "잠옷"]],
+    ["🧦", "잡화", 28, ["양말", "모자", "장갑", "목도리", "머플러", "헤어", "신발", "가방"]],
+    ["👶", "나이·성별", 0, [["BABY 0~2세", 52], ["KIDS 3세~", 53], ["여아", 50], ["남아", 51], ["MOM", 23]]],
+    ["💰", "가격·배송", 0, [["1만원대", 72], ["2만원대", 73], ["3만원대", 74], ["🤝공구", 75], ["⚡바로배송", 76], ["🚚무료배송", 56]]]
+  ];
+  var MEGA_CATS = /cate_no=(23|24|25|26|27|28|52|53|70)(&|$)/;
+  function megaMenu(){
+    if (window.innerWidth < 1025 || document.getElementById("dk-mega")) return;
+    var ul = document.querySelector(".top_category>ul"), hd = document.getElementById("header");
+    if (!ul || !hd) return;
+    var css = document.createElement("style");
+    css.textContent = "#dk-mega{position:absolute;left:0;right:0;top:100%;z-index:1001;background:#fff;border-top:1px solid #eee;box-shadow:0 18px 30px rgba(30,10,60,.10);display:none}#dk-mega.on{display:block}" +
+      "#dk-mega .in{max-width:1240px;margin:0 auto;padding:18px 24px 22px;display:grid;grid-template-columns:repeat(4,1fr);gap:12px}" +
+      "#dk-mega .cd{border-radius:14px;background:#fbf9ff;padding:14px 16px 12px;border:1px solid #efe9fb}#dk-mega .cd.br{grid-column:1/-1;background:#fff;border-style:dashed}" +
+      "#dk-mega .cd>a{display:flex;align-items:center;gap:6px;font-size:15px;font-weight:700;color:#3b2a7a;text-decoration:none;margin-bottom:9px}#dk-mega .cd>a i{font-style:normal}#dk-mega .cd>a em{font-style:normal;font-size:12px;font-weight:400;color:#aaa;margin-left:auto}" +
+      "#dk-mega .ch{display:flex;flex-wrap:wrap;gap:6px}#dk-mega .ch a{font-size:12.5px;color:#555;text-decoration:none;background:#fff;border:1px solid #e6e0f3;border-radius:999px;padding:4px 10px;line-height:1.3}#dk-mega .ch a:hover{border-color:#6a3fc8;color:#6a3fc8}";
+    document.head.appendChild(css);
+    var q = function(w){ return "/product/search.html?keyword=" + encodeURIComponent(w); };
+    var cards = MEGA.map(function(m){
+      var head = m[2] ? "<a href='/product/list.html?cate_no=" + m[2] + "'><i>" + m[0] + "</i>" + m[1] + "<em>전체 ›</em></a>" : "<a href='javascript:void(0)' style='cursor:default'><i>" + m[0] + "</i>" + m[1] + "</a>";
+      return "<div class='cd'>" + head + "<div class='ch'>" + m[3].map(function(x){ return typeof x === "string" ? "<a href='" + q(x) + "'>" + x + "</a>" : "<a href='/product/list.html?cate_no=" + x[1] + "'>" + x[0] + "</a>"; }).join("") + "</div></div>";
+    }).join("");
+    var pn = document.createElement("div"); pn.id = "dk-mega";
+    pn.innerHTML = "<div class='in'><div class='cd br'><a href='/product/brand_size.html'><i>🔎</i>브랜드별 보기<em>사이즈표 · 전체 브랜드 ›</em></a><div class='ch' data-br></div></div>" + cards + "</div>";
+    if (getComputedStyle(hd).position === "static") hd.style.position = "relative";
+    hd.appendChild(pn);
+    fetch("https://www.dagguu.com/kids/brand_size.json").then(function(r){ return r.json(); }).then(function(j){
+      var bs = (j.brands || []).filter(function(b){ return b.cnt >= 5; }).slice(0, 28);
+      var box = pn.querySelector("[data-br]"); if (!box) return;
+      box.innerHTML = bs.map(function(b){ return "<a href='" + (b.cate ? "/product/list.html?cate_no=" + b.cate : q(b.n)) + "'>" + b.n + "</a>"; }).join("");
+    }).catch(function(){});
+    var t = 0, show = function(){ clearTimeout(t); pn.classList.add("on"); }, hide = function(){ clearTimeout(t); t = setTimeout(function(){ pn.classList.remove("on"); }, 180); };
+    [].forEach.call(ul.children, function(li){
+      var a = li.querySelector("a"); if (!a || li.querySelector(".dk-sub")) { li.addEventListener("mouseenter", hide); return; }
+      if (MEGA_CATS.test(a.getAttribute("href") || "")) { li.addEventListener("mouseenter", show); li.addEventListener("mouseleave", hide); } else li.addEventListener("mouseenter", hide);
+    });
+    pn.addEventListener("mouseenter", show); pn.addEventListener("mouseleave", hide);
+  }
   function menuFix(){
     var a = document.querySelectorAll("#header a[href*='cate_no=54'], .dk-mnav a[href*='cate_no=54'], [data-ez-module^='menu-side'] a[href*='cate_no=54'], #aside a[href*='cate_no=54']"), i, w, n;
     for (i = 0; i < a.length; i++) { w = document.createTreeWalker(a[i], NodeFilter.SHOW_TEXT, null); while ((n = w.nextNode())) { if (n.nodeValue.indexOf("신상품") >= 0) n.nodeValue = n.nodeValue.replace(/💜?신상품💜?/, "⏰타임특가"); } }
     if (location.search.indexOf("cate_no=54") >= 0) { var hs = document.querySelectorAll(".xans-product-headcategory h2, .xans-product-headcategory h3, .titleArea h2, .title h2"); for (i = 0; i < hs.length; i++) if (hs[i].textContent.indexOf("신상품") >= 0 && !hs[i].children.length) hs[i].textContent = "⏰타임특가"; }
-    setTimeout(pcMenu2, 50);
+    setTimeout(pcMenu2, 50); setTimeout(function(){ try { megaMenu(); } catch(e){} }, 400);
     /* 스킨 홈의 휴대폰 글자 메뉴(1+1 칸이 data-dkm 으로 막혀 있음)에도 새 메뉴를 선물하기 뒤에 넣음(2026-12-12) */
     var nv = document.querySelectorAll(".dk-mnav");
     for (i = 0; i < nv.length; i++) {
