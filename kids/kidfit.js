@@ -2164,7 +2164,7 @@
     var ul = document.querySelector(".top_category>ul"); if (!ul) return;
     if (!document.getElementById("dk-pc2")) { var st = document.createElement("style"); st.id = "dk-pc2"; st.textContent = "@media(min-width:1025px){html body #header .inner .top_nav_box .top_category>ul,html body #header .top_category>ul{flex-wrap:wrap!important;justify-content:center;row-gap:0;overflow:visible!important}html body #header .top_category>ul>li.dk-br{flex-basis:100%!important;width:100%!important;height:0!important;padding:0!important;margin:0!important;border:0!important;overflow:hidden}html body #header .top_category>ul>li>a{line-height:44px!important;padding-top:0!important;padding-bottom:0!important;font-size:14px!important}html body #header .top_category>ul>li{margin:0 8px!important;padding:0!important}}"; document.head.appendChild(st); }
     if (ul.querySelector("li.dk-br")) return;
-    var b = ul.querySelector("a[href*='cate_no=52']"); b = b && b.closest("li"); if (!b || b.parentNode !== ul) return;
+    var b = ul.querySelector("li.dk-brli") || (ul.querySelector("a[href*='cate_no=52']") || {closest:function(){return null}}).closest("li"); if (!b || b.parentNode !== ul) return;
     var br = document.createElement("li"); br.className = "dk-br"; br.setAttribute("aria-hidden", "true"); ul.insertBefore(br, b);
   }
 
@@ -2185,33 +2185,41 @@
     if (window.innerWidth < 1025 || document.getElementById("dk-mega")) return;
     var ul = document.querySelector(".top_category>ul"), hd = document.getElementById("header");
     if (!ul || !hd) return;
+    /* 2026-12-12 00:58 시온님 "브랜드는 브랜드 상단메뉴를 만들고 거기를 롤오버했을 때 브랜드가 나오게": 아랫줄 맨 앞에 🏷️브랜드 칸 */
+    var bb = ul.querySelector("a[href*='cate_no=52']"); bb = bb && bb.closest("li");
+    if (bb && !ul.querySelector("li.dk-brli")) { var bl = bb.cloneNode(true); bl.className = (bl.className || "") + " dk-brli"; var sub = bl.querySelectorAll("ul, .sub, .depth2, .dk-sub"); for (var k = 0; k < sub.length; k++) sub[k].remove(); var ba = bl.querySelector("a"); ba.href = "/product/brand_size.html"; ba.textContent = "🏷️브랜드"; ba.style.color = "#6a3fc8"; ba.style.fontWeight = "700"; ul.insertBefore(bl, bb); }
     var css = document.createElement("style");
     css.textContent = "#dk-mega{position:absolute;left:0;right:0;top:100%;z-index:1001;background:#fff;border-top:1px solid #eee;box-shadow:0 18px 30px rgba(30,10,60,.10);display:none}#dk-mega.on{display:block}" +
-      "#dk-mega .in{max-width:1240px;margin:0 auto;padding:18px 24px 22px;display:grid;grid-template-columns:repeat(4,1fr);gap:12px}" +
-      "#dk-mega .cd{border-radius:14px;background:#fbf9ff;padding:14px 16px 12px;border:1px solid #efe9fb}#dk-mega .cd.br{grid-column:1/-1;background:#fff;border-style:dashed}" +
+      "#dk-mega .in{max-width:1240px;margin:0 auto;padding:18px 24px 22px}#dk-mega .gr{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}" +
+      "#dk-mega .cd{border-radius:14px;background:#fbf9ff;padding:14px 16px 12px;border:1px solid #efe9fb}#dk-mega .cd.on{border-color:#6a3fc8;box-shadow:0 0 0 2px #efe6ff inset}" +
       "#dk-mega .cd>a{display:flex;align-items:center;gap:6px;font-size:15px;font-weight:700;color:#3b2a7a;text-decoration:none;margin-bottom:9px}#dk-mega .cd>a i{font-style:normal}#dk-mega .cd>a em{font-style:normal;font-size:12px;font-weight:400;color:#aaa;margin-left:auto}" +
-      "#dk-mega .ch{display:flex;flex-wrap:wrap;gap:6px}#dk-mega .ch a{font-size:12.5px;color:#555;text-decoration:none;background:#fff;border:1px solid #e6e0f3;border-radius:999px;padding:4px 10px;line-height:1.3}#dk-mega .ch a:hover{border-color:#6a3fc8;color:#6a3fc8}";
+      "#dk-mega .ch{display:flex;flex-wrap:wrap;gap:6px}#dk-mega .ch a{font-size:12.5px;color:#555;text-decoration:none;background:#fff;border:1px solid #e6e0f3;border-radius:999px;padding:4px 10px;line-height:1.3}#dk-mega .ch a:hover{border-color:#6a3fc8;color:#6a3fc8}" +
+      "#dk-mega .bw{border-radius:14px;border:1px solid #efe9fb;background:#fbf9ff;padding:14px 16px}#dk-mega .bw .bt{display:flex;align-items:center;justify-content:space-between;font-size:15px;font-weight:700;color:#3b2a7a;margin-bottom:10px}#dk-mega .bw .bt a{font-size:12px;font-weight:400;color:#999;text-decoration:none}" +
+      "#dk-mega .bl{display:flex;flex-wrap:wrap;gap:4px 16px}#dk-mega .bl a{font-size:13px;color:#444;text-decoration:none;line-height:2}#dk-mega .bl a:hover{color:#6a3fc8;text-decoration:underline}#dk-mega .bl a small{color:#bbb;font-size:11px;margin-left:2px}";
     document.head.appendChild(css);
     var q = function(w){ return "/product/search.html?keyword=" + encodeURIComponent(w); };
     var cards = MEGA.map(function(m){
       var head = m[2] ? "<a href='/product/list.html?cate_no=" + m[2] + "'><i>" + m[0] + "</i>" + m[1] + "<em>전체 ›</em></a>" : "<a href='javascript:void(0)' style='cursor:default'><i>" + m[0] + "</i>" + m[1] + "</a>";
-      return "<div class='cd'>" + head + "<div class='ch'>" + m[3].map(function(x){ return typeof x === "string" ? "<a href='" + q(x) + "'>" + x + "</a>" : "<a href='/product/list.html?cate_no=" + x[1] + "'>" + x[0] + "</a>"; }).join("") + "</div></div>";
+      return "<div class='cd' data-c='" + (m[2] || "") + "'>" + head + "<div class='ch'>" + m[3].map(function(x){ return typeof x === "string" ? "<a href='" + q(x) + "'>" + x + "</a>" : "<a href='/product/list.html?cate_no=" + x[1] + "'>" + x[0] + "</a>"; }).join("") + "</div></div>";
     }).join("");
     var pn = document.createElement("div"); pn.id = "dk-mega";
-    pn.innerHTML = "<div class='in'><div class='cd br'><a href='/product/brand_size.html'><i>🔎</i>브랜드별 보기<em>사이즈표 · 전체 브랜드 ›</em></a><div class='ch' data-br></div></div>" + cards + "</div>";
+    pn.innerHTML = "<div class='in'><div class='bw' data-p='br' style='display:none'><div class='bt'>🏷️ 브랜드 <a href='/product/brand_size.html'>브랜드별 사이즈표 ›</a></div><div class='bl'></div></div><div class='gr' data-p='cat'>" + cards + "</div></div>";
     if (getComputedStyle(hd).position === "static") hd.style.position = "relative";
     hd.appendChild(pn);
     fetch("https://www.dagguu.com/kids/brand_size.json").then(function(r){ return r.json(); }).then(function(j){
-      var bs = (j.brands || []).filter(function(b){ return b.cnt >= 5; }).slice(0, 28);
-      var box = pn.querySelector("[data-br]"); if (!box) return;
-      box.innerHTML = bs.map(function(b){ return "<a href='" + (b.cate ? "/product/list.html?cate_no=" + b.cate : q(b.n)) + "'>" + b.n + "</a>"; }).join("");
+      var bs = (j.brands || []).filter(function(b){ return b.n && b.cnt >= 1; }).sort(function(a, b){ return a.n.localeCompare(b.n, "ko"); });
+      pn.querySelector(".bl").innerHTML = bs.map(function(b){ return "<a href='" + (b.cate ? "/product/list.html?cate_no=" + b.cate : q(b.n)) + "'>" + b.n + "</a>"; }).join("");
     }).catch(function(){});
-    var t = 0, show = function(){ clearTimeout(t); pn.classList.add("on"); }, hide = function(){ clearTimeout(t); t = setTimeout(function(){ pn.classList.remove("on"); }, 180); };
+    var t = 0, hide = function(){ clearTimeout(t); t = setTimeout(function(){ pn.classList.remove("on"); }, 180); };
+    var show = function(mode, cat){ clearTimeout(t); pn.querySelector("[data-p=br]").style.display = mode === "br" ? "" : "none"; pn.querySelector("[data-p=cat]").style.display = mode === "br" ? "none" : ""; [].forEach.call(pn.querySelectorAll(".cd"), function(c){ c.classList.toggle("on", !!cat && c.getAttribute("data-c") === cat); }); pn.classList.add("on"); };
     [].forEach.call(ul.children, function(li){
-      var a = li.querySelector("a"); if (!a || li.querySelector(".dk-sub")) { li.addEventListener("mouseenter", hide); return; }
-      if (MEGA_CATS.test(a.getAttribute("href") || "")) { li.addEventListener("mouseenter", show); li.addEventListener("mouseleave", hide); } else li.addEventListener("mouseenter", hide);
+      var a = li.querySelector("a"), h = a ? a.getAttribute("href") || "" : "";
+      if (li.classList.contains("dk-brli")) { li.addEventListener("mouseenter", function(){ show("br"); }); li.addEventListener("mouseleave", hide); return; }
+      if (!a || li.querySelector(".dk-sub")) { li.addEventListener("mouseenter", hide); return; }
+      var m = h.match(MEGA_CATS);
+      if (m) { li.addEventListener("mouseenter", function(){ show("cat", m[1]); }); li.addEventListener("mouseleave", hide); } else li.addEventListener("mouseenter", hide);
     });
-    pn.addEventListener("mouseenter", show); pn.addEventListener("mouseleave", hide);
+    pn.addEventListener("mouseenter", function(){ clearTimeout(t); }); pn.addEventListener("mouseleave", hide);
   }
   function menuFix(){
     var a = document.querySelectorAll("#header a[href*='cate_no=54'], .dk-mnav a[href*='cate_no=54'], [data-ez-module^='menu-side'] a[href*='cate_no=54'], #aside a[href*='cate_no=54']"), i, w, n;
