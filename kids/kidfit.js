@@ -2230,6 +2230,29 @@
   }
 
   // 상품 상세 '평균 배송 기간' 글자 바꾸기(2026-11-15 시온님: 일부 상품 바로 배송 → 3~7일, 공구 상품 → 전체 상품). 스킨 detail.html 을 고치면 지워도 됨.
+  /* 2026-12-11 시온님 "바배 써있는 상품은 배송예정일을 1~3일로": 상품명에 [바배 가 있으면 구매 버튼 위 안내 + 배송 안내 칸 평균 기간을 1~3일 한 줄로 */
+  function baeNote(){
+    var h = document.querySelector(".infoArea .headingArea h1, .infoArea .headingArea h2"); if (!h || !/바배/.test(h.textContent)) return;
+    var act = document.querySelector(".infoArea .productAction");
+    if (act && !document.getElementById("dk-bae")) {
+      var d = document.createElement("div"); d.id = "dk-bae";
+      d.style.cssText = "margin:0 0 10px;padding:10px 14px;border-radius:10px;background:#eefbf2;border:1px solid #bfe8cc;font-size:13.5px;color:#1a7f37;line-height:1.5";
+      d.innerHTML = "🚚 <b>바로배송 상품이에요</b> · 배송예정일 <b>주문 후 1~3일</b><span style='display:block;font-size:12px;color:#5a8f6a'>주말·공휴일은 빼고 세어요 · 재고가 바로 있는 상품이에요</span>";
+      act.parentNode.insertBefore(d, act);
+    }
+    var n = 0, t = setInterval(function(){
+      var box = document.getElementById("dk-ship");
+      if (box && !box.getAttribute("data-bae")) {
+        var blk = [].filter.call(box.querySelectorAll("div"), function(x){ return /^\s*평균 배송 기간\s*$/.test(x.textContent); })[0];
+        var wrap = blk && blk.parentNode;
+        if (wrap) {
+          box.setAttribute("data-bae", "1");
+          wrap.innerHTML = "<div style='font-size:15px;font-weight:800;color:#1a7f37'>배송예정일</div><div style='display:flex;justify-content:space-between;align-items:center;max-width:340px;margin:10px auto 0;padding:12px 18px;background:#fff;border:1px solid #bfe8cc;border-radius:12px'><span style='font-size:15px;font-weight:700;color:#555'>바로배송 상품</span><span style='font-size:20px;font-weight:900;color:#1a7f37'>1~3일</span></div><div style='margin-top:8px;font-size:13px;color:#777'>주문 후 1~3일 안에 받아요 (주말·공휴일 제외).</div>";
+        }
+      }
+      if ((box && box.getAttribute("data-bae")) || ++n > 20) clearInterval(t);
+    }, 500);
+  }
   function shipFix(){
     var n = 0, t = setInterval(function(){
       var box = document.getElementById("dk-ship");
@@ -2837,7 +2860,7 @@
   // 주문서 사은품(콘양말 등): 고를 수 있는 사은품이 1개뿐이면 자동으로 골라 둠(2026-11-26 시온님 "사은품으로 콘요술양말이 안떠")
   function giftDelayNote(g){ if (document.getElementById("dk-giftnote") || !/요술양말/.test(g.innerText || "")) return; var d = document.createElement("div"); d.id = "dk-giftnote"; d.style.cssText = "margin:10px 0;padding:12px 14px;border-radius:10px;background:#fff7e0;border:1px solid #f5d27a;color:#5a4300;font-size:13px;line-height:1.6;text-align:left"; d.innerHTML = '<b>🧦 사은품 콘 요술양말 안내</b><br>사은품을 선택하시면 양말을 따로 챙겨 함께 보내 드리느라 <b>배송이 조금 늦어질 수 있어요.</b><br><span style="color:#8a6d1f">색상은 랜덤으로 보내 드려요.</span>'; var at = g.querySelector(".ec-base-table, table, ul") || g.firstElementChild; if (at && at.parentNode) at.parentNode.insertBefore(d, at); else g.insertBefore(d, g.firstChild); }
   function giftAutoPick(){ var t = 0; var iv = setInterval(function(){ t++; var g = document.getElementById("ec-shop-gift_orderform"); if (g) { var rs = g.querySelectorAll('input[name="sel_product[]"]'); if (rs.length === 1 && !rs[0].checked && !rs[0].disabled) { rs[0].click(); if (!rs[0].checked) { rs[0].checked = true; try { rs[0].dispatchEvent(new Event("change", { bubbles: true })); } catch(e){} } } if (rs.length) { clearInterval(iv); giftDelayNote(g); } } if (t > 30) clearInterval(iv); }, 500); }
-  function run(){ if (window.DK_GIFT_ONLY) { try { giftKit(); } catch(e){} try { if (location.pathname.indexOf("/order/orderform") === 0 && !window.__dkGAP) { window.__dkGAP = 1; giftAutoPick(); } } catch(e){} return; } try { document.documentElement.classList.add("dk-ok"); } catch(e){} try { tidy(); } catch(e){} try { optLayerFix(); } catch(e){} try { bestBadge(); } catch(e){} try { rankNo(); } catch(e){} try { nsTimer(); } catch(e){} try { nsRateWatch(); } catch(e){} try { mnavMerge(); } catch(e){} try { kakaoFab(); } catch(e){} try { if (document.getElementById("orderFixArea")) shipFix(); } catch(e){} try { hotBubble(); } catch(e){} try { menuFix(); } catch(e){} try { coupleMenu(); } catch(e){} try { boyMenu(); } catch(e){} try { mileFix(); } catch(e){} try { inv1000(); } catch(e){} try { coffeeFix(); } catch(e){} try { giftKit(); } catch(e){} try { xmasMenuOff(); } catch(e){} try { bmStyle(); } catch(e){} try { laFont(); } catch(e){} try { tongFix(); } catch(e){} try { ageSel(); } catch(e){} loginFix(); homeBM(); try{ join10(); }catch(e){} kwAlways(); try{ xmasPage(); }catch(e){} try{ couplePage(); }catch(e){} try{ inviteTop(); }catch(e){} infList(); homeVideos(); homeInf(); searchSug(); consentNote(); cpPage(); cpList(); pcCss(); mypage(); try{ myTop(); }catch(e){} try{ myExp(); }catch(e){} try{ inviteTop(); }catch(e){} cartBox(); cpCart(); if (document.getElementById("orderFixArea")) { try { xmasNote(); } catch(e){} try { conNote(); } catch(e){} try { reviewBadge(); } catch(e){} try { sizeTbl(); } catch(e){} try { setTimeout(modelSpec, 1500); } catch(e){} try { coordiTags(); } catch(e){} try { coordiSet(); } catch(e){} try { addPrdLabel(); } catch(e){} lowest(); cpDetail(); recLine(); bubble(); shipBar(); if (momSet !== null) similar(); } }
+  function run(){ if (window.DK_GIFT_ONLY) { try { giftKit(); } catch(e){} try { if (location.pathname.indexOf("/order/orderform") === 0 && !window.__dkGAP) { window.__dkGAP = 1; giftAutoPick(); } } catch(e){} return; } try { document.documentElement.classList.add("dk-ok"); } catch(e){} try { tidy(); } catch(e){} try { optLayerFix(); } catch(e){} try { bestBadge(); } catch(e){} try { rankNo(); } catch(e){} try { nsTimer(); } catch(e){} try { nsRateWatch(); } catch(e){} try { mnavMerge(); } catch(e){} try { kakaoFab(); } catch(e){} try { if (document.getElementById("orderFixArea")) shipFix(); } catch(e){} try { hotBubble(); } catch(e){} try { menuFix(); } catch(e){} try { coupleMenu(); } catch(e){} try { boyMenu(); } catch(e){} try { mileFix(); } catch(e){} try { inv1000(); } catch(e){} try { coffeeFix(); } catch(e){} try { giftKit(); } catch(e){} try { xmasMenuOff(); } catch(e){} try { bmStyle(); } catch(e){} try { laFont(); } catch(e){} try { tongFix(); } catch(e){} try { ageSel(); } catch(e){} loginFix(); homeBM(); try{ join10(); }catch(e){} kwAlways(); try{ xmasPage(); }catch(e){} try{ couplePage(); }catch(e){} try{ inviteTop(); }catch(e){} infList(); homeVideos(); homeInf(); searchSug(); consentNote(); cpPage(); cpList(); pcCss(); mypage(); try{ myTop(); }catch(e){} try{ myExp(); }catch(e){} try{ inviteTop(); }catch(e){} cartBox(); cpCart(); if (document.getElementById("orderFixArea")) { try { xmasNote(); } catch(e){} try { conNote(); } catch(e){} try { reviewBadge(); } catch(e){} try { baeNote(); } catch(e){} try { sizeTbl(); } catch(e){} try { setTimeout(modelSpec, 1500); } catch(e){} try { coordiTags(); } catch(e){} try { coordiSet(); } catch(e){} try { addPrdLabel(); } catch(e){} lowest(); cpDetail(); recLine(); bubble(); shipBar(); if (momSet !== null) similar(); } }
   if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", run); else run();
   setTimeout(run, 1200); setTimeout(run, 3000);
   document.addEventListener("change", function(e){ if (e.target && e.target.tagName === "SELECT") { setTimeout(recLine, 700); setTimeout(recLine, 1800); } }, true);
