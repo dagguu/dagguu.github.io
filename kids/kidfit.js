@@ -2162,7 +2162,7 @@
   /* PC 상단 메뉴 두 줄(2026-12-12 시온님 "상단메뉴가 너무 기니까 2단으로"): 윗줄 기획 메뉴, 아랫줄 분류(BABY부터) */
   function pcMenu2(){
     var ul = document.querySelector(".top_category>ul"); if (!ul) return;
-    if (!document.getElementById("dk-pc2")) { var st = document.createElement("style"); st.id = "dk-pc2"; st.textContent = "@media(min-width:1025px){.top_category>ul{flex-wrap:wrap!important;justify-content:center;row-gap:2px}.top_category>ul>li.dk-br{flex-basis:100%;height:0;padding:0!important;margin:0!important;border:0!important;overflow:hidden}.top_category>ul>li>a{padding-top:8px!important;padding-bottom:8px!important}}"; document.head.appendChild(st); }
+    if (!document.getElementById("dk-pc2")) { var st = document.createElement("style"); st.id = "dk-pc2"; st.textContent = "@media(min-width:1025px){html body #header .inner .top_nav_box .top_category>ul,html body #header .top_category>ul{flex-wrap:wrap!important;justify-content:center;row-gap:0;overflow:visible!important}html body #header .top_category>ul>li.dk-br{flex-basis:100%!important;width:100%!important;height:0!important;padding:0!important;margin:0!important;border:0!important;overflow:hidden}html body #header .top_category>ul>li>a{line-height:44px!important;padding-top:0!important;padding-bottom:0!important}}"; document.head.appendChild(st); }
     if (ul.querySelector("li.dk-br")) return;
     var b = ul.querySelector("a[href*='cate_no=52']"); b = b && b.closest("li"); if (!b || b.parentNode !== ul) return;
     var br = document.createElement("li"); br.className = "dk-br"; br.setAttribute("aria-hidden", "true"); ul.insertBefore(br, b);
