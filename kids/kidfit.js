@@ -2162,7 +2162,7 @@
   /* PC 상단 메뉴 두 줄(2026-12-12 시온님 "상단메뉴가 너무 기니까 2단으로"): 윗줄 기획 메뉴, 아랫줄 분류(BABY부터) */
   function pcMenu2(){
     var ul = document.querySelector(".top_category>ul"); if (!ul) return;
-    if (!document.getElementById("dk-pc2")) { var st = document.createElement("style"); st.id = "dk-pc2"; st.textContent = "@media(min-width:1025px){html body #header .inner .top_nav_box .top_category>ul,html body #header .top_category>ul{flex-wrap:wrap!important;justify-content:center;row-gap:0;overflow:visible!important}html body #header .top_category>ul>li.dk-br{flex-basis:100%!important;width:100%!important;height:0!important;padding:0!important;margin:0!important;border:0!important;overflow:hidden}html body #header .top_category>ul>li>a{line-height:44px!important;padding-top:0!important;padding-bottom:0!important;font-size:14px!important}html body #header .top_category>ul>li{margin:0 8px!important;padding:0!important}}"; document.head.appendChild(st); }
+    if (!document.getElementById("dk-pc2")) { var st = document.createElement("style"); st.id = "dk-pc2"; st.textContent = "@media(min-width:1025px){html body #header .inner .top_nav_box .top_category>ul,html body #header .top_category>ul{flex-wrap:wrap!important;justify-content:center;row-gap:0;overflow:visible!important}html body #header .top_category>ul>li.dk-br{flex-basis:100%!important;width:100%!important;height:0!important;padding:0!important;margin:0!important;border:0!important;overflow:hidden}html body #header .top_category{height:auto!important}html body #header .top_category>ul{height:auto!important;min-height:0!important;align-content:flex-start!important}html body #header .top_category>ul>li{height:40px!important}html body #header .top_category>ul>li>a{line-height:40px!important;padding-top:0!important;padding-bottom:0!important;font-size:13.5px!important}html body #header .top_category>ul>li{margin:0 6px!important;padding:0!important}}"; document.head.appendChild(st); }
     if (ul.querySelector("li.dk-br")) return;
     var b = ul.querySelector("li.dk-brli") || (ul.querySelector("a[href*='cate_no=52']") || {closest:function(){return null}}).closest("li"); if (!b || b.parentNode !== ul) return;
     var br = document.createElement("li"); br.className = "dk-br"; br.setAttribute("aria-hidden", "true"); ul.insertBefore(br, b);
@@ -2181,6 +2181,7 @@
     ["💰", "가격·배송", 0, [["1만원 이하", 77], ["1만원대", 72], ["2만원대", 73], ["3만원대", 74], ["🤝공구", 75], ["⚡바로배송", 76], ["🚚무료배송", 56]]]
   ];
   var MEGA_CATS = /cate_no=(23|24|25|26|27|28|52|53|70)(&|$)/;
+  var POP_BR = ["콘", "보니토", "피피", "아오스타", "제니베이직", "데일리베베", "비비드아이", "소이빈", "고유", "라라랜드", "미니로브", "아토메메", "디그린", "니니벨로", "아워", "소예", "바나나제이", "벨라밤비나", "오뜨베베", "마이베베", "린도", "헤이", "화이트스케치북", "엘리몰리", "푸아송", "씨엘드마망", "블랙빈", "하로하로", "레브", "몽베베", "피카부", "히얼아이엠", "라임앤블루", "새로빈", "오잉", "멜론스위치", "상상", "몽젤로", "백프로코튼", "슈르르까", "하이바이베베", "미미언니", "베베나인", "다조아", "더랄라", "누누비엘", "데일리데일리", "로이", "마마미", "도미니코", "파티키즈", "버니베베", "모란", "베베홀릭", "미미상회", "빠빠", "우디베베", "바닐라버니", "앙꼬", "포크칩스", "미소"]; /* 2026-12-12 시온님 '브랜드에 인기브랜드는 보라색 굵게' */
   function megaMenu(){
     if (window.innerWidth < 1025 || document.getElementById("dk-mega")) return;
     var ul = document.querySelector(".top_category>ul"), hd = document.getElementById("header");
@@ -2195,7 +2196,7 @@
       "#dk-mega .cd>a{display:flex;align-items:center;gap:6px;font-size:15px;font-weight:700;color:#3b2a7a;text-decoration:none;margin-bottom:9px}#dk-mega .cd>a i{font-style:normal}#dk-mega .cd>a em{font-style:normal;font-size:12px;font-weight:400;color:#aaa;margin-left:auto}" +
       "#dk-mega .ch{display:flex;flex-wrap:wrap;gap:6px}#dk-mega .ch a{font-size:12.5px;color:#555;text-decoration:none;background:#fff;border:1px solid #e6e0f3;border-radius:999px;padding:4px 10px;line-height:1.3}#dk-mega .ch a:hover{border-color:#6a3fc8;color:#6a3fc8}" +
       "#dk-mega .bw{border-radius:14px;border:1px solid #efe9fb;background:#fbf9ff;padding:14px 16px}#dk-mega .bw .bt{display:flex;align-items:center;justify-content:space-between;font-size:15px;font-weight:700;color:#3b2a7a;margin-bottom:10px}#dk-mega .bw .bt a{font-size:12px;font-weight:400;color:#999;text-decoration:none}" +
-      "#dk-mega .bl{display:flex;flex-wrap:wrap;gap:4px 16px}#dk-mega .bl a{font-size:13px;color:#444;text-decoration:none;line-height:2}#dk-mega .bl a:hover{color:#6a3fc8;text-decoration:underline}#dk-mega .bl a small{color:#bbb;font-size:11px;margin-left:2px}";
+      "#dk-mega .bl{display:flex;flex-wrap:wrap;gap:4px 16px}#dk-mega .bl a{font-size:13px;color:#444;text-decoration:none;line-height:2}#dk-mega .bl a:hover{color:#6a3fc8;text-decoration:underline}#dk-mega .bl a.pop{color:#6a3fc8;font-weight:800}#dk-mega .bl a small{color:#bbb;font-size:11px;margin-left:2px}";
     document.head.appendChild(css);
     var q = function(w){ return "/product/search.html?keyword=" + encodeURIComponent(w); };
     var cards = MEGA.map(function(m){
@@ -2208,7 +2209,7 @@
     hd.appendChild(pn);
     fetch("https://www.dagguu.com/kids/brand_size.json").then(function(r){ return r.json(); }).then(function(j){
       var bs = (j.brands || []).filter(function(b){ return b.n && b.cnt >= 1; }).sort(function(a, b){ return a.n.localeCompare(b.n, "ko"); });
-      pn.querySelector(".bl").innerHTML = bs.map(function(b){ return "<a href='" + (b.cate ? "/product/list.html?cate_no=" + b.cate : q(b.n)) + "'>" + b.n + "</a>"; }).join("");
+      pn.querySelector(".bl").innerHTML = bs.map(function(b){ var pop = POP_BR.indexOf(b.n.replace(/\s/g, "")) >= 0; return "<a" + (pop ? " class='pop'" : "") + " href='" + (b.cate ? "/product/list.html?cate_no=" + b.cate : q(b.n)) + "'>" + b.n + "</a>"; }).join("");
     }).catch(function(){});
     var t = 0, hide = function(){ clearTimeout(t); t = setTimeout(function(){ pn.classList.remove("on"); }, 180); };
     var show = function(mode, cat){ clearTimeout(t); pn.querySelector("[data-p=br]").style.display = mode === "br" ? "" : "none"; pn.querySelector("[data-p=cat]").style.display = mode === "br" ? "none" : ""; [].forEach.call(pn.querySelectorAll(".cd"), function(c){ c.classList.toggle("on", !!cat && c.getAttribute("data-c") === cat); }); pn.classList.add("on"); };
