@@ -1362,7 +1362,7 @@
     var day = new Date(Date.now() + 9 * 3600000).toISOString().slice(0, 10), sfx = bmMobile() ? "m" : "";
     var bn = "<div class='bn'><div class='bnr'>" + BM_BAN.map(function(b, i){ return "<a href='" + b[1] + "'><img src='https://www.dagguu.com/kids/banner/B" + b[0] + sfx + ".jpg?d=" + day + "v2' alt='' " + (i ? "loading='lazy'" : "") + "></a>"; }).join("") + "</div><span class='bnc'>1 / " + BM_BAN.length + "</span></div>";
     var ic = "<div class='ic'>" + BM_ICONS.map(function(x){ return "<a href='" + x[2] + "'><span style='background:" + x[3] + "'>" + x[0] + "</span>" + x[1] + "</a>"; }).join("") + "</div>";
-    sec.innerHTML = bc + bn + ic + "<div class='dl' id='dk-deal'></div>";
+    sec.innerHTML = bc + bn + ic + "<div class='dl' id='dk-solo' style='display:none'></div><div class='dl' id='dk-deal'></div>";
     wrap.insertBefore(sec, wrap.firstChild);
     var r = sec.querySelector(".bnr"), cnt = sec.querySelector(".bnc"), n = BM_BAN.length;
     function cur(){ return Math.round(r.scrollLeft / Math.max(1, r.clientWidth)); }
@@ -1374,6 +1374,29 @@
     var br = sec.querySelector(".ic a[href='#dk-brand']"); if (br) br.onclick = function(e){ e.preventDefault(); bmCat(); var t = document.querySelector("#dk-cat [data-t='b']"); if (t) t.click(); };
     var dk = sec.querySelector("a[href='#dk-deal']"); if (dk) dk.onclick = function(e){ e.preventDefault(); var t = document.getElementById("dk-deal"); if (t) t.scrollIntoView({ behavior: "smooth", block: "start" }); };
     bmDeals(sec.querySelector("#dk-deal"));
+    try { soloBox(sec.querySelector("#dk-solo")); } catch(e){}
+  }
+  /* 2026-12-11 시온님 "홈 상단에는 공구상품이나 단독, 바배 상품을 먼저": 이름에 단독·바배·공구 가 든 판매 중 상품, 최근 등록순 */
+  function soloBox(box){
+    if (!box) return;
+    var H = { headers: { "X-Cafe24-Client-Id": CID } }, seen = {}, all = [];
+    var q = ["단독", "바배", "공구"];
+    Promise.all(q.map(function(w){
+      return fetch("https://dagguu.cafe24api.com/api/v2/products?display=T&selling=T&limit=100&product_name=" + encodeURIComponent(w) + "&fields=product_no,product_name,price,list_image,sold_out", H).then(function(r){ return r.json(); }).catch(function(){ return {}; });
+    })).then(function(rs){
+      rs.forEach(function(j){ (j.products || []).forEach(function(x){
+        if (seen[x.product_no] || x.sold_out === "T" || /사은품/.test(x.product_name)) return;
+        seen[x.product_no] = 1; all.push(x);
+      }); });
+      if (!all.length) return;
+      all.sort(function(a, b){ return b.product_no - a.product_no; });
+      var css = "<style>#dk-solo .sr{display:flex;gap:10px;overflow-x:auto;scrollbar-width:none;padding-bottom:4px}#dk-solo .sr::-webkit-scrollbar{display:none}#dk-solo .sc{flex:0 0 38%;max-width:170px;text-decoration:none;color:#222}#dk-solo .sc .im{position:relative;aspect-ratio:4/5;border-radius:8px;overflow:hidden;background:#f2f2f2}#dk-solo .sc img{width:100%;height:100%;object-fit:cover;object-position:center top;display:block}#dk-solo .sc i{position:absolute;left:6px;top:6px;font-style:normal;background:#e0245e;color:#fff;font-size:11px;font-weight:700;border-radius:4px;padding:3px 6px}#dk-solo .sc .nm{font-size:13px;line-height:1.4;margin-top:6px;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}#dk-solo .sc .pr{font-size:15px;font-weight:800;margin-top:3px}@media(min-width:1025px){#dk-solo .sc{flex-basis:170px}}</style>";
+      box.innerHTML = css + "<div class='hd'><h3>🔥 단독 · 공구 특가</h3></div><div class='sr'>" + all.slice(0, 20).map(function(x){
+        var nm = x.product_name || "", m = nm.match(/^\[([^\]]+)\]\s*/), tag = m ? m[1].replace(/\//g, "·") : (/공구/.test(nm) ? "공구" : "단독");
+        return "<a class='sc' href='/product/detail.html?product_no=" + x.product_no + "'><div class='im'><img src='" + (x.list_image || "") + "' alt='' loading='lazy'><i>" + tag + "</i></div><div class='nm'>" + nm.replace(/^\[[^\]]+\]\s*/, "") + "</div><div class='pr'>" + won(Math.round(parseFloat(x.price) || 0)) + "</div></a>";
+      }).join("") + "</div>";
+      box.style.display = "";
+    });
   }
   var BM_SVG = {
     home: "<svg viewBox='0 0 24 24' fill='none' stroke='currentColor' stroke-width='1.8'><path d='M4 10.5 12 4l8 6.5V20a1 1 0 0 1-1 1h-4.5v-6h-5v6H5a1 1 0 0 1-1-1z'/></svg>",
