@@ -1,5 +1,5 @@
 {
- "at": "2026-12-11 17:19",
+ "at": "2026-12-11 19:52",
  "checkIn": "2026-12-19",
  "stays": {
   "boryeong-lava-poolvilla": {
@@ -606,6 +606,40 @@
     "starRating"
    ]
   },
+  "geoje-ruscello": {
+   "name": "거제도 루셀로펜션",
+   "city": "거제",
+   "auto": [],
+   "pages": 0,
+   "tried": [
+    {
+     "kw": "거제",
+     "region": "거제",
+     "type": "CITY",
+     "pages": 4,
+     "n": 189,
+     "keys": [
+      "totalCount",
+      "page",
+      "size"
+     ],
+     "total": 918
+    }
+   ],
+   "hit": "거제도 루셀로펜션",
+   "hitKeys": [
+    "deepLink",
+    "imageUrl",
+    "itemId",
+    "itemName",
+    "originalPrice",
+    "productUrl",
+    "reviewCount",
+    "reviewScore",
+    "salePrice",
+    "starRating"
+   ]
+  },
   "goseong-072stay": {
    "name": "072스테이",
    "city": "고성",
@@ -751,7 +785,7 @@
       "page",
       "size"
      ],
-     "total": 1668
+     "total": 1669
     }
    ],
    "hit": "경주 늘해랑 풀빌라",
@@ -785,7 +819,7 @@
       "page",
       "size"
      ],
-     "total": 1668
+     "total": 1669
     }
    ],
    "hit": "경주 포에티스풀빌라",
@@ -819,7 +853,7 @@
       "page",
       "size"
      ],
-     "total": 1668
+     "total": 1669
     }
    ],
    "hit": "경주 에스앤비풀빌라",
@@ -853,7 +887,7 @@
       "page",
       "size"
      ],
-     "total": 1668
+     "total": 1669
     }
    ],
    "hit": "토모노야 호텔 & 료칸 경주",
