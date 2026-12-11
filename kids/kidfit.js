@@ -1258,7 +1258,7 @@
     [bmCp("5%", "#7a4fe0", 18), "신상5%", "/product/list.html?cate_no=54", "#f1ecff"],
     [bmCp("BEST", "#ff7a2f", 13), "인기상품", "/product/list.html?cate_no=55", "#fff1e6"]
   ];
-  var BM_BAN = [["1", "/product/list.html?cate_no=55"], ["2", "/product/list.html?cate_no=44"], ["3", "/product/list.html?cate_no=49"], ["4", "/product/list.html?cate_no=47"]];
+  var BM_BAN = [["1", "/product/list.html?cate_no=55"], ["2", "/product/list.html?cate_no=75"], ["3", "/product/list.html?cate_no=76"], ["4", "/product/list.html?cate_no=49"], ["5", "/product/list.html?cate_no=47"]];
   // 2026-11-22 크리스마스 배너(scripts/kids_cards.py XMAS_BAN)는 11/27까지 — 링크도 같은 날짜로
   (function(){ var t = new Date(Date.now() + 9 * 3600e3).toISOString().slice(0, 10);
     if (t <= "2026-11-27") BM_BAN = [["1", "/product/search.html?keyword=" + encodeURIComponent("크리스마스")], ["2", "/product/search.html?keyword=" + encodeURIComponent("크리스마스")], ["3", "/product/list.html?cate_no=66"], ["4", "/product/list.html?cate_no=55"]]; })();
@@ -1498,7 +1498,7 @@
         ? "<a class='ps' href='/product/coffee.html' style='background-image:url(" + PH2 + ")'><i class='s1'>☕ 커피 이벤트</i><i class='s2'>상시 10명</i><span class='tx'><b>@dagguu.kids 태그하고<br>커피 받아가세요</b><small>우리 아이 코디 사진에 태그만 하면 돼요</small></span></a>"
         : "<a class='ps' href='/member/agreement.html' style='background-image:url(" + PH1 + ")'><i class='s1'>🎁 첫 가입 혜택</i><i class='s2'>바로 지급</i><span class='tx'><b>1초 가입하면<br>1만원 쿠폰!</b><small>5만원 이상 주문 시 · 수신 동의하면 적립금 1,000원도</small></span></a>";
       var dd = new Date(Date.now() + 9 * 3600000).toISOString().slice(0, 10).replace(/-/g, "");
-      var bans = BM_BAN.map(function(x){ return "<a class='ps' href='" + x[1] + "' style='background-image:url(https://www.dagguu.com/kids/banner/B" + x[0] + "m.jpg?d=" + dd + "v2)'></a>"; }).join("");
+      var bans = BM_BAN.map(function(x){ return "<a class='ps' href='" + x[1] + "' style='background-image:url(https://www.dagguu.com/kids/banner/B" + x[0] + "m.jpg?d=" + dd + "v3)'></a>"; }).join("");
       /* 12월 다꾸키즈데이(2026-12-01 시온님 "1일부터 7일까지 메인 팝업"): 12/1 기준 회원(가족·지인 제외 38명)에게 1만원 쿠폰(5만원 이상)+적립금 1만원, 12/7까지 사용, 안 쓴 적립금 12/8 회수. 12/8 0시(한국)부터 자동으로 안 보임 */
       var kday = new Date(Date.now() + 9 * 3600000).toISOString().slice(0, 10), dkd = "";
       if (kday >= "2026-12-01" && kday <= "2026-12-07") {
