@@ -1360,7 +1360,7 @@
       ? "<a class='bc' href='/myshop/index.html#dk-invite'><i>💌</i><span style='min-width:0'><b>친구 초대하고 1,000원 적립</b><span>친구가 내 초대 링크로 가입하면 둘 다 적립금 1,000원</span></span><em>초대하기</em></a>"
       : "<a class='bc' href='/member/login.html?dkkakao=1'><i>🎁</i><span style='min-width:0'><b>1초 가입하면 1만원 쿠폰</b><span>5만원 이상 주문 · 수신 동의 시 적립금 1,000원</span></span><em>가입하기</em></a>";
     var day = new Date(Date.now() + 9 * 3600000).toISOString().slice(0, 10), sfx = bmMobile() ? "m" : "";
-    var bn = "<div class='bn'><div class='bnr'>" + BM_BAN.map(function(b, i){ return "<a href='" + b[1] + "'><img src='https://www.dagguu.com/kids/banner/B" + b[0] + sfx + ".jpg?d=" + day + "v2' alt='' " + (i ? "loading='lazy'" : "") + "></a>"; }).join("") + "</div><span class='bnc'>1 / " + BM_BAN.length + "</span></div>";
+    var bn = "<div class='bn'><div class='bnr'>" + BM_BAN.map(function(b, i){ return "<a href='" + b[1] + "'><img src='https://www.dagguu.com/kids/banner/B" + b[0] + sfx + ".jpg?d=" + day + "v3' alt='' " + (i ? "loading='lazy'" : "") + "></a>"; }).join("") + "</div><span class='bnc'>1 / " + BM_BAN.length + "</span></div>";
     var ic = "<div class='ic'>" + BM_ICONS.map(function(x){ return "<a href='" + x[2] + "'><span style='background:" + x[3] + "'>" + x[0] + "</span>" + x[1] + "</a>"; }).join("") + "</div>";
     sec.innerHTML = bc + bn + ic + "<div class='dl' id='dk-solo' style='display:none'></div><div class='dl' id='dk-deal'></div>";
     wrap.insertBefore(sec, wrap.firstChild);
