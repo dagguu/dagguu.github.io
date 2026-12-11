@@ -12,7 +12,7 @@
   };
   var S = [["베베","12M","70",65,75,9],["3호","XS","80",75,85,12],["5호","S","90",85,95,14],["7호","M","100",95,105,17],["9호","L","110",105,115,20],["11호","XL","120",115,125,24],["13호","JS","130",125,135,29],["15호","JM","140",135,145,35],["17호","JL","150",145,155,42]];
   var AVG = { b: [50,76,87,96,103,110,116,122,128,133,139,145,151], g: [49,74,86,95,102,109,115,121,127,133,139,145,151] };
-  var R = { 1: [1, 0], 4: [2, 0], 2: [3, 0], 3: [5, 0], 5: [1, 0], 6: [1, 0] };  /* 2026-11-14 시온님: 기본 1·다꾸 2·VIP 3·VVIP 5% (모나마켓과 같게, 금액 조건 없음) */
+  var R = { 1: [1, 0], 4: [2, 0], 2: [3, 0], 3: [5, 0], 5: [1, 0], 6: [1, 0], 7: [1, 0] };  /* 7 엘리프회원(2026-12-11) */  /* 2026-11-14 시온님: 기본 1·다꾸 2·VIP 3·VVIP 5% (모나마켓과 같게, 금액 조건 없음) */
   var GP = { 5: 0.7647, 6: 0.8235 };
   function won(n){ return String(n).replace(/(?=(?:[0-9]{3})+$)(?!^)/g, ",") + "원"; }
   function esc(s){ return String(s || "").replace(/[&<>"']/g, ""); }
@@ -81,6 +81,7 @@
   var MS_P = { k: "priv", c: "💜", bg: "#faf8ff", fg: "#6a3fc8", bd: "#e2dcf3", save: 1, link: 10, priv: 1 };
   function msOf(name){
     name = (name || "").replace(/\s/g, "");
+    if (/엘리프/.test(name)) return { k: "elif", n: "엘리프회원", c: "🏡", bg: "#fff8e6", fg: "#b7791f", bd: "#f3d08a", cond: "엘리프 의왕역 이웃 회원 · 배송비 무료 · 직접 전달", save: 1, link: 3, priv: 1 };  /* 2026-12-11 시온님 */
     if (/가족|지인/.test(name)) { var p = {}; for (var k in MS_P) p[k] = MS_P[k]; p.n = /가족/.test(name) ? "가족" : "지인"; return p; }
     if (/VVIP|평생/.test(name)) return MS_G[3];
     if (/VIP|우수/.test(name)) return MS_G[2];
@@ -451,6 +452,7 @@
     if (!d) { d = document.createElement("div"); d.id = "dk-freebar"; d.style.cssText = "margin:0 0 8px;padding:8px 12px;border-radius:10px;background:#f6f2ff;font-size:12px;color:#333;line-height:1.45"; }
     if (d.nextSibling !== low) low.parentNode.insertBefore(d, low);
     var left = FREE - cart, pct = Math.min(100, Math.round(cart / FREE * 100)), msg;
+    if (grp() == 7) { d.innerHTML = "🏡 <b style='color:#b7791f'>엘리프회원은 배송비 무료예요</b> <span style='color:#888'>· 직접 전달해 드려요</span>"; return; }
     if (left <= 0) msg = "🚚 <b style='color:#6a3fc8'>무료배송 조건을 채웠어요!</b> <span style='color:#888'>(장바구니 " + won(cart) + ")</span>";
     else if (me && cart + me >= FREE) msg = "🚚 <b style='color:#6a3fc8'>이 상품을 담으면 무료배송이에요!</b>" + (cart ? " <span style='color:#888'>(장바구니 " + won(cart) + ")</span>" : "");
     else msg = "🚚 <b style='color:#6a3fc8'>" + won(left) + "</b> 더 담으면 무료배송" + (cart ? " <span style='color:#888'>(장바구니 " + won(cart) + ")</span>" : "");
@@ -518,6 +520,7 @@
     var pk = document.querySelector(".xans-order-basketpackage"); if (!pk) return;
     var bp = document.getElementById("xans_myshop_basket_price"); var cart = bp ? num(bp.textContent) : 0;
     if (!cart) return;
+    if (grp() == 7) { var eb = document.createElement("div"); eb.id = "dk-cartfree"; eb.style.cssText = "margin:0 0 20px;padding:16px 18px;border:1px solid #f3d08a;border-radius:16px;background:#fff8e6;color:#222;font-size:14px"; eb.innerHTML = "🏡 <b style='color:#b7791f'>엘리프회원은 금액 상관없이 배송비 무료예요</b><div style='margin-top:4px;font-size:12px;color:#888'>상품은 다꾸키즈가 받아서 직접 전달해 드려요</div>"; pk.parentNode.insertBefore(eb, pk); return; }
     var inCart = {}; [].forEach.call(pk.querySelectorAll('a[href*="product_no="]'), function(a){ var m = a.href.match(/product_no=([0-9]+)/); if (m) inCart[m[1]] = 1; });
     var left = FREE - cart, pct = Math.min(100, Math.round(cart / FREE * 100));
     var box = document.createElement("div"); box.id = "dk-cartfree";
