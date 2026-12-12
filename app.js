@@ -504,6 +504,11 @@ function aiBox(open){
     '<div class="aichips">'+chips.map(function(c){ return '<a href="'+c[2]+'">'+c[0]+' '+c[1]+'</a>'; }).join("")+'</div>'+
     '<div class="ailist">'+L.slice(0,6).map(row).join("")+'</div></section>';
 }
+/* 다꾸 공구 링크 배너(2026-12-12 시온님 "공구링크 배너로 잘 보이는 곳, 특가에도") — data.json gongguLink {u,t,d} 가 있으면 그것, 없으면 기본 */
+function gongguBanner(place){
+  var g=(seed&&seed.gongguLink)||{}, u=safeUrl(g.u||"https://link.snscommerce.com/dagguu"); if(!u) return "";
+  return '<a class="gglink" '+ext(u)+' onclick="try{gtag(\'event\',\'gonggu_link_click\',{place:\''+place+'\'})}catch(e){}"><span class="ggi">🛍️</span><span class="ggt"><small>'+esc(g.d||"엄마들 공동구매")+'</small><b>'+esc(g.t||"다꾸 공구 진행 중인 상품 보기")+'</b></span><span class="gga">보러가기 ›</span></a>';
+}
 function homeView(){
   var td=ymd(today()), open=seed.items.filter(function(it){ return statusOf(it).key==="open"; });
   var h='';
@@ -511,6 +516,7 @@ function homeView(){
   h+='<nav class="hmenu hms" aria-label="바로가기"><div class="hmr">'+HOME_MENU.slice(0,hmH).map(hmA).join("")+'</div><div class="hmr">'+HOME_MENU.slice(hmH).map(hmA).join("")+'</div></nav>';
   /* 2026-12-05 시온님: 인스타그램 체험단 맞팔 오픈채팅 띠 */
   h+='<a class="igchat" href="https://open.kakao.com/o/ggT3dmPi" target="_blank" rel="noopener" onclick="try{gtag(\'event\',\'igchat_click\')}catch(e){}"><span class="igi">📷</span><span class="igt"><small>인스타그램 체험단</small><b>맞팔해요 단톡방 입장하기</b></span><span class="iga">›</span></a>';
+  h+=gongguBanner('home');
   h+=aiBox(open);  /* 2026-12-02 시온님: 홈 메뉴를 스타일씨처럼 맨 위로, 그 아래 AI 추천 */
   var closingToday=open.filter(function(it){ return it.end===td; });
   var byNew=function(a,b){ return (b.createdAt||0)-(a.createdAt||0); };
@@ -2636,7 +2642,7 @@ function wxSection(){
 function dealsView(){
   /* 엄마들 장바구니 랭킹(2026-12-01 시온님 "특가페이지에 이런거 넣어줘", 키즈노트 장바구니 랭킹 참고) — rank.json, 구매 건수·보는 사람 수·순위 변동은 실제 데이터가 없어 넣지 않음 */
   setTimeout(rankInit,0);
-  var h=slideBanners(false,dealSlides())+'<div class="pg"><h1>오늘의 특가 🔥</h1>'+dealSearch()+topDealsHtml()+'<section class="rksec" data-rank></section>'+groceryDeal()+wxSection()+recentDeals();
+  var h=slideBanners(false,dealSlides())+'<div class="pg"><h1>오늘의 특가 🔥</h1>'+gongguBanner('deals')+dealSearch()+topDealsHtml()+'<section class="rksec" data-rank></section>'+groceryDeal()+wxSection()+recentDeals();
   h+=goldSec();
   h+=cpBanner();
   if(ADS.length){
