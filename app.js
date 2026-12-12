@@ -2030,9 +2030,12 @@ function dpHome(v,me){
 }
 function dpItems(me){
   if(DP_ITEMS){ dpPaint(me); return; }
-  fetch("https://dagguu.cafe24api.com/api/v2/products?display=T&selling=T&limit=100&sort=created_date&order=desc&fields=product_no,product_name,price,list_image",{headers:{"X-Cafe24-Client-Id":"JzTmuiBPItGvZ6KG8g3aPC"}})
+  /* 2026-12-13 시온님 "공구상품은 수익공유 빼줘": 공구 분류(75) 상품은 수익 링크 목록에서 뺌 */
+  var H={headers:{"X-Cafe24-Client-Id":"JzTmuiBPItGvZ6KG8g3aPC"}}, G=[];
+  var gg=function(off){ return fetch("https://dagguu.cafe24api.com/api/v2/products?category=75&limit=100&offset="+off+"&fields=product_no",H).then(function(r){ return r.json(); }).then(function(j){ var l=(j.products||[]).map(function(x){ return x.product_no; }); G=G.concat(l); if(l.length===100&&off<900) return gg(off+100); }).catch(function(){}); };
+  gg(0).then(function(){ return fetch("https://dagguu.cafe24api.com/api/v2/products?display=T&selling=T&limit=100&sort=created_date&order=desc&fields=product_no,product_name,price,list_image",H); })
     .then(function(r){ return r.json(); }).then(function(j){
-      DP_ITEMS=(j.products||[]).filter(function(p){ return +p.price>0; }).map(function(p){ return {no:p.product_no,name:p.product_name,img:safeUrl(p.list_image),price:+p.price}; });
+      DP_ITEMS=(j.products||[]).filter(function(p){ return +p.price>0&&G.indexOf(p.product_no)<0; }).map(function(p){ return {no:p.product_no,name:p.product_name,img:safeUrl(p.list_image),price:+p.price}; });
       dpPaint(me);
     }).catch(function(){ var el=document.getElementById("dpitems"); if(el) el.innerHTML='<div class="empty">상품을 불러오지 못했어요. 잠시 후 다시 열어 주세요.</div>'; });
 }
@@ -2066,7 +2069,7 @@ function dpAdmin(v){
 }
 document.addEventListener("click",function(e){ var t=e.target.closest&&e.target.closest("[data-dpa]"); if(!t||!SB) return; e.preventDefault();
   var st=t.dataset.s, cap=null, amt=null, rate=null; var mr=/^ap(\d+)$/.exec(st); if(mr){ st="approved"; rate=(+mr[1])/100; } if(st==="approved5"){ st="approved"; cap=0.05; }
-  if(st==="approved"){ var a0=prompt("실제 결제 상품 금액(쿠폰·할인 뺀 금액, 배송비 제외). 가족·지인 회원가 주문이면 취소하고 '제외'를 눌러 주세요.",t.dataset.amt||""); if(a0===null) return; amt=parseInt(String(a0).replace(/[^0-9]/g,""),10)||null; if(rate&&rate>0.05&&!confirm("1+1·특가 상품이면 5% 이하로 승인해 주세요. "+Math.round(rate*100)+"%로 승인할까요?")) return; }
+  if(st==="approved"){ var a0=prompt("실제 결제 상품 금액(쿠폰·할인 뺀 금액, 배송비 제외, 공구 상품 금액은 빼고). 가족·지인 회원가 주문이면 취소하고 '제외'를 눌러 주세요.",t.dataset.amt||""); if(a0===null) return; amt=parseInt(String(a0).replace(/[^0-9]/g,""),10)||null; if(rate&&rate>0.05&&!confirm("1+1·특가 상품이면 5% 이하로 승인해 주세요. "+Math.round(rate*100)+"%로 승인할까요?")) return; }
   var note=st==="rejected"?(prompt("제외 이유(파트너에게는 안 보여요)","")||""):"";
   (rate?SB.rpc("dp_admin_set3",{p_order:t.dataset.dpa,p_status:st,p_note:note,p_amount:amt,p_rate:rate}).then(function(x){ if(x&&x.error&&/dp_admin_set3|function/.test(x.error.message||"")){ toast("supabase/dp_grade_rate.sql 을 먼저 실행해 주세요"); return {error:x.error}; } return x; }):SB.rpc("dp_admin_set2",{p_order:t.dataset.dpa,p_status:st,p_note:note,p_amount:amt,p_cap:cap})).then(function(x){ if(x&&x.error&&/dp_admin_set2|function/.test(x.error.message||"")) return SB.rpc("dp_admin_set",{p_order:t.dataset.dpa,p_status:st,p_note:note}); return x; }).then(function(x){ if(x.error){ toast("처리하지 못했어요"); return; } toast("✅ 처리했어요"); padminInit(); }); });
 function pjobView(){ return '<div class="pg pjob" id="pjob"><a class="back" href="#/press">'+ico(I.back)+'<span>기자단</span></a><div class="empty">불러오는 중…</div></div>'; }

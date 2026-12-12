@@ -390,10 +390,33 @@
     autoPick(s, rec);
   }
 
+  /* ---------- 공구 상품 (2026-12-13 시온님 "공구상품은 적립금, 수익공유, 쿠폰 등등 다 빼줘, 판매가 그대로") ----------
+     공구 분류(75) 상품은 쿠폰 예상가·적립 말풍선·수익 링크 적립 안내를 붙이지 않음. 목록은 공개 API, 30분 sessionStorage dk_gg75. */
+  var GG_KEY = "dk_gg75", ggWait = [];
+  function ggList(){ try { var c = JSON.parse(sessionStorage.getItem(GG_KEY) || "null"); if (c && Date.now() - c.t < 1800000) return c.l; } catch(e){} return null; }
+  function ggLoad(cb){
+    var l = ggList(); if (l) return cb(l);
+    ggWait.push(cb); if (ggWait.length > 1) return;
+    var out = [], off = 0;
+    (function next(){
+      fetch("https://dagguu.cafe24api.com/api/v2/products?category=75&limit=100&offset=" + off + "&fields=product_no", { headers: { "X-Cafe24-Client-Id": CID } })
+        .then(function(r){ return r.json(); }).then(function(j){
+          var p = (j.products || []).map(function(x){ return x.product_no; }); out = out.concat(p);
+          if (p.length === 100 && off < 900) { off += 100; return next(); }
+          try { sessionStorage.setItem(GG_KEY, JSON.stringify({ t: Date.now(), l: out })); } catch(e){}
+          var w = ggWait; ggWait = []; w.forEach(function(f){ try { f(out); } catch(e){} });
+        }).catch(function(){ var w = ggWait; ggWait = []; w.forEach(function(f){ try { f([]); } catch(e){} }); });
+    })();
+  }
+  function curNo(){ return (location.search.match(/product_no=([0-9]+)/) || [])[1] || (location.pathname.match(/[/]([0-9]+)[/](category|display)[/]/) || [])[1] || ""; }
+  function isGG(no){ var l = ggList(); return !!(l && no && l.indexOf(+no) >= 0); }
+
   /* ---------- ③ 적립 말풍선 ---------- */
   function grp(){ try { var c = JSON.parse(sessionStorage.getItem("dk_grp") || "null"); return c && c.no ? c.no : 0; } catch(e){ return 0; } }
   function bubble(){
     var act = document.querySelector(".infoArea .productAction"); if (!act) return;
+    if (ggList() === null) { ggLoad(function(){ bubble(); }); return; }
+    if (isGG(curNo())) { var ob = document.getElementById("dk-pt"); if (ob) ob.remove(); return; }
     var sp = document.getElementById("span_product_price_text"); if (!sp) return;
     var p = parseInt((sp.textContent || "").replace(/[^0-9]/g, ""), 10); if (!p) return;
     var logged = false, as = document.querySelectorAll("a"); for (var i = 0; i < as.length; i++) { var x = (as[i].textContent || "").trim(); if (x === "로그아웃") { logged = true; break; } }
@@ -733,11 +756,13 @@
   function noCp(){ return !!GP[grp()]; }
   function cpList(){
     if (!isLogged() || noCp()) return;
+    if (ggList() === null) { ggLoad(function(){ cpList(); }); return; }
     var items = document.querySelectorAll(".prdList li .description"); if (!items.length) return;
     allCps(function(my, dl){
       var L = my.concat(dl); if (!L.length) return;
       [].forEach.call(items, function(d){
         if (d.getAttribute("data-dkcp2")) return;
+        var li0 = d.closest("li"), pn = li0 && li0.id ? (li0.id.match(/([0-9]+)$/) || [])[1] : ""; if (isGG(pn)) return;
         var p = parseInt((d.getAttribute("ec-data-price") || "0").split(",").join(""), 10); if (!p) return;
         var lis = d.querySelectorAll("ul.spec > li"), priceLi = null, sale = false;
         for (var j = 0; j < lis.length; j++) { var tt = (lis[j].querySelector(".title") || {}).textContent || ""; if (/판매가/.test(tt) && !priceLi) priceLi = lis[j]; if (/할인 ?기간/.test(tt) && (!window.dkNewSale || window.dkNewSale(lis[j]))) sale = true; }
@@ -754,6 +779,8 @@
   function cpDetail(){
     var sp = document.getElementById("span_product_price_text"); if (!sp) return;
     var old = document.getElementById("dk-cpd");
+    if (ggList() === null) { ggLoad(function(){ cpDetail(); }); return; }
+    if (isGG(curNo())) { if (old) old.parentNode.removeChild(old); return; }
     if (saleRow() || document.querySelector(".dk-nsd")) { if (old) old.parentNode.removeChild(old); return; }
     if (old) return;
     if (isLogged() && noCp()) return;
@@ -1672,17 +1699,17 @@
     var n = (location.search.match(/product_no=([0-9]+)/) || [])[1] || (location.pathname.match(/[/]([0-9]+)[/]category[/]/) || [])[1] || "";
     var me = ""; try { me = localStorage.getItem("dk_dpme") || ""; } catch(e){}
     if (!/^[a-z0-9_]{3,20}$/.test(me)) me = "";
-    var plain = location.origin + "/product/detail.html?product_no=" + n;
-    return { n: n, me: me, link: me ? plain + "&pt=" + me : plain, title: (document.querySelector("meta[property='og:title']") || {}).content || document.title };
+    var plain = location.origin + "/product/detail.html?product_no=" + n, gg = isGG(n);
+    return { n: n, me: me, gg: gg, link: me && !gg ? plain + "&pt=" + me : plain, title: (document.querySelector("meta[property='og:title']") || {}).content || document.title };
   }
   function shCopy(u){ var ok = function(){ shToast("링크를 복사했어요"); }; if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(u).then(ok, function(){ prompt("아래 링크를 복사해 주세요", u); }); else prompt("아래 링크를 복사해 주세요", u); }
   function shOpen(){
     shCss(); var f = shInfo(); if (!f.n) return;
     var o = document.createElement("div"); o.id = "dk-shs";
     o.innerHTML = "<div class='sh'><div class='tt'>제품 공유하기<button type='button' aria-label='닫기'>×</button></div>" +
-      "<div class='cd'><div class='hd'><i>포인트</i><b>" + (f.me ? "등급별 3~10% 적립" : "최대 10% 적립") + "</b></div>" +
+      "<div class='cd'><div class='hd'><i>" + (f.gg ? "공구 상품" : "포인트") + "</i><b>" + (f.gg ? "링크 공유" : f.me ? "등급별 3~10% 적립" : "최대 10% 적립") + "</b></div>" +
       "<div class='ln'><input readonly value='" + f.link + "'><button type='button' class='cp' aria-label='링크 복사'>⧉</button></div>" +
-      (f.me ? "<p>이 링크로 친구가 구매하면 포인트를 받을 수 있어요!</p>" : "<p>다꾸파트너스에 1분 가입하면 내 링크로 공유하고 최대 10% 포인트를 받아요. <a href='https://partners.dagguu.com/#/dp' target='_blank' rel='noopener'>가입하기 ›</a></p>") +
+      (f.gg ? "<p>공구 상품은 수익 링크 적립·쿠폰·적립금 대상이 아니에요.</p>" : f.me ? "<p>이 링크로 친구가 구매하면 포인트를 받을 수 있어요!</p>" : "<p>다꾸파트너스에 1분 가입하면 내 링크로 공유하고 최대 10% 포인트를 받아요. <a href='https://partners.dagguu.com/#/dp' target='_blank' rel='noopener'>가입하기 ›</a></p>") +
       "</div><button type='button' class='rw cp'><span>🔗</span>링크 복사하기</button><button type='button' class='rw ka'><span>💬</span>카카오톡 공유하기</button></div>";
     document.body.appendChild(o);
     var close = function(){ o.remove(); };
@@ -1701,6 +1728,7 @@
       "<button type='button' class='dk-shbtn' aria-label='공유하기'>" + SHARE_SVG + "<span class='dk-shtip'>상품 링크 공유하고<br>최대 10% 포인트 받기</span></button>";
     h.insertBefore(r, h.firstChild);
     r.querySelector(".dk-shbtn").onclick = function(e){ e.preventDefault(); shOpen(); };
+    ggLoad(function(){ if (isGG(curNo())) { var tp = r.querySelector(".dk-shtip"); if (tp) tp.innerHTML = "상품 링크<br>공유하기"; } });
   }
   (function(){ var tm2; try { new MutationObserver(function(){ clearTimeout(tm2); tm2 = setTimeout(function(){ try { shareRow(); } catch(e){} }, 80); }).observe(document.documentElement, { childList: true, subtree: true }); } catch(e){} })();
 
