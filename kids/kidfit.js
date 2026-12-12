@@ -2475,6 +2475,7 @@
         if (!keep && !a.classList.contains("dk-n")) a.classList.add("dk-mx"); else a.classList.remove("dk-mx");
       });
       nav.classList.remove("dk-open");
+      var cur = nav.querySelector("a.dk-n"); if (cur && cur.offsetTop > 40) nav.insertBefore(cur, nav.querySelector("a"));
       if (nav.querySelector(".dk-mmore")) return;
       var b = document.createElement("span"); b.className = "dk-mmore"; b.setAttribute("role", "button"); b.textContent = "전체 ▾";
       b.onclick = function(e){ e.preventDefault(); try { if (typeof bmCat === "function") { bmCat(); return; } } catch(x){} location.href = "/product/list.html?cate_no=54"; };
