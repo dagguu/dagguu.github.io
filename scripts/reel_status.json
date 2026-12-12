@@ -1,5 +1,5 @@
 {
- "at": "2026-12-12T09:11:12.772830",
+ "at": "2026-12-12T09:25:38.765204",
  "name": "jeonju-casatel",
  "font": "Jalnan",
  "fontInfo": {
@@ -10,9 +10,9 @@
   "family": "Jalnan",
   "src": "https://cdn.jsdelivr.net/gh/projectnoonnu/noonfonts_four@1.2/JalnanOTF00.woff"
  },
- "gapCut": 2.41,
- "dur": 21.31,
- "cuts": 13,
+ "gapCut": 3.61,
+ "dur": 21.11,
+ "cuts": 14,
  "plan": [
   {
    "video": true,
@@ -20,7 +20,7 @@
    "t": "여기 파리 아니고, 전주예요.",
    "img": "ai:1",
    "start": 0.0,
-   "end": 2.46,
+   "end": 2.44,
    "cuts": 1
   },
   {
@@ -28,8 +28,8 @@
    "tr": false,
    "t": "하얀 건물에 파란 창틀,",
    "img": "ai:1",
-   "start": 2.46,
-   "end": 3.9,
+   "start": 2.44,
+   "end": 3.98,
    "cuts": 1
   },
   {
@@ -37,8 +37,8 @@
    "tr": false,
    "t": "꽃 가득한 로비에",
    "img": "ai:2",
-   "start": 3.9,
-   "end": 4.98,
+   "start": 3.98,
+   "end": 5.04,
    "cuts": 1
   },
   {
@@ -46,8 +46,8 @@
    "tr": false,
    "t": "접시로 꾸민 계단까지,",
    "img": "ai:3",
-   "start": 4.98,
-   "end": 6.2,
+   "start": 5.04,
+   "end": 6.36,
    "cuts": 1
   },
   {
@@ -55,8 +55,8 @@
    "tr": false,
    "t": "어디서 찍어도 예뻐요.",
    "img": "ai:4",
-   "start": 6.2,
-   "end": 7.33,
+   "start": 6.36,
+   "end": 7.36,
    "cuts": 1
   },
   {
@@ -64,8 +64,8 @@
    "tr": false,
    "t": "하늘색 객실에 줄무늬 침대,",
    "img": "ai:5",
-   "start": 7.33,
-   "end": 8.91,
+   "start": 7.36,
+   "end": 8.97,
    "cuts": 1
   },
   {
@@ -73,8 +73,8 @@
    "tr": false,
    "t": "빨간 줄무늬 방도 있고요,",
    "img": "ai:7",
-   "start": 8.91,
-   "end": 10.27,
+   "start": 8.97,
+   "end": 10.35,
    "cuts": 1
   },
   {
@@ -82,8 +82,8 @@
    "tr": false,
    "t": "객실마다 욕조가 있어요.",
    "img": "ai:8",
-   "start": 10.27,
-   "end": 11.55,
+   "start": 10.35,
+   "end": 11.63,
    "cuts": 1
   },
   {
@@ -91,26 +91,26 @@
    "tr": false,
    "t": "웰컴 티도 준비돼 있고,",
    "img": "ai:9",
-   "start": 11.55,
-   "end": 12.83,
+   "start": 11.63,
+   "end": 12.81,
    "cuts": 1
   },
   {
-   "video": true,
+   "video": false,
    "tr": false,
    "t": "아침엔 크루아상 바구니가 문 앞에 와요.",
-   "img": "ai:10",
-   "start": 12.83,
-   "end": 14.75,
-   "cuts": 1
+   "img": "p:5",
+   "start": 12.81,
+   "end": 14.91,
+   "cuts": 2
   },
   {
-   "video": true,
+   "video": false,
    "tr": false,
    "t": "후기마다 유럽 감성이래요.",
-   "img": "ai:10",
-   "start": 14.75,
-   "end": 16.33,
+   "img": "p:5",
+   "start": 14.91,
+   "end": 16.35,
    "cuts": 1
   },
   {
@@ -118,8 +118,8 @@
    "tr": false,
    "t": "밤엔 건물 전체에 불이 켜져요.",
    "img": "ai:12",
-   "start": 16.33,
-   "end": 18.18,
+   "start": 16.35,
+   "end": 18.19,
    "cuts": 1
   },
   {
@@ -127,8 +127,8 @@
    "tr": false,
    "t": "멀리 안 가도 유럽 기분 내기 좋은 곳이에요.",
    "img": "ai:12",
-   "start": 18.18,
-   "end": 21.31,
+   "start": 18.19,
+   "end": 21.11,
    "cuts": 1
   }
  ],
