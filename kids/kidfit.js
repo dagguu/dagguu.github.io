@@ -2463,17 +2463,22 @@
   }
   var MNAV2_CSS = "@media(max-width:1024px){html body .dk-mnav{display:flex!important;flex-wrap:wrap!important;overflow:hidden!important;max-height:72px;padding:4px 64px 4px 10px!important;position:relative!important;top:auto!important;row-gap:0}html body .dk-mnav.dk-open{max-height:none;padding-right:10px!important}html body .dk-mnav a{flex:0 0 auto!important;margin:0 9px 0 0!important;padding:8px 0 7px!important;font-size:13.5px!important;line-height:20px!important;white-space:nowrap}html body .dk-mnav a:first-child{margin-left:0!important}.dk-mnav .dk-mmore{position:absolute;right:6px;top:4px;height:28px;padding:0 9px;border:1px solid #ddd;border-radius:14px;background:#fff;font-size:12px;color:#555;line-height:26px;cursor:pointer;z-index:2}.dk-mnav.dk-open .dk-mmore{position:static;margin:6px 0 4px}}";
   /* 2026-12-12 08:25 시온님 "상단메뉴 슬라이딩 말고 메뉴 두 줄로": 휴대폰 글자 메뉴를 옆으로 미는 대신 줄바꿈 두 줄 + 더보기 ▾ 로 나머지 펼침 */
+  /* 2026-12-13 02:03 시온님 "상단 메뉴가 너무 많아": 휴대폰 글자 메뉴는 기획 메뉴(MKEEP)만 두 줄로 보이고, 분류(아우터·BABY·가격대·브랜드…)는 숨김.
+     지금 보고 있는 분류면 그 칸은 보임. "전체 ▾"는 펼치지 않고 카테고리 창(bmCat)을 엶. */
+  var MKEEP = [/cate_no=54\b/, /cate_no=55\b/, /1%2B1|1\+1/, /cate_no=75\b/, /cate_no=76\b/, /cate_no=66\b/, /cate_no=70\b/, /%EC%BB%A4%ED%94%8C%EB%A3%A9|커플룩/, /coffee\.html(\?t=exp)?$/, /%EA%B8%B0%ED%9A%8D|기획/, /cate_no=56\b/];
   function mnav2(){
     if (window.innerWidth > 1024) return;
-    if (!document.getElementById("dk-mnav2")) { var st = document.createElement("style"); st.id = "dk-mnav2"; st.textContent = MNAV2_CSS; document.head.appendChild(st); }
+    if (!document.getElementById("dk-mnav2")) { var st = document.createElement("style"); st.id = "dk-mnav2"; st.textContent = MNAV2_CSS + "@media(max-width:1024px){html body .dk-mnav a.dk-mx{display:none!important}}"; document.head.appendChild(st); }
     [].forEach.call(document.querySelectorAll(".dk-mnav"), function(nav){
+      [].forEach.call(nav.querySelectorAll("a"), function(a){
+        var h = a.getAttribute("href") || "", keep = MKEEP.some(function(r){ return r.test(h); });
+        if (!keep && !a.classList.contains("dk-n")) a.classList.add("dk-mx"); else a.classList.remove("dk-mx");
+      });
+      nav.classList.remove("dk-open");
       if (nav.querySelector(".dk-mmore")) return;
-      var b = document.createElement("span"); b.className = "dk-mmore"; b.setAttribute("role", "button"); b.textContent = "더보기 ▾";
-      b.onclick = function(e){ e.preventDefault(); var o = nav.classList.toggle("dk-open"); b.textContent = o ? "접기 ▴" : "더보기 ▾"; try { var hd = document.getElementById("header"); if (hd) document.documentElement.style.setProperty("--dkhh", hd.offsetHeight + "px"); } catch(x){} };
+      var b = document.createElement("span"); b.className = "dk-mmore"; b.setAttribute("role", "button"); b.textContent = "전체 ▾";
+      b.onclick = function(e){ e.preventDefault(); try { if (typeof bmCat === "function") { bmCat(); return; } } catch(x){} location.href = "/product/list.html?cate_no=54"; };
       nav.appendChild(b);
-      var cur = nav.querySelector("a.dk-n");
-      if (cur && cur.offsetTop > 40) { nav.classList.add("dk-open"); b.textContent = "접기 ▴"; }
-      setTimeout(function(){ if (nav.scrollHeight <= nav.clientHeight + 2 && !nav.classList.contains("dk-open")) b.style.display = "none"; }, 300);
     });
   }
   function mnavMerge(){
