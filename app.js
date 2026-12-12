@@ -510,8 +510,8 @@ function gongguBanner(place){
   var ga=function(k){ return ' onclick="try{gtag(\'event\',\'gonggu_link_click\',{place:\''+place+'\',banner:\''+k+'\'})}catch(e){}"'; };
   var h='<a class="gglink" '+ext(u)+ga("main")+'><span class="ggi">🛍️</span><span class="ggt"><small>'+esc(g.d||"다꾸 공구")+'</small><b>'+esc(g.t||"쿠팡보다 싸게 모실게요")+'</b></span><span class="gga">보러가기 ›</span></a>';
   var o=(seed&&seed.gongguOikos)||{}; if(o.off) return h;
-  var ou=safeUrl(o.u||u), img=o.img||"/kids/gonggu/oikos.jpg";
-  h+='<a class="gglink ggok" '+ext(ou)+ga("oikos")+'><span class="ggi ggph"><img src="'+esc(img)+'" alt="오이코스 공구 상품" onerror="this.remove()"><i>🕯️</i></span><span class="ggt"><small>'+esc(o.d||"인테리어 감성템")+'</small><b>'+esc(o.t||"오이코스 공구중")+'</b></span><span class="gga">보러가기 ›</span></a>';
+  var ou=safeUrl(o.u||u), imgs=o.imgs||["https://saas-file.styleseller.co.kr/THUMBNAIL/a53db183-8359-4291-af4d-080bd170e57b.jpg","https://saas-file.styleseller.co.kr/THUMBNAIL/368cf4b9-c227-4a65-9ffb-3fbb2a6cb201.jpg","https://saas-file.styleseller.co.kr/THUMBNAIL/fabe2f58-e2b4-48a4-be3d-c35d82a083e3.jpg"];
+  h+='<a class="gglink ggok" '+ext(ou)+ga("oikos")+'><span class="ggstk">'+imgs.slice(0,3).map(function(x){return '<img src="'+esc(x)+'" alt="오이코스 공구 상품" loading="lazy" onerror="this.remove()">';}).join("")+'</span><span class="ggt"><small>'+esc(o.d||"인테리어 감성템")+'</small><b>'+esc(o.t||"오이코스 공구중")+'</b></span><span class="gga">보러가기 ›</span></a>';
   return h;
 }
 function homeView(){
