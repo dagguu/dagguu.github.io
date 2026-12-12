@@ -2263,7 +2263,7 @@
     document.head.appendChild(st);
     var d = document.createElement("div");
     d.id = "dk-sbn";
-    d.innerHTML = "<a href='https://pf.kakao.com/_xhihNX/chat' target='_blank' rel='noopener' aria-label='아동복 창업 홈페이지 제작상담'><img src='https://www.dagguu.com/kids/banner/side_startup.jpg?v=1' alt='아동복 창업 홈페이지 제작상담 · 대량업로드 가능 · 브랜드별 파일 무료제공'></a><span class='x' aria-label='닫기'>✕</span>";
+    d.innerHTML = "<a href='https://www.dagguu.com/kids/startup.html' target='_blank' rel='noopener' aria-label='아동복 창업 홈페이지 제작상담'><img src='https://www.dagguu.com/kids/banner/side_startup.jpg?v=2' alt='아동복 창업 홈페이지 제작상담 · 대량업로드 가능 · 브랜드별 파일 무료제공'></a><span class='x' aria-label='닫기'>✕</span>";
     d.querySelector("a").addEventListener("click", function(){ try { gtag("event", "startup_banner_click", {place: "side"}); } catch(e){} });
     d.querySelector(".x").addEventListener("click", function(){ d.remove(); try { sessionStorage.setItem("dk_sbn_hide", "1"); } catch(e){} });
     document.body.appendChild(d);
