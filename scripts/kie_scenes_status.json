@@ -1,42 +1,84 @@
 {
- "at": "2026-12-11T10:59:47.457847",
- "name": "geoje-ruscello",
+ "at": "2026-12-12T08:25:03.683036",
+ "name": "jeonju-casatel",
  "jobs": [
   {
    "img": "ai:1",
-   "taskId": "61be5cdfb462ddaf7ed10f060111c2f7",
-   "state": "success",
-   "credits": 35.0,
-   "file": "video/2026-12-11/geoje-ruscello/clip_ai1.mp4"
+   "taskId": "7dea31ae89a69c69cc917f367b1f571f",
+   "state": "fail",
+   "credits": 0.0,
+   "msg": "Internal Error, Please try again later."
   },
   {
    "img": "ai:2",
-   "taskId": "c2ce9ceb7e1e7f395f3c60b83aff573b",
+   "taskId": "8e073056d2c15b74b4ad798141593ec1",
    "state": "success",
    "credits": 35.0,
-   "file": "video/2026-12-11/geoje-ruscello/clip_ai2.mp4"
+   "file": "video/2026-12-12/jeonju-casatel/clip_ai2.mp4"
   },
   {
    "img": "ai:3",
-   "taskId": "787c28b6e1ed80fbf95da85fe4587c63",
+   "taskId": "65dabd85a295e6183ca241f142f1d3ed",
    "state": "success",
    "credits": 35.0,
-   "file": "video/2026-12-11/geoje-ruscello/clip_ai3.mp4"
+   "file": "video/2026-12-12/jeonju-casatel/clip_ai3.mp4"
   },
   {
    "img": "ai:4",
-   "taskId": "fa00cd013c26eaea571231c4b2fcd75d",
+   "taskId": "0a36ff7b8554f20a726c0ed4f7c49e95",
    "state": "success",
    "credits": 35.0,
-   "file": "video/2026-12-11/geoje-ruscello/clip_ai4.mp4"
+   "file": "video/2026-12-12/jeonju-casatel/clip_ai4.mp4"
   },
   {
    "img": "ai:5",
-   "taskId": "7c9ef3259f037b116cf5c1db68434c40",
+   "taskId": "5ddecc62feaa2d3c3974464f90fc4730",
+   "state": "fail",
+   "credits": 0.0,
+   "msg": "Internal Error, Please try again later."
+  },
+  {
+   "img": "ai:6",
+   "taskId": "3fb50851c8b0f6a9ed85b96a72d6d14c",
+   "state": "fail",
+   "credits": 0.0,
+   "msg": "Request blocked: The input content was flagged for containing a prominent public figure."
+  },
+  {
+   "img": "ai:7",
+   "taskId": "4f2762b94c8c60a9c6bf0de66d069184",
    "state": "success",
    "credits": 35.0,
-   "file": "video/2026-12-11/geoje-ruscello/clip_ai5.mp4"
+   "file": "video/2026-12-12/jeonju-casatel/clip_ai7.mp4"
+  },
+  {
+   "img": "ai:8",
+   "taskId": "3a42cba1d49969a823208b2903c6735a",
+   "state": "success",
+   "credits": 35.0,
+   "file": "video/2026-12-12/jeonju-casatel/clip_ai8.mp4"
+  },
+  {
+   "img": "ai:9",
+   "taskId": "59814d5955bf245fbc785637fdcd4d1f",
+   "state": "fail",
+   "credits": 0.0,
+   "msg": "Internal Error, Please try again later."
+  },
+  {
+   "img": "ai:10",
+   "taskId": "976a11f530c9f9664ef43939ec7b4ad6",
+   "state": "success",
+   "credits": 35.0,
+   "file": "video/2026-12-12/jeonju-casatel/clip_ai10.mp4"
+  },
+  {
+   "img": "ai:12",
+   "taskId": "f41fdc77420cac120983e06ba2e13d2d",
+   "state": "success",
+   "credits": 35.0,
+   "file": "video/2026-12-12/jeonju-casatel/clip_ai12.mp4"
   }
  ],
- "credits_total": 175.0
+ "credits_total": 245.0
 }
