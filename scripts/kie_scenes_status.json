@@ -1,35 +1,35 @@
 {
- "at": "2026-12-12T08:29:20.130842",
+ "at": "2026-12-12T08:41:00.233162",
  "name": "jeonju-casatel",
  "jobs": [
   {
    "img": "ai:1",
-   "taskId": "aef7b52cde61d6e4734b69cc132b916b",
-   "state": "fail",
-   "credits": 0.0,
-   "msg": "Internal Error, Please try again later."
+   "taskId": "8cd7f791977e87cd03558a58c611a0b6",
+   "state": "success",
+   "credits": 35.0,
+   "file": "video/2026-12-12/jeonju-casatel/clip_ai1.mp4"
   },
   {
    "img": "ai:5",
-   "taskId": "03d50690a0d6ea6376dfc2180f11b6f3",
-   "state": "fail",
-   "credits": 0.0,
-   "msg": "Internal Error, Please try again later."
+   "taskId": "ba8bbd7113244ad8aed0b14cc6317288",
+   "state": "success",
+   "credits": 35.0,
+   "file": "video/2026-12-12/jeonju-casatel/clip_ai5.mp4"
   },
   {
    "img": "ai:6",
-   "taskId": "bd53a35eb04e559ef1bb58afabc65982",
+   "taskId": "251c5f5182eb0e808376970d87947675",
    "state": "fail",
    "credits": 0.0,
-   "msg": "Internal Error, Please try again later."
+   "msg": "Request blocked: The input content was flagged for containing a prominent public figure."
   },
   {
    "img": "ai:9",
-   "taskId": "bcf1fb10e6e443b80d75ebf3296ba5c2",
-   "state": "fail",
-   "credits": 0.0,
-   "msg": "Internal Error, Please try again later."
+   "taskId": "8eaff3d0458d566211d5f6d07f1ea6eb",
+   "state": "success",
+   "credits": 35.0,
+   "file": "video/2026-12-12/jeonju-casatel/clip_ai9.mp4"
   }
  ],
- "credits_total": 0
+ "credits_total": 105.0
 }
