@@ -1,6 +1,6 @@
 {
- "at": "2026-12-11T08:40:10.766797",
- "name": "jeongseon-momo-forest",
+ "at": "2026-12-12T09:08:16.661777",
+ "name": "jeonju-casatel",
  "font": "Jalnan",
  "fontInfo": {
   "error": [],
@@ -10,118 +10,136 @@
   "family": "Jalnan",
   "src": "https://cdn.jsdelivr.net/gh/projectnoonnu/noonfonts_four@1.2/JalnanOTF00.woff"
  },
- "gapCut": 3.21,
- "dur": 22.35,
- "cuts": 12,
+ "gapCut": 4.38,
+ "dur": 26.14,
+ "cuts": 15,
  "plan": [
   {
    "video": true,
    "tr": false,
-   "t": "강원도 산속 맨 끝에,",
+   "t": "여기 파리 아니고, 전주예요.",
    "img": "ai:1",
    "start": 0.0,
-   "end": 2.5,
+   "end": 2.46,
    "cuts": 1
   },
   {
    "video": true,
    "tr": false,
-   "t": "딱 한 채만 있는 집이에요.",
+   "t": "하얀 건물에 파란 창틀까지,",
+   "img": "ai:1",
+   "start": 2.46,
+   "end": 4.22,
+   "cuts": 1
+  },
+  {
+   "video": true,
+   "tr": false,
+   "t": "문 열면 꽃 가득한 로비가 나오고,",
    "img": "ai:2",
-   "start": 2.5,
-   "end": 3.92,
+   "start": 4.22,
+   "end": 6.1,
    "cuts": 1
   },
   {
    "video": true,
    "tr": false,
-   "t": "소개부터 숲 속 마지막 집이래요.",
+   "t": "계단 벽은 전부 접시로 꾸몄거든요.",
    "img": "ai:3",
-   "start": 3.92,
-   "end": 5.9,
+   "start": 6.1,
+   "end": 8.1,
    "cuts": 1
   },
   {
    "video": true,
    "tr": false,
-   "t": "안은 온통 나무로 된 집이고요,",
+   "t": "어디서 찍어도 사진이 예뻐요.",
    "img": "ai:4",
-   "start": 5.9,
-   "end": 7.75,
+   "start": 8.1,
+   "end": 9.64,
    "cuts": 1
   },
   {
    "video": true,
    "tr": false,
-   "t": "하얀 침구에 포근한 침실,",
+   "t": "하늘색 객실에 줄무늬 침대,",
    "img": "ai:5",
-   "start": 7.75,
-   "end": 9.63,
+   "start": 9.64,
+   "end": 11.23,
    "cuts": 1
   },
   {
-   "video": true,
+   "video": false,
    "tr": false,
-   "t": "거기다 무쇠 난로가 있거든요.",
+   "t": "창가에 서면 꼭 유럽 같고요,",
    "img": "ai:6",
-   "start": 9.63,
-   "end": 11.21,
-   "cuts": 1
+   "start": 11.23,
+   "end": 12.93,
+   "cuts": 2
   },
   {
    "video": true,
    "tr": false,
-   "t": "연말엔 이 난로 앞이 명당이에요.",
+   "t": "빨간 줄무늬 방도 있어요.",
    "img": "ai:7",
-   "start": 11.21,
-   "end": 13.03,
+   "start": 12.93,
+   "end": 14.29,
    "cuts": 1
   },
   {
    "video": true,
    "tr": false,
-   "t": "이불 덮는 좌식 테이블까지 있어서",
+   "t": "모든 객실에 욕조가 있고,",
    "img": "ai:8",
-   "start": 13.03,
-   "end": 14.71,
+   "start": 14.29,
+   "end": 15.57,
    "cuts": 1
   },
   {
    "video": true,
    "tr": false,
-   "t": "겨울에 머물기 딱 좋아요.",
+   "t": "웰컴 티도 준비돼 있어요.",
    "img": "ai:9",
-   "start": 14.71,
-   "end": 15.97,
+   "start": 15.57,
+   "end": 16.93,
    "cuts": 1
   },
   {
    "video": true,
    "tr": false,
-   "t": "데크에선 바비큐도 할 수 있고,",
+   "t": "아침엔 크루아상 바구니를 문 앞까지 가져다줘요.",
    "img": "ai:10",
-   "start": 15.97,
-   "end": 17.43,
+   "start": 16.93,
+   "end": 19.51,
    "cuts": 1
   },
   {
    "video": true,
    "tr": false,
-   "t": "밤이 되면 숲 속에 이렇게 불이 켜져요.",
-   "img": "ai:11",
-   "start": 17.43,
-   "end": 19.23,
+   "t": "후기마다 유럽 감성이 좋대요.",
+   "img": "ai:10",
+   "start": 19.51,
+   "end": 21.03,
    "cuts": 1
   },
   {
    "video": true,
    "tr": false,
-   "t": "멀리 안 가도 숲에 숨어서 쉬기 좋은 곳이에요.",
+   "t": "밤엔 건물 전체에 불이 켜지는데,",
    "img": "ai:12",
-   "start": 19.23,
-   "end": 22.35,
+   "start": 21.03,
+   "end": 22.99,
+   "cuts": 1
+  },
+  {
+   "video": true,
+   "tr": false,
+   "t": "멀리 안 가도 유럽 여행 기분 내기 좋은 곳이에요.",
+   "img": "ai:12",
+   "start": 22.99,
+   "end": 26.14,
    "cuts": 1
   }
  ],
- "file": "reels/jeongseon-momo-forest/reel.mp4"
+ "file": "reels/jeonju-casatel/reel.mp4"
 }
