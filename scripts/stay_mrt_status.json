@@ -1,9 +1,5 @@
 {
-<<<<<<< Updated upstream
- "at": "2026-12-11 19:52",
-=======
- "at": "2026-12-11 20:16",
->>>>>>> Stashed changes
+ "at": "2026-12-12 17:19",
  "checkIn": "2026-12-19",
  "stays": {
   "boryeong-lava-poolvilla": {
@@ -17,13 +13,13 @@
      "region": "보령",
      "type": "CITY",
      "pages": 11,
-     "n": 431,
+     "n": 430,
      "keys": [
       "totalCount",
       "page",
       "size"
      ],
-     "total": 455
+     "total": 454
     },
     {
      "kw": "충남",
@@ -43,13 +39,13 @@
      "region": "태안",
      "type": "CITY",
      "pages": 27,
-     "n": 1236,
+     "n": 1240,
      "keys": [
       "totalCount",
       "page",
       "size"
      ],
-     "total": 1275
+     "total": 1279
     }
    ]
   },
@@ -97,14 +93,14 @@
      "kw": "부산",
      "region": "부산",
      "type": "CITY",
-     "pages": 1,
-     "n": 50,
+     "pages": 4,
+     "n": 195,
      "keys": [
       "totalCount",
       "page",
       "size"
      ],
-     "total": 1866
+     "total": 1875
     }
    ],
    "hit": "마티에 부산하버시티",
@@ -138,7 +134,7 @@
       "page",
       "size"
      ],
-     "total": 475
+     "total": 476
     }
    ],
    "hit": "창원 상남동 헤리티지 호텔",
@@ -172,7 +168,7 @@
       "page",
       "size"
      ],
-     "total": 188
+     "total": 189
     }
    ],
    "hit": "청도 477풀빌라",
@@ -240,7 +236,7 @@
       "page",
       "size"
      ],
-     "total": 442
+     "total": 446
     }
    ],
    "hit": "대전 유천 스테이 패스포트 키노사키 료칸 by 아늑",
@@ -268,13 +264,13 @@
      "region": "동두천",
      "type": "CITY",
      "pages": 1,
-     "n": 46,
+     "n": 47,
      "keys": [
       "totalCount",
       "page",
       "size"
      ],
-     "total": 46
+     "total": 47
     }
    ],
    "hit": "니지모리 스튜디오 료칸",
@@ -342,7 +338,7 @@
       "page",
       "size"
      ],
-     "total": 1302
+     "total": 1305
     }
    ],
    "hit": "강릉 디오네스파펜션",
@@ -376,7 +372,7 @@
       "page",
       "size"
      ],
-     "total": 1362
+     "total": 1365
     }
    ],
    "hit": "강릉 다케노모리글램핑&료칸",
@@ -702,26 +698,26 @@
      "region": "고성",
      "type": "CITY",
      "pages": 3,
-     "n": 94,
+     "n": 95,
      "keys": [
       "totalCount",
       "page",
       "size"
      ],
-     "total": 97
+     "total": 98
     },
     {
      "kw": "강원",
      "region": "강릉",
      "type": "CITY",
      "pages": 28,
-     "n": 1281,
+     "n": 1284,
      "keys": [
       "totalCount",
       "page",
       "size"
      ],
-     "total": 1302
+     "total": 1305
     },
     {
      "kw": "강원",
@@ -789,7 +785,7 @@
       "page",
       "size"
      ],
-     "total": 1669
+     "total": 1677
     }
    ],
    "hit": "경주 늘해랑 풀빌라",
@@ -823,7 +819,7 @@
       "page",
       "size"
      ],
-     "total": 1669
+     "total": 1677
     }
    ],
    "hit": "경주 포에티스풀빌라",
@@ -857,7 +853,7 @@
       "page",
       "size"
      ],
-     "total": 1669
+     "total": 1677
     }
    ],
    "hit": "경주 에스앤비풀빌라",
@@ -891,7 +887,7 @@
       "page",
       "size"
      ],
-     "total": 1669
+     "total": 1677
     }
    ],
    "hit": "토모노야 호텔 & 료칸 경주",
@@ -919,26 +915,26 @@
      "region": "홍천",
      "type": "CITY",
      "pages": 11,
-     "n": 436,
+     "n": 435,
      "keys": [
       "totalCount",
       "page",
       "size"
      ],
-     "total": 455
+     "total": 454
     },
     {
      "kw": "강원",
      "region": "강릉",
      "type": "CITY",
      "pages": 28,
-     "n": 1281,
+     "n": 1284,
      "keys": [
       "totalCount",
       "page",
       "size"
      ],
-     "total": 1302
+     "total": 1305
     },
     {
      "kw": "강원",
@@ -976,6 +972,40 @@
     }
    ],
    "hit": "정선 모모의숲",
+   "hitKeys": [
+    "deepLink",
+    "imageUrl",
+    "itemId",
+    "itemName",
+    "originalPrice",
+    "productUrl",
+    "reviewCount",
+    "reviewScore",
+    "salePrice",
+    "starRating"
+   ]
+  },
+  "jeonju-casatel": {
+   "name": "까사텔 전주한옥마을점",
+   "city": "전주",
+   "auto": [],
+   "pages": 0,
+   "tried": [
+    {
+     "kw": "전주",
+     "region": "전주",
+     "type": "CITY",
+     "pages": 1,
+     "n": 49,
+     "keys": [
+      "totalCount",
+      "page",
+      "size"
+     ],
+     "total": 684
+    }
+   ],
+   "hit": "전주한옥마을호텔",
    "hitKeys": [
     "deepLink",
     "imageUrl",
@@ -1244,7 +1274,7 @@
       "page",
       "size"
      ],
-     "total": 1376
+     "total": 1375
     }
    ],
    "hit": "담앤루리조트",
@@ -1305,14 +1335,14 @@
      "kw": "인천",
      "region": "인천",
      "type": "CITY",
-     "pages": 35,
-     "n": 1750,
+     "pages": 36,
+     "n": 1800,
      "keys": [
       "totalCount",
       "page",
       "size"
      ],
-     "total": 2091
+     "total": 2089
     }
    ],
    "hit": "옹진 선재담 글램핑&카라반 리조트",
@@ -1346,7 +1376,7 @@
       "page",
       "size"
      ],
-     "total": 2913
+     "total": 2912
     }
    ]
   },
@@ -1367,7 +1397,7 @@
       "page",
       "size"
      ],
-     "total": 1275
+     "total": 1279
     }
    ],
    "hit": "호텔 캐시미르",
@@ -1408,13 +1438,13 @@
      "region": "전주",
      "type": "CITY",
      "pages": 15,
-     "n": 675,
+     "n": 677,
      "keys": [
       "totalCount",
       "page",
       "size"
      ],
-     "total": 682
+     "total": 684
     },
     {
      "kw": "전북",
@@ -1448,7 +1478,7 @@
       "page",
       "size"
      ],
-     "total": 257
+     "total": 258
     }
    ],
    "hit": "영덕 풀문 영덕 풀빌라",
