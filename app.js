@@ -507,7 +507,12 @@ function aiBox(open){
 /* 다꾸 공구 링크 배너(2026-12-12 시온님 "공구링크 배너로 잘 보이는 곳, 특가에도") — data.json gongguLink {u,t,d} 가 있으면 그것, 없으면 기본 */
 function gongguBanner(place){
   var g=(seed&&seed.gongguLink)||{}, u=safeUrl(g.u||"https://link.snscommerce.com/dagguu"); if(!u) return "";
-  return '<a class="gglink" '+ext(u)+' onclick="try{gtag(\'event\',\'gonggu_link_click\',{place:\''+place+'\'})}catch(e){}"><span class="ggi">🛍️</span><span class="ggt"><small>'+esc(g.d||"다꾸 공구")+'</small><b>'+esc(g.t||"쿠팡보다 싸게 모실게요")+'</b></span><span class="gga">보러가기 ›</span></a>';
+  var ga=function(k){ return ' onclick="try{gtag(\'event\',\'gonggu_link_click\',{place:\''+place+'\',banner:\''+k+'\'})}catch(e){}"'; };
+  var h='<a class="gglink" '+ext(u)+ga("main")+'><span class="ggi">🛍️</span><span class="ggt"><small>'+esc(g.d||"다꾸 공구")+'</small><b>'+esc(g.t||"쿠팡보다 싸게 모실게요")+'</b></span><span class="gga">보러가기 ›</span></a>';
+  var o=(seed&&seed.gongguOikos)||{}; if(o.off) return h;
+  var ou=safeUrl(o.u||u), img=o.img||"/kids/gonggu/oikos.jpg";
+  h+='<a class="gglink ggok" '+ext(ou)+ga("oikos")+'><span class="ggi ggph"><img src="'+esc(img)+'" alt="오이코스 공구 상품" onerror="this.remove()"><i>🕯️</i></span><span class="ggt"><small>'+esc(o.d||"인테리어 감성템")+'</small><b>'+esc(o.t||"오이코스 공구중")+'</b></span><span class="gga">보러가기 ›</span></a>';
+  return h;
 }
 function homeView(){
   var td=ymd(today()), open=seed.items.filter(function(it){ return statusOf(it).key==="open"; });
