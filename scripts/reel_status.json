@@ -1,5 +1,5 @@
 {
- "at": "2026-12-12T09:08:16.661777",
+ "at": "2026-12-12T09:11:12.772830",
  "name": "jeonju-casatel",
  "font": "Jalnan",
  "fontInfo": {
@@ -10,9 +10,9 @@
   "family": "Jalnan",
   "src": "https://cdn.jsdelivr.net/gh/projectnoonnu/noonfonts_four@1.2/JalnanOTF00.woff"
  },
- "gapCut": 4.38,
- "dur": 26.14,
- "cuts": 15,
+ "gapCut": 2.41,
+ "dur": 21.31,
+ "cuts": 13,
  "plan": [
   {
    "video": true,
@@ -26,37 +26,37 @@
   {
    "video": true,
    "tr": false,
-   "t": "하얀 건물에 파란 창틀까지,",
+   "t": "하얀 건물에 파란 창틀,",
    "img": "ai:1",
    "start": 2.46,
-   "end": 4.22,
+   "end": 3.9,
    "cuts": 1
   },
   {
    "video": true,
    "tr": false,
-   "t": "문 열면 꽃 가득한 로비가 나오고,",
+   "t": "꽃 가득한 로비에",
    "img": "ai:2",
-   "start": 4.22,
-   "end": 6.1,
+   "start": 3.9,
+   "end": 4.98,
    "cuts": 1
   },
   {
    "video": true,
    "tr": false,
-   "t": "계단 벽은 전부 접시로 꾸몄거든요.",
+   "t": "접시로 꾸민 계단까지,",
    "img": "ai:3",
-   "start": 6.1,
-   "end": 8.1,
+   "start": 4.98,
+   "end": 6.2,
    "cuts": 1
   },
   {
    "video": true,
    "tr": false,
-   "t": "어디서 찍어도 사진이 예뻐요.",
+   "t": "어디서 찍어도 예뻐요.",
    "img": "ai:4",
-   "start": 8.1,
-   "end": 9.64,
+   "start": 6.2,
+   "end": 7.33,
    "cuts": 1
   },
   {
@@ -64,80 +64,71 @@
    "tr": false,
    "t": "하늘색 객실에 줄무늬 침대,",
    "img": "ai:5",
-   "start": 9.64,
-   "end": 11.23,
+   "start": 7.33,
+   "end": 8.91,
    "cuts": 1
-  },
-  {
-   "video": false,
-   "tr": false,
-   "t": "창가에 서면 꼭 유럽 같고요,",
-   "img": "ai:6",
-   "start": 11.23,
-   "end": 12.93,
-   "cuts": 2
   },
   {
    "video": true,
    "tr": false,
-   "t": "빨간 줄무늬 방도 있어요.",
+   "t": "빨간 줄무늬 방도 있고요,",
    "img": "ai:7",
-   "start": 12.93,
-   "end": 14.29,
+   "start": 8.91,
+   "end": 10.27,
    "cuts": 1
   },
   {
    "video": true,
    "tr": false,
-   "t": "모든 객실에 욕조가 있고,",
+   "t": "객실마다 욕조가 있어요.",
    "img": "ai:8",
-   "start": 14.29,
-   "end": 15.57,
+   "start": 10.27,
+   "end": 11.55,
    "cuts": 1
   },
   {
    "video": true,
    "tr": false,
-   "t": "웰컴 티도 준비돼 있어요.",
+   "t": "웰컴 티도 준비돼 있고,",
    "img": "ai:9",
-   "start": 15.57,
-   "end": 16.93,
+   "start": 11.55,
+   "end": 12.83,
    "cuts": 1
   },
   {
    "video": true,
    "tr": false,
-   "t": "아침엔 크루아상 바구니를 문 앞까지 가져다줘요.",
+   "t": "아침엔 크루아상 바구니가 문 앞에 와요.",
    "img": "ai:10",
-   "start": 16.93,
-   "end": 19.51,
+   "start": 12.83,
+   "end": 14.75,
    "cuts": 1
   },
   {
    "video": true,
    "tr": false,
-   "t": "후기마다 유럽 감성이 좋대요.",
+   "t": "후기마다 유럽 감성이래요.",
    "img": "ai:10",
-   "start": 19.51,
-   "end": 21.03,
+   "start": 14.75,
+   "end": 16.33,
    "cuts": 1
   },
   {
    "video": true,
    "tr": false,
-   "t": "밤엔 건물 전체에 불이 켜지는데,",
+   "t": "밤엔 건물 전체에 불이 켜져요.",
    "img": "ai:12",
-   "start": 21.03,
-   "end": 22.99,
+   "start": 16.33,
+   "end": 18.18,
    "cuts": 1
   },
   {
    "video": true,
    "tr": false,
-   "t": "멀리 안 가도 유럽 여행 기분 내기 좋은 곳이에요.",
+   "t": "멀리 안 가도 유럽 기분 내기 좋은 곳이에요.",
    "img": "ai:12",
-   "start": 22.99,
-   "end": 26.14,
+   "start": 18.18,
+   "end": 21.31,
    "cuts": 1
   }
  ],
