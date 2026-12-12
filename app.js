@@ -507,7 +507,7 @@ function aiBox(open){
 /* 다꾸 공구 링크 배너(2026-12-12 시온님 "공구링크 배너로 잘 보이는 곳, 특가에도") — data.json gongguLink {u,t,d} 가 있으면 그것, 없으면 기본 */
 function gongguBanner(place){
   var g=(seed&&seed.gongguLink)||{}, u=safeUrl(g.u||"https://link.snscommerce.com/dagguu"); if(!u) return "";
-  return '<a class="gglink" '+ext(u)+' onclick="try{gtag(\'event\',\'gonggu_link_click\',{place:\''+place+'\'})}catch(e){}"><span class="ggi">🛍️</span><span class="ggt"><small>'+esc(g.d||"엄마들 공동구매")+'</small><b>'+esc(g.t||"다꾸 공구 진행 중인 상품 보기")+'</b></span><span class="gga">보러가기 ›</span></a>';
+  return '<a class="gglink" '+ext(u)+' onclick="try{gtag(\'event\',\'gonggu_link_click\',{place:\''+place+'\'})}catch(e){}"><span class="ggi">🛍️</span><span class="ggt"><small>'+esc(g.d||"다꾸 공구")+'</small><b>'+esc(g.t||"쿠팡보다 싸게 모실게요")+'</b></span><span class="gga">보러가기 ›</span></a>';
 }
 function homeView(){
   var td=ymd(today()), open=seed.items.filter(function(it){ return statusOf(it).key==="open"; });
