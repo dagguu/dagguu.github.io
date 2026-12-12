@@ -2256,10 +2256,10 @@
     if (document.getElementById("dk-sbn") || location.pathname.indexOf("/order/") === 0) return;
     try { if (sessionStorage.getItem("dk_sbn_hide")) return; } catch(e){}
     var st = document.createElement("style");
-    st.textContent = "#dk-sbn{position:fixed;left:calc(50% - 600px - 186px);top:190px;width:160px;z-index:900;display:none}" +
+    st.textContent = "#dk-sbn{position:fixed;top:190px;width:160px;z-index:900;display:none}" +
       "#dk-sbn a{display:block;border-radius:12px;overflow:hidden;box-shadow:0 4px 16px rgba(0,0,0,.12)}#dk-sbn img{display:block;width:100%;height:auto}" +
       "#dk-sbn .x{position:absolute;right:-8px;top:-8px;width:22px;height:22px;border-radius:50%;background:#333;color:#fff;font-size:12px;line-height:22px;text-align:center;cursor:pointer}" +
-      "@media(min-width:1580px){#dk-sbn{display:block}}";
+      "@media(max-width:1024px){#dk-sbn{display:none!important}}";
     document.head.appendChild(st);
     var d = document.createElement("div");
     d.id = "dk-sbn";
@@ -2267,6 +2267,18 @@
     d.querySelector("a").addEventListener("click", function(){ try { gtag("event", "startup_banner_click", {place: "side"}); } catch(e){} });
     d.querySelector(".x").addEventListener("click", function(){ d.remove(); try { sessionStorage.setItem("dk_sbn_hide", "1"); } catch(e){} });
     document.body.appendChild(d);
+    // 본문(상품 목록·상세·홈) 왼쪽 끝을 재서 그 바깥 여백이 넉넉할 때만 보임 — 상품 위를 가리지 않게
+    function place(){
+      var L = 99999;
+      ["ul.prdList", ".dk-wrap", ".xans-product-detail", ".xans-product-listnormal", "#contents .titleArea", ".path"].forEach(function(q){
+        var e = document.querySelector(q); if (!e || !e.offsetParent) return;
+        var r = e.getBoundingClientRect(); if (r.width > 200) L = Math.min(L, r.left);
+      });
+      if (L === 99999 || L < 196) { d.style.display = "none"; return; }
+      d.style.display = "block"; d.style.left = Math.round(L - 180) + "px";
+    }
+    place(); setTimeout(place, 1500); setTimeout(place, 4000);
+    var rt; window.addEventListener("resize", function(){ clearTimeout(rt); rt = setTimeout(place, 200); });
   }
 
   function kakaoFab(){
