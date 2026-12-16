@@ -1,5 +1,5 @@
 {
- "at": "2026-12-16 17:17",
+ "at": "2026-12-16 18:39",
  "checkIn": "2026-12-26",
  "stays": {
   "boryeong-lava-poolvilla": {
@@ -38,8 +38,8 @@
      "kw": "충남",
      "region": "태안",
      "type": "CITY",
-     "pages": 27,
-     "n": 1242,
+     "pages": 23,
+     "n": 1062,
      "keys": [
       "totalCount",
       "page",
@@ -100,7 +100,7 @@
       "page",
       "size"
      ],
-     "total": 1877
+     "total": 1876
     }
    ],
    "hit": "마티에 부산하버시티",
@@ -465,6 +465,19 @@
    "tried": [
     {
      "kw": "가평읍",
+     "region": "가평",
+     "type": "CITY",
+     "pages": 18,
+     "n": 849,
+     "keys": [
+      "totalCount",
+      "page",
+      "size"
+     ],
+     "total": 1675
+    },
+    {
+     "kw": "가평",
      "region": "가평",
      "type": "CITY",
      "pages": 28,
