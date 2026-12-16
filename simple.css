@@ -1545,3 +1545,12 @@ input,select,textarea{font-size:16px!important}
 
 .gglink.ggok{margin-top:6px;background:linear-gradient(100deg,#6b4a2e,#a9774a 60%,#d9b48a)}.gglink.ggok small{color:#fff3d6}.gglink.ggok .gga{color:#7a5230}.gglink .ggph{position:relative;overflow:hidden;width:52px;height:52px;background:#f3e6d4}.gglink .ggph img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
 .gglink .ggstk{display:flex;flex:0 0 auto}.gglink .ggstk img{width:46px;height:46px;border-radius:10px;object-fit:cover;border:2px solid #fff;background:#f3e6d4;margin-left:-14px;box-shadow:0 1px 4px rgba(0,0,0,.15)}.gglink .ggstk img:first-child{margin-left:0}
+
+/* 홈 배너 슬라이드(2026-12-13) */
+.hbsw{margin:12px 0 4px}
+.hbs{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;border-radius:14px}
+.hbs::-webkit-scrollbar{display:none}
+.hbs>a{flex:0 0 100%;scroll-snap-align:start;margin:0!important;min-height:78px;box-sizing:border-box}
+.hbsd{display:flex;justify-content:center;gap:5px;margin-top:7px}
+.hbsd i{width:6px;height:6px;border-radius:3px;background:#d6d0e6;transition:width .2s}
+.hbsd i.on{width:16px;background:#6a3fc8}

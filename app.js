@@ -520,8 +520,8 @@ function homeView(){
   var hmA=function(m){ return '<a href="'+m[2]+'"'+(m[3]?' class="hmhot"':'')+'><span class="hmi">'+m[0]+(m[3]?'<i class="hmb">'+m[3]+'</i>':'')+'</span><span>'+m[1]+'</span></a>'; }, hmH=HOME_MENU.findIndex(function(m){ return m[1]==="숙박"; }); if(hmH<1) hmH=Math.ceil(HOME_MENU.length/2);
   h+='<nav class="hmenu hms" aria-label="바로가기"><div class="hmr">'+HOME_MENU.slice(0,hmH).map(hmA).join("")+'</div><div class="hmr">'+HOME_MENU.slice(hmH).map(hmA).join("")+'</div></nav>';
   /* 2026-12-05 시온님: 인스타그램 체험단 맞팔 오픈채팅 띠 */
-  h+='<a class="igchat" href="https://open.kakao.com/o/ggT3dmPi" target="_blank" rel="noopener" onclick="try{gtag(\'event\',\'igchat_click\')}catch(e){}"><span class="igi">📷</span><span class="igt"><small>인스타그램 체험단</small><b>맞팔해요 단톡방 입장하기</b></span><span class="iga">›</span></a>';
-  h+=gongguBanner('home');
+  /* 2026-12-13 시온님 "단톡방·공구 세 배너 슬라이드로": 한 칸씩 옆으로 넘어감(hbsInit) */
+  h+='<div class="hbsw"><div class="hbs"><a class="igchat" href="https://open.kakao.com/o/ggT3dmPi" target="_blank" rel="noopener" onclick="try{gtag(\'event\',\'igchat_click\')}catch(e){}"><span class="igi">📷</span><span class="igt"><small>인스타그램 체험단</small><b>맞팔해요 단톡방 입장하기</b></span><span class="iga">›</span></a>'+gongguBanner('home')+'</div><div class="hbsd"></div></div>';
   h+=aiBox(open);  /* 2026-12-02 시온님: 홈 메뉴를 스타일씨처럼 맨 위로, 그 아래 AI 추천 */
   var closingToday=open.filter(function(it){ return it.end===td; });
   var byNew=function(a,b){ return (b.createdAt||0)-(a.createdAt||0); };
@@ -3388,3 +3388,17 @@ document.addEventListener("click",function(e){ var a=e.target.closest&&e.target.
 document.addEventListener("click",function(e){ var a=e.target.closest&&e.target.closest("[data-gsim] a"); if(a&&window.gtag) try{ gtag("event","deal_click",{section:"gonggu_sim"}); }catch(x){} });
 
 document.addEventListener("click",function(e){ var a=e.target.closest&&e.target.closest("[data-gcp]"); if(a&&window.gtag) try{ gtag("event","coupang_click",{place:"gonggu_same"}); }catch(x){} });
+
+/* 홈 배너 슬라이드(2026-12-13): .hbs 안 배너를 3.5초마다 한 칸씩, 손으로 넘기면 잠깐 멈춤, 아래 점 */
+(function(){
+  var held=0;
+  function dots(w){ var r=w.querySelector(".hbs"), d=w.querySelector(".hbsd"); if(!r||!d) return; var n=r.children.length, i=Math.round(r.scrollLeft/Math.max(1,r.clientWidth)); if(d.children.length!==n){ d.innerHTML=""; for(var k=0;k<n;k++){ d.appendChild(document.createElement("i")); } } [].forEach.call(d.children,function(x,k){ x.className=k===i?"on":""; }); }
+  document.addEventListener("scroll",function(e){ var t=e.target; if(t&&t.classList&&t.classList.contains("hbs")) dots(t.parentNode); },true);
+  ["touchstart","pointerdown"].forEach(function(ev){ document.addEventListener(ev,function(e){ if(e.target&&e.target.closest&&e.target.closest(".hbs")) held=Date.now(); },{passive:true}); });
+  setInterval(function(){
+    var w=document.querySelector(".hbsw"); if(!w) return; var r=w.querySelector(".hbs"); dots(w);
+    if(document.hidden||Date.now()-held<6000||r.children.length<2) return;
+    var i=Math.round(r.scrollLeft/Math.max(1,r.clientWidth)), n=r.children.length, j=(i+1)%n;
+    r.scrollTo({left:j*r.clientWidth,behavior:j?"smooth":"auto"});
+  },3500);
+})();
