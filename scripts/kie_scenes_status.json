@@ -1,14 +1,91 @@
 {
- "at": "2026-12-12T09:22:57.499549",
- "name": "jeonju-casatel",
+ "at": "2026-12-16T08:28:10.788212",
+ "name": "seoul-fraser-place",
  "jobs": [
   {
-   "img": "ai:10",
-   "taskId": "3d324d2436f4c24bbc30c4342a737d63",
+   "img": "ai:1",
+   "taskId": "b3666b637b6bedbcb837200abe95a534",
+   "state": "success",
+   "credits": 35.0,
+   "file": "video/2026-12-16/seoul-fraser-place/clip_ai1.mp4"
+  },
+  {
+   "img": "ai:2",
+   "taskId": "bd7653f6013314704463f873f0ef04e7",
    "state": "fail",
    "credits": 0.0,
-   "msg": "Internal Error, Please try again later."
+   "msg": "Request blocked: The input content was flagged for containing a prominent public figure."
+  },
+  {
+   "img": "ai:3",
+   "taskId": "0cb80c1212efca1cbbee9239bbd0bde1",
+   "state": "success",
+   "credits": 35.0,
+   "file": "video/2026-12-16/seoul-fraser-place/clip_ai3.mp4"
+  },
+  {
+   "img": "ai:4",
+   "taskId": "f4ba538b59e1f00a89f4aaf43555565c",
+   "state": "success",
+   "credits": 35.0,
+   "file": "video/2026-12-16/seoul-fraser-place/clip_ai4.mp4"
+  },
+  {
+   "img": "ai:5",
+   "taskId": "6a2d66a71feb368180cbbde036683f2b",
+   "state": "success",
+   "credits": 35.0,
+   "file": "video/2026-12-16/seoul-fraser-place/clip_ai5.mp4"
+  },
+  {
+   "img": "ai:6",
+   "taskId": "2a4707aaf24de13c7a3da58c4bfe63a8",
+   "state": "success",
+   "credits": 35.0,
+   "file": "video/2026-12-16/seoul-fraser-place/clip_ai6.mp4"
+  },
+  {
+   "img": "ai:7",
+   "taskId": "ecd57f630b691deed67c1b8ef99a5d40",
+   "state": "success",
+   "credits": 35.0,
+   "file": "video/2026-12-16/seoul-fraser-place/clip_ai7.mp4"
+  },
+  {
+   "img": "ai:8",
+   "taskId": "3805d622727ce62e139dc475fb1a778f",
+   "state": "success",
+   "credits": 35.0,
+   "file": "video/2026-12-16/seoul-fraser-place/clip_ai8.mp4"
+  },
+  {
+   "img": "ai:9",
+   "taskId": "f395e0799ae0a45235200017d08f3ecc",
+   "state": "success",
+   "credits": 35.0,
+   "file": "video/2026-12-16/seoul-fraser-place/clip_ai9.mp4"
+  },
+  {
+   "img": "ai:10",
+   "taskId": "06430d4ced4a3dee9c48a123d908b224",
+   "state": "success",
+   "credits": 35.0,
+   "file": "video/2026-12-16/seoul-fraser-place/clip_ai10.mp4"
+  },
+  {
+   "img": "ai:11",
+   "taskId": "14a0ebdf201a8dcaa70a29f1e766d14c",
+   "state": "success",
+   "credits": 35.0,
+   "file": "video/2026-12-16/seoul-fraser-place/clip_ai11.mp4"
+  },
+  {
+   "img": "ai:12",
+   "taskId": "891d7f616584f077fd99e16fd3dce947",
+   "state": "success",
+   "credits": 35.0,
+   "file": "video/2026-12-16/seoul-fraser-place/clip_ai12.mp4"
   }
  ],
- "credits_total": 0
+ "credits_total": 385.0
 }
