@@ -1152,6 +1152,47 @@
       });
     }).catch(function(){ box.innerHTML = "<p style='text-align:center;color:#888;padding:40px 0'>잠시 후 다시 시도해 주세요</p>"; });
   }
+  /* 2026-12-17 시온님 "상단메뉴 공구 클릭하면 아래에서 소분류로 [공구/슈] [공구/더] 이런식으로": 공구 분류(75) 화면 위에 거래처 글자별 칩, 누르면 ?g=글자 로 그 상품만 그림(공개 API 분류 75 전체에서 이름 [ … /글자] 로 거름, 가격은 공구 혜택 5 의 100원 할인을 뺀 화면 가격) */
+  function gongguSub(){
+    if (location.pathname.indexOf("/product/list.html") !== 0) return;
+    var sp; try { sp = new URLSearchParams(location.search); } catch(e){ return; }
+    if (sp.get("cate_no") !== "75" || document.getElementById("dk-ggsub")) return;
+    var sel = sp.get("g") || "";
+    var anchor = document.querySelector("ul.prdList");
+    var host = anchor ? (anchor.closest(".xans-product-normalpackage, .xans-product-listnormal") || anchor.parentNode) : document.querySelector("#contents");
+    if (!host) return;
+    var bar = document.createElement("div"); bar.id = "dk-ggsub";
+    bar.innerHTML = "<p style='text-align:center;color:#999;font-size:12px;padding:8px 0'>소분류를 불러오는 중이에요…</p>";
+    host.parentNode.insertBefore(bar, host);
+    var css = "#dk-ggsub{max-width:1240px;margin:0 auto;padding:6px 14px 4px}#dk-ggsub .ch{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin:4px 0 14px}#dk-ggsub .ch a{font-size:13px;font-weight:600;color:#444;border:1px solid #ddd;border-radius:18px;padding:6px 12px;text-decoration:none;background:#fff}#dk-ggsub .ch a.on{background:#6a3fc8;border-color:#6a3fc8;color:#fff}#dk-ggsub .ch small{font-weight:400;opacity:.75;margin-left:3px}#dk-ggsub .g{display:grid;grid-template-columns:repeat(2,1fr);gap:18px 12px;padding:6px 0 40px}@media(min-width:1025px){#dk-ggsub .g{grid-template-columns:repeat(4,1fr);gap:28px 20px}}#dk-ggsub .g a{color:#222;text-decoration:none}#dk-ggsub .pc{aspect-ratio:4/5}#dk-ggsub .nm{font-size:13px;margin-top:8px;line-height:1.4;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}#dk-ggsub .pr{font-size:14px;font-weight:700;margin-top:4px}";
+    if (sel) css += ".xans-product-normalpackage ul.prdList,.xans-product-listnormal,.xans-product-normalpaging,.xans-product-orderby{display:none!important}";
+    var st = document.createElement("style"); st.textContent = css; document.head.appendChild(st);
+    var all = [], off = 0;
+    function tagOf(n){ var m = /^\s*\[([^\]]*)\]/.exec(n || ""); if (!m) return ""; var p = m[1].split("/"); var t = p[p.length - 1].trim(); return (t.length === 1) ? t : ""; }
+    function head(n){ var m = /^\s*\[([^\]]*)\]/.exec(n || ""); if (!m) return ""; var p = m[1].split("/"); return /단독/.test(m[1]) && !/공구/.test(m[1]) ? "단독" : "공구"; }
+    function page(){
+      fetch("https://dagguu.cafe24api.com/api/v2/products?display=T&selling=T&category=75&limit=100&offset=" + off + "&fields=product_no,product_name,price,list_image,sold_out", { headers: { "X-Cafe24-Client-Id": CID } })
+        .then(function(r){ return r.json(); }).then(function(j){
+          var ps = j.products || []; all = all.concat(ps);
+          if (ps.length === 100 && off < 900) { off += 100; setTimeout(page, 350); } else draw();
+        }).catch(draw);
+    }
+    function draw(){
+      var cnt = {}, hd = {};
+      all.forEach(function(x){ var t = tagOf(x.product_name); if (t) { cnt[t] = (cnt[t] || 0) + 1; hd[t] = hd[t] || head(x.product_name); } });
+      var keys = Object.keys(cnt).sort(function(a, b){ return cnt[b] - cnt[a]; });
+      var e = function(v){ return String(v).replace(/[&<>"']/g, function(c){ return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]; }); };
+      var h = "<div class='ch'><a href='/product/list.html?cate_no=75'" + (sel ? "" : " class='on'") + ">전체<small>" + all.length + "</small></a>";
+      keys.forEach(function(k){ h += "<a href='/product/list.html?cate_no=75&g=" + encodeURIComponent(k) + "'" + (sel === k ? " class='on'" : "") + ">[" + hd[k] + "/" + e(k) + "]<small>" + cnt[k] + "</small></a>"; });
+      h += "</div>";
+      if (sel) {
+        var list = all.filter(function(x){ return tagOf(x.product_name) === sel && x.sold_out !== "T"; }).sort(function(a, b){ return b.product_no - a.product_no; });
+        h += list.length ? "<div class='g'>" + list.map(function(x){ return "<a href='/product/detail.html?product_no=" + x.product_no + "'><span class='dk-pc pc'><img src='" + e(x.list_image || "") + "' alt='' loading='lazy'></span><div class='nm'>" + e(x.product_name) + "</div><div class='pr'>" + Math.max(0, Math.round(parseFloat(x.price) || 0) - 100).toLocaleString() + "원</div></a>"; }).join("") + "</div>" : "<p style='text-align:center;color:#888;padding:40px 0'>지금은 이 공구 상품이 없어요</p>";
+      }
+      bar.innerHTML = h;
+    }
+    page();
+  }
   var MENU_KW = ["양말", "실내복", "1+1", "크리스마스", "기획", "커플룩"];
   function kwAlways(){
     if (!document.getElementById("dk-kw2-css")) { var st = document.createElement("style"); st.id = "dk-kw2-css"; st.textContent = ".dk-kw{display:none!important}.xans-layout-searchheader{background:#fff!important;height:auto!important;max-height:100vh;overflow-y:auto;padding-bottom:40px!important;box-shadow:0 8px 20px rgba(0,0,0,.08)}"; document.head.appendChild(st); }
@@ -3074,7 +3115,7 @@
   // 주문서 사은품(콘양말 등): 고를 수 있는 사은품이 1개뿐이면 자동으로 골라 둠(2026-11-26 시온님 "사은품으로 콘요술양말이 안떠")
   function giftDelayNote(g){ if (document.getElementById("dk-giftnote") || !/요술양말/.test(g.innerText || "")) return; var d = document.createElement("div"); d.id = "dk-giftnote"; d.style.cssText = "margin:10px 0;padding:12px 14px;border-radius:10px;background:#fff7e0;border:1px solid #f5d27a;color:#5a4300;font-size:13px;line-height:1.6;text-align:left"; d.innerHTML = '<b>🧦 사은품 콘 요술양말 안내</b><br>사은품을 선택하시면 양말을 따로 챙겨 함께 보내 드리느라 <b>배송이 조금 늦어질 수 있어요.</b><br><span style="color:#8a6d1f">색상은 랜덤으로 보내 드려요.</span>'; var at = g.querySelector(".ec-base-table, table, ul") || g.firstElementChild; if (at && at.parentNode) at.parentNode.insertBefore(d, at); else g.insertBefore(d, g.firstChild); }
   function giftAutoPick(){ var t = 0; var iv = setInterval(function(){ t++; var g = document.getElementById("ec-shop-gift_orderform"); if (g) { var rs = g.querySelectorAll('input[name="sel_product[]"]'); if (rs.length === 1 && !rs[0].checked && !rs[0].disabled) { rs[0].click(); if (!rs[0].checked) { rs[0].checked = true; try { rs[0].dispatchEvent(new Event("change", { bubbles: true })); } catch(e){} } } if (rs.length) { clearInterval(iv); giftDelayNote(g); } } if (t > 30) clearInterval(iv); }, 500); }
-  function run(){ if (window.DK_GIFT_ONLY) { try { giftKit(); } catch(e){} try { if (location.pathname.indexOf("/order/orderform") === 0 && !window.__dkGAP) { window.__dkGAP = 1; giftAutoPick(); } } catch(e){} return; } try { document.documentElement.classList.add("dk-ok"); } catch(e){} try { tidy(); } catch(e){} try { optLayerFix(); } catch(e){} try { bestBadge(); } catch(e){} try { rankNo(); } catch(e){} try { nsTimer(); } catch(e){} try { nsRateWatch(); } catch(e){} try { mnavMerge(); } catch(e){} try { kakaoFab(); } catch(e){} try { sideBanner(); } catch(e){} try { if (document.getElementById("orderFixArea")) shipFix(); } catch(e){} try { hotBubble(); } catch(e){} try { menuFix(); } catch(e){} try { coupleMenu(); } catch(e){} try { boyMenu(); } catch(e){} try { mileFix(); } catch(e){} try { inv1000(); } catch(e){} try { coffeeFix(); } catch(e){} try { giftKit(); } catch(e){} try { xmasMenuOff(); } catch(e){} try { bmStyle(); } catch(e){} try { laFont(); } catch(e){} try { tongFix(); } catch(e){} try { ageSel(); } catch(e){} loginFix(); homeBM(); try{ join10(); }catch(e){} kwAlways(); try{ xmasPage(); }catch(e){} try{ couplePage(); }catch(e){} try{ inviteTop(); }catch(e){} infList(); homeVideos(); homeInf(); searchSug(); consentNote(); cpPage(); cpList(); pcCss(); mypage(); try{ myTop(); }catch(e){} try{ myExp(); }catch(e){} try{ inviteTop(); }catch(e){} cartBox(); cpCart(); if (document.getElementById("orderFixArea")) { try { xmasNote(); } catch(e){} try { conNote(); } catch(e){} try { reviewBadge(); } catch(e){} try { baeNote(); } catch(e){} try { noBundle(); } catch(e){} try { sizeTbl(); } catch(e){} try { setTimeout(modelSpec, 1500); } catch(e){} try { coordiTags(); } catch(e){} try { coordiSet(); } catch(e){} try { addPrdLabel(); } catch(e){} try{ ggNoGrade(); setTimeout(ggNoGrade, 2000); }catch(e){} lowest(); cpDetail(); recLine(); bubble(); shipBar(); if (momSet !== null) similar(); } }
+  function run(){ if (window.DK_GIFT_ONLY) { try { giftKit(); } catch(e){} try { if (location.pathname.indexOf("/order/orderform") === 0 && !window.__dkGAP) { window.__dkGAP = 1; giftAutoPick(); } } catch(e){} return; } try { document.documentElement.classList.add("dk-ok"); } catch(e){} try { tidy(); } catch(e){} try { optLayerFix(); } catch(e){} try { bestBadge(); } catch(e){} try { rankNo(); } catch(e){} try { nsTimer(); } catch(e){} try { nsRateWatch(); } catch(e){} try { mnavMerge(); } catch(e){} try { kakaoFab(); } catch(e){} try { sideBanner(); } catch(e){} try { if (document.getElementById("orderFixArea")) shipFix(); } catch(e){} try { hotBubble(); } catch(e){} try { menuFix(); } catch(e){} try { coupleMenu(); } catch(e){} try { boyMenu(); } catch(e){} try { mileFix(); } catch(e){} try { inv1000(); } catch(e){} try { coffeeFix(); } catch(e){} try { giftKit(); } catch(e){} try { xmasMenuOff(); } catch(e){} try { bmStyle(); } catch(e){} try { laFont(); } catch(e){} try { tongFix(); } catch(e){} try { ageSel(); } catch(e){} loginFix(); homeBM(); try{ join10(); }catch(e){} kwAlways(); try{ xmasPage(); }catch(e){} try{ couplePage(); }catch(e){} try{ gongguSub(); }catch(e){} try{ inviteTop(); }catch(e){} infList(); homeVideos(); homeInf(); searchSug(); consentNote(); cpPage(); cpList(); pcCss(); mypage(); try{ myTop(); }catch(e){} try{ myExp(); }catch(e){} try{ inviteTop(); }catch(e){} cartBox(); cpCart(); if (document.getElementById("orderFixArea")) { try { xmasNote(); } catch(e){} try { conNote(); } catch(e){} try { reviewBadge(); } catch(e){} try { baeNote(); } catch(e){} try { noBundle(); } catch(e){} try { sizeTbl(); } catch(e){} try { setTimeout(modelSpec, 1500); } catch(e){} try { coordiTags(); } catch(e){} try { coordiSet(); } catch(e){} try { addPrdLabel(); } catch(e){} try{ ggNoGrade(); setTimeout(ggNoGrade, 2000); }catch(e){} lowest(); cpDetail(); recLine(); bubble(); shipBar(); if (momSet !== null) similar(); } }
   if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", run); else run();
   setTimeout(run, 1200); setTimeout(run, 3000);
   document.addEventListener("change", function(e){ if (e.target && e.target.tagName === "SELECT") { setTimeout(recLine, 700); setTimeout(recLine, 1800); } }, true);
