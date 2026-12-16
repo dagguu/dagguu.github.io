@@ -1,1281 +1,7212 @@
 {
- "updated": "2026-12-16 11:16",
+ "updated": "2026-12-16 16:16",
  "hints": [
-  "살림백서",
-  "닥터피엘",
-  "원웨이",
-  "휘페",
-  "필립스",
-  "비타크래프트",
-  "오로라월드",
-  "뉴트리코어",
-  "으뜸배변패드",
-  "리브하모니",
-  "오놀라",
-  "띵크펫",
-  "포우퀘스트",
-  "길로스토어",
-  "금산이가홍삼",
-  "쿠첸하임",
-  "이프림",
-  "세이린",
-  "원캠",
-  "모락셀라"
+  "디퓨저",
+  "디퓨저추천",
+  "실내디퓨저",
+  "차량용디퓨저",
+  "침구청소기"
  ],
  "rows": [
   {
-   "kw": "알파문구",
-   "vol": 105400,
+   "kw": "차량용방향제",
+   "vol": 76000,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "닥터피엘",
-   "vol": 81200,
-   "comp": "중간",
-   "hint": true
+   "kw": "집들이선물",
+   "vol": 50800,
+   "comp": "높음",
+   "hint": false
   },
   {
-   "kw": "뉴트리코어",
-   "vol": 36690,
-   "comp": "중간",
-   "hint": true
-  },
-  {
-   "kw": "필립스",
-   "vol": 31110,
+   "kw": "디퓨저",
+   "vol": 43400,
    "comp": "높음",
    "hint": true
   },
   {
-   "kw": "햄스터",
-   "vol": 22040,
-   "comp": "중간",
+   "kw": "지갑",
+   "vol": 34340,
+   "comp": "높음",
    "hint": false
   },
   {
-   "kw": "살림백서",
-   "vol": 16980,
-   "comp": "중간",
-   "hint": true
+   "kw": "집들이선물추천",
+   "vol": 30490,
+   "comp": "높음",
+   "hint": false
   },
   {
-   "kw": "모락셀라",
-   "vol": 15220,
+   "kw": "침구청소기",
+   "vol": 20700,
    "comp": "높음",
    "hint": true
   },
   {
-   "kw": "REVEAL",
-   "vol": 9870,
+   "kw": "바디오일",
+   "vol": 15780,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "차량방향제",
+   "vol": 14460,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "닥터피엘샤워기",
+   "kw": "뚫어뻥",
+   "vol": 14120,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "냄새",
+   "vol": 13070,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "고체방향제",
+   "vol": 12850,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "아로마오일",
+   "vol": 12710,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "정년퇴직선물",
+   "vol": 10830,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "디퓨져",
+   "vol": 10270,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "실내방향제",
+   "vol": 10200,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "향초",
+   "vol": 10050,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "습식청소기",
+   "vol": 9990,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "딥디크차량방향제",
+   "vol": 9600,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "아기돌선물",
    "vol": 8540,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "퇴사선물",
+   "vol": 8360,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "사쉐",
+   "vol": 7750,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "닥터피엘샤워기필터",
-   "vol": 8520,
+   "kw": "아로마마사지",
+   "vol": 7450,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "딥디크방향제",
+   "vol": 7160,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "퇴직선물",
+   "vol": 6960,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "결혼선물",
+   "vol": 6900,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "차량용탈취제",
+   "vol": 6900,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "엄마생일선물",
+   "vol": 6560,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "이사선물",
+   "vol": 6490,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "전자디퓨저",
+   "vol": 6470,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "명품차량용방향제",
+   "vol": 6150,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "필립스멀티탭",
-   "vol": 5340,
+   "kw": "신혼부부선물",
+   "vol": 6130,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "룸스프레이",
+   "vol": 5980,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "필립스휴",
-   "vol": 4620,
+   "kw": "자동차방향제",
+   "vol": 5890,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "30대남자선물",
+   "vol": 5790,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "아빠생일선물",
+   "vol": 5530,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "여자친구선물",
+   "vol": 5440,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "실내디퓨저",
+   "vol": 5350,
+   "comp": "높음",
+   "hint": true
+  },
+  {
+   "kw": "남자친구선물",
+   "vol": 4980,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "딥디크차량용방향제",
+   "vol": 4960,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "닥터피엘세면대필터",
+   "kw": "석고방향제",
+   "vol": 4930,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "화장실방향제",
+   "vol": 4610,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "성년의날",
+   "vol": 4600,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "50대여자선물",
+   "vol": 4230,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "차량용디퓨저",
+   "vol": 4120,
+   "comp": "높음",
+   "hint": true
+  },
+  {
+   "kw": "60대여성선물",
+   "vol": 4080,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "화장실탈취제",
    "vol": 3940,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "오로라월드",
-   "vol": 3700,
+   "kw": "집먼지진드기",
+   "vol": 3880,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "선생님선물",
+   "vol": 3860,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "PERFUME",
+   "vol": 3840,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "편백",
+   "vol": 3830,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "무선침구청소기",
+   "vol": 3770,
    "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "단체선물",
+   "vol": 3750,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "고급차량방향제",
+   "vol": 3720,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "40대남자생일선물",
+   "vol": 3710,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "친구결혼선물",
+   "vol": 3560,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "매트리스청소",
+   "vol": 3550,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "천연방향제",
+   "vol": 3540,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "차량악세사리",
+   "vol": 3510,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "차방향제",
+   "vol": 3370,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "편백수",
+   "vol": 3370,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "딥디크디퓨저",
+   "vol": 3190,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "아내생일선물",
+   "vol": 3080,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "아쿠아디파르마방향제",
+   "vol": 2980,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "천연탈취제",
+   "vol": 2900,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "마일론방향제",
+   "vol": 2880,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "에센셜오일",
+   "vol": 2840,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "비누향향수",
+   "vol": 2820,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "향수쇼핑몰",
+   "vol": 2740,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "어린이집선생님선물",
+   "vol": 2740,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "3만원선물",
+   "vol": 2730,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "미니향수",
+   "vol": 2700,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "테슬라방향제",
+   "vol": 2630,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "부부의날",
+   "vol": 2580,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "컬비청소기",
+   "vol": 2550,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "디퓨저리필",
+   "vol": 2540,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "대용량방향제",
+   "vol": 2530,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "차량용고체방향제",
+   "vol": 2520,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "남자친구100일선물",
+   "vol": 2510,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "50대생일선물",
+   "vol": 2430,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "30대남자친구생일선물",
+   "vol": 2400,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "실내탈취제",
+   "vol": 2390,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "침대청소기",
+   "vol": 2370,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "세스코방향제",
+   "vol": 2360,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "호텔도슨",
+   "vol": 2350,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "차량용방향제추천",
+   "vol": 2320,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "신혼부부집들이선물",
+   "vol": 2290,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "20대남자생일선물",
+   "vol": 2250,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "2만원선물",
+   "vol": 2190,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "카페개업선물",
+   "vol": 2170,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "딥티크차량용방향제",
+   "vol": 1980,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "아기방향제",
+   "vol": 1940,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "대용량디퓨저",
+   "vol": 1920,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "친환경방향제",
+   "vol": 1920,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "집방향제추천",
+   "vol": 1870,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "쿤달디퓨저",
+   "vol": 1870,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "토일렛퍼퓸",
+   "vol": 1810,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "승진축하선물",
+   "vol": 1800,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "남성향수",
+   "vol": 1780,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "리필방향제",
+   "vol": 1690,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "친구집들이선물",
+   "vol": 1670,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "종이방향제",
+   "vol": 1660,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "신혼집집들이선물",
+   "vol": 1660,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "차량용석고방향제",
+   "vol": 1620,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "새차선물",
+   "vol": 1600,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "집먼지진드기퇴치",
+   "vol": 1600,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "러그세탁",
+   "vol": 1600,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "50대엄마생일선물",
+   "vol": 1580,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "우드칩",
+   "vol": 1550,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "소이캔들",
+   "vol": 1550,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "쇼파청소기",
+   "vol": 1540,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "카디퓨저",
+   "vol": 1520,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "아로마디퓨저",
+   "vol": 1490,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "코튼향",
+   "vol": 1480,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "매트리스청소기",
+   "vol": 1470,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "디퓨저추천",
+   "vol": 1460,
+   "comp": "높음",
    "hint": true
   },
   {
-   "kw": "햄스터용품",
-   "vol": 2390,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "닥터피엘필터",
-   "vol": 2210,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "드워프햄스터",
-   "vol": 1990,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "햄스터키우기",
-   "vol": 1820,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "필립스개별멀티탭",
-   "vol": 1645,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "G9",
+   "kw": "화장실디퓨저",
    "vol": 1450,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "덤보래트",
-   "vol": 1320,
-   "comp": "낮음",
-   "hint": false
-  },
-  {
-   "kw": "원웨이",
-   "vol": 1180,
-   "comp": "낮음",
-   "hint": true
-  },
-  {
-   "kw": "우드펠렛",
-   "vol": 1150,
+   "kw": "50대여성선물",
+   "vol": 1440,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "LED경광등",
+   "kw": "메모홀더",
+   "vol": 1440,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "차량용방향제명품",
+   "vol": 1380,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "방풍커텐",
+   "vol": 1370,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "아빠생신선물",
+   "vol": 1360,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "샌달우드향",
+   "vol": 1360,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "패브릭청소기",
+   "vol": 1360,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "자동분사방향제",
+   "vol": 1340,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "교수님선물",
+   "vol": 1340,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "건습식청소기",
+   "vol": 1340,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "침구청소기추천",
+   "vol": 1330,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "집냄새제거",
+   "vol": 1320,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "차량디퓨저",
+   "vol": 1280,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "향낭",
+   "vol": 1270,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "카페트청소기",
+   "vol": 1250,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "이사선물추천",
+   "vol": 1210,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "기업판촉물",
+   "vol": 1190,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "새차방향제",
+   "vol": 1180,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "집방향제",
+   "vol": 1160,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "디퓨저스틱",
+   "vol": 1120,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "어머님생신선물",
    "vol": 1120,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "비타크래프트",
-   "vol": 1050,
-   "comp": "중간",
-   "hint": true
+   "kw": "딥디크베이",
+   "vol": 1120,
+   "comp": "높음",
+   "hint": false
   },
   {
-   "kw": "햄스터간식",
-   "vol": 1040,
+   "kw": "옷장방충제",
+   "vol": 1100,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "모모팜",
+   "kw": "천연디퓨저",
+   "vol": 1090,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "자동차디퓨저",
+   "vol": 1090,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "센스있는집들이선물",
+   "vol": 1070,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "송풍구방향제",
+   "vol": 1060,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "인테리어오브제",
    "vol": 1000,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "고급디퓨저",
+   "vol": 980,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "필립스조명",
+   "kw": "사무실방향제",
+   "vol": 980,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "신혼집들이선물",
+   "vol": 980,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "인테리어디퓨저",
    "vol": 970,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "패러그린",
-   "vol": 960,
+   "kw": "자동차방향제추천",
+   "vol": 970,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "롤온",
+   "vol": 970,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "스승의날선물",
+   "vol": 970,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "30대남자친구선물",
+   "vol": 970,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "이불청소기",
+   "vol": 950,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "피톤치드방향제",
+   "vol": 940,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "백화점디퓨저",
+   "vol": 940,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "편백수스프레이",
+   "vol": 930,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "햄스터사료",
+   "kw": "차량용품선물",
+   "vol": 930,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "피톤치드스프레이",
+   "vol": 920,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "양키캔들차량용방향제",
+   "vol": 920,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "곰팡이냄새제거",
    "vol": 910,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "필립스위즈",
+   "kw": "아로마스톤",
+   "vol": 910,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "제습",
+   "vol": 910,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "집먼지진드기알레르기",
+   "vol": 910,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "양재동꽃시장디퓨저",
+   "vol": 900,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "청첩장선물",
+   "vol": 900,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "벤츠방향제",
+   "vol": 900,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "교보문고향",
    "vol": 890,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "햄스터리빙박스",
+   "kw": "샤쉐방향제",
+   "vol": 890,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "매트리스청소업체",
+   "vol": 890,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "퇴사선물추천",
+   "vol": 880,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "명품디퓨저",
    "vol": 870,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "냄새제거",
+   "vol": 860,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "햄스터은신처",
+   "kw": "카펫청소기",
+   "vol": 860,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "AROMA",
+   "vol": 860,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "차량용액자",
    "vol": 850,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "옷장냄새",
+   "vol": 850,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "올리브영디퓨저",
+   "vol": 830,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "차량방향제추천",
+   "vol": 830,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "피톤치드연무기",
+   "vol": 830,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "강아지디퓨저",
+   "vol": 820,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "스마트디퓨저",
+   "vol": 800,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "백화점차량용방향제",
+   "vol": 800,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "호텔디퓨저",
+   "vol": 770,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "자동방향제",
+   "vol": 770,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "호텔도슨디퓨저",
+   "vol": 770,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "햄스터베딩",
-   "vol": 810,
+   "kw": "차량용방향제블랙체리",
+   "vol": 740,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "닥터피엘아토샤워헤드",
-   "vol": 790,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "햄스터먹이",
-   "vol": 790,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "소동물",
-   "vol": 780,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "햄스터쳇바퀴",
-   "vol": 750,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "필립스전구",
+   "kw": "불독방향제",
    "vol": 730,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "밤쉘디퓨저",
+   "vol": 730,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "세스코에어퍼퓸",
+   "vol": 730,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "아로마오일디퓨저",
+   "vol": 720,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "필립스스탠드",
+   "kw": "로베르타방향제",
+   "vol": 720,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "제네시스방향제",
    "vol": 710,
-   "comp": "중간",
+   "comp": "높음",
    "hint": false
   },
   {
-   "kw": "햄스터모래",
+   "kw": "올리브영차량용방향제",
+   "vol": 700,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "천연화장품",
+   "vol": 700,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "그라스디퓨저",
    "vol": 690,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "블랙체리방향제",
+   "vol": 680,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "원캠",
-   "vol": 670,
+   "kw": "방향제자동분사기",
+   "vol": 680,
    "comp": "높음",
-   "hint": true
+   "hint": false
   },
   {
-   "kw": "닥터피엘샤워기헤드",
+   "kw": "차량용방향제리필",
+   "vol": 660,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "차량용사쉐",
+   "vol": 660,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "디퓨저선물",
+   "vol": 650,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "대형러그세탁",
+   "vol": 650,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "침대청소",
+   "vol": 650,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "유치원선생님선물",
+   "vol": 640,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "차량용악세사리",
+   "vol": 640,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "필수차량용품",
+   "vol": 640,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "고급차량용방향제",
+   "vol": 630,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "유칼립투스향",
+   "vol": 630,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "러그카페트세탁",
+   "vol": 630,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "향꽂이",
+   "vol": 630,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "담배냄새제거",
    "vol": 610,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "햄스터톱밥",
-   "vol": 570,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "소동물분양",
+   "kw": "사무실디퓨저",
+   "vol": 600,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "자동디퓨저",
+   "vol": 600,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "집들이선물세트",
+   "vol": 600,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "BMW방향제",
+   "vol": 600,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "봉고3에어컨필터",
+   "vol": 600,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "청소업체창업",
+   "vol": 600,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "환기디퓨저",
+   "vol": 580,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "차량용방향제디퓨저",
+   "vol": 580,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "신차선물",
+   "vol": 550,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "공기탈취제",
+   "vol": 550,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "시어머니선물",
    "vol": 540,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "모모팜베딩",
+   "kw": "차량용송풍구방향제",
+   "vol": 540,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "결혼선물추천",
+   "vol": 540,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "소파청소기",
+   "vol": 540,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "자동분사기",
+   "vol": 530,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "블랙체리디퓨저",
+   "vol": 530,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "이사집선물",
+   "vol": 530,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "차랑용방향제",
+   "vol": 530,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "에이센트차량용방향제",
    "vol": 520,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "LED미니전구",
+   "kw": "집안탈취제",
+   "vol": 520,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "화장실향수",
+   "vol": 510,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "고급방향제",
+   "vol": 510,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "차량용천연방향제",
+   "vol": 510,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "차방향제추천",
+   "vol": 510,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "BASK",
+   "vol": 510,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "침대벌레",
+   "vol": 510,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "차량용디퓨져",
    "vol": 500,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "햄스터밥",
-   "vol": 480,
-   "comp": "중간",
+   "kw": "방향제추천",
+   "vol": 500,
+   "comp": "높음",
    "hint": false
   },
   {
-   "kw": "햄스터세상",
+   "kw": "향수사이트",
+   "vol": 500,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "딥디크차량용",
+   "vol": 500,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "차량용논슬립패드",
+   "vol": 500,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "디퓨저방향제",
+   "vol": 490,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "변기향수",
+   "vol": 490,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "히노키디퓨저",
+   "vol": 480,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "라벤더향",
+   "vol": 480,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "청소창업",
+   "vol": 480,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "룸미러방향제",
+   "vol": 480,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "방향제리필",
+   "vol": 470,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "명품방향제",
    "vol": 470,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "산코",
+   "kw": "편백나무피톤치드",
+   "vol": 470,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "디퓨저가격",
+   "vol": 465,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "남자집들이선물",
+   "vol": 460,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "집들이디퓨저",
+   "vol": 460,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "호텔방향제",
+   "vol": 460,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "편백스프레이",
+   "vol": 450,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "침구류청소기",
    "vol": 440,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "필립스LED",
+   "kw": "포맨트차량용방향제",
+   "vol": 420,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "자동차열쇠고리",
+   "vol": 420,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "차량용전자디퓨저",
+   "vol": 410,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "디퓨져추천",
+   "vol": 410,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "변기탈취제",
+   "vol": 410,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "욕실방향제",
+   "vol": 400,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "행사사은품",
+   "vol": 400,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "천연차량용방향제",
+   "vol": 400,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "커피향방향제",
+   "vol": 400,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "똥냄새제거",
+   "vol": 400,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "고양이방향제",
    "vol": 390,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "포우퀘스트",
+   "kw": "빈대퇴치",
    "vol": 390,
-   "comp": "중간",
-   "hint": true
+   "comp": "높음",
+   "hint": false
   },
   {
-   "kw": "골든햄스터은신처",
+   "kw": "차량용종이방향제",
    "vol": 380,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "세이린",
-   "vol": 370,
-   "comp": "낮음",
-   "hint": true
+   "kw": "대형디퓨저",
+   "vol": 380,
+   "comp": "높음",
+   "hint": false
   },
   {
-   "kw": "비타크래프트캣스틱",
+   "kw": "거실방향제",
+   "vol": 380,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "차량용명품방향제",
+   "vol": 380,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "진드기제거",
+   "vol": 380,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "차량용샤쉐",
+   "vol": 380,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "창립기념일선물",
+   "vol": 380,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "이불진드기",
+   "vol": 380,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "명품자동차방향제",
+   "vol": 380,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "강아지방향제",
+   "vol": 370,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "차량용고급방향제",
+   "vol": 370,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "남자30대선물",
+   "vol": 370,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "커피방향제",
+   "vol": 360,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "차량선물",
+   "vol": 360,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "자스민향",
+   "vol": 360,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "디퓨저선물세트",
    "vol": 350,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "디퓨저브랜드",
+   "vol": 350,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "향수직구",
+   "vol": 350,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "히노끼디퓨저",
+   "vol": 350,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "석고디퓨저",
+   "vol": 350,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "피톤치드원액",
+   "vol": 350,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "자동차선물",
+   "vol": 350,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "국내산편백나무",
+   "vol": 350,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "명품차량방향제",
+   "vol": 340,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "햄스터집꾸미기",
+   "kw": "화장실담배냄새제거",
    "vol": 340,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "햄스터이갈이",
+   "kw": "언더스코어방향제",
+   "vol": 340,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "선물용디퓨저",
+   "vol": 330,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "오일디퓨저",
+   "vol": 330,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "러그청소기",
+   "vol": 330,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "디퓨져스틱",
+   "vol": 330,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "페브릭청소기",
    "vol": 330,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "고슴도치먹이",
-   "vol": 330,
+   "kw": "실내디퓨저추천",
+   "vol": 320,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "다우니방향제",
+   "vol": 320,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "햄스터공화국",
-   "vol": 310,
-   "comp": "낮음",
+   "kw": "침구청소",
+   "vol": 320,
+   "comp": "높음",
    "hint": false
   },
   {
-   "kw": "햄스터입양",
+   "kw": "양키캔들디퓨저",
+   "vol": 320,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "미니디퓨저",
+   "vol": 310,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "편백나무방향제",
+   "vol": 310,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "더클래스방향제",
+   "vol": 310,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "모임선물",
    "vol": 310,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "야채소분",
+   "kw": "아로마입욕제",
+   "vol": 310,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "편백나무디퓨저",
+   "vol": 300,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "디퓨즈",
+   "vol": 300,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "프리미엄디퓨저",
+   "vol": 300,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "선물셋트",
+   "vol": 300,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "딥디크리필",
+   "vol": 300,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "차량석고방향제",
+   "vol": 300,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "화장실스팀청소기",
+   "vol": 300,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "천연향초",
+   "vol": 300,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "가정용방향제",
+   "vol": 290,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "피톤치드향",
+   "vol": 290,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "신라호텔디퓨저",
    "vol": 280,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "집먼지진드기청소기",
+   "vol": 280,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "차량용방향제만들기",
+   "vol": 280,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "디퓨저리필액",
+   "vol": 270,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "가정용디퓨저",
+   "vol": 270,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "베라베프",
+   "kw": "답례품디퓨저",
    "vol": 270,
-   "comp": "낮음",
+   "comp": "높음",
    "hint": false
   },
   {
-   "kw": "닥터피엘필터샤워기",
+   "kw": "친환경디퓨저",
+   "vol": 270,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "임산부디퓨저",
+   "vol": 270,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "선물세트추천",
+   "vol": 270,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "중년여성선물",
+   "vol": 270,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "차량실내용품",
    "vol": 270,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "필립스적외선램프",
+   "kw": "침대청소업체",
+   "vol": 270,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "화장실냄새탈취제",
+   "vol": 270,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "집탈취제",
+   "vol": 270,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "차디퓨저",
    "vol": 260,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "T5형광등",
+   "kw": "포맨트방향제",
+   "vol": 260,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "차량용선물",
    "vol": 260,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "골든햄스터집",
+   "kw": "샤넬차량용방향제",
+   "vol": 260,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "마일론",
+   "vol": 260,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "답례품방향제",
+   "vol": 260,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "화장실스프레이",
+   "vol": 260,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "아파트담배냄새",
+   "vol": 260,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "집냄새",
+   "vol": 260,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "현관방향제",
    "vol": 250,
-   "comp": "중간",
+   "comp": "높음",
    "hint": false
   },
   {
-   "kw": "햄스터급수기",
+   "kw": "디퓨저리드스틱",
+   "vol": 250,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "기업선물",
+   "vol": 250,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "집진드기퇴치",
+   "vol": 250,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "GV80방향제",
+   "vol": 250,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "캐릭터방향제",
+   "vol": 250,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "씽크대하부장냄새",
+   "vol": 250,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "청소기흡입력",
+   "vol": 250,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "집디퓨저추천",
+   "vol": 240,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "편백방향제",
    "vol": 240,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "햄스터이동장",
+   "kw": "아기디퓨저",
+   "vol": 240,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "백화점방향제",
    "vol": 240,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "필립스서지보호멀티탭",
+   "kw": "멈칫디퓨저",
+   "vol": 240,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "차량용방향제선물",
+   "vol": 240,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "은은한차량용방향제",
+   "vol": 240,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "스틱방향제",
+   "vol": 240,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "첫차선물",
+   "vol": 240,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "러그청소",
+   "vol": 240,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "거실디퓨저",
+   "vol": 230,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "벤츠차량용방향제",
+   "vol": 230,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "수제방향제",
+   "vol": 225,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "방향제스틱",
    "vol": 220,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "DR.PIEL",
+   "kw": "디퓨저사용법",
+   "vol": 220,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "차량디퓨져",
+   "vol": 220,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "노인냄새제거",
+   "vol": 220,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "편백나무향",
+   "vol": 220,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "자동분사디퓨저",
+   "vol": 220,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "자동차향수",
+   "vol": 220,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "피톤치드편백수",
+   "vol": 220,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "캐릭터차량용방향제",
+   "vol": 220,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "패브릭의자세탁",
+   "vol": 220,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "유기농디퓨저",
+   "vol": 215,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "우드디퓨저",
    "vol": 210,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "충전조명",
+   "kw": "화장실자동방향제",
    "vol": 210,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "쿠첸하임",
+   "kw": "반려동물디퓨저",
+   "vol": 210,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "토씨방향제",
    "vol": 210,
    "comp": "중간",
-   "hint": true
-  },
-  {
-   "kw": "나은이",
-   "vol": 200,
-   "comp": "낮음",
    "hint": false
   },
   {
-   "kw": "필립스전등",
+   "kw": "카페트청소방법",
+   "vol": 210,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "차량송풍구방향제",
+   "vol": 210,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "장흥편백숲",
+   "vol": 210,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "주방탈취제",
+   "vol": 210,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "고양이청소기",
+   "vol": 210,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "소파세척",
+   "vol": 210,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "디퓨저세트",
    "vol": 200,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "필립스멀티탭5M",
+   "kw": "유칼릭스방향제",
+   "vol": 200,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "위스키디퓨저",
+   "vol": 200,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "방향제분사기",
+   "vol": 200,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "진드기청소기",
+   "vol": 200,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "발향기",
+   "vol": 200,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "딥디크차량용디퓨저",
+   "vol": 200,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "이불진드기제거",
+   "vol": 200,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "아로마스프레이",
+   "vol": 200,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "주방스팀청소기",
+   "vol": 200,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "자취방인테리어",
+   "vol": 200,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "현관디퓨저",
+   "vol": 190,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "집디퓨저",
+   "vol": 190,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "플렌느",
+   "vol": 190,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "아로마방향제",
+   "vol": 190,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "디퓨저대용량",
+   "vol": 190,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "화장실방향제추천",
+   "vol": 190,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "행사기념품추천",
+   "vol": 190,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "방방향제",
+   "vol": 190,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "오래가는차량용방향제",
+   "vol": 190,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "아로마오일스톤",
+   "vol": 190,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "1+1",
+   "vol": 190,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "차향수",
+   "vol": 190,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "불스원방향제리필",
+   "vol": 190,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "화장실에티켓",
+   "vol": 190,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "변기방향제",
+   "vol": 190,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "뿌리는방향제",
+   "vol": 190,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "청소일자리",
+   "vol": 190,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "화장실디퓨져",
    "vol": 180,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "창원조명가게",
+   "kw": "차량용방향제브랜드",
+   "vol": 180,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "스마트디퓨져",
+   "vol": 180,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "히노끼향디퓨저",
+   "vol": 180,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "옷방향제",
+   "vol": 180,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "그라스방향제",
+   "vol": 180,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "조말론차량용방향제리필",
+   "vol": 180,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "대형카페트세탁",
+   "vol": 180,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "대표님선물",
+   "vol": 180,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "포르쉐방향제",
+   "vol": 180,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "프리미엄차량용방향제",
+   "vol": 180,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "피톤치드오일",
+   "vol": 180,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "전기디퓨저",
+   "vol": 180,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "편백디퓨저",
    "vol": 170,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "청라조명",
+   "kw": "방향제브랜드",
    "vol": 170,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "햄숲",
+   "kw": "디퓨저답례품",
    "vol": 170,
-   "comp": "낮음",
+   "comp": "높음",
    "hint": false
   },
   {
-   "kw": "희망사무포인트",
+   "kw": "실내방향제추천",
+   "vol": 170,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "오픈선물",
+   "vol": 170,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "생일파티답례품",
+   "vol": 170,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "분사형방향제",
+   "vol": 170,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "잠잘오는향",
+   "vol": 170,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "수면에좋은향",
+   "vol": 170,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "30대남친선물",
+   "vol": 170,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "G80방향제",
+   "vol": 170,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "새차탈취제",
+   "vol": 170,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "드레스룸탈취제",
+   "vol": 170,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "불교향",
+   "vol": 170,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "아쿠아텍스쇼파청소",
+   "vol": 170,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "반려견방향제",
+   "vol": 165,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "옵타움디퓨저",
+   "vol": 160,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "로즈마리향",
+   "vol": 160,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "천연디퓨저추천",
+   "vol": 160,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "우디향디퓨저",
+   "vol": 160,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "디퓨저파는곳",
    "vol": 160,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "닥터피엘샤워헤드",
+   "kw": "임산부방향제",
+   "vol": 160,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "방향제오일",
+   "vol": 160,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "볼보방향제",
    "vol": 160,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "IOT전등",
+   "kw": "바흐가르트방향제",
+   "vol": 160,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "제네시스디퓨저",
+   "vol": 160,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "하수구탈취제",
+   "vol": 160,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "내방꾸미기",
+   "vol": 160,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "포레스트디퓨저",
    "vol": 150,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "골든햄스터용품",
+   "kw": "차량용방향제제작",
    "vol": 150,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "버셀라가",
+   "kw": "차량방향제리필",
    "vol": 150,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "고슴도치사료",
+   "kw": "불독차량용방향제",
+   "vol": 150,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "메이튼방향제",
    "vol": 150,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "으뜸배변패드",
+   "kw": "GV70방향제",
+   "vol": 150,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "침대진드기청소",
+   "vol": 150,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "향기테라피",
+   "vol": 150,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "스프레이방향제",
+   "vol": 150,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "화장실퍼퓸",
+   "vol": 150,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "습식청소장비",
+   "vol": 150,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "수제디퓨저",
    "vol": 145,
-   "comp": "중간",
-   "hint": true
+   "comp": "높음",
+   "hint": false
   },
   {
-   "kw": "필립스거실등",
+   "kw": "자동분사기방향제",
    "vol": 140,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "햄스터하우스",
+   "kw": "고급디퓨저추천",
+   "vol": 140,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "드레스룸방향제",
+   "vol": 140,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "전자방향제",
+   "vol": 140,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "리드디퓨저",
+   "vol": 140,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "방향제디스펜서",
+   "vol": 140,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "집들이선물디퓨저",
+   "vol": 140,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "침대매트리스청소기",
+   "vol": 140,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "진드기퇴치",
+   "vol": 140,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "침구소독",
+   "vol": 140,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "천연향",
    "vol": 140,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "필립스멀티탭6구",
-   "vol": 130,
+   "kw": "피톤치드차량용방향제",
+   "vol": 140,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "차량용향수",
+   "vol": 140,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "포맨트디퓨저",
+   "vol": 140,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "송도조명",
+   "kw": "사쉐추천",
+   "vol": 140,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "제네시스G80방향제",
+   "vol": 140,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "편백수효능",
+   "vol": 140,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "화장실탈취제추천",
+   "vol": 140,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "오래가는방향제",
    "vol": 130,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "리브하모니",
-   "vol": 130,
-   "comp": "중간",
-   "hint": true
-  },
-  {
-   "kw": "건조사과",
+   "kw": "화장실향기",
    "vol": 130,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "래트케이지",
+   "kw": "순백수디퓨저",
    "vol": 130,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "스마트램프",
+   "kw": "디퓨져파는곳",
+   "vol": 130,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "화장실소품",
+   "vol": 130,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "양재동꽃시장향",
+   "vol": 130,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "옷장디퓨저",
+   "vol": 130,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "캔방향제",
+   "vol": 130,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "다팬다침구청소기",
+   "vol": 130,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "편백나무스프레이",
+   "vol": 130,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "G90방향제",
+   "vol": 130,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "카페트습식청소기",
+   "vol": 130,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "카페트얼룩제거",
+   "vol": 130,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "30대남자선물추천",
+   "vol": 130,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "패브릭퍼퓸",
+   "vol": 130,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "편백가구",
+   "vol": 130,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "호텔향",
+   "vol": 130,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "벤츠송풍구방향제",
+   "vol": 130,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "싸이클론청소기",
+   "vol": 130,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "인테리어소품쇼핑몰",
+   "vol": 130,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "청소업",
+   "vol": 130,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "침대세탁",
+   "vol": 125,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "욕실디퓨저",
    "vol": 120,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "안방LED",
+   "kw": "실내용방향제",
    "vol": 120,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "옥스보우",
+   "kw": "편백수피톤치드",
+   "vol": 120,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "침구용청소기",
+   "vol": 120,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "침대소독",
+   "vol": 120,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "층간소음매트청소",
+   "vol": 120,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "차량천연방향제",
+   "vol": 120,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "카니발방향제",
+   "vol": 120,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "자동차용품선물",
    "vol": 120,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "소동물용품",
+   "kw": "방향탈취제",
+   "vol": 120,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "에어후레쉬",
    "vol": 120,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "이프림",
+   "kw": "습식청소기추천",
    "vol": 120,
-   "comp": "낮음",
-   "hint": true
+   "comp": "중간",
+   "hint": false
   },
   {
-   "kw": "닥터피엘와이드",
+   "kw": "초강력무선청소기",
+   "vol": 120,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "천연아로마",
+   "vol": 120,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "침구진드기",
    "vol": 115,
-   "comp": "중간",
+   "comp": "높음",
    "hint": false
   },
   {
-   "kw": "비타폴",
+   "kw": "전문가용매트리스청소기",
    "vol": 115,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "햄스터용품사이트",
+   "kw": "방디퓨저",
    "vol": 110,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "닥터피엘샤워필터",
+   "kw": "우드향디퓨저",
+   "vol": 110,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "옷방방향제",
+   "vol": 110,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "라벤더디퓨저",
+   "vol": 110,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "에센셜오일디퓨저",
+   "vol": 110,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "호텔디퓨져",
+   "vol": 110,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "신라호텔방향제",
+   "vol": 110,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "에네스티디퓨저",
+   "vol": 110,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "차량용디퓨저추천",
+   "vol": 110,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "옷장향기",
+   "vol": 110,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "수면스프레이",
+   "vol": 110,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "카펫트청소기",
+   "vol": 110,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "남자차량용방향제",
+   "vol": 110,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "차량향수",
+   "vol": 110,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "차량용방향제케이스",
+   "vol": 110,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "호텔향기",
+   "vol": 110,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "레몬에센셜오일",
+   "vol": 110,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "타일청소기",
+   "vol": 110,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "스틱디퓨저",
+   "vol": 110,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "펫청소기",
+   "vol": 110,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "화장실디퓨저추천",
    "vol": 100,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "기니피그간식",
+   "kw": "피톤치드디퓨저",
    "vol": 100,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "필립스센서등",
+   "kw": "고급디퓨져",
+   "vol": 100,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "라벤더방향제",
+   "vol": 100,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "침실방향제",
+   "vol": 100,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "디퓨저200ML",
+   "vol": 100,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "고급선물추천",
+   "vol": 100,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "커피향디퓨저",
+   "vol": 100,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "타이머방향제",
+   "vol": 100,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "디퓨저기계",
+   "vol": 100,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "차량고급방향제",
+   "vol": 100,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "새차증후군",
+   "vol": 100,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "자동차송풍구방향제",
+   "vol": 100,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "불스원그라스방향제",
+   "vol": 100,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "차량용방향제캐릭터",
+   "vol": 100,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "포토방향제",
+   "vol": 100,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "편백오일스프레이",
+   "vol": 100,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "화장실탈취",
+   "vol": 100,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "러그세탁업체",
+   "vol": 100,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "청소사업",
+   "vol": 100,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "매트리스청소창업",
+   "vol": 100,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "디퓨저호텔",
+   "vol": 95,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "아우디방향제",
+   "vol": 95,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "미니쿠퍼방향제",
+   "vol": 95,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "생화향디퓨저",
+   "vol": 90,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "꽃집향디퓨저",
    "vol": 90,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "속초조명",
-   "vol": 85,
+   "kw": "레드프룻",
+   "vol": 90,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "유칼립투스디퓨저",
+   "vol": 90,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "닥터피엘리필",
+   "kw": "천연아로마오일디퓨저",
+   "vol": 90,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "집안향기",
+   "vol": 90,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "유칼립투스방향제",
+   "vol": 90,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "편백향디퓨저",
+   "vol": 90,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "와인병디퓨저",
+   "vol": 90,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "업소용방향제",
+   "vol": 90,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "석고방향제제작",
+   "vol": 90,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "집향기",
+   "vol": 90,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "오일방향제",
+   "vol": 90,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "피톤치드액",
+   "vol": 90,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "차량용피톤치드",
+   "vol": 90,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "방향제공병",
+   "vol": 90,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "달바디퓨저",
+   "vol": 90,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "슬링데드랙",
+   "vol": 90,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "방향제답례품",
+   "vol": 90,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "침구살균기",
+   "vol": 90,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "차향제",
+   "vol": 90,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "천연차량방향제",
+   "vol": 90,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "차량용자동디퓨저",
+   "vol": 90,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "방향제차량용",
+   "vol": 90,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "BMW차량방향제",
+   "vol": 90,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "강아지차량용방향제",
+   "vol": 90,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "오투코리아필터",
+   "vol": 90,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "방냄새탈취제",
+   "vol": 90,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "스팀살균청소기",
+   "vol": 90,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "사무실담배냄새",
+   "vol": 90,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "편백나무향디퓨저",
+   "vol": 80,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "발향좋은디퓨저",
+   "vol": 80,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "인테리어방향제",
+   "vol": 80,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "향수디퓨저",
+   "vol": 80,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "사무실디퓨저추천",
+   "vol": 80,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "오래가는디퓨저",
    "vol": 80,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "필립스T5",
+   "kw": "집안방향제",
    "vol": 80,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "현관센서등추천",
+   "kw": "우디디퓨저",
    "vol": 80,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "코니스조명",
+   "kw": "바닐라향디퓨저",
    "vol": 80,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "리모컨LED등",
+   "kw": "천연오일디퓨저",
    "vol": 80,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "골든햄스터간식",
+   "kw": "익선동향수",
+   "vol": 80,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "디퓨져브랜드",
+   "vol": 80,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "차량용방향제불독",
+   "vol": 80,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "사이잘룩러그세탁",
+   "vol": 80,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "카펫습식청소기",
+   "vol": 80,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "차량방향제선물",
+   "vol": 80,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "쏘렌토방향제",
+   "vol": 80,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "벤츠차량방향제",
+   "vol": 80,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "향수차량용방향제",
+   "vol": 80,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "화이트머스크방향제",
+   "vol": 80,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "다이소피톤치드",
+   "vol": 80,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "홈인테리어소품",
+   "vol": 80,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "매트리스살균",
+   "vol": 80,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "습식청소",
+   "vol": 80,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "청소업체청소기",
+   "vol": 80,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "심신안정향",
    "vol": 75,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "PURESOME",
-   "vol": 70,
-   "comp": "중간",
+   "kw": "차량용명품디퓨저",
+   "vol": 75,
+   "comp": "높음",
    "hint": false
   },
   {
-   "kw": "닥터피엘아토샤워",
+   "kw": "방향제제작",
    "vol": 70,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "필립스LED거실등",
-   "vol": 70,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "불꽃조명",
+   "kw": "화장실용방향제",
    "vol": 70,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "닥터피엘샤워기세트",
+   "kw": "대형디퓨져",
+   "vol": 70,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "비누향디퓨저",
+   "vol": 70,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "천연오일방향제",
+   "vol": 70,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "숙면에좋은향",
+   "vol": 70,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "디퓨져대용량",
+   "vol": 70,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "원룸방향제",
+   "vol": 70,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "엘리베이터방향제",
+   "vol": 70,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "자동차천연방향제",
+   "vol": 70,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "화장실인테리어소품",
+   "vol": 70,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "수면아로마오일",
+   "vol": 70,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "감성인테리어소품",
+   "vol": 70,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "자동차실내방향제",
+   "vol": 70,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "그라스차량방향제",
+   "vol": 70,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "벤츠디퓨저",
+   "vol": 70,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "고급차량용디퓨저",
+   "vol": 70,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "카펫청소기대여",
+   "vol": 70,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "디퓨저제작",
+   "vol": 70,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "필로우스프레이",
+   "vol": 70,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "홈클리닝",
+   "vol": 70,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "화이트머스크디퓨저",
    "vol": 65,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "닥터피엘샤워기헤드필터",
+   "kw": "퍼퓸방향제",
    "vol": 65,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "방담배냄새제거",
+   "vol": 65,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "침실디퓨저",
+   "vol": 60,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "디퓨저500ML",
+   "vol": 60,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "저자극샤워기",
+   "kw": "다우니디퓨저",
    "vol": 60,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "한주조명",
-   "vol": 60,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "비타크래프트포에시",
+   "kw": "대형방향제",
    "vol": 60,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "마루칸",
+   "kw": "신생아디퓨저",
    "vol": 60,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "햄스터쇼핑몰",
+   "kw": "기업선물세트",
    "vol": 60,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "오놀라",
+   "kw": "디퓨져선물",
    "vol": 60,
    "comp": "중간",
-   "hint": true
+   "hint": false
   },
   {
-   "kw": "유리식탁등",
+   "kw": "예쁜디퓨저",
+   "vol": 60,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "방향제기계",
+   "vol": 60,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "디퓨저리드",
+   "vol": 60,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "스튜디오소품",
+   "vol": 60,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "디퓨저향",
+   "vol": 60,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "샤쉐추천",
+   "vol": 60,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "모임선물추천",
+   "vol": 60,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "특별한집들이선물",
+   "vol": 60,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "차량용방향제피톤치드",
+   "vol": 60,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "무선디퓨저",
+   "vol": 60,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "전자식디퓨저",
+   "vol": 60,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "자동차방향제리필",
+   "vol": 60,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "ATMOA",
+   "vol": 60,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "메이튼차량용방향제",
+   "vol": 60,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "차샀을때선물",
+   "vol": 60,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "제네시스차량용방향제",
+   "vol": 60,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "스포티지방향제",
+   "vol": 60,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "제네시스차량방향제",
+   "vol": 60,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "BMW차량용방향제",
+   "vol": 60,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "오투필터",
+   "vol": 60,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "가정용탈취제",
+   "vol": 60,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "강력한청소기",
+   "vol": 60,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "고체형디퓨저",
+   "vol": 60,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "안방디퓨저",
    "vol": 55,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "화명동조명",
+   "kw": "거실디퓨저추천",
    "vol": 55,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "대구전기조명",
+   "kw": "편백나무향방향제",
    "vol": 55,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "조명시장",
+   "kw": "대용량디퓨저추천",
+   "vol": 55,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "코튼향방향제",
+   "vol": 55,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "머스크향디퓨저",
+   "vol": 55,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "스승의날선물추천",
+   "vol": 55,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "비염에좋은아로마",
+   "vol": 55,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "벽걸이방향제",
+   "vol": 55,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "달바방향제",
+   "vol": 55,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "불면증에좋은향",
+   "vol": 55,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "토끼방향제",
+   "vol": 55,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "카페트세탁방법",
+   "vol": 55,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "사진차량용방향제",
+   "vol": 55,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "카페트청소기렌탈",
+   "vol": 55,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "라벤더바디오일",
+   "vol": 55,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "1인청소창업",
+   "vol": 55,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "숲향디퓨저",
+   "vol": 50,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "방향제선물세트",
+   "vol": 50,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "가성비디퓨저",
    "vol": 50,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "건조당근",
-   "vol": 50,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "햄스터사이트",
+   "kw": "초대형디퓨저",
    "vol": 50,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "닥터피엘2차필터",
+   "kw": "천연아로마디퓨저",
+   "vol": 50,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "카페디퓨저",
+   "vol": 50,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "원룸디퓨저",
+   "vol": 50,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "디퓨저향추천",
+   "vol": 50,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "디퓨저용액",
+   "vol": 50,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "모네프디퓨저",
+   "vol": 50,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "허브방향제",
+   "vol": 50,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "차량방향제브랜드",
+   "vol": 50,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "소액선물",
+   "vol": 50,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "자동차디퓨져",
+   "vol": 50,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "스톤아로마",
+   "vol": 50,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "아로마롤",
+   "vol": 50,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "애트모어",
+   "vol": 50,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "차량용방향제리필액",
+   "vol": 50,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "차량용자동방향제",
+   "vol": 50,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "송풍구디퓨저",
+   "vol": 50,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "중외제약피톤치드",
+   "vol": 50,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "카페트청소기대여",
+   "vol": 50,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "불스원살라딘훈증캔",
+   "vol": 50,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "차량용방향제용기",
+   "vol": 50,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "피규어방향제",
+   "vol": 50,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "침구청소업체",
+   "vol": 50,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "차량종이방향제",
+   "vol": 50,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "토일렛향수",
+   "vol": 50,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "타일바닥청소기",
+   "vol": 50,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "차량용편백",
+   "vol": 50,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "고시원청소",
+   "vol": 50,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "비쎌습식",
+   "vol": 50,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "우드향차량방향제",
+   "vol": 50,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "차량용방향제편백",
+   "vol": 50,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "신발장디퓨저",
    "vol": 45,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "닥터피엘G1/2",
+   "kw": "샌달우드디퓨저",
+   "vol": 45,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "꽃방향제",
+   "vol": 45,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "샌달우드방향제",
+   "vol": 45,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "코튼향디퓨저",
+   "vol": 45,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "명품디퓨져",
+   "vol": 45,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "러버스향수",
+   "vol": 45,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "디퓨져답례품",
    "vol": 45,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "대구조명도매",
-   "vol": 45,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "골든햄스터먹이",
-   "vol": 45,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "햄스터츄르",
+   "kw": "아이수피아",
    "vol": 45,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "토끼유산균",
+   "kw": "숙면아로마",
    "vol": 45,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "햄스터건초",
-   "vol": 45,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "토끼샵",
+   "kw": "마루스팀청소",
    "vol": 45,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "부산전기조명",
+   "kw": "선물용차량방향제",
+   "vol": 45,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "카방향제",
+   "vol": 45,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "사진차량방향제",
+   "vol": 45,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "차량용강아지방향제",
+   "vol": 45,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "차방향제브랜드",
+   "vol": 45,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "아랫집담배",
+   "vol": 45,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "생화디퓨저",
+   "vol": 40,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "과일향디퓨저",
+   "vol": 40,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "플라워디퓨저",
+   "vol": 40,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "냄새제거방향제",
+   "vol": 40,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "꽃디퓨저",
+   "vol": 40,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "밤쉘디퓨져",
+   "vol": 40,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "히노키방향제",
+   "vol": 40,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "양재꽃시장향",
+   "vol": 40,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "은은한디퓨저",
+   "vol": 40,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "자연방향제",
+   "vol": 40,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "꽃향기디퓨저",
+   "vol": 40,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "꽃집디퓨저",
+   "vol": 40,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "디퓨저캡",
+   "vol": 40,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "아로마오일방향제",
    "vol": 40,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "야외벽부등",
+   "kw": "퍼퓸디퓨저",
    "vol": 40,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "닥터피엘라이브",
+   "kw": "향분사기",
+   "vol": 40,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "페이퍼샤쉐",
+   "vol": 40,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "드레스룸디퓨저",
+   "vol": 40,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "시트러스디퓨저",
+   "vol": 40,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "디퓨저브랜드추천",
+   "vol": 40,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "화장실자동분사기",
+   "vol": 40,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "거실카페트청소",
+   "vol": 40,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "MAYLON",
+   "vol": 40,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "차량용방향제선물추천",
+   "vol": 40,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "자동차고급방향제",
+   "vol": 40,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "귀여운차량방향제",
+   "vol": 40,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "차량방향제만들기",
+   "vol": 40,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "불스원차량방향제",
+   "vol": 40,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "BMW송풍구방향제",
+   "vol": 40,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "편백나무액",
+   "vol": 40,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "봉고3필터",
+   "vol": 40,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "심재편백수",
+   "vol": 40,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "편백수원액",
+   "vol": 40,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "흡입력좋은무선청소기추천",
+   "vol": 40,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "디퓨저선물용",
+   "vol": 40,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "청소부업",
+   "vol": 40,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "향기디스펜서",
+   "vol": 40,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "에이디스디퓨저",
    "vol": 35,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "닥터피엘샤워기와이드",
+   "kw": "실내향수",
    "vol": 35,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "청주LED조명",
+   "kw": "아이방방향제",
+   "vol": 35,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "자스민방향제",
    "vol": 35,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "햄스터연고",
+   "kw": "코튼방향제",
+   "vol": 35,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "강력한방향제",
+   "vol": 35,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "향오래가는디퓨저",
+   "vol": 35,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "카페방향제",
+   "vol": 35,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "장미향디퓨저",
+   "vol": 35,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "아로마향디퓨저",
+   "vol": 35,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "디퓨저고급",
+   "vol": 35,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "베르가못디퓨저",
+   "vol": 35,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "남자방방향제",
+   "vol": 35,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "고급자동차방향제",
+   "vol": 35,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "고급차방향제",
+   "vol": 35,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "디퓨저선물추천",
+   "vol": 35,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "수면아이템",
+   "vol": 35,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "선물용차량용방향제",
+   "vol": 35,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "옵타움차량용방향제",
+   "vol": 35,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "차량용포토방향제",
+   "vol": 35,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "차량용송풍구디퓨저",
+   "vol": 35,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "불스원차량용방향제리필",
+   "vol": 35,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "차량방향제제작",
+   "vol": 35,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "레몬아로마오일",
+   "vol": 35,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "디퓨저OEM",
+   "vol": 35,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "편백나무수액",
+   "vol": 35,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "편백나무수",
+   "vol": 35,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "천연룸스프레이",
+   "vol": 35,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "페퍼민트방향제",
+   "vol": 35,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "이불소독제",
+   "vol": 35,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "러그청소업체",
+   "vol": 35,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "빈대제거",
+   "vol": 35,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "시코2000",
    "vol": 35,
    "comp": "낮음",
    "hint": false
   },
   {
-   "kw": "햄스터아마씨",
-   "vol": 35,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "햄찌통통",
-   "vol": 35,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "햄스터자연주의",
-   "vol": 35,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "골든햄스터베딩",
+   "kw": "차량용방향제비누향",
    "vol": 35,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "와츠조명",
+   "kw": "소파물청소",
+   "vol": 35,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "식탁의자세탁",
+   "vol": 35,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "매장디퓨저",
+   "vol": 30,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "디퓨저밤쉘",
+   "vol": 30,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "브랜드디퓨저",
+   "vol": 30,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "대용량디퓨저리필",
+   "vol": 30,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "결혼식답례품디퓨저",
+   "vol": 30,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "머리안아픈방향제",
+   "vol": 30,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "아로마브랜드",
+   "vol": 30,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "매장방향제",
+   "vol": 30,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "종이방향제주문제작",
+   "vol": 30,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "오래가는차량방향제",
+   "vol": 30,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "명품차량디퓨저",
+   "vol": 30,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "비누꽃카네이션",
+   "vol": 30,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "편백원액",
    "vol": 30,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "금산이가홍삼",
+   "kw": "선인장방향제",
    "vol": 30,
    "comp": "높음",
-   "hint": true
+   "hint": false
   },
   {
-   "kw": "나은이샤워기",
-   "vol": 25,
+   "kw": "병원방향제",
+   "vol": 30,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "닥터피엘세트",
-   "vol": 25,
+   "kw": "사무실향기",
+   "vol": 30,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "샤워기닥터피엘",
-   "vol": 25,
+   "kw": "룸스프레이브랜드",
+   "vol": 30,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "팰리세이드방향제",
+   "vol": 30,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "이화조명",
-   "vol": 25,
+   "kw": "카페트용청소기",
+   "vol": 30,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "JR팜",
+   "kw": "카펫세척기",
+   "vol": 30,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "여성차량방향제",
+   "vol": 30,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "차량용고체디퓨저",
+   "vol": 30,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "이불청소",
+   "vol": 30,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "멤브렌방향제",
+   "vol": 30,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "차량용방향제주문제작",
+   "vol": 30,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "집먼지진드기청소",
+   "vol": 30,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "전문가용스팀청소기",
+   "vol": 30,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "디퓨저도매",
    "vol": 25,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "페럿간식",
+   "kw": "현관디퓨져",
    "vol": 25,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "햄스터용품세트",
+   "kw": "향좋은디퓨저",
    "vol": 25,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "JRS3-4",
+   "kw": "실내용디퓨저",
+   "vol": 25,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "남자디퓨저",
+   "vol": 25,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "남자방디퓨저",
+   "vol": 25,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "디퓨저향종류",
+   "vol": 25,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "아이방디퓨저",
    "vol": 25,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "햄스터용품점",
+   "kw": "호텔로비방향제",
    "vol": 25,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "제이알팜",
+   "kw": "천연자동차방향제",
+   "vol": 25,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "레몬디퓨저",
+   "vol": 25,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "디퓨저대용량리필",
+   "vol": 25,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "유칼립투스향디퓨저",
+   "vol": 25,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "화장실용디퓨저",
+   "vol": 25,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "바스크디퓨저",
+   "vol": 25,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "라벤더향디퓨저",
+   "vol": 25,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "블랙베리방향제",
+   "vol": 25,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "비염방향제",
+   "vol": 25,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "향좋은디퓨져",
+   "vol": 25,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "자동차용방향제",
+   "vol": 25,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "비염에좋은선물",
+   "vol": 25,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "대전디퓨저",
+   "vol": 25,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "아로마테라피디퓨저",
+   "vol": 25,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "아로마용품",
+   "vol": 25,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "차량용편백나무",
+   "vol": 25,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "디퓨저꽃",
+   "vol": 25,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "아카시아향디퓨저",
+   "vol": 25,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "분사기방향제",
+   "vol": 25,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "수면향초",
+   "vol": 25,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "바닥매트청소",
+   "vol": 25,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "차량용피톤치드방향제",
+   "vol": 25,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "차량방향제천연",
+   "vol": 25,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "불독차량방향제",
+   "vol": 25,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "예쁜차량방향제",
+   "vol": 25,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "K5방향제",
+   "vol": 25,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "PHYTONCARE",
+   "vol": 25,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "마일론차량용방향제",
+   "vol": 25,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "쏘렌토차량용방향제",
+   "vol": 25,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "자동차자동방향제",
+   "vol": 25,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "차량용리필방향제",
+   "vol": 25,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "차량용오일방향제",
+   "vol": 25,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "필립스방향제",
+   "vol": 25,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "러그습식청소기",
+   "vol": 25,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "카펫트세탁",
+   "vol": 25,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "차방향제선물",
+   "vol": 25,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "크라프터방향제",
+   "vol": 25,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "동물방향제",
+   "vol": 25,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "퍼퓸스틱",
+   "vol": 25,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "자동차방향",
+   "vol": 25,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "자동차석고방향제",
+   "vol": 25,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "그라스블루",
+   "vol": 25,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "호텔냄새",
+   "vol": 25,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "액자방향제",
+   "vol": 25,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "불스원차량용디퓨저",
+   "vol": 25,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "침대스팀청소",
+   "vol": 25,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "침대클리닝",
+   "vol": 25,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "편백탈취",
+   "vol": 25,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "편백나무원액",
+   "vol": 25,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "수면미스트",
+   "vol": 25,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "대변냄새제거",
+   "vol": 25,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "자동방향제리필",
+   "vol": 25,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "아파트담배냄새제거",
+   "vol": 25,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "집담배냄새",
+   "vol": 25,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "변기퍼퓸",
+   "vol": 25,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "패브릭소독",
+   "vol": 25,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "흡입력강한청소기",
+   "vol": 25,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "진드기케어",
+   "vol": 25,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "코웨이닥터",
+   "vol": 25,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "아로마차량용방향제",
+   "vol": 25,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "반려견청소기",
+   "vol": 25,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "아쿠아쇼파청소",
+   "vol": 25,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "디퓨저각인",
    "vol": 20,
-   "comp": "낮음",
+   "comp": "높음",
    "hint": false
   },
   {
-   "kw": "하겐모래",
+   "kw": "디퓨저발향",
+   "vol": 20,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "병원디퓨저",
    "vol": 20,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "나은이필터",
-   "vol": 15,
-   "comp": "낮음",
+   "kw": "향기분사기",
+   "vol": 20,
+   "comp": "중간",
    "hint": false
   },
   {
-   "kw": "네고왕샤워기",
-   "vol": 15,
-   "comp": "낮음",
+   "kw": "실내용탈취제",
+   "vol": 20,
+   "comp": "높음",
    "hint": false
   },
   {
-   "kw": "샤워기헤드닥터피엘",
+   "kw": "바닥타일청소기",
+   "vol": 20,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "숙면디퓨저",
    "vol": 15,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "닥터피엘2중필터샤워기",
+   "kw": "고급차량용방향제추천",
+   "vol": 15,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "디퓨저기념품",
    "vol": 15,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "필립스서지멀티탭",
-   "vol": 15,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "아토샤워기",
-   "vol": 15,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "필립스식탁등",
-   "vol": 15,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "펜던트전등",
-   "vol": 15,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "필립스라이팅",
-   "vol": 15,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "아뜨레조명",
+   "kw": "양키디퓨저",
    "vol": 15,
    "comp": "낮음",
    "hint": false
   },
   {
-   "kw": "유창조명",
-   "vol": 15,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "전구나라",
+   "kw": "니치디퓨저",
    "vol": 15,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "처인구조명",
+   "kw": "디퓨저리필추천",
    "vol": 15,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "비타크래프트간식",
+   "kw": "화장실냄새방향제",
    "vol": 15,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "터널러",
-   "vol": 15,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "햄스터물품",
+   "kw": "새집방향제",
    "vol": 15,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "비타크래프트크리스피크런치",
+   "kw": "생화디퓨져",
    "vol": 15,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "애니멀밥",
-   "vol": 15,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "골든햄스터이갈이",
+   "kw": "오스미아",
    "vol": 15,
    "comp": "낮음",
    "hint": false
   },
   {
-   "kw": "골든햄스터급수기",
+   "kw": "디퓨저받침",
    "vol": 15,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "진공급수기",
+   "kw": "숲향기디퓨저",
    "vol": 15,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "키워쥬",
-   "vol": 15,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "산코급수기",
-   "vol": 15,
-   "comp": "낮음",
-   "hint": false
-  },
-  {
-   "kw": "햄스터유산균",
-   "vol": 15,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "드워프햄스터집",
+   "kw": "라일락디퓨저",
    "vol": 15,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "햄스터몰",
+   "kw": "순백수히노키리프디퓨저",
    "vol": 15,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "토끼몰",
+   "kw": "이쁜디퓨저",
+   "vol": 15,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "향이강한디퓨저",
+   "vol": 15,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "비건디퓨저",
+   "vol": 15,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "임산부디퓨져",
+   "vol": 15,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "화장실천연방향제",
+   "vol": 15,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "디퓨저주문제작",
+   "vol": 15,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "퍼퓸디퓨져",
+   "vol": 15,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "프리미엄디퓨져",
+   "vol": 15,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "천연향디퓨저",
+   "vol": 15,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "디퓨저향수",
+   "vol": 15,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "알러지프리향료",
    "vol": 15,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "휘페",
-   "vol": 10,
-   "comp": "낮음",
-   "hint": true
+   "kw": "디퓨저리필대용량",
+   "vol": 15,
+   "comp": "높음",
+   "hint": false
   },
   {
-   "kw": "네고왕닥터피엘",
+   "kw": "레몬향디퓨저",
+   "vol": 15,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "머스크디퓨저",
+   "vol": 15,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "방향제리필액",
+   "vol": 15,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "베이비파우더향디퓨저",
+   "vol": 15,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "블랙체리디퓨져",
+   "vol": 15,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "숲속향디퓨저",
+   "vol": 15,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "귀여운디퓨저",
+   "vol": 15,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "오렌지향디퓨저",
+   "vol": 15,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "블랙체리향디퓨저",
+   "vol": 15,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "향기좋은디퓨저",
+   "vol": 15,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "생화향방향제",
+   "vol": 15,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "디퓨저향료",
+   "vol": 15,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "양재동꽃시장디퓨져",
+   "vol": 15,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "에이디스슬리핑디퓨저",
+   "vol": 15,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "페퍼민트디퓨저",
+   "vol": 15,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "자스민디퓨저",
+   "vol": 15,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "꽃향디퓨저",
+   "vol": 15,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "가정의달선물",
+   "vol": 15,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "디퓨저판매",
+   "vol": 15,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "지속력좋은디퓨저",
+   "vol": 15,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "향기좋은디퓨져",
+   "vol": 15,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "허브향디퓨저",
+   "vol": 15,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "백화점디퓨져",
+   "vol": 15,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "매장용디퓨저",
+   "vol": 15,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "디퓨져리드",
+   "vol": 15,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "디퓨저1+1",
+   "vol": 15,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "안전한디퓨저",
+   "vol": 15,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "ATHIS",
+   "vol": 15,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "호텔화장실디퓨저",
+   "vol": 15,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "거실용디퓨저",
+   "vol": 15,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "디퓨저샵",
+   "vol": 15,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "머리안아픈디퓨저",
+   "vol": 15,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "수면방향제",
+   "vol": 15,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "엘리베이터디퓨저",
+   "vol": 15,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "주방디퓨저",
+   "vol": 15,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "디퓨저제조",
+   "vol": 15,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "분사식방향제",
+   "vol": 15,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "업소방향제",
+   "vol": 15,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "자동향분사기",
+   "vol": 15,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "더클래스디퓨저",
+   "vol": 15,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "지하실냄새",
+   "vol": 15,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "디퓨저공장",
+   "vol": 15,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "초대형디퓨져",
+   "vol": 15,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "허브향방향제",
+   "vol": 15,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "허브에센셜오일",
+   "vol": 15,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "샤쉐브랜드",
+   "vol": 15,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "슬리핑스프레이",
+   "vol": 15,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "시더우드디퓨저",
+   "vol": 15,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "피톤치드리필",
+   "vol": 15,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "대용량실내디퓨저",
+   "vol": 15,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "디퓨져꽃",
+   "vol": 15,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "편백액",
+   "vol": 15,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "디퓨저선물포장",
+   "vol": 15,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "불면증아로마",
+   "vol": 15,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "안전한방향제",
+   "vol": 15,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "수면유도향",
+   "vol": 15,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "우디향차량방향제",
+   "vol": 15,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "수면디퓨저",
+   "vol": 15,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "차량방향제송풍구",
+   "vol": 15,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "욕실스팀청소",
+   "vol": 15,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "차량용아로마",
+   "vol": 15,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "고성능청소기",
+   "vol": 15,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "G80차량용방향제",
+   "vol": 15,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "라이마방향제",
+   "vol": 15,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "메르헨트차량용디퓨저",
+   "vol": 15,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "여자차량용방향제",
+   "vol": 15,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "올파퓨어",
+   "vol": 15,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "차량용디퓨저브랜드",
+   "vol": 15,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "토씨차량용방향제",
+   "vol": 15,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "필립스올파퓨어",
+   "vol": 15,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "대형카페트청소",
+   "vol": 15,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "그라스블루디퓨저",
+   "vol": 15,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "불스원아쿠아향",
+   "vol": 15,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "불스원인스틱",
+   "vol": 15,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "폴라방향제",
+   "vol": 15,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "고급차량디퓨저",
+   "vol": 15,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "허브디퓨저",
+   "vol": 15,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "이쁜차량용방향제",
+   "vol": 15,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "스틱형방향제",
+   "vol": 15,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "펠리세이드방향제",
+   "vol": 15,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "K8방향제",
+   "vol": 15,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "강아지차량방향제",
+   "vol": 15,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "차량스틱방향제",
+   "vol": 15,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "돌잔치답례품디퓨저",
+   "vol": 15,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "피톤치드차량방향제",
+   "vol": 15,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "레스떼렐",
+   "vol": 15,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "차량용천연디퓨저",
+   "vol": 15,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "GV70차량용방향제",
+   "vol": 15,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "차량용스마트디퓨저",
+   "vol": 15,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "불스원자동차방향제",
+   "vol": 15,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "만다린디퓨저",
+   "vol": 15,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "오렌지디퓨저",
+   "vol": 15,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "불스원탈취",
+   "vol": 15,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "천연편백수",
+   "vol": 15,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "침구스팀청소",
+   "vol": 15,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "산타페CM에어컨필터",
+   "vol": 15,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "남성차량용방향제",
+   "vol": 15,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "아로마분사기",
+   "vol": 15,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "집안담배냄새",
+   "vol": 15,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "화장실냄새탈취",
+   "vol": 15,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "실내담배냄새",
+   "vol": 15,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "카펫전용청소기",
+   "vol": 15,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "방향제주문제작",
+   "vol": 15,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "섬유향수탈취제",
+   "vol": 15,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "생활탈취제",
+   "vol": 15,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "벌레퇴치향",
+   "vol": 15,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "인센스HEM",
+   "vol": 15,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "차량피톤치드",
+   "vol": 15,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "홈케어업체",
+   "vol": 15,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "집먼지진드기케어",
+   "vol": 15,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "매트리스청소사업",
+   "vol": 15,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "습식쇼파청소기",
+   "vol": 15,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "청소업무",
+   "vol": 15,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "청소창업비용",
+   "vol": 15,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "차량용방향제베이비파우더",
+   "vol": 15,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "카니발차량용방향제",
+   "vol": 15,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "아로마오일전자디퓨저",
+   "vol": 15,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "충전식방향제",
+   "vol": 15,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "디퓨저판촉물",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "기념품디퓨저",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "천연디퓨져",
    "vol": 10,
    "comp": "낮음",
    "hint": false
   },
   {
-   "kw": "닥터피엘네고왕",
+   "kw": "ISUPIA",
+   "vol": 10,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "대용량디퓨져",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "차량용방향제판촉",
+   "vol": 10,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "사무실용디퓨저",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "LAFRAVIE",
+   "vol": 10,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "냄새좋은방향제",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "니치향수디퓨저",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "디퓨저리필용액",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "욕실용디퓨저",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "OSMIA",
+   "vol": 10,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "숲디퓨저",
+   "vol": 10,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "편백제품",
+   "vol": 10,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "디퓨저가성비",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "알러지프리디퓨저",
    "vol": 10,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "구매24",
+   "kw": "공부방디퓨저",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "자연향디퓨저",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "카페화장실디퓨저",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "디퓨져도매",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "스트레스디퓨저",
    "vol": 10,
    "comp": "낮음",
    "hint": false
   },
   {
-   "kw": "네고왕필터샤워기",
+   "kw": "천연에센셜오일디퓨저",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "디퓨저대량구매",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "비염디퓨저",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "사과향디퓨저",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "화이트머스크향디퓨저",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "유아디퓨저",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "침실디퓨저추천",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "꽃집방향제",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "차량용방향제도매",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "민트디퓨저",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "에이디스슬리핑",
    "vol": 10,
    "comp": "낮음",
    "hint": false
   },
   {
-   "kw": "닥터피엘염소필터",
-   "vol": 10,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "네고왕샤워필터",
+   "kw": "독도디퓨저",
    "vol": 10,
    "comp": "낮음",
    "hint": false
   },
   {
-   "kw": "필터샤워기네고왕",
+   "kw": "부부의날선물",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "수국디퓨저",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "스승의날단체선물",
    "vol": 10,
    "comp": "낮음",
    "hint": false
   },
   {
-   "kw": "필립스등기구",
+   "kw": "어버이날엄마선물",
+   "vol": 10,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "예쁜디퓨져",
+   "vol": 10,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "유치원스승의날선물",
    "vol": 10,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "IOT스마트조명",
+   "kw": "교수님스승의날선물",
    "vol": 10,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "LED방등리모콘",
+   "kw": "매장디퓨져",
    "vol": 10,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "LED조명리모콘",
+   "kw": "방디퓨져",
    "vol": 10,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "LED조명렌탈",
+   "kw": "생화향기디퓨저",
+   "vol": 10,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "어버이날선물순위",
+   "vol": 10,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "천연디퓨져추천",
    "vol": 10,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "대전인테리어조명",
+   "kw": "공기정화디퓨저",
    "vol": 10,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "캐빈램프",
+   "kw": "담배냄새제거방향제",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "매장용방향제",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "수입디퓨저",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "자연디퓨저",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "방향제굿즈",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "결혼답례품디퓨저",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "가정집방향제",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "카네이션디퓨저",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "디퓨저인쇄",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "차량용디퓨저제작",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "어버이날디퓨저",
+   "vol": 10,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "편백수탈취",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "디퓨저업체",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "논슬립패드제작",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "필우드편백",
+   "vol": 10,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "아로마발향베이스",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "아로마실내방향제",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "부모님어버이날선물",
+   "vol": 10,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "그리니처",
+   "vol": 10,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "슬리핑디퓨저",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "캐모마일디퓨저",
+   "vol": 10,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "집중력디퓨저",
+   "vol": 10,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "플라붐",
    "vol": 10,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "비타크래프트스틱",
+   "kw": "향기업체",
    "vol": 10,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "비타크래프트수프",
-   "vol": 10,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "버니드림엑스퍼트",
+   "kw": "방향제도매",
    "vol": 10,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "자연주의햄스터",
-   "vol": 10,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "햄스터나무집",
+   "kw": "차량용방향제제조",
    "vol": 10,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "햄스터대통령",
+   "kw": "불면증스프레이",
    "vol": 10,
    "comp": "낮음",
    "hint": false
   },
   {
-   "kw": "띵크펫",
+   "kw": "필우드편백스프레이",
    "vol": 10,
    "comp": "낮음",
-   "hint": true
+   "hint": false
   },
   {
-   "kw": "길로스토어",
+   "kw": "발향기기",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "방향제불독",
+   "vol": 10,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "K8차량용방향제",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "마일론갤러리4차량용방향제",
+   "vol": 10,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "쉴들러방향제",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "쉴들러차량용방향제",
+   "vol": 10,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "여자차량방향제",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "이클립스방향제",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "편백나무차량용방향제",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "카페트물세탁",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "향기관리",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "차량용공기필터",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "피톤치드차량용",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "편백차량용방향제",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "킹콩방향제",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "피톤치드알레르기",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "프리미엄차량방향제",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "머스탱방향제",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "사자방향제",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "차량용품방향제",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "블랙팟방향제",
    "vol": 10,
    "comp": "중간",
-   "hint": true
+   "hint": false
+  },
+  {
+   "kw": "더클래스벤트디퓨저",
+   "vol": 10,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "디퓨저제조공장",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "병원향",
+   "vol": 10,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "병원향기",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "아이수피아방향제",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "디퓨저굿즈",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "자동분사형방향제",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "차량용석고방향제제작",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "종이방향제제조",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "섬유탈취제제작",
+   "vol": 10,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "디퓨저제조업체",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "향공조",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "차량용방향제공장",
+   "vol": 10,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "탈취제제작",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "자동차방향제제작",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "향자동분사기",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "자동스프레이방향제",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "방향제제조업체",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "방담배냄새",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "종이디퓨저제작",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "디퓨저쇼핑몰",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "가정용카페트청소기",
+   "vol": 10,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "자동차피톤치드",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "빈대방제",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "오줌제거",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "디퓨저대량",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "전문가용습식청소기",
+   "vol": 10,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "대구청소창업",
+   "vol": 10,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "매트리스청소장비",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "부산청소창업",
+   "vol": 10,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "소파청소창업",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "쇼파청소창업",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "홈케어사업",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "볼보디퓨져",
+   "vol": 10,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "디퓨져제작",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "펜션청소기",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "디퓨저판촉",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "차량용방향제클린코튼",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "스틸퓨어",
+   "vol": 10,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "쇼파세척기",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
   }
  ]
 }
