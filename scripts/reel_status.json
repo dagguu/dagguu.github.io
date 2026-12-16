@@ -1,6 +1,6 @@
 {
- "at": "2026-12-12T09:25:38.765204",
- "name": "jeonju-casatel",
+ "at": "2026-12-16T08:36:57.747174",
+ "name": "seoul-fraser-place",
  "font": "Jalnan",
  "fontInfo": {
   "error": [],
@@ -10,127 +10,118 @@
   "family": "Jalnan",
   "src": "https://cdn.jsdelivr.net/gh/projectnoonnu/noonfonts_four@1.2/JalnanOTF00.woff"
  },
- "gapCut": 3.61,
- "dur": 21.11,
- "cuts": 14,
+ "gapCut": 3.26,
+ "dur": 23.1,
+ "cuts": 13,
  "plan": [
   {
    "video": true,
    "tr": false,
-   "t": "여기 파리 아니고, 전주예요.",
+   "t": "시청역 근처 이 건물, 안에 뭐가 있을까요?",
    "img": "ai:1",
    "start": 0.0,
-   "end": 2.44,
-   "cuts": 1
-  },
-  {
-   "video": true,
-   "tr": false,
-   "t": "하얀 건물에 파란 창틀,",
-   "img": "ai:1",
-   "start": 2.44,
-   "end": 3.98,
-   "cuts": 1
-  },
-  {
-   "video": true,
-   "tr": false,
-   "t": "꽃 가득한 로비에",
-   "img": "ai:2",
-   "start": 3.98,
-   "end": 5.04,
-   "cuts": 1
-  },
-  {
-   "video": true,
-   "tr": false,
-   "t": "접시로 꾸민 계단까지,",
-   "img": "ai:3",
-   "start": 5.04,
-   "end": 6.36,
-   "cuts": 1
-  },
-  {
-   "video": true,
-   "tr": false,
-   "t": "어디서 찍어도 예뻐요.",
-   "img": "ai:4",
-   "start": 6.36,
-   "end": 7.36,
-   "cuts": 1
-  },
-  {
-   "video": true,
-   "tr": false,
-   "t": "하늘색 객실에 줄무늬 침대,",
-   "img": "ai:5",
-   "start": 7.36,
-   "end": 8.97,
-   "cuts": 1
-  },
-  {
-   "video": true,
-   "tr": false,
-   "t": "빨간 줄무늬 방도 있고요,",
-   "img": "ai:7",
-   "start": 8.97,
-   "end": 10.35,
-   "cuts": 1
-  },
-  {
-   "video": true,
-   "tr": false,
-   "t": "객실마다 욕조가 있어요.",
-   "img": "ai:8",
-   "start": 10.35,
-   "end": 11.63,
-   "cuts": 1
-  },
-  {
-   "video": true,
-   "tr": false,
-   "t": "웰컴 티도 준비돼 있고,",
-   "img": "ai:9",
-   "start": 11.63,
-   "end": 12.81,
+   "end": 3.2,
    "cuts": 1
   },
   {
    "video": false,
    "tr": false,
-   "t": "아침엔 크루아상 바구니가 문 앞에 와요.",
-   "img": "p:5",
-   "start": 12.81,
-   "end": 14.91,
+   "t": "여기는 집처럼 지내는 호텔이에요.",
+   "img": "ai:2",
+   "start": 3.2,
+   "end": 5.04,
    "cuts": 2
   },
   {
-   "video": false,
+   "video": true,
    "tr": false,
-   "t": "후기마다 유럽 감성이래요.",
-   "img": "p:5",
-   "start": 14.91,
-   "end": 16.35,
+   "t": "거실이 따로 있는 넓은 객실에",
+   "img": "ai:3",
+   "start": 5.04,
+   "end": 6.82,
    "cuts": 1
   },
   {
    "video": true,
    "tr": false,
-   "t": "밤엔 건물 전체에 불이 켜져요.",
-   "img": "ai:12",
-   "start": 16.35,
-   "end": 18.19,
+   "t": "부엌이랑 세탁기까지 있고요,",
+   "img": "ai:4",
+   "start": 6.82,
+   "end": 8.26,
    "cuts": 1
   },
   {
    "video": true,
    "tr": false,
-   "t": "멀리 안 가도 유럽 기분 내기 좋은 곳이에요.",
+   "t": "후기에서도 넷이 써도 넉넉했대요.",
+   "img": "ai:5",
+   "start": 8.26,
+   "end": 10.22,
+   "cuts": 1
+  },
+  {
+   "video": true,
+   "tr": false,
+   "t": "거기다 겨울에도 실내 수영장을",
+   "img": "ai:6",
+   "start": 10.22,
+   "end": 12.09,
+   "cuts": 1
+  },
+  {
+   "video": true,
+   "tr": false,
+   "t": "추가 요금 없이 쓸 수 있고요,",
+   "img": "ai:7",
+   "start": 12.09,
+   "end": 13.48,
+   "cuts": 1
+  },
+  {
+   "video": true,
+   "tr": false,
+   "t": "따뜻한 사우나까지 있어요.",
+   "img": "ai:8",
+   "start": 13.48,
+   "end": 14.93,
+   "cuts": 1
+  },
+  {
+   "video": true,
+   "tr": false,
+   "t": "밤이 되면 통창 너머로",
+   "img": "ai:9",
+   "start": 14.93,
+   "end": 16.38,
+   "cuts": 1
+  },
+  {
+   "video": true,
+   "tr": false,
+   "t": "서울 불빛이 가득 펼쳐져요.",
+   "img": "ai:10",
+   "start": 16.38,
+   "end": 17.95,
+   "cuts": 1
+  },
+  {
+   "video": true,
+   "tr": false,
+   "t": "창밖으로 보는 도심 풍경까지,",
+   "img": "ai:11",
+   "start": 17.95,
+   "end": 19.69,
+   "cuts": 1
+  },
+  {
+   "video": true,
+   "tr": false,
+   "t": "멀리 안 가도 서울에서 푹 쉬기 좋은 곳이에요.",
    "img": "ai:12",
-   "start": 18.19,
-   "end": 21.11,
+   "start": 19.69,
+   "end": 23.1,
    "cuts": 1
   }
  ],
- "file": "reels/jeonju-casatel/reel.mp4"
+ "file": "reels/seoul-fraser-place/reel.mp4"
 }
