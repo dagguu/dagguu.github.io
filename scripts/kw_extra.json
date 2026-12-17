@@ -1,76 +1,364 @@
 {
- "updated": "2026-12-17 13:16",
+ "updated": "2026-12-17 16:16",
  "hints": [
-  "젖병",
-  "젖병추천",
-  "신생아젖병",
-  "유리젖병",
-  "PPSU젖병"
+  "서큘레이터",
+  "제습기",
+  "아기양말",
+  "이유식마스터기",
+  "텀블러"
  ],
  "rows": [
   {
-   "kw": "더블하트",
-   "vol": 56220,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "닥터브라운젖병",
-   "vol": 22450,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "기저귀갈이대",
-   "vol": 21700,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "젖병세척기",
-   "vol": 17440,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "젖병",
-   "vol": 16320,
+   "kw": "텀블러",
+   "vol": 125000,
    "comp": "중간",
    "hint": true
   },
   {
-   "kw": "쪽쪽이",
-   "vol": 15150,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "빨대컵",
-   "vol": 10260,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "닥터브라운",
-   "vol": 10170,
+   "kw": "공기청정기",
+   "vol": 102800,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "아기빨대컵",
-   "vol": 7810,
+   "kw": "제습기",
+   "vol": 98800,
    "comp": "높음",
-   "hint": false
+   "hint": true
   },
   {
-   "kw": "릿첼빨대컵",
-   "vol": 7750,
+   "kw": "스탠리텀블러",
+   "vol": 97300,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "베베그로우젖병",
-   "vol": 5920,
+   "kw": "집들이선물",
+   "vol": 50800,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "두유제조기",
+   "vol": 39930,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "스텐리텀블러",
+   "vol": 35760,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "써모스텀블러",
+   "vol": 35480,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "집들이선물추천",
+   "vol": 30620,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "슬라임",
+   "vol": 27100,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "아기옷",
+   "vol": 26940,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "출산선물",
+   "vol": 26400,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "상견례선물",
+   "vol": 26070,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "선풍기",
+   "vol": 23580,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "멀티쿠커",
+   "vol": 23570,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "찜기",
+   "vol": 23270,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "보온병",
+   "vol": 23130,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "락앤락텀블러",
+   "vol": 21640,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "아기양말",
+   "vol": 20440,
+   "comp": "중간",
+   "hint": true
+  },
+  {
+   "kw": "위닉스제습기",
+   "vol": 19990,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "구름베이비",
+   "vol": 18850,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "아기내복",
+   "vol": 18050,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "오왈라텀블러",
+   "vol": 17240,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "리유저블컵",
+   "vol": 16620,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "내복",
+   "vol": 16550,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "신생아옷",
+   "vol": 16540,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "서큘레이터",
+   "vol": 15770,
+   "comp": "중간",
+   "hint": true
+  },
+  {
+   "kw": "물병",
+   "vol": 12360,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "어린이집답례품",
+   "vol": 11490,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "답례떡",
+   "vol": 11290,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "보온텀블러",
+   "vol": 11290,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "선물세트",
+   "vol": 10970,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "미니텀블러",
+   "vol": 10540,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "풋워머",
+   "vol": 10470,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "빙수",
+   "vol": 10090,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "블루보틀텀블러",
+   "vol": 10080,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "스텐텀블러",
+   "vol": 10000,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "유아내복",
+   "vol": 9960,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "신생아양말",
+   "vol": 9810,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "아기옷브랜드",
+   "vol": 9670,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "삼성제습기",
+   "vol": 9340,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "전통주",
+   "vol": 9330,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "스벅텀블러",
+   "vol": 8600,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "전자레인지용기",
+   "vol": 8600,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "산업용제습기",
+   "vol": 7830,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "미니제습기",
+   "vol": 7770,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "물통",
+   "vol": 7740,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "유아양말",
+   "vol": 6930,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "꼬미싹",
+   "vol": 6620,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "실리콘찜기",
+   "vol": 6610,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "베베르망",
+   "vol": 6590,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "믹서기추천",
+   "vol": 6390,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "온도조절기",
+   "vol": 5940,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "물병추천",
+   "vol": 5930,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "돌떡",
+   "vol": 5570,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "대용량텀블러",
+   "vol": 5280,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "락앤락이유식용기",
+   "vol": 5260,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "아동잠옷",
+   "vol": 5050,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "유아옷",
+   "vol": 4960,
    "comp": "중간",
    "hint": false
   },
@@ -81,183 +369,597 @@
    "hint": false
   },
   {
-   "kw": "추빨대",
-   "vol": 4930,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "젖병열탕소독",
-   "vol": 4530,
+   "kw": "두유제조기추천",
+   "vol": 4840,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "아이머그컵",
-   "vol": 4100,
+   "kw": "습기제거제",
+   "vol": 4810,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "위니아제습기",
+   "vol": 4690,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "손잡이텀블러",
+   "vol": 4540,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "결로방지",
+   "vol": 4500,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "신생아젖병",
-   "vol": 3980,
+   "kw": "실내복",
+   "vol": 4480,
    "comp": "높음",
-   "hint": true
+   "hint": false
   },
   {
-   "kw": "푸고",
-   "vol": 3850,
+   "kw": "빙수기",
+   "vol": 4380,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "빨대텀블러",
+   "vol": 4360,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "화장실제습기",
+   "vol": 4310,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "유리젖병",
-   "vol": 3740,
-   "comp": "중간",
-   "hint": true
-  },
-  {
-   "kw": "일회용젖병",
-   "vol": 3640,
+   "kw": "아동양말",
+   "vol": 4260,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "젖병세척솔",
+   "kw": "아이스텀블러",
+   "vol": 4180,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "보온보냉텀블러",
+   "vol": 4170,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "텀블러추천",
+   "vol": 4160,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "실리카겔제습제",
+   "vol": 4030,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "의류관리기",
+   "vol": 4000,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "보온물통",
+   "vol": 3990,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "여자발목양말",
+   "vol": 3960,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "락앤락후라이팬",
+   "vol": 3950,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "데일리라이크양말",
+   "vol": 3930,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "써큘레이터",
+   "vol": 3720,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "원룸제습기",
+   "vol": 3700,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "대용량보온병",
+   "vol": 3670,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "쿠진푸드스타일러",
+   "vol": 3660,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "스탠드거울",
+   "vol": 3630,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "아동내복",
    "vol": 3610,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "100일아기선물",
-   "vol": 3430,
+   "kw": "아기수면양말",
+   "vol": 3580,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "젖꼭지",
-   "vol": 3090,
+   "kw": "무선선풍기",
+   "vol": 3560,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "젖병추천",
-   "vol": 3060,
+   "kw": "아기겨울양말",
+   "vol": 3530,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "애기옷",
+   "vol": 3500,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "머그텀블러",
+   "vol": 3500,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "아기옷쇼핑몰",
+   "vol": 3290,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "커피선물세트",
+   "vol": 3190,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "소형제습기",
+   "vol": 3100,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "열교환기",
+   "vol": 3010,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "친구선물",
+   "vol": 3000,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "주니어양말",
+   "vol": 2990,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "욕실제습기",
+   "vol": 2920,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "떡답례품",
+   "vol": 2860,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "키즈양말",
+   "vol": 2840,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "신일서큘레이터",
+   "vol": 2820,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "이유식마스터기",
+   "vol": 2800,
    "comp": "높음",
    "hint": true
   },
   {
-   "kw": "아기트롤리",
-   "vol": 3000,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "유비맘",
-   "vol": 2820,
+   "kw": "가정용제습기",
+   "vol": 2790,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "푸고빨대컵",
-   "vol": 2690,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "배앓이젖병",
-   "vol": 2640,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "신생아출산선물",
-   "vol": 2610,
+   "kw": "여아양말",
+   "vol": 2750,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "출산준비물",
-   "vol": 2590,
+   "kw": "텀블러제작",
+   "vol": 2720,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "폴레드픽셀",
+   "kw": "쿨러",
+   "vol": 2720,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "어린이양말",
+   "vol": 2680,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "제습기공기청정기",
+   "vol": 2650,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "유아잠옷",
+   "vol": 2550,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "두부만들기",
+   "vol": 2460,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "커피빈텀블러",
+   "vol": 2460,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "베이비무브",
+   "vol": 2440,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "돌아기양말",
+   "vol": 2430,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "쉐이커보틀",
+   "vol": 2430,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "TUMBLER",
+   "vol": 2390,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "대용량제습제",
    "vol": 2380,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "아기물컵",
-   "vol": 2290,
+   "kw": "이유식제조기",
+   "vol": 2360,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "이유식찜기",
+   "vol": 2350,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "어린이집준비물",
+   "kw": "이유식믹서기",
+   "vol": 2340,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "이유식준비물",
+   "vol": 2310,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "온도센서",
+   "vol": 2280,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "보온병추천",
+   "vol": 2270,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "CENTURY",
+   "vol": 2260,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "대형제습기",
+   "vol": 2230,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "각인텀블러",
+   "vol": 2220,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "휴대용텀블러",
    "vol": 2200,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "아기젖병",
+   "kw": "실리콘텀블러",
+   "vol": 2200,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "텀블러브랜드",
+   "vol": 2180,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "휴대용물병",
+   "vol": 2150,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "제습기추천",
+   "vol": 2150,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "개업떡",
    "vol": 2140,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "아기물병",
-   "vol": 2050,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "써모스빨대컵",
-   "vol": 2050,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "스파우트컵",
-   "vol": 1920,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "출산후선물",
-   "vol": 1840,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "퍼기빨대컵",
-   "vol": 1750,
+   "kw": "퍼기찜기",
+   "vol": 2080,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "스펙트라젖병",
-   "vol": 1710,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "베네피아몰",
-   "vol": 1600,
-   "comp": "낮음",
-   "hint": false
-  },
-  {
-   "kw": "어린이집물병",
-   "vol": 1580,
+   "kw": "남아양말",
+   "vol": 2070,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "기저귀트롤리",
+   "kw": "락엔락",
+   "vol": 2070,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "아기니삭스",
+   "vol": 2040,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "저소음제습기",
+   "vol": 2010,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "진공텀블러",
+   "vol": 1930,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "텀블러각인",
+   "vol": 1830,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "미니스타일러",
+   "vol": 1820,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "답례품떡",
+   "vol": 1820,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "글라스락텀블러",
+   "vol": 1810,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "보틀주문제작",
+   "vol": 1800,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "친환경방향제",
+   "vol": 1800,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "제습기10리터",
+   "vol": 1790,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "천연제습제",
+   "vol": 1780,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "제습기순위",
+   "vol": 1770,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "티텀블러",
+   "vol": 1770,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "미니서큘레이터",
+   "vol": 1690,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "템블러",
+   "vol": 1680,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "TUMBLR",
+   "vol": 1660,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "유아크리스마스양말",
+   "vol": 1640,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "타이거텀블러",
+   "vol": 1630,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "사무실제습기",
+   "vol": 1620,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "유아텀블러",
+   "vol": 1610,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "대형서큘레이터",
+   "vol": 1610,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "SPACEHEATER",
+   "vol": 1610,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "친환경제습제",
+   "vol": 1590,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "저소음서큘레이터",
+   "vol": 1560,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "미니보온병",
    "vol": 1530,
    "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "소형서큘레이터",
+   "vol": 1520,
+   "comp": "중간",
    "hint": false
   },
   {
@@ -267,104 +969,446 @@
    "hint": false
   },
   {
-   "kw": "기저귀정리함",
-   "vol": 1480,
+   "kw": "국산텀블러",
+   "vol": 1500,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "카이손톱깎이",
+   "vol": 1500,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "조카백일선물",
+   "kw": "일본텀블러",
+   "vol": 1500,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "제습기전기세",
+   "vol": 1480,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "텀블러컵",
+   "vol": 1470,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "사무실서큘레이터",
+   "vol": 1465,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "공기청정제습기",
    "vol": 1430,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "신생아젖병추천",
+   "kw": "도자기텀블러",
+   "vol": 1400,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "귀여운양말",
+   "vol": 1390,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "락앤락비스프리모듈러",
+   "vol": 1390,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "컵텀블러",
    "vol": 1380,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "출산축하선물",
-   "vol": 1250,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "신생아용품리스트",
-   "vol": 1230,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "킨토빨대컵",
-   "vol": 1230,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "PPSU젖병",
-   "vol": 1100,
+   "kw": "날개없는선풍기",
+   "vol": 1370,
    "comp": "중간",
-   "hint": true
+   "hint": false
   },
   {
-   "kw": "신생아포대기",
+   "kw": "방습제",
+   "vol": 1350,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "콜드컵",
+   "vol": 1340,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "죽제조기",
+   "vol": 1310,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "보냉텀블러",
+   "vol": 1300,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "초등학생텀블러",
+   "vol": 1290,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "보냉컵",
+   "vol": 1280,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "냉각기",
+   "vol": 1240,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "개업식선물",
+   "vol": 1230,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "전자렌지용찜기",
+   "vol": 1210,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "위닉스뽀송제습기",
+   "vol": 1210,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "원터치텀블러",
+   "vol": 1200,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "위닉스뽀송",
+   "vol": 1190,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "아기미끄럼방지양말",
+   "vol": 1170,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "인버터제습기",
+   "vol": 1170,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "판형열교환기",
+   "vol": 1160,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "텀블러주문제작",
+   "vol": 1150,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "화장실습기제거",
+   "vol": 1150,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "샤오미제습기",
+   "vol": 1130,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "어린이텀블러",
+   "vol": 1130,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "컵세트",
+   "vol": 1120,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "유아겨울양말",
+   "vol": 1110,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "스테인리스컵",
+   "vol": 1110,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "미니의류관리기",
+   "vol": 1080,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "유아미끄럼방지양말",
+   "vol": 1080,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "옷장방충제",
+   "vol": 1080,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "이유식밥솥",
+   "vol": 1070,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "유아내의",
+   "vol": 1050,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "카페용품",
+   "vol": 1050,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "화장실제습제",
+   "vol": 1050,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "1리터텀블러",
+   "vol": 1050,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "옷곰팡이제거",
    "vol": 1040,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "출산용품",
+   "kw": "투명텀블러",
+   "vol": 1040,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "죽메이커",
+   "vol": 1030,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "CHILLER",
+   "vol": 1020,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "초등학생양말",
+   "vol": 1010,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "습기",
+   "vol": 1010,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "곰팡이방지제",
+   "vol": 1010,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "초등텀블러",
    "vol": 1000,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "빨대세척솔",
-   "vol": 1000,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "실리콘젖병",
+   "kw": "퍼기이유식",
    "vol": 990,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "젖병소독",
+   "kw": "곰팡이방지페인트",
+   "vol": 980,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "캐릭터텀블러",
    "vol": 970,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "애기용품",
-   "vol": 940,
+   "kw": "롯데제습기",
+   "vol": 970,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "차텀블러",
+   "vol": 920,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "커피텀블러",
+   "vol": 920,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "그로미미젖병",
+   "kw": "차망텀블러",
    "vol": 910,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "릿첼첫걸음빨대컵",
-   "vol": 890,
+   "kw": "베이비무브쿡마스터",
+   "vol": 910,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "신생아준비물",
-   "vol": 880,
+   "kw": "쉐이크텀블러",
+   "vol": 900,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "기저귀보관함",
-   "vol": 880,
+   "kw": "제습기렌탈",
+   "vol": 890,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "제습",
+   "vol": 890,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "아기양말세트",
+   "vol": 870,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "클린켄틴",
+   "vol": 860,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "애기양말",
+   "vol": 860,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "롯데알미늄제습기",
+   "vol": 860,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "스테인리스텀블러",
+   "vol": 850,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "아동내의",
+   "vol": 840,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "초등양말",
+   "vol": 830,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "차량용텀블러",
+   "vol": 830,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "이유식메이커",
+   "vol": 820,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "제습기1등급",
+   "vol": 820,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "캐리보틀",
+   "vol": 810,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "습기제거",
+   "vol": 810,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "신일써큘레이터",
+   "vol": 800,
    "comp": "높음",
    "hint": false
   },
@@ -375,49 +1419,157 @@
    "hint": false
   },
   {
-   "kw": "신생아선물세트",
-   "vol": 770,
+   "kw": "크리스마스아기양말",
+   "vol": 800,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "돌아기빨대컵",
+   "kw": "무지텀블러",
+   "vol": 800,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "대용량제습기",
+   "vol": 770,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "내열유리텀블러",
+   "vol": 750,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "락엔락텀블러",
+   "vol": 750,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "열전대",
    "vol": 740,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "아기기저귀갈이대",
+   "kw": "곰팡이균",
+   "vol": 740,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "예쁜텀블러",
+   "vol": 740,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "빙수기계",
+   "vol": 730,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "첫이유식",
+   "vol": 730,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "가벼운텀블러",
+   "vol": 720,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "고급텀블러",
    "vol": 710,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "어린이집빨대컵",
+   "kw": "보아르제습기",
+   "vol": 710,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "냉동기",
    "vol": 700,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "아기젖병추천",
+   "kw": "현관문결로",
+   "vol": 700,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "드레스룸제습기",
    "vol": 690,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "출산준비",
+   "kw": "아기덧신",
+   "vol": 690,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "신생아니삭스",
+   "vol": 690,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "해피프린스양말",
+   "vol": 690,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "삼성인버터제습기",
+   "vol": 690,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "화장실미니제습기",
    "vol": 680,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "아기브랜드",
-   "vol": 670,
+   "kw": "작은텀블러",
+   "vol": 680,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "200일아기선물",
+   "kw": "어린이수면양말",
+   "vol": 680,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "냉온텀블러",
+   "vol": 680,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "락앤락밥보관용기",
+   "vol": 670,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "소형텀블러",
    "vol": 660,
    "comp": "높음",
    "hint": false
@@ -429,200 +1581,1190 @@
    "hint": false
   },
   {
-   "kw": "배앓이방지젖병",
-   "vol": 650,
+   "kw": "스텐물통",
+   "vol": 660,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "베란다제습기",
+   "vol": 640,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "옷걸이형제습제",
+   "vol": 630,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "애기포대기",
-   "vol": 650,
-   "comp": "중간",
+   "kw": "명품텀블러",
+   "vol": 630,
+   "comp": "높음",
    "hint": false
   },
   {
-   "kw": "유비맘젖병",
-   "vol": 620,
-   "comp": "중간",
+   "kw": "락앤락머그텀블러",
+   "vol": 630,
+   "comp": "높음",
    "hint": false
   },
   {
-   "kw": "둘째출산선물",
+   "kw": "공업용제습기",
    "vol": 620,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "젖병거치대",
-   "vol": 590,
+   "kw": "워터보틀",
+   "vol": 620,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "써모스푸고빨대컵",
+   "kw": "곰팡이페인트",
+   "vol": 620,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "500ML텀블러",
+   "vol": 620,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "제습기20리터",
+   "vol": 610,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "텀블러500ML",
+   "vol": 610,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "대형텀블러",
+   "vol": 600,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "등산용보온병",
+   "vol": 600,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "눈꽃빙수기계",
    "vol": 590,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "토비앤몰리빨대컵",
+   "kw": "텀블러답례품",
+   "vol": 590,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "옷장좀약",
+   "vol": 590,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "춘식이텀블러",
+   "vol": 580,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "1L텀블러",
+   "vol": 580,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "쉐이크보틀",
+   "vol": 580,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "키즈겨울양말",
+   "vol": 570,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "1등급제습기",
+   "vol": 570,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "원룸제습기추천",
    "vol": 560,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "육아정보",
+   "kw": "키즈텀블러",
+   "vol": 560,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "재사용제습제",
+   "vol": 560,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "텀플러",
+   "vol": 560,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "신발제습제",
+   "vol": 550,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "리유저블텀블러",
    "vol": 540,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "아기빨대컵추천",
+   "kw": "펜히터",
    "vol": 540,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "PPSU",
+   "kw": "텀블러선물",
+   "vol": 540,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "리유저블컵제작",
    "vol": 530,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "아기띠커버",
+   "kw": "BILY",
+   "vol": 530,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "옷장습기제거제",
    "vol": 530,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "젖병브랜드",
+   "kw": "욕실실리콘곰팡이",
+   "vol": 530,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "업소용제습기",
+   "vol": 520,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "푸드스타일러",
+   "vol": 520,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "300ML텀블러",
+   "vol": 520,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "유아양말세트",
+   "vol": 510,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "보온보냉병",
+   "vol": 510,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "옷장나프탈렌",
+   "vol": 510,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "산소농도",
+   "vol": 510,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "집건조할때",
+   "vol": 510,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "머그컵텀블러",
+   "vol": 510,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "락앤락원터치텀블러",
+   "vol": 510,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "클린켄틴텀블러",
+   "vol": 500,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "두부만드는기계",
+   "vol": 500,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "남자아기선물",
+   "vol": 500,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "아기양말선물",
+   "vol": 500,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "주문제작텀블러",
+   "vol": 500,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "크리스마스유아양말",
+   "vol": 500,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "여아레그워머",
+   "vol": 500,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "눈꽃빙수기렌탈",
+   "vol": 495,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "와인텀블러",
+   "vol": 490,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "텀블러꾸미기",
+   "vol": 480,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "휘산기",
+   "vol": 480,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "결로곰팡이제거",
+   "vol": 480,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "욕실용제습기",
+   "vol": 480,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "어린이겨울양말",
+   "vol": 470,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "유아발토시",
+   "vol": 470,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "친환경텀블러",
    "vol": 460,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "유아빨대컵",
+   "kw": "곰팡이제거방법",
+   "vol": 460,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "쉐이커통",
+   "vol": 460,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "옷곰팡이",
+   "vol": 460,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "아파트환풍기",
+   "vol": 460,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "나우이엘제습기",
+   "vol": 460,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "스페이스히터",
+   "vol": 450,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "플라스틱텀블러",
+   "vol": 450,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "제습제만들기",
+   "vol": 450,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "귀여운텀블러",
+   "vol": 450,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "대형보온병",
+   "vol": 450,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "두부제조기",
    "vol": 440,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "어린이컵",
+   "kw": "휴대용스타일러",
+   "vol": 440,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "보냉병",
+   "vol": 440,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "아기양말브랜드",
+   "vol": 440,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "결로제습기",
+   "vol": 440,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "답례품텀블러",
+   "vol": 440,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "텀블러사이트",
+   "vol": 430,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "흡습제",
+   "vol": 430,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "물기제거",
+   "vol": 430,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "화장실제습",
+   "vol": 430,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "제습기용량",
+   "vol": 420,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "헬스텀블러",
+   "vol": 420,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "에어서큘레이터",
+   "vol": 410,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "크리스마스아동양말",
+   "vol": 410,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "방건조할때",
+   "vol": 410,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "아파트결로",
+   "vol": 410,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "유아덧신",
+   "vol": 410,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "덤블러",
+   "vol": 410,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "베아바베이비쿡",
+   "vol": 410,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "이유식기계",
    "vol": 400,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "유아물컵",
+   "kw": "빙삭기",
+   "vol": 400,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "아동수면양말",
    "vol": 390,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "갓난아기선물",
+   "kw": "결로페인트",
+   "vol": 390,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "붙박이장곰팡이",
+   "vol": 390,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "온도텀블러",
+   "vol": 390,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "보네이도서큘레이터",
+   "vol": 390,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "컵만들기",
+   "vol": 390,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "1리터보틀",
+   "vol": 390,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "락앤락오븐글라스",
+   "vol": 390,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "커스텀텀블러",
+   "vol": 380,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "곰팡이방지코팅제",
+   "vol": 380,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "텀블러머그",
+   "vol": 380,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "죽만드는기계",
+   "vol": 370,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "텀블러인쇄",
+   "vol": 370,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "선풍기추천",
+   "vol": 370,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "아동겨울양말",
+   "vol": 370,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "현관문결로방지",
+   "vol": 370,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "윈세이제습기",
+   "vol": 370,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "한일제습기",
+   "vol": 370,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "LG제습기13L",
+   "vol": 370,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "스마트텀블러",
+   "vol": 370,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "온습도센서",
+   "vol": 360,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "온도표시보온병",
+   "vol": 360,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "욕실습기제거",
+   "vol": 360,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "가야제습기",
+   "vol": 350,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "무소음선풍기",
+   "vol": 350,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "천장형제습기",
+   "vol": 350,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "캠핑써큘레이터",
+   "vol": 350,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "제습기위닉스",
+   "vol": 340,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "베란다제습제",
+   "vol": 340,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "수냉식칠러",
    "vol": 330,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "신생아배앓이젖병",
-   "vol": 320,
+   "kw": "보아르미니제습기",
+   "vol": 330,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "텀블러500",
+   "vol": 330,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "돌아기컵",
+   "kw": "유아니삭스",
    "vol": 320,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "아기용품브랜드",
+   "kw": "이중스텐컵",
    "vol": 320,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "출산아기용품",
+   "kw": "텀블러판촉물",
+   "vol": 320,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "스트로우텀블러",
+   "vol": 320,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "가정용제습기추천",
+   "vol": 320,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "거름망텀블러",
+   "vol": 320,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "공냉식칠러",
+   "vol": 310,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "영아양말",
+   "vol": 310,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "베란다습기제거",
+   "vol": 310,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "아동타이즈",
+   "vol": 310,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "천장곰팡이",
+   "vol": 310,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "여자아기양말",
+   "vol": 310,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "습도조절기",
+   "vol": 300,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "저온제습기",
+   "vol": 300,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "제니퍼룸제습기",
+   "vol": 300,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "결로방지벽지",
+   "vol": 300,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "창틀결로",
+   "vol": 300,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "클린캔틴",
+   "vol": 290,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "콩가는기계",
    "vol": 290,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "스와비넥스유리젖병",
+   "kw": "전통텀블러",
+   "vol": 290,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "텀블러300ML",
+   "vol": 290,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "습도낮추는법",
+   "vol": 280,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "결로방지스프레이",
    "vol": 280,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "빨대컵추천",
+   "kw": "곰팡이방지실리콘",
    "vol": 280,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "아기빨대",
+   "kw": "선물용텀블러",
    "vol": 280,
-   "comp": "중간",
+   "comp": "높음",
    "hint": false
   },
   {
-   "kw": "신생아용품쇼핑몰",
+   "kw": "락앤락컵",
+   "vol": 280,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "팥빙수기계",
    "vol": 270,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "PA젖병",
+   "kw": "수조냉각기",
+   "vol": 270,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "등산물병",
+   "vol": 270,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "유아풋워머",
+   "vol": 270,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "초등남아양말",
+   "vol": 270,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "원룸곰팡이",
+   "vol": 270,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "스탠텀블러",
    "vol": 260,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "빨대물통",
+   "kw": "중고제습기",
    "vol": 260,
-   "comp": "중간",
+   "comp": "높음",
    "hint": false
   },
   {
-   "kw": "실리콘빨대컵",
+   "kw": "운동텀블러",
+   "vol": 260,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "화장실습기",
+   "vol": 260,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "오슬로아웃백텀블러",
+   "vol": 260,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "베이비양말",
    "vol": 250,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "우유빨대컵",
+   "kw": "휘센제습기",
+   "vol": 250,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "온도표시텀블러",
    "vol": 250,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "아기쇼핑몰",
+   "kw": "멀티쿡",
+   "vol": 250,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "스테인레스텀블러",
+   "vol": 240,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "키즈미끄럼방지양말",
+   "vol": 240,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "여아겨울양말",
+   "vol": 240,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "초등여아양말",
+   "vol": 240,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "제습기가격",
+   "vol": 240,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "컵디자인",
+   "vol": 240,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "커피보온병",
+   "vol": 240,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "욕실제습제",
+   "vol": 240,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "반려견텀블러",
+   "vol": 235,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "옷장제습기",
    "vol": 230,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "애기용품점",
+   "kw": "백일아기양말",
+   "vol": 230,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "스포츠물통",
+   "vol": 230,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "빨래제습기",
+   "vol": 230,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "에어컨제습",
+   "vol": 230,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "가성비제습기",
+   "vol": 230,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "습도조절",
+   "vol": 230,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "빨간곰팡이",
+   "vol": 230,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "베란다습기",
+   "vol": 230,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "KLEANKANTEEN",
    "vol": 220,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "유아보온병",
-   "vol": 220,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "헤겐올라운더컵",
+   "kw": "이쁜텀블러",
    "vol": 220,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "신생아필수품",
+   "kw": "스노웨이",
    "vol": 220,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "옷걸이스타일러",
+   "vol": 220,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "락앤락햇쌀밥용기",
+   "vol": 220,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "텀블러350",
+   "vol": 220,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "돌아기겨울양말",
+   "vol": 220,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "돌답례품텀블러",
+   "vol": 220,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "국내산텀블러",
+   "vol": 220,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "텀블러세트",
+   "vol": 220,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "여아겨울타이즈",
+   "vol": 220,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "옷장용방충제",
+   "vol": 220,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "화장실천장곰팡이",
+   "vol": 220,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "서큘레이터선풍기",
+   "vol": 210,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "화장실용제습기",
+   "vol": 210,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "에어써큘레이터",
+   "vol": 210,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "락앤락유리물병",
+   "vol": 210,
    "comp": "높음",
    "hint": false
   },
@@ -633,417 +2775,4437 @@
    "hint": false
   },
   {
-   "kw": "모유실감젖꼭지",
+   "kw": "옷걸이제습제",
    "vol": 210,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "애기용품선물",
+   "kw": "옷장곰팡이",
    "vol": 210,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "유리젖병추천",
+   "kw": "단체텀블러",
+   "vol": 210,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "커플텀블러",
+   "vol": 200,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "베이비무브이유식마스터기",
    "vol": 200,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "아기드링킹컵",
+   "kw": "수냉식쿨러",
    "vol": 200,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "아동브랜드",
+   "kw": "스테인레스물병",
+   "vol": 200,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "텀블러레이저각인",
+   "vol": 200,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "천정형제습기",
+   "vol": 200,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "캠핑텀블러",
+   "vol": 200,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "파세코써큘레이터",
+   "vol": 200,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "벽에곰팡이",
+   "vol": 200,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "유치원덧신",
+   "vol": 200,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "AX100DB990EDD",
+   "vol": 200,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "신생아긴양말",
+   "vol": 195,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "여아니삭스",
    "vol": 190,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "베이비캐리어",
+   "kw": "텀블러굿즈",
    "vol": 190,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "베이비샤워선물",
+   "kw": "텀블러소량제작",
+   "vol": 190,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "가습제습기",
+   "vol": 190,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "아동미끄럼방지양말",
+   "vol": 190,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "아기양말추천",
+   "vol": 190,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "걸이형제습제",
+   "vol": 190,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "옷방제습기",
+   "vol": 190,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "미니써큘레이터",
+   "vol": 190,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "텀블러기념품",
+   "vol": 190,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "유아겨울타이즈",
+   "vol": 190,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "화장실건조",
+   "vol": 190,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "화장실결로",
+   "vol": 190,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "퍼기멀티찜기",
+   "vol": 180,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "아동양말세트",
+   "vol": 180,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "제습기대용량",
    "vol": 180,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "아기실리콘컵",
+   "kw": "강력제습제",
    "vol": 180,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "GROSMIMI",
-   "vol": 170,
+   "kw": "제올라이트제습제",
+   "vol": 180,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "벽걸이제습기",
+   "vol": 180,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "제습제추천",
+   "vol": 180,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "캥거루아기띠",
-   "vol": 170,
-   "comp": "중간",
+   "kw": "투명머그컵",
+   "vol": 180,
+   "comp": "높음",
    "hint": false
   },
   {
-   "kw": "의정부베네피아",
-   "vol": 170,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "신생아용품선물",
+   "kw": "우유빙수기계",
    "vol": 170,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "아동쇼핑몰",
+   "kw": "무소음제습기",
+   "vol": 170,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "텀블러종류",
+   "vol": 170,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "중국텀블러",
+   "vol": 170,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "펠티어제습기",
+   "vol": 170,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "위닉스제습기10리터",
+   "vol": 170,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "곰팡이방지",
+   "vol": 170,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "LG제습기21L",
+   "vol": 170,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "포토텀블러",
+   "vol": 170,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "돌아기니삭스",
+   "vol": 165,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "키즈니삭스",
    "vol": 160,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "젖병세트",
+   "kw": "유아양말브랜드",
+   "vol": 160,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "자전거물병",
+   "vol": 160,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "주니어겨울양말",
+   "vol": 160,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "말씀텀블러",
+   "vol": 160,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "옷장곰팡이제거",
+   "vol": 160,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "락앤락손잡이텀블러",
+   "vol": 160,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "윈세이",
+   "vol": 160,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "온도보온병",
+   "vol": 160,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "락앤락메트로",
+   "vol": 160,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "욕실팬",
+   "vol": 160,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "붙박이장곰팡이제거",
+   "vol": 155,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "텀블러만들기",
+   "vol": 150,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "습기제거기",
    "vol": 150,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "안새는빨대컵",
-   "vol": 145,
+   "kw": "물먹는하마제습제",
+   "vol": 150,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "오아제습기",
+   "vol": 150,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "에어뮤즈",
+   "vol": 150,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "텀블러도매",
+   "vol": 150,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "출산용품선물",
+   "kw": "스위스밀리터리텀블러",
+   "vol": 150,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "DN4M180-NYK",
+   "vol": 150,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "파세코서큘레이터",
+   "vol": 150,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "실리콘멀티찜기",
+   "vol": 150,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "제로마크텀블러",
+   "vol": 150,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "베이비무브쌀미음",
+   "vol": 145,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "신일BLDC선풍기",
+   "vol": 140,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "아동니삭스",
    "vol": 140,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "조끼아기띠",
-   "vol": 125,
+   "kw": "어린이미끄럼방지양말",
+   "vol": 140,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "아기방제습기",
+   "vol": 140,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "아기골지양말",
+   "vol": 140,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "보온빨대컵",
+   "kw": "어린이양말세트",
+   "vol": 140,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "초등학생겨울양말",
+   "vol": 140,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "헬스장텀블러",
+   "vol": 140,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "브랜드텀블러",
+   "vol": 140,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "제습기삼성",
+   "vol": 140,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "6개월아기양말",
+   "vol": 140,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "텀블러커스텀",
+   "vol": 140,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "캠핑용써큘레이터",
+   "vol": 140,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "퍼기이유식조리도구",
+   "vol": 135,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "죽끓이는기계",
+   "vol": 130,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "옷장용제습제",
+   "vol": 130,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "원룸미니제습기",
+   "vol": 130,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "DQ203PECA",
+   "vol": 130,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "에코텀블러",
+   "vol": 130,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "텀블러포장",
+   "vol": 130,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "STEGO",
+   "vol": 120,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "물소제습기",
    "vol": 120,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "유모차매장",
+   "kw": "돌잔치답례품텀블러",
    "vol": 120,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "애기젖병",
+   "kw": "5세양말",
+   "vol": 120,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "어린이양말선물",
+   "vol": 120,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "텀블러가격",
+   "vol": 120,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "자취방제습기",
+   "vol": 120,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "신발곰팡이제거",
+   "vol": 120,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "물병텀블러",
+   "vol": 120,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "판촉물텀블러",
+   "vol": 120,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "온도계텀블러",
+   "vol": 120,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "제습기대여",
+   "vol": 120,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "붙박이장결로",
+   "vol": 120,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "장농정리",
+   "vol": 120,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "회사텀블러",
+   "vol": 120,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "욕실환풍기설치",
+   "vol": 120,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "아기반스타킹",
+   "vol": 115,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "미니제습기추천",
+   "vol": 110,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "영유아양말",
+   "vol": 110,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "무소음써큘레이터",
+   "vol": 110,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "유아양말선물",
+   "vol": 110,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "DXSM170-IWK",
+   "vol": 110,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "드레스룸옷정리",
+   "vol": 110,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "유아빨간양말",
+   "vol": 110,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "나우제습기",
+   "vol": 110,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "에어렉스제습기",
+   "vol": 110,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "판촉텀블러",
    "vol": 100,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "어린이용품",
+   "kw": "이니셜텀블러",
    "vol": 100,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "신생아육아용품",
+   "kw": "텀블러대량구매",
    "vol": 100,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "신생아물품",
+   "kw": "키즈양말세트",
+   "vol": 100,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "옷제습제",
+   "vol": 100,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "집곰팡이냄새",
+   "vol": 100,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "드레스룸곰팡이",
+   "vol": 100,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "아파트베란다결로",
+   "vol": 100,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "퍼스트비텀블러",
+   "vol": 100,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "물먹는하마옷장용",
+   "vol": 100,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "LOCK&LOCK",
+   "vol": 100,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "텀블러단체주문",
+   "vol": 100,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "텀블러선물세트",
+   "vol": 100,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "LED텀블러",
+   "vol": 100,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "보국에어젯",
+   "vol": 100,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "유아장목양말",
+   "vol": 95,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "비접촉온도센서",
    "vol": 90,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "아기우유병",
+   "kw": "죽제조기추천",
+   "vol": 90,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "두유제조기비교",
+   "vol": 90,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "신발장제습제",
+   "vol": 90,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "조용한제습기",
+   "vol": 90,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "우드텀블러",
+   "vol": 90,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "꿉꿉한냄새",
+   "vol": 90,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "대형제습제",
+   "vol": 90,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "DQ132PWXC",
+   "vol": 90,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "DQ202PBBC",
+   "vol": 90,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "상업용제습기",
+   "vol": 90,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "키친아트텀블러",
+   "vol": 90,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "책상용선풍기",
+   "vol": 90,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "아가양말",
+   "vol": 85,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "집안습기제거",
+   "vol": 85,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "업소용눈꽃빙수기",
+   "vol": 80,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "가야물소제습기",
+   "vol": 80,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "BLDC서큘레이터",
+   "vol": 80,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "업소용빙수기",
+   "vol": 80,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "사진텀블러",
+   "vol": 80,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "제작텀블러",
+   "vol": 80,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "6세양말",
+   "vol": 80,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "유아용양말",
+   "vol": 80,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "유치원양말",
+   "vol": 80,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "뽀송제습기",
+   "vol": 80,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "옷진드기",
+   "vol": 80,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "곰팡이청소업체",
+   "vol": 80,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "베란다제습",
+   "vol": 80,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "DQ202PGUA",
+   "vol": 80,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "습기제거식물",
+   "vol": 80,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "녹차텀블러",
+   "vol": 80,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "빌트인제습기",
+   "vol": 80,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "텀블러단체",
+   "vol": 80,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "써큐레이터",
+   "vol": 80,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "락앤락쿨러백",
+   "vol": 80,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "화장실제습기추천",
+   "vol": 80,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "옷장곰팡이제거제",
+   "vol": 80,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "장롱정리",
+   "vol": 80,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "좀약냄새",
+   "vol": 80,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "욕실미니제습기",
+   "vol": 80,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "꽃텀블러",
+   "vol": 75,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "유아긴양말",
+   "vol": 75,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "습기제거숯",
+   "vol": 75,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "가구곰팡이제거",
+   "vol": 75,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "3세양말",
+   "vol": 75,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "마크곤잘레스양말",
+   "vol": 75,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "소형칠러",
    "vol": 70,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "애기용품브랜드",
+   "kw": "냉각장치",
    "vol": 70,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "어린이빨대컵",
+   "kw": "어린이니삭스",
+   "vol": 70,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "롱머그컵",
    "vol": 70,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "국산젖병",
+   "kw": "기념품텀블러",
+   "vol": 70,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "7세양말",
+   "vol": 70,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "소형제습기추천",
+   "vol": 70,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "제습식물",
+   "vol": 70,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "결로해결",
+   "vol": 70,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "곰팡이예방",
+   "vol": 70,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "곰팡이탈취제",
+   "vol": 70,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "제습기비교",
+   "vol": 70,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "이중텀블러",
+   "vol": 70,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "드레스룸결로",
+   "vol": 70,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "텀블러판촉",
+   "vol": 70,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "일회용물병",
+   "vol": 70,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "자동텀블러",
+   "vol": 70,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "텀블러메이커",
+   "vol": 70,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "인덕션냄비셋트",
+   "vol": 70,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "산업용제습기렌탈",
+   "vol": 70,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "욕실제습기추천",
+   "vol": 70,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "키즈삭스",
    "vol": 65,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "의정부아기용품",
+   "kw": "남아니삭스",
    "vol": 65,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "유아힙시트",
+   "kw": "신생아양말세트",
+   "vol": 65,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "텐블러",
+   "vol": 65,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "4세양말",
+   "vol": 65,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "베이비니삭스",
+   "vol": 65,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "습기제거기계",
+   "vol": 65,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "습한집",
+   "vol": 65,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "드레스룸곰팡이제거",
+   "vol": 65,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "믹서기이유식",
+   "vol": 65,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "쿡마스터",
+   "vol": 65,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "워터칠러",
    "vol": 60,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "유아아기띠",
+   "kw": "산업용냉각기",
+   "vol": 60,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "공장용제습기",
+   "vol": 60,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "리유저블컵주문제작",
+   "vol": 60,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "에코컵",
+   "vol": 60,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "텀블러로고",
+   "vol": 60,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "향기제습제",
+   "vol": 60,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "습기제거제추천",
+   "vol": 60,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "옷장제습",
+   "vol": 60,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "곰팡이제거벽지",
+   "vol": 60,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "습도올리기",
+   "vol": 60,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "일본공기청정기",
+   "vol": 60,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "LD-159DPG",
+   "vol": 60,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "무소음서큘레이터",
+   "vol": 60,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "키즈양말브랜드",
+   "vol": 60,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "BLDC써큘레이터",
+   "vol": 60,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "캔텀블러",
+   "vol": 60,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "옷장곰팡이방지",
+   "vol": 60,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "이유식조리기",
+   "vol": 60,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "텀블러주문",
+   "vol": 60,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "천장제습기",
+   "vol": 60,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "스텐레스텀블러",
+   "vol": 60,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "제습청정기",
+   "vol": 60,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "보국서큘레이터",
+   "vol": 60,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "그라데이션텀블러",
+   "vol": 60,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "DQ202PSUA",
+   "vol": 60,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "맥주컵제작",
+   "vol": 60,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "스마트멀티쿠커",
+   "vol": 60,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "아동양말선물",
+   "vol": 60,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "기독교텀블러",
+   "vol": 60,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "미니스텐텀블러",
+   "vol": 60,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "미롬텀블러",
+   "vol": 60,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "아기여름양말",
+   "vol": 55,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "클린칸틴",
+   "vol": 55,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "남자아이양말",
+   "vol": 55,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "여아레이스양말",
+   "vol": 55,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "보일러실결로",
+   "vol": 55,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "오보틀텀블러",
+   "vol": 55,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "드레스룸먼지",
+   "vol": 55,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "수입보온병",
+   "vol": 55,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "욕조찌든때",
+   "vol": 55,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "써큘레이터선풍기",
+   "vol": 50,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "소형냉동기",
    "vol": 50,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "예쁜젖병",
+   "kw": "업소용빙수기계",
+   "vol": 50,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "냉동칠러",
+   "vol": 50,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "수냉식냉각기",
+   "vol": 50,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "텀블러굿즈제작",
+   "vol": 50,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "텀블러디자인",
+   "vol": 50,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "제습기12리터",
+   "vol": 50,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "방바닥곰팡이제거",
+   "vol": 50,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "여자아이양말",
+   "vol": 50,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "건조한방",
+   "vol": 50,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "결로현상방지",
+   "vol": 50,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "10L제습기",
+   "vol": 50,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "저소음제습기추천",
+   "vol": 50,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "저소음써큘레이터",
+   "vol": 50,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "탁상용써큘레이터",
+   "vol": 50,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "건식제습기",
+   "vol": 50,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "미숫가루텀블러",
+   "vol": 50,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "스텐리스텀블러",
+   "vol": 50,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "DQ163PECA",
+   "vol": 50,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "스탠드써큘레이터",
+   "vol": 50,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "맞춤텀블러",
+   "vol": 50,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "텀블러대량주문",
+   "vol": 50,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "텀블러이름각인",
+   "vol": 50,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "텀블러공구",
+   "vol": 50,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "텀블러선물포장",
+   "vol": 50,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "낮은선풍기",
+   "vol": 50,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "농업용제습기",
+   "vol": 50,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "5살양말",
    "vol": 45,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "옥수수컵",
+   "kw": "어린이양말브랜드",
    "vol": 45,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "여자아이브랜드",
+   "kw": "방곰팡이냄새",
    "vol": 45,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "애기빨대컵",
+   "kw": "화장실곰팡이냄새제거",
    "vol": 45,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "돌아기띠",
+   "kw": "4살양말",
    "vol": 45,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "유아포대기",
+   "kw": "초강력제습제",
+   "vol": 45,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "국산제습기",
    "vol": 45,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "하이비빨대컵",
+   "kw": "방결로",
+   "vol": 45,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "벽지습기제거",
    "vol": 45,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "유아젖병",
+   "kw": "LD-159DQV",
+   "vol": 45,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "옷장습기",
+   "vol": 45,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "소형써큘레이터",
+   "vol": 45,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "빅사이즈텀블러",
+   "vol": 45,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "스텐텀블러컵",
+   "vol": 45,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "아기덧버선",
+   "vol": 45,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "아기반양말",
+   "vol": 45,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "베이비삭스",
+   "vol": 45,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "3살양말",
+   "vol": 45,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "루헨스공기청정기필터",
+   "vol": 45,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "선풍기써큘레이터",
    "vol": 40,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "아이용품",
+   "kw": "눈꽃제빙기",
    "vol": 40,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "국민아기용품",
+   "kw": "공장제습기",
+   "vol": 40,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "열변색스티커",
+   "vol": 40,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "업소용눈꽃빙수기계",
+   "vol": 40,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "카이저눈꽃빙수기",
+   "vol": 40,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "서큘레이터추천",
+   "vol": 40,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "보온병제작",
    "vol": 40,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "영유아쇼핑몰",
+   "kw": "미니텀블러제작",
+   "vol": 40,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "제습기16리터",
+   "vol": 40,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "텀블러750ML",
+   "vol": 40,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "제습기브랜드",
+   "vol": 40,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "어린이양말도매",
+   "vol": 40,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "유아패션",
+   "vol": 40,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "옷장습기제거",
+   "vol": 40,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "드레스룸제습",
+   "vol": 40,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "가구곰팡이제거제",
+   "vol": 40,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "제습건조기",
+   "vol": 40,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "습도관리",
+   "vol": 40,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "천연습기제거제",
+   "vol": 40,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "이동식제습기",
+   "vol": 40,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "실내제습기",
+   "vol": 40,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "아파트결로방지",
+   "vol": 40,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "LG제습기추천",
+   "vol": 40,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "창고제습기",
+   "vol": 40,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "보냉보온텀블러",
+   "vol": 40,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "보카스손톱깎이",
+   "vol": 40,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "접이식써큘레이터",
+   "vol": 40,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "보네이도써큘레이터",
+   "vol": 40,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "CDHC-140AYLWWYH",
+   "vol": 40,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "디자인텀블러",
+   "vol": 40,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "텀블러맞춤",
+   "vol": 40,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "두돌양말",
+   "vol": 40,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "나우이엘산업용제습기",
+   "vol": 40,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "드레스룸환기",
+   "vol": 40,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "옷방공기청정기",
+   "vol": 40,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "써모스각인",
+   "vol": 40,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "발터치선풍기",
+   "vol": 40,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "유아동양말",
    "vol": 35,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "아기실리콘빨대컵",
+   "kw": "친환경물병",
    "vol": 35,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "아기용품쇼핑몰",
+   "kw": "아기돌돌이양말",
+   "vol": 35,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "남자아기양말",
+   "vol": 35,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "주니어니삭스",
+   "vol": 35,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "이불진드기퇴치제",
+   "vol": 35,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "젤리제습제",
+   "vol": 35,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "베이비선물",
+   "vol": 35,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "유아캐릭터양말",
+   "vol": 35,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "드레스룸습기",
+   "vol": 35,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "결로해결방법",
+   "vol": 35,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "다용도실결로",
+   "vol": 35,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "다용도실곰팡이",
+   "vol": 35,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "방습기제거",
+   "vol": 35,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "타푸코",
+   "vol": 35,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "발코니결로",
+   "vol": 35,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "집습기제거",
+   "vol": 35,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "DQ162PBBC",
+   "vol": 35,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "옷방곰팡이",
+   "vol": 35,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "유아골지양말",
+   "vol": 35,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "지하실제습기",
+   "vol": 35,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "붙박이장습기",
+   "vol": 35,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "텀블러사은품",
+   "vol": 35,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "옷장용제습기",
+   "vol": 35,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "화장실용공기청정기",
+   "vol": 35,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "여아양말세트",
+   "vol": 35,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "아기무릎양말",
+   "vol": 35,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "포토텀블러제작",
+   "vol": 35,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "신발장곰팡이",
+   "vol": 35,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "유아레이스양말",
+   "vol": 35,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "유아양말추천",
+   "vol": 35,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "텀블러이니셜",
+   "vol": 35,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "베이비무브초기이유식",
+   "vol": 35,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "써큘레이터추천",
    "vol": 30,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "출산준비선물",
-   "vol": 30,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "의정부카시트",
+   "kw": "판넬쿨러",
    "vol": 30,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "스펙트라PA젖병",
+   "kw": "산업용냉동기",
+   "vol": 30,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "리유저블텀블러제작",
+   "vol": 30,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "스텐텀블러제작",
+   "vol": 30,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "소량텀블러제작",
+   "vol": 30,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "텀블러각인제작",
+   "vol": 30,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "제습기할인",
+   "vol": 30,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "제습기설치",
+   "vol": 30,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "수영장제습기",
+   "vol": 30,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "아동양말브랜드",
+   "vol": 30,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "텀블러프린팅",
+   "vol": 30,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "결로방지시공",
+   "vol": 30,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "제습숯",
+   "vol": 30,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "텀블러대량",
+   "vol": 30,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "스텐텀블러각인",
+   "vol": 30,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "텀블러로고인쇄",
+   "vol": 30,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "에어컨서큘레이터",
+   "vol": 30,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "화장실소형제습기",
+   "vol": 30,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "초등학생양말세트",
+   "vol": 30,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "매립형제습기",
+   "vol": 30,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "두유죽제조기",
    "vol": 25,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "명품젖병",
+   "kw": "덕트형제습기",
    "vol": 25,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "조지루시빨대컵",
+   "kw": "지하제습기",
+   "vol": 25,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "설빙기계",
    "vol": 25,
    "comp": "낮음",
    "hint": false
   },
   {
-   "kw": "미니노어유리젖병",
+   "kw": "아기프릴양말",
+   "vol": 25,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "소음적은제습기",
+   "vol": 25,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "신발장습기제거제",
+   "vol": 25,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "장농곰팡이",
+   "vol": 25,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "장롱곰팡이",
+   "vol": 25,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "곰팡이시공",
+   "vol": 25,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "제습기만들기",
+   "vol": 25,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "맞춤제작텀블러",
+   "vol": 25,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "베란다결로공사",
+   "vol": 25,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "DQ162PGUA",
+   "vol": 25,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "엘지제습기가격",
+   "vol": 25,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "반지하제습기",
+   "vol": 25,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "360도선풍기",
+   "vol": 25,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "에어뮤즈선풍기",
+   "vol": 25,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "방안습기제거",
+   "vol": 25,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "서큘레이트",
+   "vol": 25,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "드레스룸제습제",
+   "vol": 25,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "텀블러컵제작",
+   "vol": 25,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "아동골지양말",
+   "vol": 25,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "로고텀블러",
+   "vol": 25,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "텀블러소량주문제작",
+   "vol": 25,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "굿즈텀블러제작",
+   "vol": 25,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "온도계보온병",
+   "vol": 25,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "도서관텀블러",
+   "vol": 25,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "보냉텀블러추천",
+   "vol": 25,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "아동중목양말",
+   "vol": 25,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "영업용제습기",
+   "vol": 25,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "대형써큘레이터",
+   "vol": 25,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "사은품텀블러",
+   "vol": 25,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "드레스룸관리",
+   "vol": 25,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "아동덧신양말",
+   "vol": 25,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "천정제습기",
+   "vol": 25,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "옷장관리",
+   "vol": 25,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "베이비무브믹서기",
+   "vol": 25,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "루나텀블러",
+   "vol": 25,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "제습기가격비교",
+   "vol": 25,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "위닉스제습기렌탈",
+   "vol": 25,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "욕실바닥타일줄눈",
+   "vol": 25,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "센추리제습기",
    "vol": 20,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "아기젖병브랜드",
+   "kw": "텀블러제작업체",
    "vol": 20,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "신생아출산용품",
+   "kw": "칠러냉동기",
    "vol": 20,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "육아용품브랜드",
+   "kw": "휀히터",
    "vol": 20,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "키즈용품",
+   "kw": "텀블러로고각인",
    "vol": 20,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "육아브랜드",
+   "kw": "소량텀블러",
+   "vol": 20,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "텀플러제작",
+   "vol": 20,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "텀블러각인업체",
+   "vol": 20,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "저온용제습기",
+   "vol": 20,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "창고용제습기",
+   "vol": 20,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "텀블러맞춤제작",
+   "vol": 20,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "클리에어",
    "vol": 20,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "비브롱젖병",
-   "vol": 15,
+   "kw": "곰팡이항균제",
+   "vol": 20,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "유아용품쇼핑몰",
-   "vol": 15,
+   "kw": "공기탈취",
+   "vol": 20,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "TKFD-200",
-   "vol": 15,
+   "kw": "천장매립형제습기",
+   "vol": 20,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "DQ203PCCA",
+   "vol": 20,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "접이식서큘레이터",
+   "vol": 20,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "텀블러단체선물",
+   "vol": 20,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "인쇄텀블러",
+   "vol": 20,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "텀블러공장",
+   "vol": 20,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "젖병세정솔",
-   "vol": 15,
+   "kw": "텀블러실크인쇄",
+   "vol": 20,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "허쉬젖병",
-   "vol": 15,
+   "kw": "쉐이커제작",
+   "vol": 20,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "리유저블제작",
+   "vol": 20,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "전기판넬히터",
+   "vol": 20,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "육아용품사이트",
+   "kw": "유아여름양말",
    "vol": 15,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "유아동쇼핑몰",
+   "kw": "눈꽃빙삭기",
    "vol": 15,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "뉴퀴드2",
+   "kw": "눈꽃빙수기계렌탈",
    "vol": 15,
    "comp": "낮음",
    "hint": false
   },
   {
-   "kw": "유모차할인매장",
+   "kw": "가야산업용제습기",
    "vol": 15,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "유아젖병소독기",
+   "kw": "냉각기칠러",
    "vol": 15,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "기업출산선물",
+   "kw": "빙수기계대여",
+   "vol": 15,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "각인텀블러제작",
+   "vol": 15,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "나만의텀블러",
+   "vol": 15,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "텀블러소량인쇄",
+   "vol": 15,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "텀블러기념품제작",
+   "vol": 15,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "텀블러기프트",
+   "vol": 15,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "아동반양말",
+   "vol": 15,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "유아반양말",
+   "vol": 15,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "옷장미니제습기",
+   "vol": 15,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "가습공기청정기추천",
+   "vol": 15,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "신발장습기",
+   "vol": 15,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "신발장제습",
+   "vol": 15,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "지하실냄새",
+   "vol": 15,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "홈쇼핑제습기",
+   "vol": 15,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "국내텀블러",
+   "vol": 15,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "여아반양말",
+   "vol": 15,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "유아삭스",
+   "vol": 15,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "도모텀블러",
+   "vol": 15,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "STUKYI",
+   "vol": 15,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "스투키에어",
+   "vol": 15,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "세균제거",
+   "vol": 15,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "의자곰팡이제거",
+   "vol": 15,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "제주도곰팡이",
+   "vol": 15,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "천연제습",
+   "vol": 15,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "강력제습기",
+   "vol": 15,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "아기무지양말",
+   "vol": 15,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "집안곰팡이",
+   "vol": 15,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "제습기공기청정기추천",
+   "vol": 15,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "옷장습도",
+   "vol": 15,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "저렴한제습기",
+   "vol": 15,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "반지하습기",
+   "vol": 15,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "실내제습제",
+   "vol": 15,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "주택환풍기",
+   "vol": 15,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "DQ171PBS",
+   "vol": 15,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "LD-179DRC",
+   "vol": 15,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "선풍기BLDC",
+   "vol": 15,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "건조제습기",
+   "vol": 15,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "스탠드서큘레이터",
+   "vol": 15,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "단체텀블러제작",
+   "vol": 15,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "써큘레이터날개",
+   "vol": 15,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "제습기특가",
+   "vol": 15,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "텀블러회사",
+   "vol": 15,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "판촉용텀블러",
+   "vol": 15,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "텀블러레이저인쇄",
+   "vol": 15,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "물류창고제습기",
+   "vol": 15,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "산업용제습기대여",
+   "vol": 15,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "캘리그라피텀블러",
+   "vol": 15,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "15평제습기",
+   "vol": 15,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "5평제습기",
+   "vol": 15,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "공기제습기",
+   "vol": 15,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "텀블러대량제작",
+   "vol": 15,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "옷습기",
+   "vol": 15,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "텀블러구매",
+   "vol": 15,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "락앤락텀블러제작",
+   "vol": 15,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "텀블러수입",
+   "vol": 15,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "텀블러홍보물품",
+   "vol": 15,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "리유저블컵소량제작",
+   "vol": 15,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "신생아여름양말",
+   "vol": 15,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "2중텀블러",
+   "vol": 15,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "초등학생니삭스",
+   "vol": 15,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "상업용공기청정기",
+   "vol": 15,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "텀블러인쇄제작",
+   "vol": 15,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "보국에어젯써큘레이터",
+   "vol": 15,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "주니어중목양말",
+   "vol": 15,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "알틱텀블러",
+   "vol": 15,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "기념텀블러",
+   "vol": 15,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "투명텀블러제작",
+   "vol": 15,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "리사이클텀블러",
+   "vol": 15,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "텀블러로고제작",
+   "vol": 15,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "저렴한텀블러",
+   "vol": 15,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "회오리텀블러",
+   "vol": 15,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "스마일텀블러",
+   "vol": 15,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "NED-066P",
+   "vol": 15,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "주문제작유리컵",
+   "vol": 15,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "락앤락텀블러인쇄",
+   "vol": 15,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "공기청정제습",
+   "vol": 15,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "업사이클링텀블러",
+   "vol": 15,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "드레스룸청소",
+   "vol": 15,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "옷방먼지",
+   "vol": 15,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "옷장공기청정기",
+   "vol": 15,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "옷장먼지",
+   "vol": 15,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "옷장먼지제거",
+   "vol": 15,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "옷장소독",
+   "vol": 15,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "옷장환기",
+   "vol": 15,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "아이삭스",
+   "vol": 15,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "어린이반양말",
+   "vol": 15,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "토네이도텀블러",
+   "vol": 15,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "DC모터선풍기",
+   "vol": 15,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "대량텀블러",
+   "vol": 15,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "제습기단기렌탈",
+   "vol": 15,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "더블텀블러",
+   "vol": 15,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "텀블러문구",
+   "vol": 15,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "텀블러스티커제작",
+   "vol": 15,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "KY-6538AU",
+   "vol": 15,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "살균텀블러",
+   "vol": 15,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "유아패션양말",
+   "vol": 15,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "산업용대형제습기",
+   "vol": 15,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "스탠리텀블러대량",
+   "vol": 15,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "초등학교보온병",
+   "vol": 15,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "목욕탕제습기",
+   "vol": 15,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "욕실드라이어",
+   "vol": 15,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "염화칼슘제습기",
    "vol": 10,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "비브롱",
+   "kw": "어린이여름양말",
    "vol": 10,
    "comp": "낮음",
    "hint": false
   },
   {
-   "kw": "아가용품",
-   "vol": 10,
-   "comp": "낮음",
-   "hint": false
-  },
-  {
-   "kw": "육아용품쇼핑몰",
+   "kw": "키즈여름양말",
    "vol": 10,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "베네피아의정부점",
+   "kw": "남아여름양말",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "DC온도조절기",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "센츄리제습기",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "창고형제습기",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "중고눈꽃빙수기",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "아동여름양말",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "나만의텀블러만들기",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "커스텀텀블러제작",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "텀블러자체제작",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "아기매쉬양말",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "친환경텀블러제작",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "카페텀블러제작",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "CD-U045K1",
    "vol": 10,
    "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "방폭형제습기",
+   "vol": 10,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "아파트제습기",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "장마철제습",
+   "vol": 10,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "사무실용제습기",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "매장용제습기",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "여아여름양말",
+   "vol": 10,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "대용량제습기추천",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "신발장습기제거",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "옷방제습제",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "장롱습기",
+   "vol": 10,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "장마대비",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "제습탈취",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "아기페이크삭스",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "여름용텀블러",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "냉각식제습기",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "아동양말제작",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "곰팡이제거기",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "제습기구입",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "곰팡이억제",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "습기관리",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "습기많은집",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "온습도조절",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "장마용품",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "중형제습기",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "아기여름니삭스",
+   "vol": 10,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "유아메쉬양말",
+   "vol": 10,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "CHA-N500A",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "텀블러업체",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "센추리산업용제습기",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "붙박이장제습기",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "반지하습기제거",
+   "vol": 10,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "방안제습",
+   "vol": 10,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "실내습기제거",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "DQ202PPBC",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "LD-159DPV",
+   "vol": 10,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "써큘레이터형선풍기",
+   "vol": 10,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "에어뮤즈서큘레이터",
+   "vol": 10,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "세기제습기",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "이동형제습기",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "텀블러소량주문",
+   "vol": 10,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "지하곰팡이",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "지하실곰팡이",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "업소용제습기추천",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "원룸소형제습기",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "산업용대용량제습기",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "냉각제습기",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "리유저블텀블러인쇄",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "알약텀블러",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "가성비써큘레이터",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "거실서큘레이터",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "서큘레이터360도",
+   "vol": 10,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "서큘레이터무소음",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "써큘레이터1+1",
+   "vol": 10,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "써큘레이터BLDC무소음",
+   "vol": 10,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "아기방서큘레이터",
+   "vol": 10,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "홈쇼핑써큘레이터",
+   "vol": 10,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "지하습기제거",
+   "vol": 10,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "제습용품",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "옷방제습",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "에어서큘레이터추천",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "주차장제습기",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "제습장치",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "조용한서큘레이터",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "초대형제습기",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "텀블러단체제작",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "산업용제습기추천",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "재활용텀블러",
+   "vol": 10,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "텀블러레이저",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "KY-6538P",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "텀블러판촉물제작",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "21평제습기",
+   "vol": 10,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "7평제습기",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "9평제습기",
+   "vol": 10,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "제습기30평형",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "탁상서큘레이터",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "클린룸제습기",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "프린팅텀블러",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "텀블러제작사이트",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "텀블러소량",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "신일S10",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "삶의질향상템",
+   "vol": 10,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "옷방습기",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "옷습기제거",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "드레스룸습기제거",
+   "vol": 10,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "텀블러제작주문",
+   "vol": 10,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "속지텀블러",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "홍보용텀블러",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "옷장살균기",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "보온텀블러제작",
+   "vol": 10,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "대용량텀블러제작",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "머그텀블러제작",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "손잡이텀블러제작",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "기업텀블러제작",
+   "vol": 10,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "사무실써큘레이터",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "텀블러전사인쇄",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "여름아기양말",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "CD-U025K1",
+   "vol": 10,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "초등여름양말",
+   "vol": 10,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "실험실제습기",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "산업제습기",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "지하주차장제습기",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "텀블러컬러인쇄",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "스타일리스서큘레이터",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "텀블러쇼핑몰",
+   "vol": 10,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "자체제작텀블러",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "텀블러인쇄업체",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "친환경소재텀블러",
+   "vol": 10,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "홍보물품텀블러",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "고급텀블러제작",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "무선써큘레이터추천",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "무선접이식서큘레이터",
+   "vol": 10,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "무선접이식써큘레이터",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "플라스틱텀블러제작",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "텀블러제조업체",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "벽걸이선풍기가격",
+   "vol": 10,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "LED온도계텀블러",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "리유저블컵굿즈",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "텀블러제조",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "조용한써큘레이터",
+   "vol": 10,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "쿡마스터플러스",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "BLDC서큘레이터추천",
+   "vol": 10,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "텀블러제작공장",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "옷방관리",
+   "vol": 10,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "옷장살균",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "옷장속",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "옷장환풍기",
+   "vol": 10,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "장농습기제거",
+   "vol": 10,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "옷장관리기",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "산업용제습기100리터",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "BLDC써큘레이터추천",
+   "vol": 10,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "신일무소음서큘레이터",
+   "vol": 10,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "신일무소음써큘레이터",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "딜컨",
+   "vol": 10,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "폭염정부지원",
+   "vol": 10,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "접이식텀블러제작",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "원봉공기청정기",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "텀블러제작소량",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "무소음선풍기써큘레이터",
+   "vol": 10,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "산업용제습기임대",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "2층침대선풍기",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "선풍기무소음",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "선풍기비교",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "지하실습기제거",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "강화유리보틀",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "텀블러풀컬러인쇄",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "텀블러공동구매",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "텀블러속지",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "지하실습기",
+   "vol": 10,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "공업용제습기대여",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "대용량제습기렌탈",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "대형제습기렌탈",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "대용량산업용제습기",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "공기청정제습기추천",
+   "vol": 10,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "보온병기념품",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "창립기념일텀블러",
+   "vol": 10,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "보틀주문",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "아이스텀블러제작",
+   "vol": 10,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "배전반히터",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "콜드컵주문제작",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "공업용제습기임대",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "화장실용미니제습기",
+   "vol": 10,
+   "comp": "높음",
    "hint": false
   }
  ]
