@@ -1629,9 +1629,11 @@ function promoPopup(){
   document.body.appendChild(w);
 }
 window.afterIntro=function(){ promoPopup(); };
+var KIDS_OC="https://open.kakao.com/o/gJdMA10i"; /* 2026-12-18 시온님 "남대문아동복 싸게사는 곳 배너 + 단톡방 링크" */
 function heroSlides(){
   var s=[], ig=safeUrl((seed.sns||{}).instagram), oc=safeUrl(seed.openchat);
   var ST=stayToday(); if(ST) s.push({bg:"#1a0b3d",photo:ST.img,k:"오늘의 감성숙소 ["+stayNo(ST)+"]",t:stayTitle(ST),d:(ST.name?esc(ST.name)+" · ":"")+esc(ST.area||""),b:"숙소 소개 보기",h:stayHref(ST),noart:1,st:1});
+  s.push({bg:"linear-gradient(120deg,#ff8a3d,#ff5a5f 60%,#d6336c)",k:"남대문 아동복 공구 단톡방",t:"남대문 아동복<br><span>싸게 사는 곳</span>",d:"단톡방 공구 소식 먼저 받고<br>무조건 무료배송으로 받아보세요",b:"단톡방 들어가기",h:KIDS_OC,x:1,e:["👕","🧸","💬"]});
   s.push({bg:"radial-gradient(120% 90% at 50% 20%,#5b2fd6 0%,#3a1aa8 45%,#1d0b5c 100%)",t:"이제 <span>공짜여행</span>이 시작된다!",d:"아직도 몰랐어? 여행 무료 체험단<br>여행도 다니고 돈도 아끼고!",b:"지금 바로가기",h:"#/trip",art:"images/free-trip.svg",ft:1});
   s.push({bg:"linear-gradient(120deg,#2a1866,#6a3fc8 60%,#a77bf0)",k:"매일 신상 아동복 쇼핑몰",t:"매일 신상 <span>아동복</span>은<br>다꾸키즈에서!",d:"남대문 유아동복을 집에서 편하게<br>4만원 이상 무료배송",b:"다꾸키즈 구경가기",h:kidsGo("/"),x:1,e:["👕","🧸","💜"]});
   /* 다꾸 수익화 배너는 2026-10-21 시온님 요청으로 뺌 */ //s.push({bg:"linear-gradient(120deg,#3a1670,#8a3fd0 55%,#d46fd8)",t:"<span>다꾸 수익화</span> 1:1 코칭",d:"한번 배우면 평생 써먹는<br>블로그 수익화",b:"자세히 보기",h:"#/edu",e:["🧑‍🏫","📈","✍️"]});
@@ -1665,6 +1667,7 @@ function dealSlides(){
   if(T.length) s.push({bg:"linear-gradient(120deg,#4f8cff,#2b62e3)",k:"밤 12시 교체 · 토스쇼핑",t:"오늘의 <span>하루특가</span>",d:"오늘 밤 12시까지만<br>이 가격이에요!",cd:"mid",b:"하루특가 보기",jump:"toss",imgs:img(T),rate:maxRate(T)});
   var o=seed.openrun; if(o&&safeUrl(o.u)) s.push({bg:"linear-gradient(120deg,#ff6a5b,#ff3d6e)",k:"매일 오전 "+(+o.hour||10)+"시 오픈",t:"<span>오픈런</span> 숙소 특가",d:"놓칠 수 없는 숙소 혜택,<br>오픈 시간에 맞춰 확인하세요!",b:"오픈런 바로보기",h:safeUrl(o.u),x:1,e:["⏰","🏨","🔥"]});
   (Array.isArray(seed.partners)?seed.partners:[]).filter(function(p){ return safeUrl(p.u); }).slice(0,1).forEach(function(p){ s.push({bg:"linear-gradient(120deg,#7c5cff,#4b2fd6)",k:esc(p.top||"여행 특가"),t:esc(p.t),d:esc(p.d||"진행 중인 특가를 확인해 보세요!"),b:p.b||"특가 보기",h:safeUrl(p.u),x:1,e:["✈️","🎟️","✨"]}); });
+  s.splice(Math.min(1,s.length),0,{bg:"linear-gradient(120deg,#ff8a3d,#ff5a5f 60%,#d6336c)",k:"남대문 아동복 공구 단톡방",t:"남대문 아동복<br><span>싸게 사는 곳</span>",d:"단톡방 공구 소식 먼저 받고<br>무조건 무료배송으로 받아보세요",b:"단톡방 들어가기",h:KIDS_OC,x:1,e:["👕","🧸","💬"]});
   var babyFirst=wantCats().indexOf("baby")>=0||(WANT.ages||[]).length;
   if(babyFirst) s.sort(function(a,b){ return (b.jump==="babyhd")-(a.jump==="babyhd"); });
   return s;
