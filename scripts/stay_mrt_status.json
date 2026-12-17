@@ -1,5 +1,5 @@
 {
- "at": "2026-12-17 10:57",
+ "at": "2026-12-17 17:27",
  "checkIn": "2026-12-26",
  "stays": {
   "boryeong-lava-poolvilla": {
@@ -39,7 +39,7 @@
      "region": "태안",
      "type": "CITY",
      "pages": 27,
-     "n": 1241,
+     "n": 1242,
      "keys": [
       "totalCount",
       "page",
@@ -100,7 +100,7 @@
       "page",
       "size"
      ],
-     "total": 1880
+     "total": 1882
     }
    ],
    "hit": "마티에 부산하버시티",
@@ -236,7 +236,7 @@
       "page",
       "size"
      ],
-     "total": 448
+     "total": 449
     }
    ],
    "hit": "대전 유천 스테이 패스포트 키노사키 료칸 by 아늑",
@@ -338,7 +338,7 @@
       "page",
       "size"
      ],
-     "total": 1321
+     "total": 1323
     }
    ],
    "hit": "강릉 디오네스파펜션",
@@ -372,7 +372,7 @@
       "page",
       "size"
      ],
-     "total": 1384
+     "total": 1386
     }
    ],
    "hit": "강릉 다케노모리글램핑&료칸",
@@ -468,7 +468,7 @@
      "region": "가평",
      "type": "CITY",
      "pages": 28,
-     "n": 1395,
+     "n": 1394,
      "keys": [
       "totalCount",
       "page",
@@ -515,7 +515,7 @@
      "region": "가평",
      "type": "CITY",
      "pages": 8,
-     "n": 400,
+     "n": 399,
      "keys": [
       "totalCount",
       "page",
@@ -711,13 +711,13 @@
      "region": "강릉",
      "type": "CITY",
      "pages": 28,
-     "n": 1300,
+     "n": 1302,
      "keys": [
       "totalCount",
       "page",
       "size"
      ],
-     "total": 1321
+     "total": 1323
     },
     {
      "kw": "강원",
@@ -779,7 +779,7 @@
      "region": "경주",
      "type": "CITY",
      "pages": 32,
-     "n": 1578,
+     "n": 1577,
      "keys": [
       "totalCount",
       "page",
@@ -813,7 +813,7 @@
      "region": "경주",
      "type": "CITY",
      "pages": 21,
-     "n": 1032,
+     "n": 1031,
      "keys": [
       "totalCount",
       "page",
@@ -847,7 +847,7 @@
      "region": "경주",
      "type": "CITY",
      "pages": 15,
-     "n": 735,
+     "n": 734,
      "keys": [
       "totalCount",
       "page",
@@ -915,7 +915,7 @@
      "region": "홍천",
      "type": "CITY",
      "pages": 11,
-     "n": 436,
+     "n": 435,
      "keys": [
       "totalCount",
       "page",
@@ -928,13 +928,13 @@
      "region": "강릉",
      "type": "CITY",
      "pages": 28,
-     "n": 1300,
+     "n": 1302,
      "keys": [
       "totalCount",
       "page",
       "size"
      ],
-     "total": 1321
+     "total": 1323
     },
     {
      "kw": "강원",
@@ -1074,6 +1074,40 @@
     }
    ],
    "hit": "인천 캠프노마드",
+   "hitKeys": [
+    "deepLink",
+    "imageUrl",
+    "itemId",
+    "itemName",
+    "originalPrice",
+    "productUrl",
+    "reviewCount",
+    "reviewScore",
+    "salePrice",
+    "starRating"
+   ]
+  },
+  "pohang-ando-by-nature": {
+   "name": "안도 by 네이처",
+   "city": "포항",
+   "auto": [],
+   "pages": 0,
+   "tried": [
+    {
+     "kw": "포항",
+     "region": "포항",
+     "type": "CITY",
+     "pages": 10,
+     "n": 483,
+     "keys": [
+      "totalCount",
+      "page",
+      "size"
+     ],
+     "total": 842
+    }
+   ],
+   "hit": "포항 안도 by 네이처",
    "hitKeys": [
     "deepLink",
     "imageUrl",
@@ -1274,7 +1308,7 @@
       "page",
       "size"
      ],
-     "total": 1383
+     "total": 1384
     }
    ],
    "hit": "담앤루리조트",
@@ -1397,7 +1431,7 @@
       "page",
       "size"
      ],
-     "total": 2931
+     "total": 2930
     }
    ],
    "hit": "프레이저 플레이스 센트럴 서울",
