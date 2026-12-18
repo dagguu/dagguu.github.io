@@ -1,5 +1,5 @@
 {
- "at": "2026-12-18 10:02",
+ "at": "2026-12-18 17:21",
  "checkIn": "2026-12-26",
  "stays": {
   "boryeong-lava-poolvilla": {
@@ -100,7 +100,7 @@
       "page",
       "size"
      ],
-     "total": 1880
+     "total": 1882
     }
    ],
    "hit": "마티에 부산하버시티",
@@ -183,6 +183,53 @@
     "reviewScore",
     "salePrice",
     "starRating"
+   ]
+  },
+  "cheongju-laon-poolvilla": {
+   "name": "라온풀빌라",
+   "city": "청주",
+   "auto": [],
+   "pages": 0,
+   "tried": [
+    {
+     "kw": "청주",
+     "region": "청주",
+     "type": "CITY",
+     "pages": 10,
+     "n": 409,
+     "keys": [
+      "totalCount",
+      "page",
+      "size"
+     ],
+     "total": 413
+    },
+    {
+     "kw": "충북",
+     "region": "청주",
+     "type": "CITY",
+     "pages": 10,
+     "n": 409,
+     "keys": [
+      "totalCount",
+      "page",
+      "size"
+     ],
+     "total": 413
+    },
+    {
+     "kw": "충북",
+     "region": "충주",
+     "type": "CITY",
+     "pages": 6,
+     "n": 246,
+     "keys": [
+      "totalCount",
+      "page",
+      "size"
+     ],
+     "total": 250
+    }
    ]
   },
   "cheorwon-thegallery": {
@@ -338,7 +385,7 @@
       "page",
       "size"
      ],
-     "total": 1326
+     "total": 1327
     }
    ],
    "hit": "강릉 디오네스파펜션",
@@ -372,7 +419,7 @@
       "page",
       "size"
      ],
-     "total": 1388
+     "total": 1391
     }
    ],
    "hit": "강릉 다케노모리글램핑&료칸",
@@ -657,7 +704,7 @@
       "page",
       "size"
      ],
-     "total": 375
+     "total": 376
     }
    ],
    "hit": "고성 072스테이",
@@ -685,13 +732,13 @@
      "region": "고성",
      "type": "CITY",
      "pages": 9,
-     "n": 366,
+     "n": 367,
      "keys": [
       "totalCount",
       "page",
       "size"
      ],
-     "total": 375
+     "total": 376
     },
     {
      "kw": "고성",
@@ -711,13 +758,13 @@
      "region": "강릉",
      "type": "CITY",
      "pages": 28,
-     "n": 1304,
+     "n": 1305,
      "keys": [
       "totalCount",
       "page",
       "size"
      ],
-     "total": 1326
+     "total": 1327
     },
     {
      "kw": "강원",
@@ -928,13 +975,13 @@
      "region": "강릉",
      "type": "CITY",
      "pages": 28,
-     "n": 1304,
+     "n": 1305,
      "keys": [
       "totalCount",
       "page",
       "size"
      ],
-     "total": 1326
+     "total": 1327
     },
     {
      "kw": "강원",
@@ -1002,7 +1049,7 @@
       "page",
       "size"
      ],
-     "total": 684
+     "total": 685
     }
    ],
    "hit": "전주한옥마을호텔",
@@ -1410,7 +1457,7 @@
       "page",
       "size"
      ],
-     "total": 2930
+     "total": 2934
     }
    ]
   },
@@ -1431,7 +1478,7 @@
       "page",
       "size"
      ],
-     "total": 2930
+     "total": 2934
     }
    ],
    "hit": "프레이저 플레이스 센트럴 서울",
@@ -1506,13 +1553,13 @@
      "region": "전주",
      "type": "CITY",
      "pages": 15,
-     "n": 677,
+     "n": 678,
      "keys": [
       "totalCount",
       "page",
       "size"
      ],
-     "total": 684
+     "total": 685
     },
     {
      "kw": "전북",
