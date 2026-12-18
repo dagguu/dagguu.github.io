@@ -1,5 +1,5 @@
 {
- "at": "2026-12-18 17:21",
+ "at": "2026-12-18 19:51",
  "checkIn": "2026-12-26",
  "stays": {
   "boryeong-lava-poolvilla": {
@@ -1087,6 +1087,40 @@
     }
    ],
    "hit": "무안 애모시옹 오션뷰 풀빌라",
+   "hitKeys": [
+    "deepLink",
+    "imageUrl",
+    "itemId",
+    "itemName",
+    "originalPrice",
+    "productUrl",
+    "reviewCount",
+    "reviewScore",
+    "salePrice",
+    "starRating"
+   ]
+  },
+  "namhae-soulmate-pension": {
+   "name": "소울메이트펜션",
+   "city": "남해",
+   "auto": [],
+   "pages": 0,
+   "tried": [
+    {
+     "kw": "남해",
+     "region": "남해",
+     "type": "CITY",
+     "pages": 4,
+     "n": 188,
+     "keys": [
+      "totalCount",
+      "page",
+      "size"
+     ],
+     "total": 692
+    }
+   ],
+   "hit": "소울메이트 펜션",
    "hitKeys": [
     "deepLink",
     "imageUrl",
