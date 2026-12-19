@@ -1,5 +1,5 @@
 {
- "at": "2026-12-19 09:55",
+ "at": "2026-12-19 17:26",
  "checkIn": "2026-12-26",
  "stays": {
   "boryeong-lava-poolvilla": {
@@ -266,6 +266,40 @@
     "starRating"
    ]
   },
+  "chuncheon-my-cabin": {
+   "name": "스테이 마이캐빈 펜션",
+   "city": "춘천",
+   "auto": [],
+   "pages": 0,
+   "tried": [
+    {
+     "kw": "춘천",
+     "region": "춘천",
+     "type": "CITY",
+     "pages": 7,
+     "n": 345,
+     "keys": [
+      "totalCount",
+      "page",
+      "size"
+     ],
+     "total": 678
+    }
+   ],
+   "hit": "춘천 스테이 마이캐빈 펜션",
+   "hitKeys": [
+    "deepLink",
+    "imageUrl",
+    "itemId",
+    "itemName",
+    "originalPrice",
+    "productUrl",
+    "reviewCount",
+    "reviewScore",
+    "salePrice",
+    "starRating"
+   ]
+  },
   "daejeon-kinosaki-ryokan": {
    "name": "대전 유천 스테이 패스포트 키노사키 료칸 by 아늑",
    "city": "대전",
@@ -344,17 +378,30 @@
      "kw": "강화",
      "region": "강화",
      "type": "CITY",
-     "pages": 11,
-     "n": 550,
+     "pages": 10,
+     "n": 450,
      "keys": [
       "totalCount",
       "page",
       "size"
      ],
      "total": 748
+    },
+    {
+     "kw": "인천",
+     "region": "인천",
+     "type": "CITY",
+     "pages": 15,
+     "n": 750,
+     "keys": [
+      "totalCount",
+      "page",
+      "size"
+     ],
+     "total": 2096
     }
    ],
-   "hit": "강화도펜션AND",
+   "hit": "화이트 펜션",
    "hitKeys": [
     "deepLink",
     "imageUrl",
@@ -1491,7 +1538,7 @@
       "page",
       "size"
      ],
-     "total": 2939
+     "total": 2940
     }
    ]
   },
@@ -1512,7 +1559,7 @@
       "page",
       "size"
      ],
-     "total": 2939
+     "total": 2940
     }
    ],
    "hit": "프레이저 플레이스 센트럴 서울",
