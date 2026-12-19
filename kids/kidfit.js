@@ -2470,7 +2470,7 @@
       if (document.getElementById("dk-soldnote") || ++n > 20) clearInterval(t);
     }, 500);
   }
-  /* 2026-12-11 시온님 "공구상품 상세페이지에 합배불가": 숨은 분류 71(단독·거래처 직배송, 개별배송비 3,500원) 상품이면 구매 버튼 위·배송 안내 칸에 합배송 불가 안내 */
+  /* 2026-12-20 업체별 배송비(같은 업체 3,500원·5만원↑ 무료)로 문구 바꿈. 2026-12-11 시온님 "공구상품 상세페이지에 합배불가": 숨은 분류 71(단독·거래처 직배송, 개별배송비 3,500원) 상품이면 구매 버튼 위·배송 안내 칸에 합배송 불가 안내 */
   function noBundle(){
     var m = location.search.match(/product_no=([0-9]+)/) || location.pathname.match(/\/([0-9]+)\/(category|display|$)/); if (!m) return;
     var no = m[1];
@@ -2484,7 +2484,7 @@
         var d = document.createElement("div"); d.id = "dk-nobd";
         d.style.cssText = "margin:0 0 10px;padding:10px 14px;border-radius:10px;background:#fff4f2;border:1px solid #ffd0c7;font-size:13.5px;color:#c0392b;line-height:1.5";
         d.setAttribute("data-el", String(el));
-        d.innerHTML = "📦 <b>합배송 불가 상품이에요</b><span style='display:block;font-size:12px;color:#a45a4f'>거래처에서 따로 보내는 상품이라 다른 상품과 함께 배송되지 않아요 · 배송비 3,500원이 따로 붙고 5만원 이상 무료배송에 포함되지 않아요</span>";
+        d.innerHTML = "📦 <b>공구 업체에서 바로 보내는 상품이에요</b><span style='display:block;font-size:12px;color:#a45a4f'>같은 업체 공구 상품끼리 묶어 보내요 · 업체별 배송비 3,500원, 같은 업체 상품 5만원 이상이면 무료 · 다꾸키즈 일반 상품과는 따로 배송돼요</span>";
         if (el) { d.style.background = "#eefbf2"; d.style.borderColor = "#bfe8cc"; d.style.color = "#1a7f37"; d.innerHTML = "🏡 <b>엘리프회원은 합배송 가능해요</b><span style='display:block;font-size:12px;color:#5a8f6a'>다꾸키즈가 받아서 다른 상품과 같이 전달해 드려요</span>"; }
         act.parentNode.insertBefore(d, act);
       }
@@ -2493,7 +2493,7 @@
         if (box && !document.getElementById("dk-nobd2")) {
           var p2 = document.createElement("div"); p2.id = "dk-nobd2";
           p2.style.cssText = "margin:16px auto 0;max-width:420px;padding:12px 16px;border-radius:12px;background:#fff4f2;border:1px solid #ffd0c7;font-size:14px;color:#c0392b;line-height:1.55;text-align:center";
-          p2.innerHTML = "<b>📦 합배송 불가</b><br>이 상품은 거래처에서 따로 보내요. 다른 상품과 같이 주문해도 따로 배송되고, 배송비 3,500원이 따로 붙어요.";
+          p2.innerHTML = "<b>📦 공구 업체 직배송</b><br>같은 업체 공구 상품끼리는 한 번에 보내고 배송비 3,500원(같은 업체 5만원 이상 무료)이에요. 다꾸키즈 일반 상품이나 다른 업체 상품과는 따로 배송돼요.";
           if (grp() == 7) { p2.style.background = "#eefbf2"; p2.style.borderColor = "#bfe8cc"; p2.style.color = "#1a7f37"; p2.innerHTML = "<b>🏡 엘리프회원은 합배송 가능</b><br>다꾸키즈가 받아서 다른 상품과 같이 전달해 드려요."; }
           box.appendChild(p2);
         }
