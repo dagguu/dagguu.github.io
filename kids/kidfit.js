@@ -1313,6 +1313,7 @@
   BM_SVGI.ribbon = "<svg viewBox='4 6 56 52' width='92%' height='92%'><path d='M29 34 22 52l6-3 4 6 3-18z' fill='#ff8fb3'/><path d='M35 34l7 18-6-3-4 6-3-18z' fill='#ff7aa5'/><path d='M30 30C22 18 8 16 8 27c0 10 14 10 22 5z' fill='#ffa6c4'/><path d='M34 30c8-12 22-14 22-3 0 10-14 10-22 5z' fill='#ff9abd'/><path d='M27 28c-5-5-12-6-14-2' fill='none' stroke='#fff' stroke-width='2.2' stroke-linecap='round' opacity='.75'/><path d='M37 28c5-5 12-6 14-2' fill='none' stroke='#fff' stroke-width='2.2' stroke-linecap='round' opacity='.75'/><rect x='26.5' y='24.5' width='11' height='12' rx='5' fill='#ff6f9c'/><ellipse cx='30' cy='28' rx='2' ry='1.4' fill='#fff' opacity='.7'/><circle cx='12' cy='12' r='1.6' fill='#ffd84d'/><circle cx='53' cy='11' r='1.3' fill='#ffd84d'/><circle cx='54' cy='47' r='1.5' fill='#ffd84d'/></svg>";  /* 귀여운 리본(2026-11-17 시온님) */
   BM_SVGI.tag = "<svg viewBox='0 0 64 64' width='78%' height='78%'><path d='M10 12h22l22 22-20 20-24-22z' fill='#8f6bf0'/><circle cx='21' cy='23' r='4' fill='#fff'/><text x='35' y='42' text-anchor='middle' font-size='11' font-weight='800' fill='#fff' font-family='sans-serif' transform='rotate(45 35 38)'>BRAND</text></svg>";
   BM_SVGI.truck = "<svg viewBox='0 0 64 64' width='82%' height='82%'><rect x='6' y='20' width='32' height='22' rx='3' fill='#4fb3a5'/><path d='M38 26h10l8 9v7H38z' fill='#7fd1c4'/><circle cx='17' cy='45' r='5' fill='#2f5f59'/><circle cx='47' cy='45' r='5' fill='#2f5f59'/><text x='22' y='35' text-anchor='middle' font-size='10' font-weight='800' fill='#fff' font-family='sans-serif'>FREE</text></svg>";
+  BM_SVGI.hanbok = "<svg viewBox='0 0 64 64' width='84%' height='84%'><path d='M18 35h28l7 21H11z' fill='#e94f7c'/><path d='M18 35h28l1.6 5H16.4z' fill='#f5c542'/><path d='M22 13 7 24l5 11 9-6z' fill='#8fd3c1'/><path d='M42 13l15 11-5 11-9-6z' fill='#8fd3c1'/><path d='M9.5 28.5l5.5-3.6M10.8 31.4l5.4-3.6M54.5 28.5 49 24.9M53.2 31.4l-5.4-3.6' stroke='#f26d8f' stroke-width='2.2'/><path d='M22 13h20v24H22z' fill='#a6e0d0'/><path d='M26 13l6 9 6-9z' fill='#fff'/><path d='M26 13l6 9 6-9' fill='none' stroke='#5aa995' stroke-width='1.6'/><path d='M32 23l-5 14M32 23l4 13' stroke='#e0245e' stroke-width='3' stroke-linecap='round'/><circle cx='32' cy='23' r='2.6' fill='#e0245e'/></svg>";  /* 한복 저고리·치마(2026-12-19) */
   /* 홈 아이콘 순서(2026-11-17 시온님) */
   /* 쿠폰(티켓) 모양 아이콘(2026-11-17 시온님 "1+1·5%신상·BEST 는 쿠폰 아이콘으로") */
   function bmCp(t, c, fs){ return "<svg viewBox='4 4 56 56' width='96%' height='96%'><g transform='rotate(-8 32 32)'><path d='M8 20h48v8a4 4 0 0 0 0 8v8H8v-8a4 4 0 0 0 0-8z' fill='" + c + "'/><path d='M44 21v22' stroke='#fff' stroke-width='1.6' stroke-dasharray='2.5 2.5' opacity='.8'/><text x='26' y='" + (fs > 15 ? 38 : 37) + "' text-anchor='middle' font-size='" + fs + "' font-weight='900' fill='#fff' font-family='sans-serif'>" + t + "</text><circle cx='50' cy='32' r='2.2' fill='#fff' opacity='.9'/></g></svg>"; }
@@ -1325,7 +1326,7 @@
     [BM_SVGI.ruler, "사이즈표", "/product/brand_size.html", "#fff8d9"],
     [bmCp("공구", "#e0245e", 15), "공구", "/product/list.html?cate_no=75", "#ffeef3"],
     [BM_SVGI.truck, "바로배송", "/product/list.html?cate_no=76", "#eaf6ec"],
-    [BM_SVGI.tree, "크리스마스", "/product/search.html?keyword=%ED%81%AC%EB%A6%AC%EC%8A%A4%EB%A7%88%EC%8A%A4", "#eaf6ec"],
+    [BM_SVGI.hanbok, "한복", "/product/list.html?cate_no=78", "#fdeef3"],  /* 2026-12-19 시온님 "빈칸 채워줘": 끝난 크리스마스 자리에 설날 한복 */
     [BM_SVGI.truck, "무료배송", "/product/list.html?cate_no=56", "#e8f7f4"],
     [bmCp("5%", "#7a4fe0", 18), "신상5%", "/product/list.html?cate_no=54", "#f1ecff"],
     [bmCp("BEST", "#ff7a2f", 13), "인기상품", "/product/list.html?cate_no=55", "#fff1e6"]
@@ -2554,6 +2555,9 @@
         if (!keep && !a.classList.contains("dk-n")) a.classList.add("dk-mx"); else a.classList.remove("dk-mx");
       });
       nav.classList.remove("dk-open");
+      /* 2026-12-19 시온님 "최상단 메뉴에 공구": 공구가 셋째 줄로 밀려 안 보여서 1+1 바로 뒤로 */
+      var gg = nav.querySelector("a[href*='cate_no=75']"), one = nav.querySelector("a[href*='1%2B1'], a[href*='1+1']");
+      if (gg && one && one.nextElementSibling !== gg) nav.insertBefore(gg, one.nextElementSibling);
       var cur = nav.querySelector("a.dk-n"); if (cur && cur.offsetTop > 40) nav.insertBefore(cur, nav.querySelector("a"));
       if (nav.querySelector(".dk-mmore")) return;
       var b = document.createElement("span"); b.className = "dk-mmore"; b.setAttribute("role", "button"); b.textContent = "전체 ▾";
