@@ -1,7211 +1,5710 @@
 {
- "updated": "2026-12-19 16:17",
+ "updated": "2026-12-19 18:56",
  "hints": [
-  "가습기추천",
-  "로봇청소기추천",
-  "핸드블렌더추천",
-  "토스터기추천",
-  "샤워필터추천"
+  "슬릭랩",
+  "스위트라이프",
+  "디슬로우",
+  "철벽녀",
+  "디그램",
+  "르꽁뚜아르뒤뱅",
+  "펠체아주라",
+  "리놀라",
+  "수피오다",
+  "리리엘",
+  "가꾸기",
+  "디피어",
+  "리얼팥차",
+  "번민공주",
+  "포우퀘스트",
+  "막내댕이",
+  "달바",
+  "봄비유",
+  "코이",
+  "허니버니",
+  "아토큐어",
+  "메노킨",
+  "사바비안",
+  "마담래쉬",
+  "온틈",
+  "도미나스",
+  "소키",
+  "씨가드",
+  "포른",
+  "비욘드터치",
+  "닥터폴",
+  "나우프레쉬",
+  "닥터리코",
+  "아투",
+  "펫더맨",
+  "수퍼라카",
+  "참든",
+  "리노아랩",
+  "에브리데이즈",
+  "홀리데이즈",
+  "엔젯오리진",
+  "네추럴라이즈",
+  "클린업더마",
+  "앤커",
+  "코웨이",
+  "키토세라",
+  "쿠치니토",
+  "리쥬랩",
+  "프휘",
+  "쿨로랄",
+  "베르더마",
+  "솔리몬",
+  "네이처그랜드",
+  "하이스토리",
+  "메디쉴드",
+  "툴리프",
+  "에가든",
+  "레이태그",
+  "제루크",
+  "크로셀",
+  "휘게",
+  "원웨이",
+  "모카리움",
+  "큐에어워셔",
+  "웰더마",
+  "히피어",
+  "에어퀸",
+  "오가숲",
+  "미니마즈",
+  "이너플로",
+  "틸아이다이",
+  "카이노스",
+  "비오르",
+  "블랙서",
+  "치와바타",
+  "에어포드",
+  "인코드",
+  "아포테",
+  "레이어쉴드",
+  "펫노리터",
+  "나마네펫",
+  "브리지테일",
+  "르버브",
+  "토븐",
+  "셀미닉",
+  "메타웰",
+  "퓨리영",
+  "힐러랩"
  ],
  "rows": [
   {
-   "kw": "가습기",
-   "vol": 345500,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "에어프라이어",
-   "vol": 218700,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "무선청소기",
-   "vol": 130000,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "가열식가습기",
-   "vol": 127800,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "로봇청소기",
-   "vol": 122300,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "청소기",
-   "vol": 86200,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "베이비페어",
-   "vol": 65900,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "미니가습기",
-   "vol": 56100,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "조지루시가습기",
-   "vol": 55360,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "믹서기",
-   "vol": 51200,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "대용량가습기",
-   "vol": 43400,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "로보락로봇청소기",
-   "vol": 42030,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "루메나가습기",
-   "vol": 37960,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "샤워기헤드",
-   "vol": 31500,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "에어메이드가습기",
-   "vol": 30330,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "물걸레청소기",
-   "vol": 26070,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "출산선물",
-   "vol": 25820,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "가습기추천",
-   "vol": 23560,
-   "comp": "중간",
-   "hint": true
-  },
-  {
-   "kw": "사무실가습기",
-   "vol": 21170,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "샤워기",
-   "vol": 18880,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "오아가습기",
-   "vol": 18660,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "초음파가습기",
-   "vol": 18260,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "토스터기",
-   "vol": 17510,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "LG가습기",
-   "vol": 16960,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "신일가열식가습기",
-   "vol": 16060,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "샤워기필터",
-   "vol": 15480,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "벤타가습기",
-   "vol": 15280,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "LG로봇청소기",
-   "vol": 14750,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "토스트기",
-   "vol": 14250,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "대형가습기",
-   "vol": 13420,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "신생아선물",
-   "vol": 13290,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "마늘다지기",
-   "vol": 12980,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "광파오븐",
-   "vol": 12940,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "차량용가습기",
-   "vol": 11880,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "기화식가습기",
-   "vol": 11400,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "탁상용가습기",
-   "vol": 11200,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "청라코스트코",
-   "vol": 11020,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "토스트만들기",
-   "vol": 10700,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "가열식가습기추천",
-   "vol": 10600,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "분유제조기",
-   "vol": 10320,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "거품기",
-   "vol": 10130,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "휴대용가습기",
-   "vol": 9860,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "신일가습기",
-   "vol": 9820,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "엘지가습기",
-   "vol": 9450,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "LG하이드로타워",
-   "vol": 9220,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "복합식가습기",
-   "vol": 8960,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "푸드프로세서",
-   "vol": 8810,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "임신축하선물",
-   "vol": 8700,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "천연가습기",
-   "vol": 8480,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "삼성가습기",
-   "vol": 8340,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "엘지로봇청소기",
-   "vol": 8320,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "미니오븐",
-   "vol": 8290,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "자연기화식가습기",
-   "vol": 8140,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "샤워기세트",
-   "vol": 7940,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "스텐가습기",
-   "vol": 7860,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "로보락청소기",
-   "vol": 7770,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "청소기추천",
-   "vol": 7760,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "필터샤워기",
-   "vol": 7570,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "신생아가습기",
-   "vol": 7510,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "샤오미가습기",
-   "vol": 7500,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "위닉스가습기",
-   "vol": 7370,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "로봇청소기추천",
-   "vol": 7340,
-   "comp": "중간",
-   "hint": true
-  },
-  {
-   "kw": "하이드로타워",
-   "vol": 7170,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "핸드블랜더",
-   "vol": 7150,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "에코백스",
-   "vol": 7010,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "실내적정습도",
-   "vol": 6540,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "무선가습기",
-   "vol": 6370,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "토스터기추천",
-   "vol": 6310,
+   "kw": "코웨이",
+   "vol": 169900,
    "comp": "높음",
    "hint": true
   },
   {
-   "kw": "원룸청소기",
-   "vol": 6230,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "로보락QREVO",
-   "vol": 5910,
+   "kw": "핫핑",
+   "vol": 97300,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "코스트코청라점",
-   "vol": 5820,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "소형가습기",
-   "vol": 5780,
+   "kw": "다바걸",
+   "vol": 77900,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "가열가습기",
-   "vol": 5780,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "쿠쿠가열식가습기",
-   "vol": 5760,
+   "kw": "리리앤코",
+   "vol": 74700,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "에코백스로봇청소기",
-   "vol": 5700,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "아기가습기",
-   "vol": 5590,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "핸드블렌더",
-   "vol": 5530,
+   "kw": "로미스토리",
+   "vol": 68500,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "싱크대수전셀프교체",
-   "vol": 5240,
+   "kw": "달바",
+   "vol": 57700,
+   "comp": "높음",
+   "hint": true
+  },
+  {
+   "kw": "강아지사료",
+   "vol": 32210,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "달바미스트세럼",
+   "vol": 31660,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "가정용오븐",
-   "vol": 5070,
+   "kw": "레몬즙",
+   "vol": 24000,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "거실가습기",
-   "vol": 5040,
-   "comp": "중간",
-   "hint": false
+   "kw": "앤커",
+   "vol": 20850,
+   "comp": "높음",
+   "hint": true
   },
   {
-   "kw": "아기용품",
-   "vol": 4940,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "로보락S8PROULTRA",
-   "vol": 4910,
+   "kw": "프로폴리스스프레이",
+   "vol": 16070,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "아이닉가습기",
-   "vol": 4840,
+   "kw": "틸아이다이",
+   "vol": 16050,
+   "comp": "높음",
+   "hint": true
+  },
+  {
+   "kw": "코웨이매트리스",
+   "vol": 11520,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "핸드믹서",
-   "vol": 4640,
+   "kw": "조이유",
+   "vol": 11360,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "저렴한청소기",
-   "vol": 4590,
-   "comp": "중간",
-   "hint": false
+   "kw": "코이",
+   "vol": 11330,
+   "comp": "높음",
+   "hint": true
   },
   {
-   "kw": "엘지하이드로타워",
-   "vol": 4550,
+   "kw": "마이더스비",
+   "vol": 10160,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "무선물걸레청소기",
-   "vol": 4460,
+   "kw": "비이심플",
+   "vol": 9530,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "가습기공기청정기",
-   "vol": 4430,
+   "kw": "도미나스크림",
+   "vol": 9350,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "야채다지기",
-   "vol": 4380,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "샤워헤드",
-   "vol": 4300,
+   "kw": "프로스트제이",
+   "vol": 9050,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "LG퓨리케어가습기",
-   "vol": 4190,
-   "comp": "중간",
-   "hint": false
+   "kw": "도미나스",
+   "vol": 8470,
+   "comp": "높음",
+   "hint": true
   },
   {
-   "kw": "세척편한가습기",
-   "vol": 3970,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "친구출산선물",
-   "vol": 3960,
+   "kw": "코웨이안마의자",
+   "vol": 8010,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "로보락물걸레청소기",
-   "vol": 3960,
+   "kw": "메노킨",
+   "vol": 8000,
    "comp": "중간",
-   "hint": false
+   "hint": true
   },
   {
-   "kw": "엘지TV",
-   "vol": 3940,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "가정용가습기",
-   "vol": 3860,
+   "kw": "해외직구",
+   "vol": 7580,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "올스텐가습기",
-   "vol": 3840,
+   "kw": "목장갑",
+   "vol": 7490,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "샤워필터",
-   "vol": 3790,
+   "kw": "강동롯데캐슬퍼스트",
+   "vol": 7090,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "메노킨버블팩",
+   "vol": 6980,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "호치케스",
+   "vol": 6760,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "통세척가습기",
-   "vol": 3790,
+   "kw": "코웨이침대렌탈",
+   "vol": 6680,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "로보락S8MAXVULTRA",
-   "vol": 3700,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "벤타에어워셔",
-   "vol": 3680,
+   "kw": "부업사이트",
+   "vol": 6610,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "청소기순위",
-   "vol": 3670,
+   "kw": "디바걸",
+   "vol": 6380,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "책상가습기",
-   "vol": 3640,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "여행용샤워필터",
-   "vol": 3480,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "아기샤워기",
-   "vol": 3440,
+   "kw": "헤이즐모드",
+   "vol": 6320,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "조지루시가열식가습기",
-   "vol": 3410,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "로보락AS",
-   "vol": 3410,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "다지기",
-   "vol": 3330,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "물걸레로봇청소기",
-   "vol": 3330,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "미니가열식가습기",
-   "vol": 3280,
+   "kw": "GO",
+   "vol": 6320,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "가습기필터",
-   "vol": 3130,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "SWING",
-   "vol": 3130,
+   "kw": "나우사료",
+   "vol": 6290,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "오븐추천",
-   "vol": 3070,
+   "kw": "휘게",
+   "vol": 6220,
+   "comp": "높음",
+   "hint": true
+  },
+  {
+   "kw": "DALBA",
+   "vol": 5750,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "에브리봇물걸레",
-   "vol": 3040,
+   "kw": "메밀베개",
+   "vol": 5660,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "수능선물",
-   "vol": 2930,
+   "kw": "ANF강아지사료",
+   "vol": 5460,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "비렉스안마의자",
+   "vol": 5420,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "생수병가습기",
-   "vol": 2840,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "만능다지기",
-   "vol": 2830,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "원룸가습기",
-   "vol": 2800,
+   "kw": "스승의날",
+   "vol": 5390,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "목욕",
-   "vol": 2790,
+   "kw": "프롬데이원",
+   "vol": 5340,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "육아용품",
-   "vol": 2780,
+   "kw": "구매대행",
+   "vol": 5130,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "ANKER",
+   "vol": 4950,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "저소음가습기",
-   "vol": 2710,
+   "kw": "메모리폼",
+   "vol": 4420,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "타오바오직구",
+   "vol": 4390,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "피부유산균",
+   "vol": 4310,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "전기오븐",
-   "vol": 2630,
+   "kw": "비염스프레이",
+   "vol": 3800,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "직구",
+   "vol": 3560,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "코웨이매트리스렌탈",
+   "vol": 3520,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "세럼바르는순서",
+   "vol": 3380,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "직구사이트",
+   "vol": 3300,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "스피루리나효능",
+   "vol": 3270,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "해외직구사이트",
+   "vol": 2910,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "코웨이공기청정기필터",
+   "vol": 2890,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "해외구매대행",
+   "vol": 2860,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "스테플러",
+   "vol": 2620,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "스팀물걸레청소기",
-   "vol": 2590,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "인덕션받침대",
+   "kw": "에가든",
    "vol": 2580,
    "comp": "높음",
-   "hint": false
+   "hint": true
   },
   {
-   "kw": "가습기물",
-   "vol": 2530,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "샤워기교체",
-   "vol": 2490,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "타워형가습기",
-   "vol": 2390,
+   "kw": "레몬수",
+   "vol": 2430,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "에코벡스",
-   "vol": 2360,
-   "comp": "중간",
+   "kw": "씨가드목베개",
+   "vol": 2410,
+   "comp": "높음",
    "hint": false
   },
   {
-   "kw": "직배수로봇청소기",
+   "kw": "휘게언더웨어",
    "vol": 2340,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "가습기청소",
-   "vol": 2270,
-   "comp": "높음",
-   "hint": false
+   "kw": "엔젯오리진",
+   "vol": 2330,
+   "comp": "중간",
+   "hint": true
   },
   {
-   "kw": "에어워셔",
-   "vol": 2250,
+   "kw": "피부영양제",
+   "vol": 2300,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "스팀청소기대여",
+   "kw": "건강백서사료",
    "vol": 2230,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "신일초음파가습기",
-   "vol": 2220,
-   "comp": "높음",
+   "kw": "종근당차전자피",
+   "vol": 2200,
+   "comp": "중간",
    "hint": false
   },
   {
-   "kw": "핸드믹서기",
-   "vol": 2170,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "가정용청소기",
-   "vol": 2170,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "아기가습기추천",
+   "kw": "코스트코레몬즙",
    "vol": 2130,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "가습기가열식",
+   "kw": "오리젠스몰브리드",
    "vol": 2110,
-   "comp": "중간",
+   "comp": "높음",
    "hint": false
   },
   {
-   "kw": "가습기종류",
+   "kw": "과일젤리",
    "vol": 2100,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "수압샤워기",
-   "vol": 2100,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "가성비가습기",
-   "vol": 2100,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "로보락S8",
-   "vol": 2100,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "로봇청소기문턱",
+   "kw": "피부면역유산균",
    "vol": 2090,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "캠핑가습기",
-   "vol": 2070,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "유리창로봇청소기",
-   "vol": 2070,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "여행용샤워기필터",
+   "kw": "코웨이비렉스",
    "vol": 2060,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "스테인리스가습기",
-   "vol": 2040,
+   "kw": "강동구아파트매매",
+   "vol": 2020,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "무소음가습기",
-   "vol": 2040,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "책상용가습기",
-   "vol": 2000,
+   "kw": "캠핑베개",
+   "vol": 2010,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "사무실용가습기",
-   "vol": 1990,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "신생아가습기추천",
-   "vol": 1980,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "퓨리케어가습기",
-   "vol": 1970,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "초음파식가습기",
-   "vol": 1870,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "광파오븐렌지",
+   "kw": "버블팩",
    "vol": 1860,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "대용량가열식가습기",
-   "vol": 1820,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "물청소기",
-   "vol": 1810,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "무드등가습기",
-   "vol": 1800,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "엘지퓨리케어가습기",
+   "kw": "비렉스매트리스",
    "vol": 1800,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "세척쉬운가습기",
-   "vol": 1770,
-   "comp": "높음",
-   "hint": false
+   "kw": "사바비안",
+   "vol": 1780,
+   "comp": "낮음",
+   "hint": true
   },
   {
-   "kw": "물걸레",
-   "vol": 1750,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "사무실가습기추천",
-   "vol": 1740,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "가습기세척",
+   "kw": "잘먹잘싸",
    "vol": 1720,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "자동먼지비움청소기",
+   "kw": "미국직구사이트",
    "vol": 1710,
-   "comp": "중간",
+   "comp": "높음",
    "hint": false
   },
   {
-   "kw": "아기방가습기",
+   "kw": "콤비타프로폴리스스프레이",
    "vol": 1680,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "붐펫드라이룸",
-   "vol": 1670,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "파니니그릴",
-   "vol": 1650,
+   "kw": "TILLIDIE",
+   "vol": 1680,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "탁상가습기",
-   "vol": 1640,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "블루필가습기",
-   "vol": 1620,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "베이킹핸드믹서",
-   "vol": 1590,
+   "kw": "코스트코영양제",
+   "vol": 1600,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "가열식미니가습기",
-   "vol": 1590,
+   "kw": "산리오문구세트",
+   "vol": 1580,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "USB가습기",
-   "vol": 1590,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "휴대용미니가습기",
-   "vol": 1570,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "가습기대형",
-   "vol": 1540,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "가습공기청정기",
-   "vol": 1540,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "자동습도조절가습기",
-   "vol": 1530,
+   "kw": "씨가드",
+   "vol": 1550,
    "comp": "중간",
-   "hint": false
+   "hint": true
   },
   {
-   "kw": "물멍가습기",
-   "vol": 1530,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "온열가습기",
-   "vol": 1500,
+   "kw": "코이앰플",
+   "vol": 1510,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "인덕션청소",
+   "kw": "버블세럼",
    "vol": 1490,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "저소음청소기",
-   "vol": 1470,
+   "kw": "나우고양이사료",
+   "vol": 1490,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "로보락Q8",
-   "vol": 1450,
+   "kw": "브리지테일",
+   "vol": 1490,
    "comp": "중간",
-   "hint": false
+   "hint": true
   },
   {
-   "kw": "미니가습기추천",
-   "vol": 1440,
+   "kw": "펠체아주라",
+   "vol": 1460,
+   "comp": "높음",
+   "hint": true
+  },
+  {
+   "kw": "나우강아지사료",
+   "vol": 1460,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "국산가습기",
-   "vol": 1420,
-   "comp": "높음",
-   "hint": false
+   "kw": "네추럴라이즈",
+   "vol": 1460,
+   "comp": "중간",
+   "hint": true
   },
   {
-   "kw": "차량가습기",
-   "vol": 1410,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "토스트기계",
+   "kw": "솔리몬레몬즙",
    "vol": 1400,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "주방수도꼭지",
+   "kw": "인코드",
    "vol": 1400,
-   "comp": "높음",
-   "hint": false
+   "comp": "낮음",
+   "hint": true
   },
   {
-   "kw": "사무실미니가습기",
+   "kw": "웰더마",
    "vol": 1380,
    "comp": "중간",
-   "hint": false
+   "hint": true
   },
   {
-   "kw": "자동물걸레청소기",
-   "vol": 1380,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "위니아공기청정기",
-   "vol": 1370,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "로봇청소기렌탈",
+   "kw": "오리젠강아지사료",
    "vol": 1360,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "올스텐오븐",
-   "vol": 1350,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "필터없는가습기",
-   "vol": 1310,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "스텐가열가습기",
-   "vol": 1300,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "오아미니가습기",
-   "vol": 1300,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "오븐기",
+   "kw": "보호",
+   "vol": 1340,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "퍼피강아지사료",
+   "vol": 1330,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "코웨이비렉스안마의자",
+   "vol": 1330,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "빨아쓰는베개",
+   "vol": 1320,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "허즈사료",
+   "vol": 1320,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "앤커충전케이블",
+   "vol": 1320,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "어린이엽산",
+   "vol": 1320,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "코웨이공기청정기렌탈",
+   "vol": 1300,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "펩타이드마스크팩",
+   "vol": 1280,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "목스프레이",
    "vol": 1270,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "1인용오븐",
-   "vol": 1260,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "베이킹오븐",
-   "vol": 1260,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "원룸청소",
-   "vol": 1240,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "샤오미기화식가습기",
-   "vol": 1240,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "공기청정기가습기",
+   "kw": "참든야채수",
    "vol": 1230,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "스탠드가습기",
-   "vol": 1220,
+   "kw": "뇌에좋은음식",
+   "vol": 1230,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "밥솥가습기",
+   "kw": "아이들간식",
    "vol": 1220,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "사무실책상가습기",
+   "kw": "메리루스비타민",
    "vol": 1210,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "목편안경추베개",
+   "vol": 1205,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "무선도깨비방망이",
-   "vol": 1200,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "식기세척기설치",
+   "kw": "고양이사료샘플",
    "vol": 1190,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "40평공기청정기",
+   "kw": "퍼피사료",
+   "vol": 1190,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "원웨이",
    "vol": 1170,
-   "comp": "중간",
-   "hint": false
+   "comp": "낮음",
+   "hint": true
   },
   {
-   "kw": "LG가습공기청정기",
-   "vol": 1140,
+   "kw": "진정마스크팩",
+   "vol": 1160,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "지하수필터",
-   "vol": 1130,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "샤워기헤드교체",
-   "vol": 1130,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "스테인레스가습기",
+   "kw": "강아지사료샘플",
    "vol": 1110,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "캠핑용가습기",
-   "vol": 1110,
+   "kw": "코웨이인덕션",
+   "vol": 1090,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "페토세라",
+   "vol": 1090,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "산업용가습기",
-   "vol": 1090,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "로보락S7MAXULTRA",
-   "vol": 1090,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "LG코드제로청소기",
-   "vol": 1090,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "로봇물걸레청소기",
+   "kw": "도미나스선크림",
    "vol": 1080,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "누보레",
+   "vol": 1070,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "거실대용량가습기",
+   "kw": "LED양초",
+   "vol": 1070,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "오뚜기참치",
    "vol": 1060,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "가습식물",
-   "vol": 1060,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "무선미니가습기",
-   "vol": 1040,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "LG전자가습기",
+   "kw": "나우시니어",
    "vol": 1030,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "삼성전자가습기",
-   "vol": 1020,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "사무용가습기",
-   "vol": 1010,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "청소쉬운가습기",
-   "vol": 1010,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "유아가습기",
-   "vol": 1010,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "무선핸드블랜더",
-   "vol": 1000,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "자연가습기",
-   "vol": 1000,
+   "kw": "비타민CD",
+   "vol": 1030,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "듀얼가습기",
+   "kw": "아투사료",
+   "vol": 1010,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "코웨이연수기",
+   "vol": 1010,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "산리오텀블러",
+   "vol": 1010,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "웰더마마스크팩",
+   "vol": 1010,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "잠솔솔베개",
    "vol": 1000,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "LG가열식가습기",
+   "kw": "뉴질랜드프로폴리스",
    "vol": 1000,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "간편세척가습기",
-   "vol": 990,
+   "kw": "발이시린이유",
+   "vol": 1000,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "스팀로봇청소기",
-   "vol": 990,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "로봇청소기로보락",
+   "kw": "메타웰",
    "vol": 980,
-   "comp": "중간",
-   "hint": false
+   "comp": "낮음",
+   "hint": true
   },
   {
-   "kw": "가습기무소음",
-   "vol": 980,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "스탠팟",
-   "vol": 970,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "홈베이킹오븐",
-   "vol": 970,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "LG전자청소기",
+   "kw": "코웨이안마의자렌탈",
    "vol": 960,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "저렴한로봇청소기",
-   "vol": 950,
-   "comp": "높음",
+   "kw": "멀티비타민구미",
+   "vol": 960,
+   "comp": "중간",
    "hint": false
   },
   {
-   "kw": "비염가습기",
-   "vol": 950,
-   "comp": "높음",
+   "kw": "메노킨버블마스크",
+   "vol": 930,
+   "comp": "중간",
    "hint": false
   },
   {
-   "kw": "공기청정가습기",
+   "kw": "여행용베개",
    "vol": 930,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "통세척대용량가습기",
+   "kw": "아투",
    "vol": 920,
-   "comp": "높음",
-   "hint": false
+   "comp": "중간",
+   "hint": true
   },
   {
-   "kw": "애기용품",
+   "kw": "비타민캔디",
    "vol": 910,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "육아템",
-   "vol": 910,
+   "kw": "마담래쉬",
+   "vol": 860,
+   "comp": "낮음",
+   "hint": true
+  },
+  {
+   "kw": "비타민C젤리",
+   "vol": 860,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "삼성제트청소기",
-   "vol": 910,
+   "kw": "버블마스크",
+   "vol": 850,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "토스트기추천",
-   "vol": 890,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "멀티다지기",
-   "vol": 890,
+   "kw": "나우시니어사료",
+   "vol": 850,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "청소기렌탈",
-   "vol": 890,
+   "kw": "아마존구매대행",
+   "vol": 850,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "엘지코드제로청소기",
-   "vol": 890,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "수압상승샤워기",
-   "vol": 880,
+   "kw": "나우프레쉬",
+   "vol": 840,
    "comp": "중간",
-   "hint": false
+   "hint": true
   },
   {
-   "kw": "인덕션설치비용",
-   "vol": 870,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "샤워기헤드추천",
-   "vol": 860,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "휘핑기계",
-   "vol": 860,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "생수가습기",
-   "vol": 860,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "거실용가습기",
-   "vol": 860,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "로봇청소기비교",
-   "vol": 850,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "여행용필터샤워기",
-   "vol": 850,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "세탁기필터",
-   "vol": 850,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "가습기기화식",
-   "vol": 850,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "사무실대형가습기",
-   "vol": 850,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "오븐토스터기",
+   "kw": "종합비타민젤리",
    "vol": 840,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "HW300BBB",
-   "vol": 840,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "가열식스텐가습기",
+   "kw": "쿨링팩",
    "vol": 830,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "욕실샤워기세트",
-   "vol": 830,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "가습",
+   "kw": "가꾸기",
    "vol": 810,
-   "comp": "높음",
-   "hint": false
+   "comp": "낮음",
+   "hint": true
   },
   {
-   "kw": "신생아가열식가습기",
-   "vol": 810,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "로봇락",
+   "kw": "세라덤",
    "vol": 810,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "로봇청소기직배수설치",
-   "vol": 800,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "로보락물걸레",
-   "vol": 800,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "로보락습건식청소기",
-   "vol": 800,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "머리카락청소기",
-   "vol": 800,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "스텐가열식가습기",
+   "kw": "나우퍼피사료",
    "vol": 790,
-   "comp": "높음",
+   "comp": "중간",
    "hint": false
   },
   {
-   "kw": "올스텐가열식가습기",
+   "kw": "미니마즈",
    "vol": 790,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "진공물걸레청소기",
-   "vol": 790,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "샤워기헤드세트",
-   "vol": 780,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "샤오미미지아가습기",
-   "vol": 770,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "로봇청소기순위",
-   "vol": 750,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "마늘분쇄기",
-   "vol": 750,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "사무실가열식가습기",
-   "vol": 750,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "로보락S8PRO",
-   "vol": 750,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "가열식가습기미니",
-   "vol": 740,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "가성비로봇청소기",
-   "vol": 730,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "가정용가습기추천",
-   "vol": 730,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "물병가습기",
-   "vol": 730,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "오브제가습기",
-   "vol": 730,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "LG퓨리케어자연기화가습기",
-   "vol": 730,
    "comp": "중간",
-   "hint": false
+   "hint": true
   },
   {
-   "kw": "R585WKA1",
+   "kw": "비타민C구미",
    "vol": 730,
-   "comp": "중간",
+   "comp": "높음",
    "hint": false
   },
   {
-   "kw": "필터샤워기헤드",
+   "kw": "해외직구구매대행",
+   "vol": 730,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "큐에어워셔",
+   "vol": 730,
+   "comp": "낮음",
+   "hint": true
+  },
+  {
+   "kw": "GINKGO",
    "vol": 720,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "샤워기헤드필터",
-   "vol": 720,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "무지가습기",
-   "vol": 720,
+   "kw": "D'ALBA",
+   "vol": 710,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "삼성가열식가습기",
-   "vol": 720,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "로보락S8PLUS",
+   "kw": "정수기조리수",
    "vol": 710,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "가습기대용량",
+   "kw": "어메니티타올",
    "vol": 700,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "업소용가습기",
-   "vol": 700,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "소형가열식가습기",
+   "kw": "코이단백질앰플",
    "vol": 690,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "거실가습기추천",
+   "kw": "메노킨30초팩",
    "vol": 690,
-   "comp": "높음",
+   "comp": "중간",
    "hint": false
   },
   {
-   "kw": "고양이가습기",
-   "vol": 690,
-   "comp": "높음",
+   "kw": "트리플체어",
+   "vol": 680,
+   "comp": "중간",
    "hint": false
   },
   {
-   "kw": "디봇",
-   "vol": 690,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "LG오브제청소기",
-   "vol": 690,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "원룸무선청소기",
-   "vol": 690,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "삼성AI로봇청소기",
+   "kw": "해외구매대행사이트",
    "vol": 680,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "살균가습기",
+   "kw": "동원참치선물세트",
    "vol": 680,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "오쿠가습기",
-   "vol": 680,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "ROBOROCK",
-   "vol": 680,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "자동청소기",
-   "vol": 670,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "대용량가습기추천",
-   "vol": 670,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "가습기효능",
-   "vol": 670,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "복합가습기",
+   "kw": "니나오토슨",
    "vol": 670,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "페트병가습기",
+   "kw": "참든유기농야채수",
+   "vol": 670,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "엔젯오리진구미",
    "vol": 670,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "안방가습기",
+   "kw": "코에이",
+   "vol": 660,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "제루크",
+   "vol": 660,
+   "comp": "중간",
+   "hint": true
+  },
+  {
+   "kw": "산리오볼펜",
    "vol": 660,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "로봇창문청소기",
-   "vol": 650,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "올인원로봇청소기",
-   "vol": 650,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "에코백스T10옴니",
-   "vol": 650,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "LG로보킹",
-   "vol": 650,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "청소편한가습기",
-   "vol": 640,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "대우가습기",
-   "vol": 640,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "로봇청소기구독",
+   "kw": "CHICLINE",
    "vol": 640,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "청소로봇",
+   "kw": "여드름유산균",
+   "vol": 640,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "도그랑사료",
    "vol": 630,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "벤타15",
+   "kw": "비타민D젤리",
    "vol": 630,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "아이방가습기",
-   "vol": 630,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "아파트청소",
-   "vol": 630,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "마늘다짐기",
-   "vol": 630,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "자연기화가습기",
-   "vol": 620,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "밥통가습기",
-   "vol": 620,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "LG퓨리케어하이드로타워",
-   "vol": 620,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "닥터피엘샤워기헤드",
-   "vol": 620,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "바닥청소기",
-   "vol": 620,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "LG전자로봇청소기",
+   "kw": "나우퍼피",
    "vol": 610,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "유리가열식가습기",
-   "vol": 610,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "에코백스T30",
-   "vol": 610,
+   "kw": "화잘먹",
+   "vol": 600,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "물걸레청소기추천",
-   "vol": 610,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "홈베이킹오븐추천",
-   "vol": 610,
+   "kw": "귤젤리",
+   "vol": 600,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "습도조절가습기",
+   "kw": "코웨이렌탈침대",
    "vol": 600,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "샤워기추천",
+   "kw": "코이화장품",
    "vol": 590,
-   "comp": "높음",
+   "comp": "중간",
    "hint": false
   },
   {
-   "kw": "가정용오븐추천",
+   "kw": "로얄캐닌미니인도어퍼피",
    "vol": 590,
-   "comp": "높음",
+   "comp": "중간",
    "hint": false
   },
   {
-   "kw": "UV살균가습기",
-   "vol": 590,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "아로마가습기",
-   "vol": 590,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "제습공기청정기",
-   "vol": 590,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "엘지가습공기청정기",
+   "kw": "버블마스크팩",
    "vol": 580,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "LGA9",
+   "kw": "이리온몰",
    "vol": 580,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "로봇청소기중고",
-   "vol": 570,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "필터없는미니가습기",
-   "vol": 570,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "무선청소기가격비교",
-   "vol": 570,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "천연가습기만들기",
-   "vol": 570,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "타워가습기",
-   "vol": 560,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "로봇청소기LG",
-   "vol": 560,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "천연대리석",
-   "vol": 560,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "감자으깨기",
-   "vol": 550,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "가습기진동자",
-   "vol": 550,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "단순생활가습기",
-   "vol": 550,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "소형가습기추천",
-   "vol": 530,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "걸레로봇청소기",
-   "vol": 530,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "에코백스X2",
-   "vol": 530,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "청소기대여",
-   "vol": 530,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "LG스마트티비",
-   "vol": 530,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "로봇청소기가격",
-   "vol": 520,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "대용량초음파가습기",
-   "vol": 520,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "생수통가습기",
-   "vol": 520,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "육아필수템",
-   "vol": 520,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "사무실대용량가습기",
-   "vol": 510,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "가열식대용량가습기",
-   "vol": 510,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "집건조할때",
-   "vol": 510,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "복합오븐",
-   "vol": 510,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "로보락큐레보",
-   "vol": 510,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "비타민샤워기",
-   "vol": 500,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "로봇청소기물걸레",
-   "vol": 500,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "AIRMADE",
-   "vol": 500,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "비스포크로봇청소기",
-   "vol": 500,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "물걸레청소",
-   "vol": 500,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "LG코드제로로봇청소기",
-   "vol": 500,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "LG코드제로R5",
-   "vol": 490,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "LG로봇청소기R5",
-   "vol": 490,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "인덕션전기세",
-   "vol": 490,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "삼성스팀로봇청소기",
-   "vol": 490,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "스팀가습기",
-   "vol": 480,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "UV가습기",
-   "vol": 480,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "LG공기청정기가습기",
-   "vol": 480,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "하이브리드쿡탑",
-   "vol": 480,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "가열식가습기대용량",
-   "vol": 470,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "LG진공청소기",
-   "vol": 470,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "에브리봇걸레",
-   "vol": 470,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "물걸레청소기로봇",
-   "vol": 460,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "끓이는가습기",
-   "vol": 460,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "저온가열가습기",
-   "vol": 460,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "무선걸레청소기",
-   "vol": 460,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "작은방가습기",
-   "vol": 450,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "가습기브랜드",
-   "vol": 450,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "가습기생수",
-   "vol": 450,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "충전식가습기",
-   "vol": 450,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "침실가습기",
-   "vol": 450,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "로보킹",
-   "vol": 450,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "엘지전자가습기",
-   "vol": 440,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "APRM833-JWK",
-   "vol": 440,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "ECOVACS",
-   "vol": 440,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "엘지가열식가습기",
-   "vol": 440,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "걸레청소기",
-   "vol": 440,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "로보락QREVOPRO",
-   "vol": 440,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "엘지가습기공기청정기",
-   "vol": 430,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "가습기만들기",
-   "vol": 430,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "녹물필터",
-   "vol": 420,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "타마로봇청소기",
-   "vol": 420,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "가습기순위",
-   "vol": 420,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "가습기비교",
-   "vol": 420,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "무소음미니가습기",
-   "vol": 420,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "유리가습기",
-   "vol": 420,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "로보락렌탈",
-   "vol": 420,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "코드제로청소기",
-   "vol": 420,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "샤오미가습기2세대",
-   "vol": 420,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "샤워필터기",
-   "vol": 410,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "중공사막필터",
-   "vol": 410,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "강아지가습기",
-   "vol": 410,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "무중력가습기",
-   "vol": 410,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "오븐토스트기",
-   "vol": 410,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "비타필터",
-   "vol": 410,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "샤오미스마트가습기2",
-   "vol": 410,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "핸드블랜더추천",
-   "vol": 400,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "마늘믹서기",
-   "vol": 400,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "유선물걸레청소기",
-   "vol": 400,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "가습기무드등",
-   "vol": 400,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "에어메이드복합식가습기",
-   "vol": 400,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "무선물걸레",
-   "vol": 400,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "집이건조할때",
-   "vol": 400,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "물필터",
-   "vol": 390,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "비타샤워기",
-   "vol": 390,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "벤타LW25",
-   "vol": 390,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "스탠드형가습기",
-   "vol": 390,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "회사가습기",
-   "vol": 390,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "로보락다이애드프로",
-   "vol": 390,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "로엘가습기",
-   "vol": 390,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "엘지스팀청소기",
-   "vol": 390,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "LG로봇청소기구독",
-   "vol": 390,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "신생아공기청정기",
-   "vol": 390,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "벤타LW15",
-   "vol": 380,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "숯가습기",
-   "vol": 380,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "아기가열식가습기",
-   "vol": 380,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "강아지런닝머신",
-   "vol": 380,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "절수샤워기헤드",
-   "vol": 380,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "엘지전자청소기",
-   "vol": 380,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "비타민샤워필터",
-   "vol": 370,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "화장실샤워기",
-   "vol": 370,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "AI로봇청소기",
-   "vol": 370,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "자동세척가습기",
-   "vol": 370,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "가습기사무실",
-   "vol": 370,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "토스트메이커",
-   "vol": 370,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "로보락S8MAXULTRA",
-   "vol": 370,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "야채다짐기",
-   "vol": 370,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "습건식청소기",
-   "vol": 370,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "국산로봇청소기",
-   "vol": 360,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "물청소로봇청소기",
-   "vol": 360,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "차량용가습기추천",
-   "vol": 360,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "에코백스X5",
-   "vol": 360,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "LG가습기렌탈",
-   "vol": 360,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "채소다지기",
-   "vol": 360,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "식기세척기이전설치",
-   "vol": 360,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "홈쇼핑청소기",
-   "vol": 360,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "무선청소기물걸레",
-   "vol": 360,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "미니토스트기",
-   "vol": 350,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "안방가습기추천",
-   "vol": 350,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "가습기가격",
-   "vol": 350,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "자연기화식",
-   "vol": 350,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "자연식가습기",
-   "vol": 350,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "복합식가습기추천",
-   "vol": 350,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "열가습기",
-   "vol": 350,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "편백나무가습기",
-   "vol": 350,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "로봇청소기브랜드",
-   "vol": 340,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "5L가습기",
-   "vol": 340,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "초음파가습기추천",
-   "vol": 340,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "대용량사무실가습기",
-   "vol": 340,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "올리토스트기",
-   "vol": 340,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "코웨이가습공기청정기",
-   "vol": 340,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "가성비로봇청소기추천",
-   "vol": 330,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "조용한가습기",
-   "vol": 330,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "가습기대신",
-   "vol": 330,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "가습기초음파",
-   "vol": 330,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "엘지기화식가습기",
-   "vol": 330,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "예쁜가습기",
-   "vol": 330,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "노필터가습기",
-   "vol": 330,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "물걸레전용로봇청소기",
-   "vol": 330,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "T10",
-   "vol": 330,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "물걸레겸용청소기",
-   "vol": 330,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "LG퓨리케어오브제컬렉션하이드로타워",
-   "vol": 330,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "양파다지기",
-   "vol": 330,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "임산부가습기",
-   "vol": 320,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "가열식가습기스텐",
-   "vol": 320,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "가정용청소기추천",
-   "vol": 320,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "인테리어가습기",
-   "vol": 310,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "전기청소기",
-   "vol": 310,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "로보락울트라",
-   "vol": 310,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "물걸레진공청소기",
-   "vol": 310,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "무선핸드블렌더",
-   "vol": 300,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "AMH-9000",
-   "vol": 300,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "청소기물걸레",
-   "vol": 300,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "가정용베이킹오븐",
-   "vol": 300,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "H5",
-   "vol": 300,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "미지아가습기",
-   "vol": 300,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "LG전자무선청소기",
-   "vol": 300,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "거실용대용량가습기",
-   "vol": 290,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "따뜻한가습기",
-   "vol": 290,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "습도조절기",
-   "vol": 290,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "올인원청소기",
-   "vol": 290,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "코웨이가습청정기",
-   "vol": 290,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "로보락큐레보프로",
-   "vol": 290,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "필터샤워기추천",
-   "vol": 280,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "쿠쿠핸드블렌더",
-   "vol": 280,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "빵굽는기계",
-   "vol": 280,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "LG로봇청소기R9",
-   "vol": 280,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "가습기대용",
-   "vol": 280,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "아로마디퓨저가습기",
-   "vol": 280,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "1인용가습기",
-   "vol": 280,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "LG가습기공기청정기",
-   "vol": 280,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "삼성소형청소기",
-   "vol": 280,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "일회용물걸레청소포",
-   "vol": 280,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "편백가습기",
-   "vol": 280,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "소형오븐",
-   "vol": 270,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "방가습기",
-   "vol": 270,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "공업용가습기",
-   "vol": 270,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "스텐레스가습기",
-   "vol": 270,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "핸디형진공청소기",
-   "vol": 270,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "가습기제습기",
-   "vol": 270,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "로보락전용클리너",
-   "vol": 270,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "로보락진공청소기",
-   "vol": 270,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "스윙청소기",
-   "vol": 270,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "드리미소모품",
-   "vol": 270,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "1인용그릴",
-   "vol": 270,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "삼성물걸레로봇청소기",
-   "vol": 260,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "미니로봇청소기",
-   "vol": 260,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "병원가습기",
-   "vol": 260,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "염소제거필터",
-   "vol": 260,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "로보청소기",
-   "vol": 250,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "분무량많은가습기",
-   "vol": 250,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "스마트가습기",
-   "vol": 250,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "가습기복합식",
-   "vol": 250,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "벽걸이가습기",
-   "vol": 250,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "통세척가열식가습기",
-   "vol": 250,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "주파집가습기",
-   "vol": 250,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "핸드블렌더추천",
-   "vol": 240,
-   "comp": "높음",
-   "hint": true
-  },
-  {
-   "kw": "미니다지기",
-   "vol": 240,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "천연가습",
-   "vol": 240,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "원룸가습기추천",
-   "vol": 240,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "에코백스고객센터",
-   "vol": 240,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "스팀토스터기",
-   "vol": 240,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "가습청정기",
-   "vol": 240,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "스팀청소기렌탈",
-   "vol": 240,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "S8MAXVULTRA",
-   "vol": 240,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "에브리봇물걸레청소포",
-   "vol": 240,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "원룸로봇청소기",
-   "vol": 230,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "청소기무선",
-   "vol": 230,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "로봇청소기걸레",
-   "vol": 230,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "국내산가습기",
-   "vol": 230,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "국산미니가습기",
-   "vol": 230,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "미니초음파가습기",
-   "vol": 230,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "ECOVACS로봇청소기",
-   "vol": 230,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "엘지공기청정기가습기",
-   "vol": 230,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "자취청소기",
-   "vol": 230,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "F25",
-   "vol": 230,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "샌드위치쿠커",
-   "vol": 230,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "저소음로봇청소기",
-   "vol": 225,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "로봇청소기배터리",
-   "vol": 220,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "필터가습기",
-   "vol": 220,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "1인가습기",
-   "vol": 220,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "텀블러가습기",
-   "vol": 220,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "삼성로봇청소기렌탈",
-   "vol": 220,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "엘지로봇청소기구독",
-   "vol": 220,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "샤워기필터추천",
-   "vol": 210,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "샤워기필터교체",
-   "vol": 210,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "무선로봇청소기",
-   "vol": 210,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "사무실로봇청소기",
-   "vol": 210,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "종이가습기",
-   "vol": 210,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "흡입청소기",
-   "vol": 210,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "디봇로봇청소기",
-   "vol": 210,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "퓨리케어하이드로타워",
-   "vol": 210,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "엘지하이드로타워가습기",
-   "vol": 210,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "물걸레무선청소기",
-   "vol": 210,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "로보락코리아",
-   "vol": 210,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "LG무선청소기추천",
-   "vol": 210,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "인덕션이전설치",
-   "vol": 210,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "로보트청소기",
-   "vol": 200,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "아이방가습기추천",
-   "vol": 200,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "큐브가습기",
-   "vol": 200,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "방바닥청소",
-   "vol": 200,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "회전걸레",
-   "vol": 200,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "엘지전자로봇청소기",
-   "vol": 200,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "청소기구독",
-   "vol": 200,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "LG코드제로물걸레",
-   "vol": 200,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "업소용물걸레청소기",
-   "vol": 200,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "샤워기필터헤드",
-   "vol": 190,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "탁상용가습기추천",
-   "vol": 190,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "LG물걸레로봇청소기",
-   "vol": 190,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "로봇청소기가성비",
-   "vol": 190,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "가습기자연기화식",
-   "vol": 190,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "관리쉬운가습기",
-   "vol": 190,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "1리터가습기",
-   "vol": 190,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "물멍가열식가습기",
-   "vol": 190,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "LG스팀로봇청소기",
-   "vol": 190,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "아베크펫드라이룸",
-   "vol": 190,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "부직포가습기",
-   "vol": 190,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "충전청소기",
-   "vol": 190,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "샌드위치그릴",
-   "vol": 190,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "인공지능로봇청소기",
-   "vol": 185,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "필터샤워헤드",
-   "vol": 180,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "가열가습기추천",
-   "vol": 180,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "로봇청소",
-   "vol": 180,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "대형초음파가습기",
-   "vol": 180,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "가성비가습기추천",
-   "vol": 180,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "작은가습기",
-   "vol": 180,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "무선청소기흡입력비교",
-   "vol": 180,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "제습기가습기",
-   "vol": 180,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "엘지로봇청소기R9",
-   "vol": 180,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "LG하이드로",
-   "vol": 180,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "LG청소기구독",
-   "vol": 180,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "삼성무선청소기추천",
-   "vol": 180,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "올스텐초음파가습기",
-   "vol": 170,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "1L가습기",
-   "vol": 170,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "2L가습기",
-   "vol": 170,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "어메이징가습기",
-   "vol": 170,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "고추다지기",
-   "vol": 170,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "샤오미가열식가습기",
-   "vol": 170,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "에코백스T10",
-   "vol": 170,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "LG오브제가습기",
-   "vol": 170,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "수입주방용품",
-   "vol": 170,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "스윙물걸레청소기",
-   "vol": 170,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "비타민필터",
-   "vol": 160,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "가습기관리",
-   "vol": 160,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "명품가습기",
-   "vol": 160,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "자동가습기",
-   "vol": 160,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "유아용가습기",
-   "vol": 160,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "감성캠핑용품",
-   "vol": 160,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "로보락S8플러스",
-   "vol": 160,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "미니가습기무소음",
-   "vol": 160,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "미니가열가습기",
-   "vol": 160,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "LG전자하이드로타워",
-   "vol": 160,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "가습기엘지",
-   "vol": 160,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "로보락할인",
-   "vol": 160,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "LG가습기하이드로타워",
-   "vol": 160,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "에브리봇일회용청소포",
-   "vol": 160,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "전동물걸레청소기",
-   "vol": 160,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "LG전자코드제로",
-   "vol": 160,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "화이트가습기",
-   "vol": 155,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "녹물제거필터",
-   "vol": 150,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "로봇청소기대여",
-   "vol": 150,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "가습기1L",
-   "vol": 150,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "기화식가습기추천",
-   "vol": 150,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "자취방가습기",
-   "vol": 150,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "고급가습기",
-   "vol": 150,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "기화가습기",
-   "vol": 150,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "10L가습기",
-   "vol": 150,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "국내생산가습기",
-   "vol": 150,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "하이드로타워가습기",
-   "vol": 150,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "LG가습기구독",
-   "vol": 150,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "로보락추천",
-   "vol": 150,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "무선물청소기",
-   "vol": 150,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "가습기대여",
-   "vol": 150,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "공기청정기대여",
-   "vol": 150,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "A9청소기",
-   "vol": 150,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "홈쇼핑물걸레청소기",
-   "vol": 150,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "회전물걸레",
-   "vol": 150,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "세탁기녹물필터",
-   "vol": 140,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "녹물제거샤워기",
-   "vol": 140,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "대용량스텐가습기",
-   "vol": 140,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "고양이로봇청소기",
-   "vol": 140,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "스텐리스가습기",
-   "vol": 140,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "안전한가습기",
-   "vol": 140,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "실내가습기",
-   "vol": 140,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "복합식대용량가습기",
-   "vol": 140,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "이쁜가습기",
-   "vol": 140,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "휴대용가습기추천",
-   "vol": 140,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "개인용가습기",
-   "vol": 140,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "거실바닥청소",
-   "vol": 140,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "물걸레없는로봇청소기",
-   "vol": 140,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "식빵굽는기계",
-   "vol": 140,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "충전식청소기",
-   "vol": 140,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "엘지가습기렌탈",
-   "vol": 140,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "하이드로가습기",
-   "vol": 140,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "고기다짐기",
-   "vol": 140,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "원형청소포",
-   "vol": 140,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "스마트오븐",
-   "vol": 140,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "미니오븐토스트기",
-   "vol": 130,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "야채다지기추천",
-   "vol": 130,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "3L가습기",
-   "vol": 130,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "초대형가습기",
-   "vol": 130,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "스텐가습기추천",
-   "vol": 130,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "샤오미드리미",
-   "vol": 130,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "가습기소형",
-   "vol": 130,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "사무실소형가습기",
-   "vol": 130,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "GSAM-300",
-   "vol": 130,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "LG가습청정기",
-   "vol": 130,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "펫밀리아드라이룸",
-   "vol": 130,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "가습기구독",
-   "vol": 130,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "엘지오브제가습기",
-   "vol": 130,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "엘지공기청정가습기",
-   "vol": 130,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "공기청정기중고",
-   "vol": 130,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "담배공기청정기",
-   "vol": 130,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "S8울트라",
-   "vol": 130,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "엘지코드제로물걸레",
-   "vol": 130,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "무선물걸레청소기추천",
-   "vol": 130,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "돌가습기",
-   "vol": 130,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "전동걸레",
-   "vol": 130,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "가정용전기오븐",
-   "vol": 130,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "LG청소기물걸레",
-   "vol": 130,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "로보락아쿠아청소기",
-   "vol": 130,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "업소용야채다지기",
-   "vol": 130,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "사무용청소기",
-   "vol": 130,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "스텐토스트기",
-   "vol": 120,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "온가습기",
-   "vol": 120,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "에어워셔가습기",
-   "vol": 120,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "미니토스터기",
-   "vol": 120,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "머랭거품기",
-   "vol": 120,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "하이드로타워구독",
-   "vol": 120,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "LG로봇청소기렌탈",
-   "vol": 120,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "진공무선청소기",
-   "vol": 120,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "반려동물청소기",
-   "vol": 120,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "습식청소기렌탈",
-   "vol": 120,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "욕실샤워기헤드",
-   "vol": 120,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "욕조샤워기",
-   "vol": 120,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "정수샤워기",
-   "vol": 120,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "공기청정기리퍼",
-   "vol": 120,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "로보락S8울트라",
-   "vol": 120,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "로보락신제품",
-   "vol": 120,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "괴물청소기",
-   "vol": 120,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "핸드믹서기추천",
-   "vol": 110,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "카펫로봇청소기",
-   "vol": 110,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "소음없는가습기",
-   "vol": 110,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "자연기화식가습기추천",
-   "vol": 110,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "아이오랩아이화이트가습기",
-   "vol": 110,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "자연가습",
-   "vol": 110,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "아이가습기",
-   "vol": 110,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "회사용가습기",
-   "vol": 110,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "책상무드등",
-   "vol": 110,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "양념다지기",
-   "vol": 110,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "미니오븐토스터기",
-   "vol": 110,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "에코백스X1옴니",
-   "vol": 110,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "자동물걸레",
-   "vol": 110,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "욕실필터",
-   "vol": 110,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "HY703RWAA",
-   "vol": 110,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "빵굽는오븐",
-   "vol": 110,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "LG하이드로타워구독",
-   "vol": 110,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "건조한집",
-   "vol": 110,
    "comp": "낮음",
    "hint": false
   },
   {
-   "kw": "QREVO",
+   "kw": "홀리데이즈",
+   "vol": 580,
+   "comp": "낮음",
+   "hint": true
+  },
+  {
+   "kw": "브리젠",
+   "vol": 570,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "토븐",
+   "vol": 570,
+   "comp": "낮음",
+   "hint": true
+  },
+  {
+   "kw": "아임마리",
+   "vol": 560,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "아기젤리",
+   "vol": 560,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "비오르",
+   "vol": 560,
+   "comp": "중간",
+   "hint": true
+  },
+  {
+   "kw": "대만직구",
+   "vol": 550,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "나우어덜트",
+   "vol": 540,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "토우사료",
+   "vol": 540,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "펠리쿠치나",
+   "vol": 530,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "펫노리터",
+   "vol": 530,
+   "comp": "중간",
+   "hint": true
+  },
+  {
+   "kw": "유통기한임박사료",
+   "vol": 520,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "구미비타민",
+   "vol": 520,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "송장지우개",
+   "vol": 520,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "코웨이의류청정기",
+   "vol": 510,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "에가든여권지갑",
+   "vol": 500,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "메노킨30초퀵버블마스크",
+   "vol": 490,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "삼부커스엘더베리",
+   "vol": 490,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "종근당차전자피식이섬유",
+   "vol": 490,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "카이노스",
+   "vol": 490,
+   "comp": "중간",
+   "hint": true
+  },
+  {
+   "kw": "코이선크림",
+   "vol": 480,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "하이큐포스파티딜세린",
+   "vol": 480,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "칼슘젤리",
+   "vol": 480,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "KOY",
+   "vol": 470,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "달바화장품",
+   "vol": 470,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "스피루니나",
+   "vol": 470,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "아포테",
+   "vol": 470,
+   "comp": "중간",
+   "hint": true
+  },
+  {
+   "kw": "참든",
+   "vol": 460,
+   "comp": "중간",
+   "hint": true
+  },
+  {
+   "kw": "코웨이인덕션렌탈",
+   "vol": 460,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "웅진코웨이안마의자",
+   "vol": 460,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "은행추출물",
+   "vol": 460,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "씨가드경추베개",
+   "vol": 450,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "네츄럴라이즈",
+   "vol": 450,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "청정원선물세트",
+   "vol": 450,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "물광",
+   "vol": 440,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "엔젯오리진오메가3",
+   "vol": 440,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "두뇌",
+   "vol": 440,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "라이프메이커",
+   "vol": 430,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "구매대행부업",
+   "vol": 430,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "도기맨",
+   "vol": 420,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "히피어",
+   "vol": 420,
+   "comp": "낮음",
+   "hint": true
+  },
+  {
+   "kw": "코이단백질크림",
+   "vol": 410,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "테라카니스카니레오",
+   "vol": 410,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "네추럴라이즈꾸미",
+   "vol": 410,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "트루엔비타민C",
+   "vol": 410,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "산리오우산",
+   "vol": 410,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "디피어",
+   "vol": 400,
+   "comp": "중간",
+   "hint": true
+  },
+  {
+   "kw": "MENOKIN",
+   "vol": 400,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "퓨리영",
+   "vol": 400,
+   "comp": "높음",
+   "hint": true
+  },
+  {
+   "kw": "수면마스크팩",
+   "vol": 390,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "코웨이정수기필터교체",
+   "vol": 390,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "웅진안마의자",
+   "vol": 390,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "포우퀘스트",
+   "vol": 380,
+   "comp": "중간",
+   "hint": true
+  },
+  {
+   "kw": "장용성유산균",
+   "vol": 380,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "고현정코이",
+   "vol": 380,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "오리진프로폴리스",
+   "vol": 380,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "코스파티딜세린",
+   "vol": 380,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "징코메디",
+   "vol": 380,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "코웨이안마기",
+   "vol": 380,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "GO사료",
+   "vol": 370,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "비타민C효과",
+   "vol": 370,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "귀이명영양제",
+   "vol": 370,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "DHEM",
+   "vol": 365,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "코이솔리드",
+   "vol": 360,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "수퍼라카",
+   "vol": 360,
+   "comp": "중간",
+   "hint": true
+  },
+  {
+   "kw": "스피루리나가루",
+   "vol": 360,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "쿠치니토",
+   "vol": 360,
+   "comp": "중간",
+   "hint": true
+  },
+  {
+   "kw": "르꽁뚜아르뒤뱅",
+   "vol": 350,
+   "comp": "중간",
+   "hint": true
+  },
+  {
+   "kw": "허니버니",
+   "vol": 350,
+   "comp": "낮음",
+   "hint": true
+  },
+  {
+   "kw": "펫더맨",
+   "vol": 350,
+   "comp": "중간",
+   "hint": true
+  },
+  {
+   "kw": "코웨이연수기렌탈",
+   "vol": 350,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "미니커터칼",
+   "vol": 350,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "치와바타",
+   "vol": 350,
+   "comp": "낮음",
+   "hint": true
+  },
+  {
+   "kw": "시가드목베개",
+   "vol": 340,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "C커브베개",
+   "vol": 340,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "진짜육포",
+   "vol": 340,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "이너플로",
+   "vol": 340,
+   "comp": "중간",
+   "hint": true
+  },
+  {
+   "kw": "에브리데이즈",
+   "vol": 330,
+   "comp": "중간",
+   "hint": true
+  },
+  {
+   "kw": "크로셀",
+   "vol": 330,
+   "comp": "중간",
+   "hint": true
+  },
+  {
+   "kw": "단단한베개",
+   "vol": 320,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "아기강아지사료",
+   "vol": 320,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "스몰배치동결건조",
+   "vol": 320,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "엔젯오리진프로폴리스",
+   "vol": 320,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "10대건강식품",
+   "vol": 320,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "구미영양제",
+   "vol": 320,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "미국영양제",
+   "vol": 320,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "고현정앰플",
+   "vol": 310,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "네추럴라이즈오메가3",
+   "vol": 310,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "프로폴리스구강스프레이",
+   "vol": 310,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "포스파티릴세린",
+   "vol": 310,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "에가든지갑",
+   "vol": 310,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "디슬로우",
+   "vol": 300,
+   "comp": "낮음",
+   "hint": true
+  },
+  {
+   "kw": "나우스몰브리드어덜트",
+   "vol": 300,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "영양제젤리",
+   "vol": 300,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "리쥬랩",
+   "vol": 300,
+   "comp": "낮음",
+   "hint": true
+  },
+  {
+   "kw": "산리오문구",
+   "vol": 300,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "구매대행사이트",
+   "vol": 300,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "내추럴라이즈",
+   "vol": 290,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "비타민D구미",
+   "vol": 290,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "비타젤리",
+   "vol": 290,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "PHOSPHATIDYLSERINE",
+   "vol": 290,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "유럽구매대행",
+   "vol": 290,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "소키",
+   "vol": 280,
+   "comp": "높음",
+   "hint": true
+  },
+  {
+   "kw": "새끼강아지사료",
+   "vol": 280,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "로얄캐닌미디엄퍼피",
+   "vol": 280,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "진도개사료",
+   "vol": 280,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "치매좋은음식",
+   "vol": 280,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "하와이안스피루리나",
+   "vol": 280,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "솔리몬",
+   "vol": 280,
+   "comp": "중간",
+   "hint": true
+  },
+  {
+   "kw": "에어퀸",
+   "vol": 280,
+   "comp": "중간",
+   "hint": true
+  },
+  {
+   "kw": "가꾸기유산균",
+   "vol": 270,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "피부과팩",
+   "vol": 270,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "앤커헤드폰",
+   "vol": 270,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "종근당차전자피환",
+   "vol": 270,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "코웨이정수기할인카드",
+   "vol": 270,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "국내구매대행",
+   "vol": 270,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "피비유",
+   "vol": 260,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "퍼피사료추천",
+   "vol": 260,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "동원참치세트",
+   "vol": 260,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "리얼팥차",
+   "vol": 250,
+   "comp": "중간",
+   "hint": true
+  },
+  {
+   "kw": "비욘드터치",
+   "vol": 250,
+   "comp": "중간",
+   "hint": true
+  },
+  {
+   "kw": "3개월강아지간식",
+   "vol": 250,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "아기비타민젤리",
+   "vol": 250,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "뉴질랜드프로폴리스치약",
+   "vol": 250,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "메디쉴드",
+   "vol": 250,
+   "comp": "중간",
+   "hint": true
+  },
+  {
+   "kw": "해외직구방법",
+   "vol": 250,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "에가든트래블러",
+   "vol": 250,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "리리엘",
+   "vol": 240,
+   "comp": "중간",
+   "hint": true
+  },
+  {
+   "kw": "거품팩",
+   "vol": 240,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "미국비타민",
+   "vol": 240,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "코웨이프레임",
+   "vol": 240,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "목에좋은",
+   "vol": 240,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "종합비타민구미",
+   "vol": 240,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "EGARDEN",
+   "vol": 240,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "해외구매대행쇼핑몰",
+   "vol": 240,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "페토세라입욕제",
+   "vol": 240,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "봄비유",
+   "vol": 230,
+   "comp": "중간",
+   "hint": true
+  },
+  {
+   "kw": "씨가드베개",
+   "vol": 230,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "바소칸징코",
+   "vol": 230,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "징코엠",
+   "vol": 230,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "코웨이비렉스매트리스",
+   "vol": 230,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "감기사탕",
+   "vol": 230,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "임산부팩",
+   "vol": 220,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "도미나스썬크림",
+   "vol": 220,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "새끼강아지간식",
+   "vol": 220,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "머리에좋은음식",
+   "vol": 220,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "PROPOLISSPRAY",
+   "vol": 220,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "코웨이정수기설치",
+   "vol": 220,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "하이스토리",
+   "vol": 220,
+   "comp": "낮음",
+   "hint": true
+  },
+  {
+   "kw": "솔리몬스퀴즈드레몬즙",
+   "vol": 220,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "온틈",
+   "vol": 210,
+   "comp": "중간",
+   "hint": true
+  },
+  {
+   "kw": "바르는마스크팩",
+   "vol": 210,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "팩추천",
+   "vol": 210,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "로투스시니어",
+   "vol": 210,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "캐나다멀티비타민",
+   "vol": 210,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "멀티구미",
+   "vol": 210,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "툴리프",
+   "vol": 210,
+   "comp": "높음",
+   "hint": true
+  },
+  {
+   "kw": "강동구청약",
+   "vol": 210,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "씨가드닥터필로",
+   "vol": 200,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "나우시니어캣",
+   "vol": 200,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "NZORIGIN",
+   "vol": 200,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "초유츄어블",
+   "vol": 200,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "페블체어",
+   "vol": 200,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "미국멀티비타민",
+   "vol": 200,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "씹어먹는비타민",
+   "vol": 200,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "천호동오피스텔월세",
+   "vol": 200,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "코이썬크림",
+   "vol": 190,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "아투독",
+   "vol": 190,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "네추럴라이즈유산균",
+   "vol": 190,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "혈관에좋은약초",
+   "vol": 190,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "SPIRULINA",
+   "vol": 190,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "레몬즙100%",
+   "vol": 190,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "달바홈페이지",
+   "vol": 180,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "코이솔리드볼륨코어크림",
+   "vol": 180,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "BACKATONE",
+   "vol": 180,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "나우스몰브리드퍼피",
+   "vol": 180,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "궁극사료",
+   "vol": 180,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "강아지퍼피사료",
+   "vol": 180,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "세븐펫",
+   "vol": 180,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "NATURALIZE",
+   "vol": 180,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "코웨이청정기필터",
+   "vol": 180,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "프휘",
+   "vol": 180,
+   "comp": "낮음",
+   "hint": true
+  },
+  {
+   "kw": "구매대행쇼핑몰",
+   "vol": 180,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "에가든스트랩",
+   "vol": 180,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "스위트라이프",
+   "vol": 170,
+   "comp": "낮음",
+   "hint": true
+  },
+  {
+   "kw": "피부유산균추천",
+   "vol": 170,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "C가드",
+   "vol": 170,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "닥터필로우",
+   "vol": 170,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "NOW사료",
+   "vol": 170,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "3개월강아지사료",
+   "vol": 170,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "키즈종합영양제",
+   "vol": 170,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "비프로폴리스",
+   "vol": 170,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "네이처그랜드",
+   "vol": 170,
+   "comp": "중간",
+   "hint": true
+  },
+  {
+   "kw": "코이플로우리프팅",
+   "vol": 165,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "나비존모공레이저",
+   "vol": 160,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "누보레베개",
+   "vol": 160,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "임박사료",
+   "vol": 160,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "스텔라앤츄이스퍼피",
+   "vol": 160,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "본아페티강아지사료",
+   "vol": 160,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "내츄럴라이즈",
+   "vol": 160,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "종근당키즈멀티비타민",
+   "vol": 160,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "젤리브랜드",
+   "vol": 160,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "건강젤리",
+   "vol": 160,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "레몬즙만들기",
+   "vol": 160,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "구매대행업체",
+   "vol": 160,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "모카리움",
+   "vol": 160,
+   "comp": "낮음",
+   "hint": true
+  },
+  {
+   "kw": "르버브",
+   "vol": 160,
+   "comp": "높음",
+   "hint": true
+  },
+  {
+   "kw": "브릿지테일",
+   "vol": 160,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "코이플로우리프팅랩핑크림",
+   "vol": 150,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "코이볼륨앰플",
+   "vol": 150,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "코이솔리드볼륨앰플",
+   "vol": 150,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "CGUARD",
+   "vol": 150,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "2개월강아지사료",
+   "vol": 150,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "엔젯오리진포스파티딜세린",
+   "vol": 150,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "차전자피종근당",
+   "vol": 150,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "포스파티셀린",
+   "vol": 150,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "포스파티딜세린영양제",
+   "vol": 150,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "코이스킨",
+   "vol": 140,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "메노킨클렌저",
+   "vol": 140,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "마스크팩순위",
+   "vol": 140,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "쿨베개",
+   "vol": 140,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "아투퍼피연어",
+   "vol": 140,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "4개월강아지사료",
+   "vol": 140,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "네추럴라이즈멀티비타민꾸미",
+   "vol": 140,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "비렉스안마의자렌탈",
+   "vol": 140,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "웅진코웨이안마의자렌탈",
+   "vol": 140,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "츄어블비타민C",
+   "vol": 140,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "피부면역력",
+   "vol": 130,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "수분마스크팩추천",
+   "vol": 130,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "시가드",
+   "vol": 130,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "어깨통증베개",
+   "vol": 130,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "강아지사료나우",
+   "vol": 130,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "네추럴라이즈멀티비타민",
+   "vol": 130,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "징코800",
+   "vol": 130,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "코웨이스마트매트리스",
+   "vol": 130,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "캐나다비타민",
+   "vol": 130,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "스마트매트리스",
+   "vol": 130,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "동원리챔",
+   "vol": 130,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "오가숲",
+   "vol": 130,
+   "comp": "중간",
+   "hint": true
+  },
+  {
+   "kw": "코이에센스",
+   "vol": 125,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "바르는콜라겐효과",
+   "vol": 120,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "리퀴드마스크",
+   "vol": 120,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "닥터필로",
+   "vol": 120,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "아투캣",
+   "vol": 120,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "포스파티딜세린징코브레인",
+   "vol": 120,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "코웨이페블체어",
+   "vol": 120,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "종근당식이섬유",
+   "vol": 120,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "칼슘구미",
+   "vol": 120,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "코웨이정수기카드할인",
+   "vol": 120,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "멀티비타민츄어블",
+   "vol": 120,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "코웨이페스타",
+   "vol": 120,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "코스트코레몬주스",
+   "vol": 120,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "구매대행사업",
+   "vol": 120,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "휘게화장품",
+   "vol": 120,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "코웨이쇼파",
+   "vol": 115,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "공룡비타민",
+   "vol": 115,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "두뇌포스파티딜세린",
+   "vol": 115,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "리놀라",
+   "vol": 110,
+   "comp": "낮음",
+   "hint": true
+  },
+  {
+   "kw": "유산균피부",
    "vol": 110,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "일반청소기",
+   "kw": "닥터폴",
+   "vol": 110,
+   "comp": "높음",
+   "hint": true
+  },
+  {
+   "kw": "프라이멀사료",
    "vol": 110,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "자취생청소기",
+   "kw": "시리우스윌",
+   "vol": 110,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "아카나샘플",
+   "vol": 110,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "웅진코웨이인덕션",
    "vol": 110,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "업소용마늘다지기",
+   "kw": "종근당쾌변엔차전자피",
+   "vol": 110,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "비타민츄어블",
+   "vol": 110,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "키즈젤리",
+   "vol": 110,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "씹어먹는비타민C",
+   "vol": 110,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "휘게속옷",
+   "vol": 110,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "파크론펫노리터",
+   "vol": 110,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "혈전영양제",
    "vol": 105,
-   "comp": "높음",
+   "comp": "중간",
    "hint": false
   },
   {
-   "kw": "대용량필터",
+   "kw": "비타민A레티놀",
    "vol": 100,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "삼성로봇물걸레청소기",
+   "kw": "코이마스크팩",
    "vol": 100,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "무소음가습기추천",
+   "kw": "마스크팩브랜드",
    "vol": 100,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "사무실용가습기추천",
+   "kw": "강아지나우사료",
    "vol": 100,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "비염가습기추천",
+   "kw": "아투퍼피사료",
    "vol": 100,
-   "comp": "높음",
+   "comp": "낮음",
    "hint": false
   },
   {
-   "kw": "홈쇼핑가습기",
-   "vol": 100,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "디자인가습기",
-   "vol": 100,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "로보락다이애드",
+   "kw": "스페푸",
    "vol": 100,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "스테인레스가열식가습기",
+   "kw": "퍼피용사료",
    "vol": 100,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "수동분쇄기",
-   "vol": 100,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "조용한가열식가습기",
-   "vol": 100,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "베이글토스트기",
-   "vol": 100,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "에코백스T20",
-   "vol": 100,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "무선진공물걸레청소기",
-   "vol": 100,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "엘지하이드로",
+   "kw": "NZ오리진",
    "vol": 100,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "식기세척기리폼",
+   "kw": "GINKGOBILOBA",
    "vol": 100,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "업소용청소기대여",
-   "vol": 100,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "코웨이가습기공기청정기",
-   "vol": 100,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "로보락S8ULTRA",
-   "vol": 100,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "담배연기공기청정기",
-   "vol": 100,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "화산석가습기",
+   "kw": "프로폴리스호주",
    "vol": 100,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "화산가습기",
+   "kw": "코웨이리클라이너",
    "vol": 100,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "삼성무선청소기물걸레",
-   "vol": 100,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "로보락비교",
-   "vol": 100,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "수압상승샤워헤드",
+   "kw": "츄어블영양제",
    "vol": 100,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "LG청소기추천",
+   "kw": "홈쇼핑안마의자",
    "vol": 100,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "강아지오줌청소기",
+   "kw": "유아비타민젤리",
    "vol": 100,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "샤워헤드교체",
+   "kw": "브리즈테일",
+   "vol": 100,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "고현정단백질크림",
+   "vol": 95,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "나우사료퍼피",
+   "vol": 95,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "앱솔루트홀리스틱",
+   "vol": 95,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "엔젯오리진비타민C",
+   "vol": 95,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "키즈비타민젤리",
+   "vol": 95,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "클로로파워스피루리나",
+   "vol": 95,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "코이블룸글로우에센스선크림",
    "vol": 90,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "아토피샤워기",
-   "vol": 90,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "초음파대용량가습기",
+   "kw": "코이솔리드화이트볼륨앰플",
    "vol": 90,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "무선핸드믹서",
-   "vol": 90,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "로보락세일",
-   "vol": 90,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "가습기자동세척",
-   "vol": 90,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "아기용가습기",
-   "vol": 90,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "에코백스디봇T10옴니",
+   "kw": "여성화장품브랜드",
    "vol": 90,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "LG대용량가습기",
+   "kw": "탄산팩",
    "vol": 90,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "절수샤워헤드",
+   "kw": "물광화장품",
    "vol": 90,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "로보락S8MAXVULTRA직배수",
+   "kw": "C가드목베개",
+   "vol": 90,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "나우그레인프리시니어",
    "vol": 90,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "로보락S8MAXVULTRA걸레",
+   "kw": "엔젯오리진하이큐포스파티딜세린징코",
+   "vol": 90,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "엣젠오리진",
+   "vol": 90,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "네츄럴라이즈오메가3",
+   "vol": 90,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "더퍼펙트유산균",
+   "vol": 90,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "코웨이전기렌지",
    "vol": 90,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "AS920CWD",
+   "kw": "코웨이비렉스렌탈",
    "vol": 90,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "LG청소기코드제로A9S",
+   "kw": "키즈영양제젤리",
    "vol": 90,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "샤오미로보락",
+   "kw": "비타민D키즈",
    "vol": 90,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "엘지청소기물걸레",
+   "kw": "비타민디젤리",
    "vol": 90,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "엘지하이드로타워구독",
+   "kw": "어린이비타민구미",
+   "vol": 90,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "코웨이공청기",
+   "vol": 90,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "해표선물세트",
+   "vol": 90,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "DEEPEER",
+   "vol": 85,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "티르티르콜라겐코어",
    "vol": 85,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "보틀가습기",
+   "kw": "스피루리나캡슐",
+   "vol": 85,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "디그램",
+   "vol": 80,
+   "comp": "중간",
+   "hint": true
+  },
+  {
+   "kw": "막내댕이",
+   "vol": 80,
+   "comp": "낮음",
+   "hint": true
+  },
+  {
+   "kw": "달바공식몰",
+   "vol": 80,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "슬리핑마스크팩",
+   "vol": 80,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "C-GUARD",
    "vol": 80,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "스마트로봇청소기",
+   "kw": "지누스배게",
    "vol": 80,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "홈쇼핑로봇청소기",
+   "kw": "엔젯오리진루테인",
    "vol": 80,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "가습기3L",
+   "kw": "엔젯오리진프로폴리스스프레이",
    "vol": 80,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "대용량기화식가습기",
+   "kw": "비타프레쉬귤젤리",
    "vol": 80,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "AMH-9900UV",
+   "kw": "웅진안마의자렌탈",
+   "vol": 80,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "웅진렌탈침대",
+   "vol": 80,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "코웨이커피",
+   "vol": 80,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "스피루리나분말",
+   "vol": 80,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "하와이스피루리나",
    "vol": 80,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "LED가습기",
+   "kw": "어린이영양제젤리",
    "vol": 80,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "물걸레청소기걸레",
+   "kw": "SOLIMON",
+   "vol": 80,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "100%레몬즙",
    "vol": 80,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "침실용가습기",
+   "kw": "사조선물세트",
    "vol": 80,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "가정용가열식가습기",
-   "vol": 80,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "LG하이드로타워가습기",
+   "kw": "에가든카드지갑",
    "vol": 80,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "오브제청소기",
+   "kw": "WELLDERMA",
    "vol": 80,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "무선청소기렌탈",
+   "kw": "쎄라덤선크림",
    "vol": 80,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "엘지청소기렌탈",
-   "vol": 80,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "엔지니어스톤타공",
+   "kw": "에어포드",
    "vol": 80,
    "comp": "중간",
-   "hint": false
+   "hint": true
   },
   {
-   "kw": "가정용물걸레",
+   "kw": "힐러랩",
    "vol": 80,
-   "comp": "높음",
-   "hint": false
+   "comp": "중간",
+   "hint": true
   },
   {
-   "kw": "롯보청소기",
+   "kw": "CHERRYKOKO",
    "vol": 75,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "에코백스T20옴니",
+   "kw": "피부에좋은유산균",
+   "vol": 75,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "고현정입술",
+   "vol": 75,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "면역력젤리",
+   "vol": 75,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "안마의자비렉스",
+   "vol": 75,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "종근당차전자피화이버",
+   "vol": 75,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "솔리몬스퀴즈드",
    "vol": 75,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "샤워필터추천",
+   "kw": "고현정피부",
    "vol": 70,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "1일1팩추천",
+   "vol": 70,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "피부진정마스크팩",
+   "vol": 70,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "오석관",
+   "vol": 70,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "의사가만든베개",
+   "vol": 70,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "아투독연어",
+   "vol": 70,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "나우키튼",
+   "vol": 70,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "하이큐징코800",
+   "vol": 70,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "두뇌회전",
+   "vol": 70,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "하이큐포스파티딜세린징코",
+   "vol": 70,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "애터미스피루리나",
+   "vol": 70,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "츄어블칼슘",
+   "vol": 70,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "BB15-A",
+   "vol": 70,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "비타민C&D",
+   "vol": 70,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "에가든트래블러패스포트",
+   "vol": 70,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "강동밀레니얼중흥S-클래스",
+   "vol": 70,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "코이립밤",
+   "vol": 65,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "코이하이라이터",
+   "vol": 65,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "코이화이트앰플",
+   "vol": 65,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "고양이나우사료",
+   "vol": 65,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "스몰배치사료",
+   "vol": 65,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "에브리데이즈콤부차",
+   "vol": 65,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "스피루나효능",
+   "vol": 65,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "3초팩",
+   "vol": 60,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "30초팩",
+   "vol": 60,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "세수팩",
+   "vol": 60,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "티르티르콜라겐",
+   "vol": 60,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "닥터리코",
+   "vol": 60,
+   "comp": "중간",
+   "hint": true
+  },
+  {
+   "kw": "고양이사료나우",
+   "vol": 60,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "펠리쿠치나소고기",
+   "vol": 60,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "엔젯오리진하이큐포스파티딜세린",
+   "vol": 60,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "COMVITA프로폴리스",
+   "vol": 60,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "코웨이안마기렌탈",
+   "vol": 60,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "코웨이렌탈제휴카드",
+   "vol": 60,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "비타민젤리추천",
+   "vol": 60,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "스피루리나추천",
+   "vol": 60,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "젤리형영양제",
+   "vol": 60,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "DSM사",
+   "vol": 60,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "츄어블멀티비타민",
+   "vol": 60,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "어린이칼슘젤리",
+   "vol": 60,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "학원정수기렌탈",
+   "vol": 60,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "징코피크노제놀부스터",
+   "vol": 60,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "에가든본보야지",
+   "vol": 60,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "강동구아파트분양",
+   "vol": 60,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "강동오피스텔월세",
+   "vol": 60,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "달바공식스토어",
+   "vol": 55,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "고현정선크림",
+   "vol": 55,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "명품베개",
+   "vol": 55,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "나우캣사료",
+   "vol": 55,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "대형견퍼피사료",
+   "vol": 55,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "3개월강아지사료추천",
+   "vol": 55,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "엔젯오리진비타민",
+   "vol": 55,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "웅진코웨이안마기",
+   "vol": 55,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "웅진안마기",
+   "vol": 55,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "프로폴리스뉴질랜드",
+   "vol": 55,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "주니어비타민",
+   "vol": 55,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "유아칼슘마그네슘",
+   "vol": 55,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "온다다시바디워시",
+   "vol": 55,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "달바공식홈페이지",
+   "vol": 50,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "달바비건",
+   "vol": 50,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "아토큐어",
+   "vol": 50,
    "comp": "높음",
    "hint": true
   },
   {
-   "kw": "세면대정수필터",
-   "vol": 70,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "염소필터",
-   "vol": 70,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "LG로봇물걸레청소기",
-   "vol": 70,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "최신로봇청소기",
-   "vol": 70,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "친환경가습기",
-   "vol": 70,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "세척간편가습기",
-   "vol": 70,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "병원용가습기",
-   "vol": 70,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "신생아용가습기",
-   "vol": 70,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "사무실미니가습기추천",
-   "vol": 70,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "에코벡스디봇",
-   "vol": 70,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "탈취공기청정기",
-   "vol": 70,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "자동세척물걸레청소기",
-   "vol": 70,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "듀스핀3",
-   "vol": 70,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "LG청소기A9S",
-   "vol": 70,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "닥터피엘샤워기수압",
-   "vol": 70,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "바닥물청소기",
-   "vol": 70,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "하이드로타워렌탈",
-   "vol": 65,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "엘지청소기가격",
-   "vol": 65,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "물걸레로봇청소기추천",
-   "vol": 60,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "LG로봇청소기추천",
-   "vol": 60,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "청소하기쉬운가습기",
-   "vol": 60,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "청소기로봇",
-   "vol": 60,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "10평가습기",
-   "vol": 60,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "산업용초음파가습기",
-   "vol": 60,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "물걸레자동청소기",
-   "vol": 60,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "30평가습기",
-   "vol": 60,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "식물용가습기",
-   "vol": 60,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "대용량가열가습기",
-   "vol": 60,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "소음적은가습기",
-   "vol": 60,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "신생아대용량가습기",
-   "vol": 60,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "에코백스창문로봇청소기",
-   "vol": 60,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "T10옴니",
-   "vol": 60,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "올리토스터기",
-   "vol": 60,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "노필터공기청정기",
-   "vol": 60,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "엘지가습청정기",
-   "vol": 60,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "로보락로봇청소기렌탈",
-   "vol": 60,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "물청소기추천",
-   "vol": 60,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "엘지청소기구독",
-   "vol": 60,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "육아아이템",
-   "vol": 60,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "LG펫케어",
-   "vol": 60,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "일본공기청정기",
-   "vol": 60,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "로보락H5",
-   "vol": 60,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "리퍼공기청정기",
-   "vol": 60,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "자연증발가습기",
-   "vol": 60,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "S8PROULTRA",
-   "vol": 60,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "천연가습기추천",
-   "vol": 60,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "나무가습기",
-   "vol": 60,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "제올라이트가습",
-   "vol": 60,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "에브리봇일회용물걸레청소포",
-   "vol": 60,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "로보락Q8MAXPLUS",
-   "vol": 60,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "QREVOPRO",
-   "vol": 60,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "가정용그릴추천",
-   "vol": 60,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "엘지식기세척기설치",
-   "vol": 60,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "로봇물청소기",
-   "vol": 55,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "물걸레겸용로봇청소기",
-   "vol": 55,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "로봇걸레청소기",
-   "vol": 55,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "에코백스X2옴니",
-   "vol": 55,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "유선도깨비방망이",
-   "vol": 55,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "애완동물공기청정기",
-   "vol": 55,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "오븐형토스트기",
+   "kw": "버블화장품",
    "vol": 50,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "수도정수필터",
+   "kw": "뿌리는마스크팩",
    "vol": 50,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "로봇물걸레청소기추천",
-   "vol": 50,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "창문로봇청소기추천",
-   "vol": 50,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "가정용로봇청소기",
-   "vol": 50,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "소형로봇청소기",
-   "vol": 50,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "로보락로봇청소기비교",
-   "vol": 50,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "무인청소기",
-   "vol": 50,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "로봇걸레",
-   "vol": 50,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "통세척가습기추천",
-   "vol": 50,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "청소필요없는가습기",
-   "vol": 50,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "가성비좋은가습기",
-   "vol": 50,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "중형가습기",
-   "vol": 50,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "여행용샤워기헤드필터",
-   "vol": 50,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "쿠팡로봇청소기",
-   "vol": 50,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "조용한청소기",
-   "vol": 50,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "건전지가습기",
-   "vol": 50,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "책상용가습기추천",
-   "vol": 50,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "브러쉬청소기",
-   "vol": 50,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "물걸레로봇",
-   "vol": 50,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "스팀토스터",
-   "vol": 50,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "건조한사무실",
-   "vol": 50,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "물걸레청소기비교",
-   "vol": 50,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "스팀토스트기",
-   "vol": 50,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "코웨이제습청정기",
-   "vol": 50,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "삼성청소기렌탈",
-   "vol": 50,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "LG청소기렌탈",
-   "vol": 50,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "실내공기청정기",
-   "vol": 50,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "홈쇼핑무선물걸레청소기",
-   "vol": 50,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "로보락공식홈페이지",
+   "kw": "그롤링",
    "vol": 50,
    "comp": "낮음",
    "hint": false
   },
   {
-   "kw": "로엘듀스핀",
-   "vol": 50,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "진공물걸레청소기추천",
+   "kw": "어린강아지사료",
    "vol": 50,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "고기그릴추천",
+   "kw": "비타프레쉬",
    "vol": 50,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "부엌수전필터",
+   "kw": "내추럴라이즈유산균",
    "vol": 50,
-   "comp": "중간",
+   "comp": "높음",
    "hint": false
   },
   {
-   "kw": "스텐토스터기",
+   "kw": "종합비타민츄어블",
+   "vol": 50,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "비렉스렌탈",
+   "vol": 50,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "코웨이지하수정수기",
+   "vol": 50,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "코웨이노블2공기청정기",
+   "vol": 50,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "맛있는비타민",
+   "vol": 50,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "유아영양제젤리",
+   "vol": 50,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "법인정수기렌탈",
+   "vol": 50,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "사조참치선물세트",
+   "vol": 50,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "블랙서",
+   "vol": 50,
+   "comp": "낮음",
+   "hint": true
+  },
+  {
+   "kw": "고현정에센스",
    "vol": 45,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "엘지로봇물걸레청소기",
-   "vol": 45,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "추천가습기",
-   "vol": 45,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "엘지퓨리케어하이드로타워",
-   "vol": 45,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "로보락핫딜",
-   "vol": 45,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "로봇물걸레",
-   "vol": 45,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "엔유씨핸드블렌더",
-   "vol": 45,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "에코백스디봇X1옴니",
-   "vol": 45,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "국산물걸레청소기",
-   "vol": 45,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "디트리쉬인덕션설치",
-   "vol": 45,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "수돗물정수필터",
-   "vol": 40,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "가성비좋은로봇청소기",
-   "vol": 40,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "흡입로봇청소기",
-   "vol": 40,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "문턱로봇청소기",
-   "vol": 40,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "문턱넘는로봇청소기",
-   "vol": 40,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "좋은가습기",
-   "vol": 40,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "로봇청소기할인",
-   "vol": 40,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "천연가습제",
-   "vol": 40,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "클린와우",
-   "vol": 40,
    "comp": "낮음",
    "hint": false
   },
   {
-   "kw": "랜턴무드등",
-   "vol": 40,
+   "kw": "고현정립",
+   "vol": 45,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "코이코어크림",
+   "vol": 45,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "사무실용",
-   "vol": 40,
+   "kw": "고현정코이앰플",
+   "vol": 45,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "아투칠면조",
+   "vol": 45,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "강아지3개월사료",
+   "vol": 45,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "산업용대용량가습기",
+   "kw": "5개월강아지사료",
+   "vol": 45,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "6개월강아지사료",
+   "vol": 45,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "오리젠샘플사료",
+   "vol": 45,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "웅진인덕션",
+   "vol": 45,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "웅진코웨이비렉스",
+   "vol": 45,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "코웨이정수기셀프관리",
+   "vol": 45,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "종근당장건강",
+   "vol": 45,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "CMQ-S03H",
+   "vol": 45,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "젤리종합비타민",
+   "vol": 45,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "웅진비렉스",
+   "vol": 45,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "비타민구미젤리",
+   "vol": 45,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "뉴질랜드프로폴리스액상",
+   "vol": 45,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "에가든가방",
+   "vol": 45,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "디피어핸드크림",
    "vol": 40,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "팝업토스터기",
+   "kw": "펩타이드미스트",
+   "vol": 40,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "베개전문점",
+   "vol": 40,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "디어니스트키친그레인프리피쉬",
    "vol": 40,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "로보락특가",
+   "kw": "에브리데이즈곤약젤리",
+   "vol": 40,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "앤커노이즈캔슬링",
+   "vol": 40,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "앤커어댑터",
+   "vol": 40,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "엔젯오리진뉴질랜드초록입홍합",
    "vol": 40,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "토스트기기",
+   "kw": "네추럴라이즈더퍼펙트유산균",
+   "vol": 40,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "머리혈액순환",
+   "vol": 40,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "브레인푸드",
    "vol": 40,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "가정용미니가습기",
+   "kw": "인덕션대여",
+   "vol": 40,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "코웨이하이라이트",
+   "vol": 40,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "코웨이페블",
+   "vol": 40,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "페블안마의자",
+   "vol": 40,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "키즈구미",
+   "vol": 40,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "옷관리",
+   "vol": 40,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "레이태그",
+   "vol": 40,
+   "comp": "낮음",
+   "hint": true
+  },
+  {
+   "kw": "온다다시샴푸",
    "vol": 40,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "아이미스트가습기",
-   "vol": 40,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "공장용가습기",
-   "vol": 40,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "에코백스T30프로옴니",
-   "vol": 40,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "에코백스홈페이지",
-   "vol": 40,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "사무실가습기렌탈",
-   "vol": 40,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "대용량가습기렌탈",
-   "vol": 40,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "업소용청소기렌탈",
-   "vol": 40,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "청정가습기",
-   "vol": 40,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "로보락S8MAXV",
-   "vol": 40,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "LG무선진공청소기",
-   "vol": 40,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "가습돌",
-   "vol": 40,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "강아지매트청소",
-   "vol": 40,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "로보락직구",
-   "vol": 40,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "충전용청소기",
-   "vol": 40,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "제올라이트볼",
-   "vol": 40,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "비타민필터샤워기",
+   "kw": "달바추천",
    "vol": 35,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "로봇청소기홈쇼핑",
+   "kw": "달바세일",
+   "vol": 35,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "블룸글로우에센스선크림",
    "vol": 35,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "로봇청소기가격비교",
+   "kw": "플로우리프팅랩핑크림",
    "vol": 35,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "에어메이드가습기9900",
+   "kw": "보톡스마스크팩",
    "vol": 35,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "에어메이드바이오숨",
+   "kw": "웨딩팩",
    "vol": 35,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "침구브러쉬",
+   "kw": "바르는수분팩",
    "vol": 35,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "무선핸드블랜더추천",
+   "kw": "티르티르마스크",
    "vol": 35,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "자동물걸레로봇청소기",
+   "kw": "티르티르콜라겐마스크",
+   "vol": 35,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "울긋불긋피부",
    "vol": 35,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "전지현로봇청소기",
+   "kw": "달바더블마스크팩",
+   "vol": 35,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "시가드베개",
+   "vol": 35,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "나우샘플",
+   "vol": 35,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "새끼강아지사료추천",
+   "vol": 35,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "강아지사료퍼피",
    "vol": 35,
    "comp": "낮음",
    "hint": false
   },
   {
-   "kw": "빵토스트기",
+   "kw": "카르나4샘플",
+   "vol": 35,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "강아지채식사료",
+   "vol": 35,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "엔젯오리진유산균",
+   "vol": 35,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "내추럴라이즈멀티비타민",
+   "vol": 35,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "코웨이한뼘정수기",
+   "vol": 35,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "코웨이자가관리정수기",
    "vol": 35,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "물걸레청소기홈쇼핑",
+   "kw": "유기농스피루리나",
    "vol": 35,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "엘지로봇청소기렌탈",
+   "kw": "종근당차전자피식이섬유환",
    "vol": 35,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "화장실용공기청정기",
+   "kw": "스피루리나원액",
    "vol": 35,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "LG하이드로타워렌탈",
+   "kw": "뉴질랜드산프로폴리스",
    "vol": 35,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "엘지시그니처가습기",
+   "kw": "비타민구미추천",
    "vol": 35,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "엘지하이드로타워렌탈",
-   "vol": 35,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "공기청정기벽걸이",
-   "vol": 35,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "물걸레추천",
-   "vol": 35,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "다이슨청소기렌탈",
-   "vol": 35,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "LG핸디스틱청소기",
+   "kw": "메리트CD",
    "vol": 35,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "가습기돌",
+   "kw": "휴온스비타민D",
    "vol": 35,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "가정청소기",
+   "kw": "정수기코웨이렌탈",
    "vol": 35,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "무선물걸레겸용청소기",
+   "kw": "씹어먹는영양제",
    "vol": 35,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "샤워기비타민필터",
+   "kw": "에가든패스포트",
    "vol": 35,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "강아지오줌청소",
-   "vol": 35,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "가정용물걸레청소기",
-   "vol": 35,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "비타민샤워",
-   "vol": 35,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "싱크대샤워기헤드",
-   "vol": 35,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "무선물걸레진공청소기",
-   "vol": 35,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "로봇무선청소기",
+   "kw": "수피오다",
    "vol": 30,
-   "comp": "높음",
-   "hint": false
+   "comp": "중간",
+   "hint": true
   },
   {
-   "kw": "정수가습기",
+   "kw": "메노킨내돈내산",
    "vol": 30,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "바이오숨",
+   "kw": "에센스마스크팩",
    "vol": 30,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "매장용가습기",
-   "vol": 30,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "공기청정기가습",
-   "vol": 30,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "공기청정기겸가습기",
-   "vol": 30,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "엘지로봇청소기추천",
+   "kw": "엔젯오리진비타프레쉬",
    "vol": 30,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "가습공기청정기렌탈",
-   "vol": 30,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "20평형공기청정기",
-   "vol": 30,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "냉장고장공사",
-   "vol": 30,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "로보락S8MAXVULTRA로봇청소기",
-   "vol": 30,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "무선스팀진공청소기",
+   "kw": "프리미엄징코앤메모리",
    "vol": 30,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "로보락이벤트",
-   "vol": 30,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "산모용품",
+   "kw": "리포좀비타민C&D",
    "vol": 30,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "(주)스윙",
-   "vol": 30,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "무선듀얼물걸레청소기",
+   "kw": "코웨이스탠드얼음정수기",
    "vol": 30,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "샤워기녹물필터",
+   "kw": "코웨이정수기비데",
+   "vol": 30,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "코스트코레몬수",
+   "vol": 30,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "먹는피부영양제",
    "vol": 25,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "로버트청소기",
+   "kw": "KOY화장품",
    "vol": 25,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "국내산로봇청소기",
-   "vol": 25,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "저가로봇청소기",
-   "vol": 25,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "로봇진공청소기",
-   "vol": 25,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "무선자동청소기",
-   "vol": 25,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "샤워기파는곳",
-   "vol": 25,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "복합식가습기대용량",
+   "kw": "코이플로우",
    "vol": 25,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "물걸레청소로봇",
-   "vol": 25,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "무선청소기브러쉬",
-   "vol": 25,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "코드리스청소기",
-   "vol": 25,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "에코벡스T20",
-   "vol": 25,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "1구토스트기",
-   "vol": 25,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "예쁜토스트기",
-   "vol": 25,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "가습기물멍",
-   "vol": 25,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "걸레로봇",
+   "kw": "KOY크림",
    "vol": 25,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "T20옴니",
-   "vol": 25,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "산업용기화식가습기",
-   "vol": 25,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "에코백스디봇T10옴니로봇청소기",
-   "vol": 25,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "에코벡스T10옴니",
-   "vol": 25,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "도어락렌탈",
-   "vol": 25,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "비스포크멀티쿠커",
-   "vol": 25,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "LG올인원로봇청소기",
-   "vol": 25,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "로보락청소기렌탈",
-   "vol": 25,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "침구청소기렌탈",
-   "vol": 25,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "코웨이공기청정기후기",
+   "kw": "고현정세럼",
    "vol": 25,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "제가습기",
-   "vol": 25,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "초소형공기청정기",
-   "vol": 25,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "로보락로봇청소기S8MAXVULTRA",
-   "vol": 25,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "렌탈청소기",
-   "vol": 25,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "매트리스청소기렌탈",
-   "vol": 25,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "청소기할인",
-   "vol": 25,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "화산가습제",
+   "kw": "코이클렌징",
    "vol": 25,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "듀스핀",
+   "kw": "코이플로우셀코드마스크패드",
+   "vol": 25,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "일일마스크팩",
+   "vol": 25,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "바르는콜라겐마스크팩",
+   "vol": 25,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "티르티르버블",
    "vol": 25,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "지멘스인덕션설치",
+   "kw": "알갱이베개",
    "vol": 25,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "큐레보프로",
+   "kw": "수입사료",
    "vol": 25,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "로보락공식",
+   "kw": "아투샘플",
+   "vol": 25,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "1개월강아지사료",
    "vol": 25,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "물걸레전용청소기",
+   "kw": "NOW강아지사료",
    "vol": 25,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "전기물걸레청소기",
+   "kw": "강아지새끼사료",
    "vol": 25,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "스윙물걸레청소포",
+   "kw": "애기강아지사료",
    "vol": 25,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "듀얼스핀",
-   "vol": 25,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "주식회사스윙",
+   "kw": "NZORIGIN프로폴리스",
    "vol": 25,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "린클렌탈",
-   "vol": 25,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "애견청소기",
+   "kw": "엔젯오리진비타민젤리",
    "vol": 25,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "자취로봇청소기",
+   "kw": "네추럴라이즈달맞이꽃종자유",
+   "vol": 25,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "네추럴라이즈비타민",
+   "vol": 25,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "네츄럴비타민",
+   "vol": 25,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "네추럴라이즈비타민D",
+   "vol": 25,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "아쿠아셀RTG오메가3",
+   "vol": 25,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "징코센시나",
+   "vol": 25,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "하이큐징코",
+   "vol": 25,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "뇌혈관에좋은약",
+   "vol": 25,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "상가정수기",
+   "vol": 25,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "캐나다종합비타민",
+   "vol": 25,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "프로폴리스정",
+   "vol": 25,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "매트리스코웨이",
+   "vol": 25,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "휴온스메리트C&D",
+   "vol": 25,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "어린이영양제구미",
+   "vol": 25,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "어린이용비타민C",
+   "vol": 25,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "유아젤리영양제",
+   "vol": 25,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "젤리멀티비타민",
+   "vol": 25,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "키즈젤리영양제",
+   "vol": 25,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "키즈면역젤리",
+   "vol": 25,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "초유칼슘",
+   "vol": 25,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "휴온스비타민C&D",
+   "vol": 25,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "슈퍼싱글매트리스렌탈",
+   "vol": 25,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "GUMMI",
+   "vol": 25,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "구미콜라겐",
+   "vol": 25,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "코웨이슈퍼싱글",
+   "vol": 25,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "BLUESPIRULINA",
+   "vol": 25,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "천연프로폴리스",
+   "vol": 25,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "코스트코레몬원액",
+   "vol": 25,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "레몬즙파는곳",
+   "vol": 25,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "어메니티수건",
+   "vol": 25,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "청정원세트",
+   "vol": 25,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "휘게데일리",
+   "vol": 25,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "쎄라덤썬크림",
+   "vol": 25,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "셀미닉",
+   "vol": 25,
+   "comp": "낮음",
+   "hint": true
+  },
+  {
+   "kw": "클린업더마",
+   "vol": 20,
+   "comp": "중간",
+   "hint": true
+  },
+  {
+   "kw": "앤라이즈",
+   "vol": 20,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "프로폴리스정제",
    "vol": 20,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "로봇청소기AI",
+   "kw": "웅진코웨이렌탈가격",
    "vol": 20,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "자취방가습기추천",
+   "kw": "헬스장정수기",
    "vol": 20,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "습도조절장치",
+   "kw": "어린이구미영양제",
    "vol": 20,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "최신청소기",
+   "kw": "공장정수기",
+   "vol": 20,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "베르더마",
+   "vol": 20,
+   "comp": "낮음",
+   "hint": true
+  },
+  {
+   "kw": "해외구매대행업체",
    "vol": 20,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "LG가습공청기",
+   "kw": "윷놀이제작",
    "vol": 20,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "습식공기청정기",
+   "kw": "사조참치세트",
    "vol": 20,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "AU9882WD",
+   "kw": "직구구매대행",
+   "vol": 20,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "LG생활건강세트",
    "vol": 20,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "향기나는샤워기",
+   "kw": "슬릭랩",
    "vol": 15,
-   "comp": "높음",
-   "hint": false
+   "comp": "중간",
+   "hint": true
   },
   {
-   "kw": "향기샤워필터",
-   "vol": 15,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "반려동물로봇청소기",
-   "vol": 15,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "자취방로봇청소기",
-   "vol": 15,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "조용한로봇청소기",
-   "vol": 15,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "문지방로봇청소기",
-   "vol": 15,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "1인가구로봇청소기",
-   "vol": 15,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "흡입력좋은로봇청소기",
-   "vol": 15,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "물걸레세척로봇청소기",
+   "kw": "CHERRYCOCO",
    "vol": 15,
    "comp": "낮음",
    "hint": false
   },
   {
-   "kw": "공부방가습기",
+   "kw": "피부케어유산균",
    "vol": 15,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "가습기할인",
+   "kw": "피부면역력유산균",
+   "vol": 15,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "알레르기유산균",
    "vol": 15,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "로봇청소기세일",
+   "kw": "달바할인",
    "vol": 15,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "완벽세척가습기",
+   "kw": "KOY선크림",
+   "vol": 15,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "코이립플럼퍼",
+   "vol": 15,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "코이마스크",
    "vol": 15,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "T30S",
+   "kw": "고현정스킨",
+   "vol": 15,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "코이화이트볼륨앰플",
    "vol": 15,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "가습기자연기화",
+   "kw": "메노킨마스크팩",
    "vol": 15,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "물걸레로봇청소기렌탈",
+   "kw": "산소버블팩",
    "vol": 15,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "듀얼클린제습공기청정기",
+   "kw": "뿌리는마스크",
    "vol": 15,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "VB-MH100",
+   "kw": "콜라겐버블세럼",
    "vol": 15,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "로봇자동청소기",
-   "vol": 15,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "조용한가습기추천",
-   "vol": 15,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "아이편한가습기타워",
-   "vol": 15,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "샤워기필터브랜드",
-   "vol": 15,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "아파트청소가격",
-   "vol": 15,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "미세먼지청소기",
-   "vol": 15,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "케어미스트",
-   "vol": 15,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "T30SPRO",
+   "kw": "티르티르물광마스크",
    "vol": 15,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "로봇청소기물걸레자동세척",
-   "vol": 15,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "랜턴가습기",
-   "vol": 15,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "사무용미니가습기",
+   "kw": "티르티르물광",
    "vol": 15,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "1구토스터기",
+   "kw": "닥터필로베개",
    "vol": 15,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "가성비토스트기",
+   "kw": "맞춤베게",
    "vol": 15,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "스테인리스토스트기",
-   "vol": 15,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "스팀미니오븐",
-   "vol": 15,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "토스트기오븐",
-   "vol": 15,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "에코벡스로봇청소기",
-   "vol": 15,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "청소기특가",
-   "vol": 15,
-   "comp": "낮음",
-   "hint": false
-  },
-  {
-   "kw": "대형핸드믹서",
-   "vol": 15,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "홈쇼핑블렌더",
-   "vol": 15,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "Q8MAXPLUS",
-   "vol": 15,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "아이닉대용량공기청정자연기화식가습기IAH01",
-   "vol": 15,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "미니오븐토스트",
+   "kw": "아투캣사료",
    "vol": 15,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "LG퓨리케어하이드로",
-   "vol": 15,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "디봇T10옴니",
-   "vol": 15,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "에코백스T30프로",
-   "vol": 15,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "옴니로봇청소기",
-   "vol": 15,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "가습기공기청정기렌탈",
-   "vol": 15,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "샤오미드리미로봇청소기",
+   "kw": "아투독사료",
    "vol": 15,
    "comp": "낮음",
    "hint": false
   },
   {
-   "kw": "녹제거필터",
+   "kw": "나우고양이",
    "vol": 15,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "대형가습기렌탈",
+   "kw": "도기맨슬리커",
    "vol": 15,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "안개분무시스템",
+   "kw": "강아지사료성분",
    "vol": 15,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "LG로보청소기",
+   "kw": "리노아랩",
    "vol": 15,
-   "comp": "높음",
-   "hint": false
+   "comp": "낮음",
+   "hint": true
   },
   {
-   "kw": "로보킹청소기",
-   "vol": 15,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "청소기세일",
-   "vol": 15,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "렌탈가습기",
+   "kw": "네츄럴라이즈꾸미",
    "vol": 15,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "디자인공기청정기",
+   "kw": "엔젯오리진징코",
    "vol": 15,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "산업용청소기렌탈",
+   "kw": "엔젯오리진초유",
+   "vol": 15,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "엔젯오리진초유파우더",
    "vol": 15,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "로봇청소기렌트",
+   "kw": "내추럴라이즈프로폴리스",
    "vol": 15,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "로봇청소기임대",
+   "kw": "네추럴라이즈비타민C",
    "vol": 15,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "로보락대여",
+   "kw": "네츄럴라이즈루테인",
    "vol": 15,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "바닥청소기렌탈",
+   "kw": "네추럴라이즈구미",
+   "vol": 15,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "내추럴라이즈감마리놀렌산",
+   "vol": 15,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "네츄럴라이즈감마리놀렌산",
    "vol": 15,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "상업용공기청정기",
-   "vol": 15,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "스팀100",
-   "vol": 15,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "사무용공기청정기",
-   "vol": 15,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "공기청정기렌탈구매",
+   "kw": "VITAFRESH",
    "vol": 15,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "15평공기청정기",
+   "kw": "엔젯오리진비타프레쉬비타민",
    "vol": 15,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "흡연공기청정기",
-   "vol": 15,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "업소공기청정기",
+   "kw": "다니엘헤니영양제",
    "vol": 15,
    "comp": "낮음",
    "hint": false
   },
   {
-   "kw": "제습가습공기청정기",
+   "kw": "머리에좋은약",
    "vol": 15,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "가습제습공기청정기",
+   "kw": "웅진전기렌지",
    "vol": 15,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "제습기공기청정기렌탈",
+   "kw": "코웨이대형정수기",
    "vol": 15,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "공기청정기리스",
+   "kw": "코웨이하이브리드",
    "vol": 15,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "공기청정가습기렌탈",
+   "kw": "허브캐나다",
    "vol": 15,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "광촉매공기청정기",
+   "kw": "웅진코웨이안마기렌탈",
    "vol": 15,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "샤오미대용량가습기",
+   "kw": "PROPOLIS3800",
    "vol": 15,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "학원공기청정기",
+   "kw": "고농축프로폴리스",
+   "vol": 15,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "안마의자페블",
    "vol": 15,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "S8맥스울트라",
+   "kw": "콤비타프로폴리스PFL30",
    "vol": 15,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "로보락S8MAXVULTRA물걸레",
+   "kw": "족욕기설치",
    "vol": 15,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "로보락S8맥스울트라",
+   "kw": "차전자피식이섬유종근당",
    "vol": 15,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "공기청정기가습기렌탈",
+   "kw": "코웨이이온수기",
    "vol": 15,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "제습기단기렌탈",
+   "kw": "호주산영양제",
+   "vol": 15,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "어린이구미",
    "vol": 15,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "LG전자물걸레청소기",
+   "kw": "GNC멀티비타민구미",
    "vol": 15,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "천연정화석",
+   "kw": "유아젤리비타민",
+   "vol": 15,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "코웨이원바디매트리스",
+   "vol": 15,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "웅진코웨이대여",
+   "vol": 15,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "어린이츄어블",
+   "vol": 15,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "코웨이사무실정수기",
+   "vol": 15,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "식당공기청정기",
+   "vol": 15,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "웅진코웨이멤버십",
+   "vol": 15,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "기억력비타민",
+   "vol": 15,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "포스파티딜세린식약처",
+   "vol": 15,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "키즈아연젤리",
+   "vol": 15,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "스피놀라",
+   "vol": 15,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "웅진코웨이전기레인지",
    "vol": 15,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "소형청소기무선",
+   "kw": "매트리스렌탈가격",
+   "vol": 15,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "레몬수원액",
+   "vol": 15,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "건강한내일",
    "vol": 15,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "고양이청소",
-   "vol": 15,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "로보락공홈",
+   "kw": "그린몰B2B",
    "vol": 15,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "화산석가습",
+   "kw": "윷놀이굿즈",
    "vol": 15,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "무선듀얼물걸레진공청소기",
+   "kw": "에가든파우치",
    "vol": 15,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "스윙물걸레",
+   "kw": "에가든여권",
    "vol": 15,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "파워스윙청소기",
-   "vol": 15,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "로엘청소기",
-   "vol": 15,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "공업용청소기렌탈",
-   "vol": 15,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "스윙무선청소기",
-   "vol": 15,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "아토피샤워필터",
-   "vol": 15,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "전기레인지설치",
+   "kw": "에가든동전지갑",
    "vol": 15,
    "comp": "낮음",
    "hint": false
   },
   {
-   "kw": "JONR무선물걸레청소기",
+   "kw": "에가든여행지갑",
    "vol": 15,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "나르왈프레오X울트라",
-   "vol": 15,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "바베큐그릴브랜드",
+   "kw": "동원참치선물셋트",
    "vol": 15,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "샤크청소기렌탈",
+   "kw": "아비노선물세트",
+   "vol": 15,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "종이L홀더",
+   "vol": 15,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "AIRQUEEN",
+   "vol": 15,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "카이노스바이오케미칼",
+   "vol": 15,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "나마네펫",
+   "vol": 15,
+   "comp": "낮음",
+   "hint": true
+  },
+  {
+   "kw": "울트라본드",
    "vol": 15,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "AS9272WD",
-   "vol": 15,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "미니가습기제작",
+   "kw": "철벽녀",
    "vol": 10,
-   "comp": "높음",
-   "hint": false
+   "comp": "낮음",
+   "hint": true
   },
   {
-   "kw": "가성비물걸레로봇청소기",
+   "kw": "번민공주",
    "vol": 10,
-   "comp": "높음",
-   "hint": false
+   "comp": "낮음",
+   "hint": true
   },
   {
-   "kw": "올인원로봇청소기추천",
-   "vol": 10,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "청소로봇렌탈",
-   "vol": 10,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "RO971",
-   "vol": 10,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "롯봇청소기",
+   "kw": "디피어퍼퓸핸드크림",
    "vol": 10,
    "comp": "낮음",
    "hint": false
   },
   {
-   "kw": "물걸레청소기렌탈",
+   "kw": "코이솔리드마이크로파우더워시",
    "vol": 10,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "자연기화식공기청정기",
-   "vol": 10,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "미스트프로",
-   "vol": 10,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "자동습도조절장치",
-   "vol": 10,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "콘데어가습기",
-   "vol": 10,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "1인가구청소기추천",
-   "vol": 10,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "청소기로봇청소기",
-   "vol": 10,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "물걸래청소기",
-   "vol": 10,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "물걸레로봇청소기자동세척",
-   "vol": 10,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "보스가습기",
-   "vol": 10,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "에코백스T30S프로",
+   "kw": "달바브랜드스토어",
    "vol": 10,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "T30S프로",
+   "kw": "달바1+1",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "솔리드마이크로파우더워시",
+   "vol": 10,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "코이셀코드",
+   "vol": 10,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "KOY하이라이터",
+   "vol": 10,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "코이톤업세럼",
+   "vol": 10,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "코이플로우리프팅아이세럼",
+   "vol": 10,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "코이플로우인텐시브크림",
+   "vol": 10,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "코이단백질크림앰플",
+   "vol": 10,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "실크추출물",
+   "vol": 10,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "녹는마스크",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "포른",
+   "vol": 10,
+   "comp": "낮음",
+   "hint": true
+  },
+  {
+   "kw": "태극제약선크림",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "닥터필로DNA",
    "vol": 10,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "1구토스터",
-   "vol": 10,
-   "comp": "낮음",
-   "hint": false
-  },
-  {
-   "kw": "X2OMNI",
-   "vol": 10,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "물청소로봇",
-   "vol": 10,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "LG대형공기청정기",
-   "vol": 10,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "ECOVACST20",
-   "vol": 10,
-   "comp": "낮음",
-   "hint": false
-  },
-  {
-   "kw": "T20로봇청소기",
-   "vol": 10,
-   "comp": "낮음",
-   "hint": false
-  },
-  {
-   "kw": "X1옴니",
-   "vol": 10,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "X1터보",
-   "vol": 10,
-   "comp": "낮음",
-   "hint": false
-  },
-  {
-   "kw": "에코백스T10터보",
+   "kw": "씨가드스토어",
    "vol": 10,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "에코백스X2콤보",
-   "vol": 10,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "에코백스홈쇼핑",
-   "vol": 10,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "에코벡스T30옴니",
+   "kw": "아투쉘피쉬",
    "vol": 10,
    "comp": "낮음",
    "hint": false
   },
   {
-   "kw": "무선청소기특가",
+   "kw": "고양이나우",
    "vol": 10,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "무선청소기할인",
+   "kw": "고양이나우시니어",
+   "vol": 10,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "나우캣키튼",
    "vol": 10,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "HY703RWAAM",
+   "kw": "에브리데이즈리셋콤부차",
    "vol": 10,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "진공청소기렌탈",
+   "kw": "엔젯오리진슈퍼스트렝스밀크씨슬",
+   "vol": 10,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "엔젯오리진오메가",
    "vol": 10,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "HY703RWAAM.AKORR",
+   "kw": "엔젯오리진초록홍합",
    "vol": 10,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "코드제로렌탈",
+   "kw": "엔젯오리진크릴오일",
+   "vol": 10,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "내추럴라이즈차전자피",
+   "vol": 10,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "네추럴라이즈밀크씨슬",
+   "vol": 10,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "네추럴라이즈비타민E",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "네추럴라이즈알티지오메가31000골드",
    "vol": 10,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "공기살균정화기",
-   "vol": 10,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "공기청정기팬",
-   "vol": 10,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "유아가전",
-   "vol": 10,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "공기청정기제습기렌탈",
-   "vol": 10,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "LG무선청소기렌탈",
-   "vol": 10,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "로보락S8렌탈",
+   "kw": "네추럴라이즈애사비",
    "vol": 10,
    "comp": "낮음",
    "hint": false
   },
   {
-   "kw": "청정제습기",
+   "kw": "네추럴라이즈오메가",
    "vol": 10,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "공기청정기렌탈비",
+   "kw": "네추럴라이즈콘드로이친",
    "vol": 10,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "로보락S8MAXVULTRA렌탈",
-   "vol": 10,
-   "comp": "낮음",
-   "hint": false
-  },
-  {
-   "kw": "퓨리케어펫플러스",
+   "kw": "네추럴라이즈프리미엄맥주효모비오틴",
    "vol": 10,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "식기건조기설치",
+   "kw": "네추럴라이즈달맞이꽃",
    "vol": 10,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "차이슨물걸레",
+   "kw": "네추럴라이즈더퍼펙트",
    "vol": 10,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "가습기임대",
-   "vol": 10,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "B95AWB",
-   "vol": 10,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "R585HKA",
-   "vol": 10,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "S8MAXVULTRA걸레",
-   "vol": 10,
-   "comp": "낮음",
-   "hint": false
-  },
-  {
-   "kw": "S8MAXVULTRA로봇청소기",
-   "vol": 10,
-   "comp": "낮음",
-   "hint": false
-  },
-  {
-   "kw": "S8MAXVULTRA직배수",
-   "vol": 10,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "로보락S8MAXULTRA직배수",
-   "vol": 10,
-   "comp": "낮음",
-   "hint": false
-  },
-  {
-   "kw": "로보락S8MAXVULTRA가격",
-   "vol": 10,
-   "comp": "낮음",
-   "hint": false
-  },
-  {
-   "kw": "엘지올인원로봇청소기",
-   "vol": 10,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "엘지제습기공기청정기",
-   "vol": 10,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "AX98W-MOW",
-   "vol": 10,
-   "comp": "낮음",
-   "hint": false
-  },
-  {
-   "kw": "강아지털로봇청소기",
-   "vol": 10,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "화산재가습기",
+   "kw": "비타후레쉬",
    "vol": 10,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "아에게인덕션설치",
-   "vol": 10,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "로보락구매",
-   "vol": 10,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "로보락리뷰",
+   "kw": "다니엘헤니비타민",
    "vol": 10,
    "comp": "낮음",
    "hint": false
   },
   {
-   "kw": "AJ040MB1PBC1",
-   "vol": 10,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "SWING청소기",
-   "vol": 10,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "아현전자",
+   "kw": "하이큐포스파티딜세린징코1200",
    "vol": 10,
    "comp": "낮음",
    "hint": false
   },
   {
-   "kw": "LG코드제로렌탈",
+   "kw": "아임비타비타민구미젤리",
    "vol": 10,
    "comp": "낮음",
    "hint": false
   },
   {
-   "kw": "그릴브랜드",
+   "kw": "센터코웨이몰",
+   "vol": 10,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "전기렌지렌탈",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "코웨이스파클링",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "헬스장정수기렌탈",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "코웨이렌탈지원",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "독일비타민직구",
+   "vol": 10,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "BB16",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "코웨이페블렌탈",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "나노직수미니정수기",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "페블체어렌탈",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "종근당쾌변",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "코웨이직수냉온정수기",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "코웨이얼음정수기2",
+   "vol": 10,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "코웨이페블안마의자",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "가게정수기렌탈",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "젤리건강기능식품",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "포스타디딜세린분말",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "녹물제거연수기",
+   "vol": 10,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "병원정수기렌탈",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "공장정수기렌탈",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "GNC구미",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "코웨이페블체어렌탈",
    "vol": 10,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "AX9874WE",
+   "kw": "정수기렌탈신청",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "건강기능식품구미",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "뇌혈관청소부",
    "vol": 10,
    "comp": "낮음",
    "hint": false
   },
   {
-   "kw": "Q레보프로",
+   "kw": "사무실정수기임대",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "정수기렌털",
    "vol": 10,
    "comp": "낮음",
    "hint": false
   },
   {
-   "kw": "로보락QREVOPRO후기",
+   "kw": "비타민필름",
+   "vol": 10,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "엘지정수지",
    "vol": 10,
    "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "포스파티딜세린건강기능식품",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "영양제간식",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "정수기비데공기청정기렌탈",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "클로렐라스피루리나",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "쿨로랄",
+   "vol": 10,
+   "comp": "낮음",
+   "hint": true
+  },
+  {
+   "kw": "키토세라",
+   "vol": 10,
+   "comp": "중간",
+   "hint": true
+  },
+  {
+   "kw": "프휘쿨톤팩",
+   "vol": 10,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "네이처그랜드몰",
+   "vol": 10,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "네이처그랜드이너포에버",
+   "vol": 10,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "레몬즙1000ML",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "솔리몬레몬수",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "웰니스B2B",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "윷놀이주문제작",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "윷놀이세트제작",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "사조안심특선",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "택배칼제작",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "에가든트래블월렛",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "에가든여권케이스",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "에가든리버티",
+   "vol": 10,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "에가든트레블러",
+   "vol": 10,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "에가든애플워치스트랩",
+   "vol": 10,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "커터칼제작",
+   "vol": 10,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "동원캔67호",
+   "vol": 10,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "안심특선SA호",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "안심특선",
+   "vol": 10,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "사조선물셋트",
+   "vol": 10,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "사조안심특선SA호",
+   "vol": 10,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "사조대림안심특선",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "동원참치도매",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "사조대림선물세트",
+   "vol": 10,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "사조안심세트",
+   "vol": 10,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "해표추석선물세트",
+   "vol": 10,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "사조명절선물세트",
+   "vol": 10,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "사조해표안심특선",
+   "vol": 10,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "친환경커피컵",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "사조해표선물세트",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "애경선물셋트",
+   "vol": 10,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "사조해표안심특선22호",
+   "vol": 10,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "휘게매장",
+   "vol": 10,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "웰더마콜라겐팩",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "주식회사호코스",
+   "vol": 10,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "레이어쉴드",
+   "vol": 10,
+   "comp": "중간",
+   "hint": true
+  },
+  {
+   "kw": "브리지테일입욕제",
+   "vol": 10,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "온다다시트리트먼트",
+   "vol": 10,
+   "comp": "중간",
    "hint": false
   }
  ]
