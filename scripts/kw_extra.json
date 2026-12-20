@@ -1,7211 +1,1170 @@
 {
- "updated": "2026-12-20 16:16",
+ "updated": "2026-12-20 18:54",
  "hints": [
-  "고양이정수기",
-  "강아지자동급식기",
-  "족욕기",
-  "캠핑난로",
-  "안마기"
+  "토븐",
+  "리리엘",
+  "셀미닉",
+  "카르페디엠",
+  "가꾸기",
+  "데스텀",
+  "크리스탈렉스",
+  "럭셔리발란스",
+  "스내피캣",
+  "UH홈데코",
+  "베이비드래곤",
+  "슬릭랩",
+  "디슬로우",
+  "철벽녀",
+  "디그램",
+  "르꽁뚜아르뒤뱅",
+  "펠체아주라",
+  "리놀라",
+  "수피오다",
+  "르버브",
+  "디피어",
+  "폴라리추얼",
+  "훈즈",
+  "리네에르",
+  "아나보다",
+  "쌍계명차",
+  "덴탈싹싹",
+  "바이옴",
+  "엑스트라샷",
+  "포우퀘스트"
  ],
  "rows": [
   {
-   "kw": "마사지",
-   "vol": 136400,
+   "kw": "핫핑",
+   "vol": 95400,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "안마의자",
-   "vol": 81100,
+   "kw": "다바걸",
+   "vol": 76800,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "괄사",
-   "vol": 47820,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "에어텐트",
-   "vol": 35940,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "전기난로",
-   "vol": 35500,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "화목난로",
-   "vol": 34710,
+   "kw": "리리앤코",
+   "vol": 73300,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "히터",
-   "vol": 33110,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "오방난로",
-   "vol": 30910,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "캠핑의자",
-   "vol": 29160,
+   "kw": "로미스토리",
+   "vol": 66800,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "세라젬안마의자",
-   "vol": 27600,
+   "kw": "경주펜션",
+   "vol": 25820,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "족욕기",
-   "vol": 23070,
-   "comp": "중간",
-   "hint": true
-  },
-  {
-   "kw": "종아리마사지기",
-   "vol": 21680,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "마사지건",
-   "vol": 21030,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "발마사지기",
-   "vol": 20660,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "캠핑용품",
-   "vol": 20590,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "캠핑테이블",
-   "vol": 19780,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "코지마안마의자",
-   "vol": 18550,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "난로",
-   "vol": 18190,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "목마사지기",
-   "vol": 18010,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "어깨마사지기",
-   "vol": 16760,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "다리마사지기",
-   "vol": 15720,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "티셔츠",
-   "vol": 15590,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "마사지기",
-   "vol": 14410,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "안마기",
-   "vol": 14270,
+   "kw": "카르페디엠",
+   "vol": 19930,
    "comp": "높음",
    "hint": true
   },
   {
-   "kw": "가스버너",
-   "vol": 13730,
+   "kw": "조이유",
+   "vol": 11300,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "원터치텐트",
-   "vol": 13650,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "캠핑화로대",
-   "vol": 12520,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "등유난로",
-   "vol": 12250,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "가정용전기난로",
-   "vol": 11410,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "파세코난로",
-   "vol": 11400,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "허리아플때운동",
-   "vol": 11220,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "욕실히터",
-   "vol": 11150,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "괄사마사지",
-   "vol": 10270,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "화로대",
-   "vol": 10060,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "보석함",
-   "vol": 9820,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "괄사마사지기",
-   "vol": 9740,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "브람스안마의자",
-   "vol": 9710,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "허리마사지기",
-   "vol": 9530,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "캠핑화목난로",
-   "vol": 9440,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "벽난로",
-   "vol": 9160,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "캠핑난로",
-   "vol": 8850,
-   "comp": "중간",
-   "hint": true
-  },
-  {
-   "kw": "강아지밥그릇",
-   "vol": 8680,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "목어깨마사지기",
-   "vol": 8600,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "승모근",
-   "vol": 8490,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "캠핑매트",
-   "vol": 8440,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "안마",
-   "vol": 8080,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "온열기",
-   "vol": 7690,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "두피괄사",
-   "vol": 7540,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "석유난로",
-   "vol": 7460,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "캠핑버너",
-   "vol": 7360,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "전기스토브",
-   "vol": 7230,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "캠핑장작",
-   "vol": 6990,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "맛사지",
-   "vol": 6840,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "섬유근육통",
-   "vol": 6710,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "고양이자동급식기",
-   "vol": 6670,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "가스난로",
-   "vol": 6540,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "캠핑용품점",
-   "vol": 6310,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "승모근마사지기",
-   "vol": 6210,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "산후마사지",
-   "vol": 6200,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "안마침대",
-   "vol": 6060,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "경락마사지",
-   "vol": 6050,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "INHERENT",
-   "vol": 5950,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "자동급식기",
-   "vol": 5850,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "신일라디에이터",
-   "vol": 5850,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "고양이정수기",
-   "vol": 5750,
-   "comp": "중간",
-   "hint": true
-  },
-  {
-   "kw": "캠핑용히터",
-   "vol": 5710,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "캠핑용히터추천",
-   "vol": 5560,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "목안마기",
-   "vol": 5520,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "캠핑텐트",
-   "vol": 5360,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "강아지자동급식기",
-   "vol": 5300,
+   "kw": "쌍계명차",
+   "vol": 10410,
    "comp": "높음",
    "hint": true
   },
   {
-   "kw": "LPG가스통",
-   "vol": 5040,
+   "kw": "마이더스비",
+   "vol": 9950,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "누하스안마의자",
-   "vol": 4880,
+   "kw": "비이심플",
+   "vol": 9630,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "돈풍기",
-   "vol": 4810,
+   "kw": "프로스트제이",
+   "vol": 8880,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "림프순환마사지",
-   "vol": 4800,
+   "kw": "디바걸",
+   "vol": 6300,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "바디괄사",
-   "vol": 4460,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "얼굴괄사",
-   "vol": 4460,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "미니마사지건",
-   "vol": 4250,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "승모근없애기",
-   "vol": 4160,
+   "kw": "헤이즐모드",
+   "vol": 6190,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "펠릿난로",
-   "vol": 4010,
+   "kw": "프롬데이원",
+   "vol": 5290,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "오리털침낭",
-   "vol": 3960,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "고양이밥그릇",
-   "vol": 3920,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "파나소닉안마의자",
-   "vol": 3840,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "산전마사지",
-   "vol": 3840,
+   "kw": "호주시드니",
+   "vol": 4380,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "사무실난로",
-   "vol": 3700,
+   "kw": "피부유산균",
+   "vol": 4300,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "고양이물그릇",
-   "vol": 3530,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "캠핑용버너",
-   "vol": 3500,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "불멍화로대",
-   "vol": 3460,
+   "kw": "트리니티CC",
+   "vol": 3480,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "족욕효능",
-   "vol": 3460,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "화목난로장작",
-   "vol": 3330,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "도자기괄사",
-   "vol": 3220,
+   "kw": "기장더무빙카라반",
+   "vol": 2680,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "등마사지기",
-   "vol": 3170,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "캠핑온풍기",
-   "vol": 3160,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "화롯대",
-   "vol": 3110,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "목마사지",
-   "vol": 3080,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "강아지물그릇",
-   "vol": 3040,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "원적외선히터",
-   "vol": 2900,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "전신마사지",
-   "vol": 2840,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "얼굴경락마사지",
-   "vol": 2730,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "승모근마사지",
-   "vol": 2730,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "가정용난로",
-   "vol": 2670,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "제스파안마의자",
-   "vol": 2650,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "연탄난로",
-   "vol": 2630,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "종아리마사지",
-   "vol": 2620,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "가스히터",
-   "vol": 2600,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "진동안마기",
-   "vol": 2600,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "자동급수기",
-   "vol": 2560,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "어깨안마기",
-   "vol": 2550,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "캠핑등유난로",
-   "vol": 2550,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "복부마사지기",
-   "vol": 2540,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "전기벽난로",
-   "vol": 2510,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "캠핑냉장고",
-   "vol": 2470,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "미니전기히터",
-   "vol": 2460,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "강아지식기",
-   "vol": 2380,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "신일큐브히터",
-   "vol": 2330,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "어깨마사지",
+   "kw": "피부영양제",
    "vol": 2320,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "주물화목난로",
-   "vol": 2250,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "안마기추천",
-   "vol": 2250,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "소형가전",
-   "vol": 2100,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "캠핑히터",
-   "vol": 2070,
+   "kw": "피부면역유산균",
+   "vol": 2090,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "임산부마사지",
-   "vol": 2050,
-   "comp": "높음",
+   "kw": "제노니아",
+   "vol": 1630,
+   "comp": "낮음",
    "hint": false
   },
   {
-   "kw": "세라믹괄사",
-   "vol": 2020,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "안마의자추천",
-   "vol": 2010,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "캠핑체어",
-   "vol": 2000,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "미니화목난로",
-   "vol": 1990,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "안마매트",
-   "vol": 1940,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "마사지기계",
-   "vol": 1930,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "쪼갬목",
-   "vol": 1910,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "전동마사지건",
-   "vol": 1900,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "무선마사지건",
-   "vol": 1880,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "마사지베드",
-   "vol": 1870,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "파워플레이트",
-   "vol": 1860,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "야외난로",
-   "vol": 1850,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "곱창난로",
-   "vol": 1810,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "차박용품",
-   "vol": 1800,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "족욕통",
-   "vol": 1790,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "리쏘안마의자",
-   "vol": 1760,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "습식족욕기",
-   "vol": 1750,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "초음파마사지기",
-   "vol": 1750,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "저전력히터",
-   "vol": 1750,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "마사지침대",
-   "vol": 1730,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "석영관히터",
-   "vol": 1730,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "무선히터",
-   "vol": 1710,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "고양이급수기",
-   "vol": 1700,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "대성라디에이터",
-   "vol": 1690,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "휴대용안마기",
-   "vol": 1680,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "근막마사지기",
-   "vol": 1660,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "종아리알빼는법",
-   "vol": 1660,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "기름난로",
-   "vol": 1640,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "고양이식기",
+   "kw": "몰디브리조트",
    "vol": 1620,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "빙하기",
+   "vol": 1500,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "등마사지",
-   "vol": 1620,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "강아지정수기",
-   "vol": 1610,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "목어깨통증",
-   "vol": 1600,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "발지압기",
-   "vol": 1580,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "캠핑전기난로",
-   "vol": 1570,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "미니안마기",
-   "vol": 1540,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "팔마사지기",
-   "vol": 1540,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "가정용화목난로",
-   "vol": 1490,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "휴대용마사지건",
-   "vol": 1490,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "전동안마기",
-   "vol": 1480,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "마사지의자",
-   "vol": 1460,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "안마기렌탈",
-   "vol": 1460,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "캠핑가스난로",
-   "vol": 1440,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "전신안마매트",
+   "kw": "펠체아주라",
    "vol": 1430,
    "comp": "중간",
-   "hint": false
+   "hint": true
   },
   {
-   "kw": "어깨결림",
-   "vol": 1430,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "고양이자동급수기",
-   "vol": 1420,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "김수자마사지기",
-   "vol": 1400,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "무선안마기",
-   "vol": 1390,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "어깨목마사지기",
-   "vol": 1390,
+   "kw": "대구호텔드포레",
+   "vol": 1370,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "캠핑용화목난로",
-   "vol": 1360,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "목어깨안마기",
-   "vol": 1330,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "휴대용목마사지기",
-   "vol": 1330,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "허리안마기",
-   "vol": 1330,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "세라젬안마의자렌탈",
-   "vol": 1320,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "전신마사지기",
-   "vol": 1320,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "가정용족욕기",
-   "vol": 1310,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "뮤잉운동",
-   "vol": 1300,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "안마의자브랜드",
-   "vol": 1280,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "강아지물통",
-   "vol": 1270,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "강아지급수기",
-   "vol": 1270,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "발족욕기",
-   "vol": 1270,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "주물난로",
-   "vol": 1270,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "캠핑장비",
-   "vol": 1270,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "맛사지기",
-   "vol": 1260,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "캠핑용난로",
+   "kw": "열망",
    "vol": 1240,
-   "comp": "높음",
+   "comp": "낮음",
    "hint": false
   },
   {
-   "kw": "나무난로",
+   "kw": "케로로파이터",
    "vol": 1210,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "미니화로대",
-   "vol": 1190,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "가정용안마기",
-   "vol": 1180,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "마사지괄사",
-   "vol": 1160,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "온열안마기",
-   "vol": 1150,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "실내난로",
-   "vol": 1130,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "업소용난로",
-   "vol": 1130,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "강아지자동급수기",
-   "vol": 1120,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "목어깨마사지",
-   "vol": 1120,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "미니족욕기",
-   "vol": 1110,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "세라믹급수기",
-   "vol": 1110,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "미니안마의자",
-   "vol": 1100,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "안마의자가격",
-   "vol": 1090,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "높이조절밥그릇",
-   "vol": 1090,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "허리마사지",
-   "vol": 1090,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "캠핑용온풍기",
-   "vol": 1080,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "핸드안마기",
-   "vol": 1080,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "마사지건추천",
-   "vol": 1060,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "마사지매트",
-   "vol": 1060,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "MASSAGEGUN",
-   "vol": 1050,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "MASSAGECHAIR",
-   "vol": 1050,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "페이스괄사",
-   "vol": 1050,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "삿갓난로",
-   "vol": 1050,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "페치카",
-   "vol": 1050,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "등안마기",
-   "vol": 1040,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "원적외선튜브히터",
-   "vol": 1040,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "소형난로",
+   "kw": "쌍계차",
    "vol": 1020,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "휴대용히터",
-   "vol": 1010,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "배마사지기",
+   "kw": "바이옴",
    "vol": 990,
    "comp": "높음",
-   "hint": false
+   "hint": true
   },
   {
-   "kw": "온열어깨안마기",
-   "vol": 985,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "장작난로",
-   "vol": 980,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "캠핑전기히터",
-   "vol": 970,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "안마의자가성비",
-   "vol": 970,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "안마의자매트",
-   "vol": 970,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "실내화목난로",
-   "vol": 960,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "안마베드",
-   "vol": 930,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "접이식족욕기",
-   "vol": 930,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "미니벽난로",
-   "vol": 930,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "거실난로",
-   "vol": 930,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "캠핑용장작",
-   "vol": 920,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "캠핑용의자",
-   "vol": 910,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "PPK",
-   "vol": 910,
-   "comp": "낮음",
-   "hint": false
-  },
-  {
-   "kw": "숯불화로대",
-   "vol": 890,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "고양이슬로우식기",
-   "vol": 880,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "맛사지볼",
-   "vol": 880,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "하트괄사",
-   "vol": 870,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "대형난로",
-   "vol": 870,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "강아지사료통",
-   "vol": 860,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "가정용펠렛난로",
-   "vol": 860,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "진동마사지기",
-   "vol": 850,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "공장난로",
-   "vol": 850,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "LPG난로",
-   "vol": 850,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "인히어런트",
-   "vol": 840,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "족욕기추천",
-   "vol": 840,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "코지마안마의자렌탈",
-   "vol": 840,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "강아지식탁",
-   "vol": 830,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "의자안마기",
-   "vol": 830,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "승모근뭉침",
-   "vol": 830,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "종아리마사지롤러",
-   "vol": 820,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "종아리괄사",
-   "vol": 810,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "유니맥스온풍기",
-   "vol": 810,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "복부마사지",
-   "vol": 800,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "튜브히터",
-   "vol": 800,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "히터기",
+   "kw": "가꾸기",
    "vol": 790,
-   "comp": "중간",
-   "hint": false
+   "comp": "낮음",
+   "hint": true
   },
   {
-   "kw": "전신안마기",
-   "vol": 780,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "배마사지",
-   "vol": 770,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "족탕기",
-   "vol": 760,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "사무실라디에이터",
-   "vol": 760,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "차박히터",
-   "vol": 740,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "김수자",
-   "vol": 740,
+   "kw": "애태우다",
+   "vol": 750,
    "comp": "낮음",
    "hint": false
   },
   {
-   "kw": "등유히터",
-   "vol": 740,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "난방용품",
-   "vol": 740,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "스타리온난로",
-   "vol": 740,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "맛사지건",
-   "vol": 730,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "발안마기",
-   "vol": 730,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "전기히터전기세",
-   "vol": 730,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "강아지간식통",
-   "vol": 720,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "캠핑미니난로",
+   "kw": "시드니메리톤스위트",
    "vol": 710,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "에어렉스히터",
+   "kw": "유선형",
    "vol": 710,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "소형라디에이터",
-   "vol": 710,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "고양이음수대",
-   "vol": 700,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "캠핑난로추천",
-   "vol": 700,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "목괄사",
-   "vol": 700,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "명함거치대",
-   "vol": 700,
+   "kw": "통영비클래시",
+   "vol": 660,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "고양이급식기",
-   "vol": 690,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "고양이그릇",
-   "vol": 690,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "어깨근육통증",
-   "vol": 690,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "고양이수반",
-   "vol": 680,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "침대안마기",
-   "vol": 680,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "미니마사지기",
-   "vol": 680,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "스팀족욕기",
-   "vol": 670,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "업소용히터",
-   "vol": 670,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "괄사오일",
+   "kw": "리치몬드호텔",
    "vol": 660,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "스트레칭매트",
-   "vol": 650,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "실내히터",
+   "kw": "CHICLINE",
    "vol": 650,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "누하스뉴클래식",
-   "vol": 650,
+   "kw": "여드름유산균",
+   "vol": 640,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "산업용난로",
-   "vol": 650,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "급수기",
+   "kw": "사바세계",
    "vol": 630,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "림프마사지기",
-   "vol": 630,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "임산부다리마사지기",
-   "vol": 630,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "5방난로",
-   "vol": 630,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "장윤정안마의자",
-   "vol": 630,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "로타리난로",
-   "vol": 630,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "캠핑식기",
-   "vol": 620,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "나무벽난로",
-   "vol": 620,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "의자형안마기",
-   "vol": 620,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "방짜유기괄사",
-   "vol": 620,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "캠핑용전기히터",
-   "vol": 610,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "화덕만들기",
-   "vol": 610,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "캠핑난로대여",
-   "vol": 600,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "전신마사지기계",
-   "vol": 600,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "캠핑라디에이터",
-   "vol": 600,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "온열마사지기",
-   "vol": 590,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "캠핑용가스난로",
-   "vol": 590,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "소형안마의자",
-   "vol": 590,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "전신운동",
-   "vol": 580,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "ZESPA",
-   "vol": 580,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "고양이물",
+   "kw": "아임마리",
    "vol": 560,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "파이어우드화목난로",
-   "vol": 560,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "고양이식탁",
-   "vol": 560,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "대형견밥그릇",
-   "vol": 550,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "종아리안마기",
-   "vol": 550,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "홈쇼핑안마기",
-   "vol": 540,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "족욕기가격비교",
-   "vol": 530,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "사료통",
-   "vol": 530,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "우드스토브",
-   "vol": 530,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "골반마사지기",
-   "vol": 520,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "어깨등마사지기",
-   "vol": 520,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "석유히터",
-   "vol": 520,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "리틀팩토리",
-   "vol": 510,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "캐디용품",
-   "vol": 510,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "오씸안마의자",
-   "vol": 510,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "강아지물",
-   "vol": 500,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "안마기브랜드",
-   "vol": 500,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "강아지정수기추천",
-   "vol": 500,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "강아지그릇",
-   "vol": 500,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "리클라이너안마의자",
-   "vol": 500,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "장마사지",
-   "vol": 500,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "마사지기기",
-   "vol": 490,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "지압기",
-   "vol": 490,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "겨울난로",
-   "vol": 490,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "소형화목난로",
-   "vol": 490,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "업소용전기난로",
-   "vol": 490,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "강아지밥그릇물그릇",
-   "vol": 480,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "목맛사지기",
-   "vol": 480,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "목결림",
-   "vol": 480,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "요기펫물그릇",
-   "vol": 470,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "진동마사지건",
-   "vol": 470,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "강아지밥그릇높이",
-   "vol": 470,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "소형안마기",
-   "vol": 470,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "괄사기",
-   "vol": 470,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "팰릿난로",
-   "vol": 460,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "핸드마사지기",
-   "vol": 460,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "강아지음수량늘리기",
-   "vol": 460,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "브릿지독식기",
-   "vol": 450,
    "comp": "낮음",
    "hint": false
   },
   {
-   "kw": "어깨괄사",
+   "kw": "토븐",
+   "vol": 530,
+   "comp": "낮음",
+   "hint": true
+  },
+  {
+   "kw": "부평헤링턴플레이스",
+   "vol": 530,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "호주호텔",
    "vol": 450,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "임산부다리저림",
-   "vol": 450,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "국산라디에이터",
-   "vol": 450,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "저전력난로",
-   "vol": 440,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "강아지급식기",
-   "vol": 430,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "전동마사지기",
-   "vol": 430,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "견갑골마사지",
-   "vol": 430,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "팔안마기",
-   "vol": 430,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "강아지실리콘식기",
-   "vol": 430,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "강아지식기받침대",
-   "vol": 430,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "강아지물병",
-   "vol": 430,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "카본난로",
-   "vol": 430,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "마사지체어",
-   "vol": 420,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "무연통펠렛난로",
-   "vol": 420,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "등유온풍기",
-   "vol": 420,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "야외히터",
-   "vol": 420,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "나무장작",
-   "vol": 400,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "공장히터",
-   "vol": 400,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "마사지도구",
+   "kw": "장용성유산균",
    "vol": 390,
-   "comp": "높음",
+   "comp": "중간",
    "hint": false
   },
   {
-   "kw": "강아지높이조절식기",
+   "kw": "디피어",
    "vol": 390,
-   "comp": "높음",
-   "hint": false
+   "comp": "중간",
+   "hint": true
   },
   {
-   "kw": "사료자동급식기",
+   "kw": "더팟시드니",
    "vol": 380,
-   "comp": "높음",
+   "comp": "중간",
    "hint": false
   },
   {
-   "kw": "누워서하는안마기",
+   "kw": "포우퀘스트",
    "vol": 380,
-   "comp": "높음",
+   "comp": "중간",
+   "hint": true
+  },
+  {
+   "kw": "DHEM",
+   "vol": 365,
+   "comp": "중간",
    "hint": false
   },
   {
-   "kw": "지압마사지",
-   "vol": 380,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "부탄난로",
-   "vol": 380,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "고양이밥그릇높이",
-   "vol": 380,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "안마의자비교",
-   "vol": 380,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "대형히터",
-   "vol": 380,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "고양이자동급식기추천",
-   "vol": 370,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "안마의자대여",
-   "vol": 370,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "야외용난로",
-   "vol": 370,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "야외화목난로",
-   "vol": 370,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "저주파안마기",
-   "vol": 360,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "두타베드",
-   "vol": 360,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "김수자안마기",
+   "kw": "시드니송호텔",
    "vol": 350,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "안마의자순위",
-   "vol": 350,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "휴대용마사지기",
-   "vol": 350,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "챔피온안마기",
+   "kw": "르꽁뚜아르뒤뱅",
    "vol": 350,
    "comp": "중간",
-   "hint": false
+   "hint": true
   },
   {
-   "kw": "안마매트추천",
-   "vol": 350,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "파워플레이트운동",
-   "vol": 340,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "캠핑용전기난로",
-   "vol": 340,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "로봇물고기",
-   "vol": 340,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "사료보관통",
-   "vol": 340,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "라디에이터5핀",
-   "vol": 340,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "전신안마의자추천",
-   "vol": 330,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "변비배마사지",
-   "vol": 330,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "임산부종아리마사지",
-   "vol": 330,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "캠핑석유난로",
-   "vol": 330,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "초음파기기",
-   "vol": 330,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "주름관히터",
-   "vol": 330,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "대형화목난로",
-   "vol": 330,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "안마배드",
-   "vol": 320,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "강아지식기매트",
+   "kw": "중국카트",
    "vol": 320,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "고양이체중계",
+   "kw": "주왕산숙소",
    "vol": 320,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "강아지밥그릇받침대",
-   "vol": 320,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "승모근없애는운동",
-   "vol": 320,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "편백족욕기",
-   "vol": 320,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "거꾸로난로",
+   "kw": "디슬로우",
    "vol": 310,
-   "comp": "높음",
-   "hint": false
+   "comp": "낮음",
+   "hint": true
   },
   {
-   "kw": "맛사지기계",
-   "vol": 310,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "하이퍼볼트",
-   "vol": 310,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "고양이사료통",
-   "vol": 310,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "등허리마사지기",
-   "vol": 310,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "바디마사지기",
-   "vol": 310,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "뒷목마사지기",
-   "vol": 310,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "애견자동급식기",
-   "vol": 300,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "실리콘식기",
-   "vol": 300,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "화목난로추천",
-   "vol": 300,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "공업용난로",
-   "vol": 300,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "기름히터",
-   "vol": 300,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "강아지자동배식기",
-   "vol": 290,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "임산부마사지기",
-   "vol": 290,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "림프순환마사지기",
-   "vol": 290,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "다리마사지기계",
-   "vol": 290,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "에어렉스돈풍기",
-   "vol": 290,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "대형견자동급식기",
+   "kw": "인터컨티넨탈시드니",
    "vol": 280,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "마사지기구",
-   "vol": 280,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "안마의자렌트",
-   "vol": 280,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "전신안마기추천",
-   "vol": 280,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "길고양이밥그릇",
-   "vol": 280,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "강아지도자기식기",
-   "vol": 280,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "체어마사지기",
-   "vol": 280,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "임산부다리마사지",
-   "vol": 280,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "출산후마사지",
-   "vol": 280,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "거꾸로화목난로",
+   "kw": "조선협객전아우토반",
    "vol": 270,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "안마기계",
-   "vol": 270,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "급식기",
-   "vol": 270,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "전신안마의자",
-   "vol": 270,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "복부온열마사지기",
-   "vol": 270,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "진공사료통",
-   "vol": 270,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "라디에이터추천",
-   "vol": 270,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "화목난로가격",
-   "vol": 270,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "캠핑장작난로",
-   "vol": 260,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "마사지기추천",
-   "vol": 260,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "견갑골마사지기",
-   "vol": 260,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "고양이음수기",
-   "vol": 260,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "실리콘밥그릇",
-   "vol": 260,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "사무실안마의자",
-   "vol": 260,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "1인안마의자",
-   "vol": 260,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "승모근안마기",
-   "vol": 260,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "로터리히터",
-   "vol": 260,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "종아리붓기빼기",
-   "vol": 250,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "진로두꺼비인형",
-   "vol": 250,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "캠핑가스히터",
-   "vol": 250,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "강아지사료보관통",
-   "vol": 250,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "석유온풍기",
-   "vol": 250,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "링샷",
-   "vol": 250,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "오방전기난로",
-   "vol": 250,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "강아지자동급식기추천",
-   "vol": 240,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "안마기기",
-   "vol": 240,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "식기매트",
-   "vol": 240,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "애견식기",
-   "vol": 240,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "고양이도자기식기",
-   "vol": 240,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "FRESCO",
-   "vol": 240,
    "comp": "낮음",
    "hint": false
   },
   {
-   "kw": "강아지휴대용물통",
-   "vol": 240,
+   "kw": "시드니인터컨티넨탈",
+   "vol": 270,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "강아지산책물통",
-   "vol": 240,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "원적외선전기히터",
-   "vol": 240,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "불멍벽난로",
-   "vol": 240,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "가정용히터추천",
-   "vol": 240,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "센고쿠난로",
-   "vol": 230,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "반려동물정수기",
-   "vol": 230,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "애견밥그릇",
-   "vol": 230,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "고양이식기받침대",
-   "vol": 230,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "후지의료기",
-   "vol": 230,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "일자목디스크",
-   "vol": 230,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "유리수반",
-   "vol": 230,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "허벅지마사지",
-   "vol": 230,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "안마기가격비교",
-   "vol": 220,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "대형견식기",
-   "vol": 220,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "골반마사지",
-   "vol": 220,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "진로굿즈",
-   "vol": 220,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "사무실난로추천",
-   "vol": 220,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "강아지음수대",
-   "vol": 210,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "반려동물자동급식기",
-   "vol": 210,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "강아지자율배식",
-   "vol": 210,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "고양이음수량늘리기",
-   "vol": 210,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "반려동물식기",
-   "vol": 210,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "경락마사지기",
-   "vol": 210,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "등맛사지기",
-   "vol": 210,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "가성비안마의자",
-   "vol": 210,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "강아지자동정수기",
-   "vol": 210,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "허리온열마사지기",
-   "vol": 210,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "근육마사지",
-   "vol": 210,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "등유난로대여",
-   "vol": 210,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "팔마사지",
-   "vol": 210,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "렌탈안마의자",
-   "vol": 210,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "공장용히터",
-   "vol": 210,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "벽난로장식장",
-   "vol": 210,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "편백나무족욕기",
-   "vol": 200,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "차량용안마기",
-   "vol": 200,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "반려동물급수기",
-   "vol": 200,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "안마기의자",
-   "vol": 200,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "근육마사지기",
-   "vol": 200,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "1인용안마의자",
-   "vol": 200,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "허벅지괄사",
-   "vol": 200,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "일본안마의자",
-   "vol": 200,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "대전안마의자",
-   "vol": 200,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "괄사도구",
-   "vol": 200,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "목마사지기추천",
-   "vol": 200,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "사무실용난로",
-   "vol": 200,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "실외난로",
-   "vol": 200,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "무선마사지기",
-   "vol": 190,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "누하스루나",
-   "vol": 190,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "미세전류",
-   "vol": 190,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "NOUHAUS",
-   "vol": 190,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "해머스트랭스",
-   "vol": 190,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "로제코자동급식기",
-   "vol": 190,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "펠렛가격",
-   "vol": 190,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "히터난로",
-   "vol": 190,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "고양이물통",
-   "vol": 180,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "고양이정수기추천",
-   "vol": 180,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "고양이분수대",
-   "vol": 180,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "애견급수기",
-   "vol": 180,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "얼굴경락마사지기",
-   "vol": 180,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "고양이자율급식",
-   "vol": 180,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "소형마사지기",
-   "vol": 180,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "인히어런트식기",
-   "vol": 180,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "고양이사료그릇",
-   "vol": 180,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "안마의자체험",
-   "vol": 180,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "홈트레이닝도구",
-   "vol": 180,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "어깨안마",
-   "vol": 180,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "어깨맛사지기",
-   "vol": 180,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "안마의자체험매장",
-   "vol": 180,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "종아리맛사지기",
-   "vol": 180,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "목어깨마사지기추천",
-   "vol": 180,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "카본오방난로",
-   "vol": 180,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "실내전기난로",
-   "vol": 180,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "고양이정수기필터",
-   "vol": 170,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "허리안마의자",
-   "vol": 170,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "급체방지식기",
-   "vol": 170,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "마사지기브랜드",
-   "vol": 170,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "예쁜안마의자",
-   "vol": 170,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "로즈쿼츠괄사",
-   "vol": 170,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "셀룰라이트마사지기",
-   "vol": 170,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "장무력증",
-   "vol": 170,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "목안마기추천",
-   "vol": 170,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "침대마사지기",
-   "vol": 170,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "절전전기히터",
-   "vol": 170,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "야외용히터",
-   "vol": 170,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "실내용난로",
-   "vol": 170,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "제스파컴포르테",
-   "vol": 170,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "화목난로설치",
-   "vol": 170,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "펠릿가격",
-   "vol": 170,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "아파트화목난로",
-   "vol": 170,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "침대형안마기",
-   "vol": 160,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "센코쿠",
-   "vol": 160,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "무선정수기",
-   "vol": 160,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "자동사료급여기",
-   "vol": 160,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "안마의자종류",
-   "vol": 160,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "핸디안마기",
-   "vol": 160,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "고양이간식그릇",
-   "vol": 160,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "의자마사지기",
-   "vol": 160,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "종아리마사지기추천",
-   "vol": 160,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "종아리마사지효과",
-   "vol": 160,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "안마쇼파",
-   "vol": 160,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "절전히터",
-   "vol": 160,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "업소용등유난로",
-   "vol": 160,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "에어렉스원적외선히터",
-   "vol": 160,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "안마의자코지마",
-   "vol": 160,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "공장용난로",
-   "vol": 160,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "반려동물음수대",
-   "vol": 155,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "대형견물그릇",
-   "vol": 150,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "펫정수기",
-   "vol": 150,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "발족욕",
-   "vol": 150,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "헬스케어로봇",
-   "vol": 150,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "핸디형안마기",
-   "vol": 150,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "대형견식탁",
-   "vol": 150,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "손잡이괄사",
-   "vol": 150,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "오레스트안마의자",
-   "vol": 150,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "소형석유난로",
-   "vol": 150,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "목등마사지기",
-   "vol": 150,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "어깨목마사지",
-   "vol": 150,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "등어깨마사지기",
-   "vol": 150,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "웅진코웨이안마의자렌탈",
-   "vol": 150,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "기름온풍기",
-   "vol": 150,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "온풍기난로",
-   "vol": 150,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "무선핸드안마기",
-   "vol": 145,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "고양이도자기정수기",
-   "vol": 140,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "애견자동급수기",
-   "vol": 140,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "전신안마기렌탈",
-   "vol": 140,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "강아지도자기밥그릇",
-   "vol": 140,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "파이어우드난로",
-   "vol": 140,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "SONIX",
-   "vol": 140,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "척추교정스트레칭",
-   "vol": 140,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "어깨안마기추천",
-   "vol": 140,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "등어깨마사지",
-   "vol": 140,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "실내라디에이터",
-   "vol": 140,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "코지마안마의자추천",
-   "vol": 140,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "강아지물그릇높이",
-   "vol": 135,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "캠핑의자1+1",
-   "vol": 130,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "센코쿠난로",
-   "vol": 130,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "자동배식기",
-   "vol": 130,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "강아지사료그릇",
-   "vol": 130,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "고양이높이조절식기",
-   "vol": 130,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "고양이습식그릇",
-   "vol": 130,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "맛사지의자",
-   "vol": 130,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "휴대용안마의자",
-   "vol": 130,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "어깨마사지기추천",
-   "vol": 130,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "후지안마의자",
-   "vol": 130,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "임산부다리부종",
-   "vol": 130,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "척추마사지기",
-   "vol": 130,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "다이어트기구",
-   "vol": 130,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "중고등유난로",
-   "vol": 130,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "업소용가스난로",
-   "vol": 130,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "황토화덕",
-   "vol": 130,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "실내벽난로",
-   "vol": 130,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "애견물그릇",
-   "vol": 120,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "고양이세라믹정수기",
-   "vol": 120,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "롤러마사지",
-   "vol": 120,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "자동급여기",
-   "vol": 120,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "강아지밥그릇높이조절",
-   "vol": 120,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "등마사지기계",
-   "vol": 120,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "사파안마의자",
-   "vol": 120,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "강아지밥그릇2구",
-   "vol": 120,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "강아지무선정수기",
-   "vol": 120,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "허리마사지기추천",
-   "vol": 120,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "챔피온프로안마기",
-   "vol": 120,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "어깨마사지기계",
-   "vol": 120,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "뮤잉운동기구",
-   "vol": 120,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "마사지쿠션",
-   "vol": 120,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "파나소닉안마기",
-   "vol": 120,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "종아리마사지기계",
-   "vol": 120,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "미스터휴",
-   "vol": 120,
+   "kw": "피비유",
+   "vol": 260,
    "comp": "낮음",
    "hint": false
   },
   {
-   "kw": "림프부종병원",
+   "kw": "가꾸기유산균",
+   "vol": 250,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "리리엘",
+   "vol": 240,
+   "comp": "중간",
+   "hint": true
+  },
+  {
+   "kw": "탕갈루마리조트",
+   "vol": 240,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "브리즈번스카이타워",
+   "vol": 220,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "쌍계명차매장",
+   "vol": 220,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "베이비드래곤",
+   "vol": 200,
+   "comp": "높음",
+   "hint": true
+  },
+  {
+   "kw": "지배자",
+   "vol": 190,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "못된",
+   "vol": 180,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "아고다홈페이지",
+   "vol": 180,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "휴안스카이에비뉴",
+   "vol": 180,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "포항태영펜션",
+   "vol": 180,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "구월동카르페디엠",
+   "vol": 180,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "통영아스트로",
+   "vol": 170,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "피부유산균추천",
+   "vol": 170,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "르버브",
+   "vol": 150,
+   "comp": "높음",
+   "hint": true
+  },
+  {
+   "kw": "우리들애",
+   "vol": 140,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "UH홈데코",
+   "vol": 140,
+   "comp": "중간",
+   "hint": true
+  },
+  {
+   "kw": "맹그로브호텔",
+   "vol": 130,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "부평이모시온",
+   "vol": 130,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "피부면역력",
+   "vol": 130,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "쌍계제다",
+   "vol": 130,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "시드니백팩커스",
    "vol": 120,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "누하스뉴클래식안마의자",
-   "vol": 120,
-   "comp": "높음",
+   "kw": "진공작왕",
+   "vol": 110,
+   "comp": "낮음",
    "hint": false
   },
   {
-   "kw": "페블펫자동급식기",
-   "vol": 120,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "공장화목난로",
-   "vol": 120,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "고양이유리물그릇",
+   "kw": "포항팰리스호텔",
    "vol": 110,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "애견정수기",
+   "kw": "구월동산토리니빌",
    "vol": 110,
-   "comp": "높음",
+   "comp": "낮음",
    "hint": false
   },
   {
-   "kw": "강아지원목식탁",
-   "vol": 110,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "높이조절강아지밥그릇",
-   "vol": 110,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "높이조절식기",
+   "kw": "유산균피부",
    "vol": 110,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "길냥이밥그릇",
+   "kw": "크리스탈렉스",
+   "vol": 110,
+   "comp": "높음",
+   "hint": true
+  },
+  {
+   "kw": "쌍계티",
    "vol": 110,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "습식족욕기추천",
-   "vol": 110,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "안마의자매장",
-   "vol": 110,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "척추마사지",
-   "vol": 110,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "챔피언안마기",
-   "vol": 110,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "애견물통",
-   "vol": 110,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "후지의료기안마의자",
-   "vol": 110,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "홈쇼핑안마의자",
-   "vol": 110,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "무선종아리마사지기",
-   "vol": 110,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "종아리알마사지",
-   "vol": 110,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "고양이사료보관",
-   "vol": 110,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "에어렉스온풍기",
-   "vol": 110,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "절전난방기",
-   "vol": 110,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "강아지자동급식기급수기",
-   "vol": 110,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "LPG히터",
-   "vol": 110,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "이동식화덕",
-   "vol": 110,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "절전형전기난로",
-   "vol": 110,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "의료용안마기",
-   "vol": 105,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "종아리지압",
-   "vol": 105,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "가정용마사지기",
-   "vol": 100,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "반려견식기",
-   "vol": 100,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "추성훈안마의자",
-   "vol": 100,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "고양이식기매트",
+   "kw": "경주포테이토모텔",
    "vol": 100,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "강아지식기세트",
+   "kw": "숭의힐타운",
    "vol": 100,
-   "comp": "높음",
+   "comp": "낮음",
    "hint": false
   },
   {
-   "kw": "홈트머신",
+   "kw": "리놀라",
    "vol": 100,
-   "comp": "높음",
-   "hint": false
+   "comp": "낮음",
+   "hint": true
   },
   {
-   "kw": "안마의자가격비교",
-   "vol": 100,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "고양이투명물그릇",
-   "vol": 100,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "허리마사지기계",
-   "vol": 100,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "제스파목어깨안마기",
-   "vol": 100,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "안마의료기",
-   "vol": 100,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "전동마사지침대",
-   "vol": 100,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "리버스화목난로",
-   "vol": 100,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "소형펠렛난로",
-   "vol": 100,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "누하스안마의자렌탈",
-   "vol": 100,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "브람스안마의자렌탈",
-   "vol": 100,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "에어렉스몰",
-   "vol": 100,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "매트안마기",
-   "vol": 95,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "장윤정안마기",
-   "vol": 95,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "고양이급수대",
+   "kw": "비타민A레티놀",
    "vol": 90,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "사료급식기",
-   "vol": 90,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "고양이자동정수기",
-   "vol": 90,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "얼굴경락기구",
-   "vol": 90,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "고양이사료자동급식기",
-   "vol": 90,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "안마의자렌탈추천",
-   "vol": 90,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "스트레칭마사지기",
-   "vol": 90,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "핸디마사지기",
-   "vol": 90,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "등마사지기구",
-   "vol": 90,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "진로두꺼비굿즈",
-   "vol": 90,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "누워서받는안마기",
-   "vol": 90,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "낚시히터",
-   "vol": 90,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "승모근없애는법",
-   "vol": 90,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "대구브람스",
-   "vol": 90,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "감성난로",
-   "vol": 90,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "가마솥아궁이",
-   "vol": 90,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "현장용난로",
-   "vol": 90,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "한빛펠렛난로",
-   "vol": 90,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "안마기가격",
-   "vol": 85,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "르쿠르제강아지",
+   "kw": "DEEPEER",
    "vol": 85,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "고양이유리수반",
-   "vol": 85,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "벽난로가격",
-   "vol": 85,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "지니큐",
-   "vol": 80,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "고양이급수기추천",
-   "vol": 80,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "팔뚝살마사지",
-   "vol": 80,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "양생난로",
+   "kw": "용현휴안스카이에비뉴",
    "vol": 80,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "고양이식기높이",
-   "vol": 80,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "반려견밥그릇",
-   "vol": 80,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "중형견밥그릇",
-   "vol": 80,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "커브건",
+   "kw": "경주티파니펜션",
    "vol": 80,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "허리안마",
+   "kw": "시드니하버YHA",
    "vol": 80,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "초음파마사지",
+   "kw": "더스타리움",
+   "vol": 80,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "경주숙박업소",
    "vol": 80,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "무중력안마의자",
-   "vol": 80,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "안마의자사이즈",
+   "kw": "디그램",
    "vol": 80,
    "comp": "중간",
-   "hint": false
+   "hint": true
   },
   {
-   "kw": "어깨목안마기",
+   "kw": "폴라리추얼",
    "vol": 80,
-   "comp": "높음",
+   "comp": "낮음",
+   "hint": true
+  },
+  {
+   "kw": "신흥동품에지은",
+   "vol": 75,
+   "comp": "낮음",
    "hint": false
   },
   {
-   "kw": "거북목안마기",
-   "vol": 80,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "강아지산책물병",
-   "vol": 80,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "AH-1269",
-   "vol": 80,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "가정용펠릿난로",
-   "vol": 80,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "절전난로",
-   "vol": 80,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "에어렉스난로",
-   "vol": 80,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "중고벽난로",
-   "vol": 80,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "펫급수기",
+   "kw": "피부에좋은유산균",
    "vol": 75,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "고양이물급수기",
-   "vol": 75,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "척추안마기",
-   "vol": 75,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "고양이사료급식기",
+   "kw": "나라사랑채",
    "vol": 70,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "등마사지건",
+   "kw": "휴먼시티",
    "vol": 70,
-   "comp": "높음",
+   "comp": "낮음",
    "hint": false
   },
   {
-   "kw": "고양이자동물그릇",
-   "vol": 70,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "아기고양이밥그릇",
-   "vol": 70,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "강아지식기높이",
-   "vol": 70,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "강아지밥그릇추천",
-   "vol": 70,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "핸디형마사지기",
-   "vol": 70,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "강아지세라믹식기",
+   "kw": "브리즈번백팩커스",
    "vol": 70,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "강아지도자기그릇",
-   "vol": 70,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "중형견식기",
-   "vol": 70,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "고양이도자기밥그릇",
-   "vol": 70,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "프로시온",
+   "kw": "노스시드니하버뷰호텔",
    "vol": 70,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "제스파의자형안마기",
-   "vol": 70,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "누워서받는마사지기",
-   "vol": 70,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "초음파기",
-   "vol": 70,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "목맛사지",
-   "vol": 70,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "일자목마사지",
+   "kw": "리네에르",
    "vol": 70,
    "comp": "중간",
-   "hint": false
+   "hint": true
   },
   {
-   "kw": "강아지사료보관",
+   "kw": "쌍계티백",
    "vol": 70,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "사료보관",
-   "vol": 70,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "캠핑용펠렛난로",
-   "vol": 70,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "캠핑난방기",
-   "vol": 70,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "강아지휴대용물그릇",
-   "vol": 70,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "오방향난로",
-   "vol": 70,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "테라스난로",
-   "vol": 70,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "장작화덕",
-   "vol": 70,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "휴게소온풍기",
-   "vol": 70,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "휴게소난로",
-   "vol": 70,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "헵시바에어렉스",
-   "vol": 70,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "무선고양이정수기",
-   "vol": 65,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "등교정",
+   "kw": "달빛연인",
    "vol": 65,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "온열종아리마사지기",
-   "vol": 65,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "버디용품",
-   "vol": 65,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "로하스안마의자",
+   "kw": "CHERRYKOKO",
    "vol": 65,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "반려견자동급식기",
+   "kw": "집행검가격",
    "vol": 60,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "전동마사지",
-   "vol": 60,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "척추의료기기",
-   "vol": 60,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "강아지물그릇추천",
-   "vol": 60,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "강아지음수기",
-   "vol": 60,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "고양이자율급식기",
-   "vol": 60,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "고양이밥그릇추천",
-   "vol": 60,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "강아지밥통",
-   "vol": 60,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "가성비안마의자추천",
-   "vol": 60,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "의자형마사지기",
-   "vol": 60,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "누워서하는마사지기",
-   "vol": 60,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "음파진동운동기",
-   "vol": 60,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "장운동마사지",
-   "vol": 60,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "바디릿",
-   "vol": 60,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "무선목어깨마사지기",
-   "vol": 60,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "어깨등마사지",
-   "vol": 60,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "두타안마매트",
-   "vol": 60,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "종아리안마기추천",
-   "vol": 60,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "대용량히터",
-   "vol": 60,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "주택화목난로",
-   "vol": 60,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "강아지진공사료통",
-   "vol": 60,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "펫테크",
-   "vol": 60,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "오방향전기히터",
-   "vol": 60,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "야외가스히터",
-   "vol": 60,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "식당난로",
-   "vol": 60,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "우드펠릿난로",
-   "vol": 60,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "전원주택벽난로",
-   "vol": 60,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "강아지휴대용식기",
-   "vol": 60,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "스마트펫급식기",
-   "vol": 55,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "스마트자동급식기",
-   "vol": 55,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "고양이물정수기",
-   "vol": 55,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "온열마사지침대",
-   "vol": 55,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "소형견밥그릇",
-   "vol": 55,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "고양이세라믹식기",
-   "vol": 55,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "온열안마의자",
-   "vol": 55,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "무선자동급식기",
-   "vol": 55,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "바디릿마사지기",
-   "vol": 55,
    "comp": "낮음",
    "hint": false
   },
   {
-   "kw": "안마의자홈쇼핑",
+   "kw": "부평모노폴리",
+   "vol": 60,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "부평유하임오피스텔",
+   "vol": 60,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "데스텀",
+   "vol": 60,
+   "comp": "낮음",
+   "hint": true
+  },
+  {
+   "kw": "주안우리들애",
    "vol": 55,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "공기압팔마사지기",
-   "vol": 55,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "요가링종아리",
-   "vol": 55,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "복부안마기",
-   "vol": 55,
-   "comp": "높음",
+   "kw": "문학동로얄캐슬",
+   "vol": 50,
+   "comp": "낮음",
    "hint": false
   },
   {
-   "kw": "승모근마사지기추천",
-   "vol": 55,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "자동급식기카메라",
-   "vol": 55,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "연기안나는화목난로",
-   "vol": 55,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "반려견물그릇",
+   "kw": "주안센트레뷰",
    "vol": 50,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "강아지식수대",
-   "vol": 50,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "헬스기구판매",
-   "vol": 50,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "펫자동급식기",
-   "vol": 50,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "운동머신",
-   "vol": 50,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "강아지급수대",
-   "vol": 50,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "고양이자동급식",
-   "vol": 50,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "자율급식기",
-   "vol": 50,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "요기물그릇",
-   "vol": 50,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "안마의자판매순위",
-   "vol": 50,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "고양이도자기그릇",
-   "vol": 50,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "강아지높이조절밥그릇",
-   "vol": 50,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "강아지식기추천",
-   "vol": 50,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "강아지식기2구",
-   "vol": 50,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "승모근마사지기계",
-   "vol": 50,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "등허리안마기",
-   "vol": 50,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "인천안마의자",
-   "vol": 50,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "지압도구",
-   "vol": 50,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "전기라디에이터추천",
-   "vol": 50,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "누하스렌탈",
-   "vol": 50,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "대형가스난로",
-   "vol": 50,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "애견급식기",
-   "vol": 45,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "스마트급식기",
-   "vol": 45,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "코지마홈쇼핑",
-   "vol": 45,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "자동안마기",
-   "vol": 45,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "고양이식기추천",
-   "vol": 45,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "강아지자율급식",
-   "vol": 45,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "바디프랜드모델",
+   "kw": "만수스테이",
    "vol": 45,
    "comp": "낮음",
    "hint": false
   },
   {
-   "kw": "강아지높은밥그릇",
+   "kw": "리오센트럴타워",
    "vol": 45,
-   "comp": "높음",
+   "comp": "낮음",
    "hint": false
   },
   {
-   "kw": "마사지의자추천",
-   "vol": 45,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "강아지높은식기",
-   "vol": 45,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "강아지도자기물그릇",
-   "vol": 45,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "애견식탁",
-   "vol": 45,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "파워플레이트효과",
-   "vol": 45,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "코지마리클라이너",
-   "vol": 45,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "허리디스크안마기",
-   "vol": 45,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "등목마사지기",
-   "vol": 45,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "어깨등안마기",
-   "vol": 45,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "배맛사지",
-   "vol": 45,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "복부지압",
-   "vol": 45,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "임산부안마기",
-   "vol": 45,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "웅진비렉스",
-   "vol": 45,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "누하우스안마의자",
-   "vol": 45,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "마사지렌탈",
-   "vol": 45,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "안마의자제스파",
-   "vol": 45,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "AIXIA",
-   "vol": 45,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "고양이휀스",
-   "vol": 45,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "자동급식기추천",
-   "vol": 40,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "대형견급수기",
-   "vol": 40,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "고양이식수대",
+   "kw": "THEPODSYDNEY",
    "vol": 40,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "안마기체험",
-   "vol": 40,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "힐링큐",
-   "vol": 40,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "강아지사료급식기",
-   "vol": 40,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "고양이분수",
-   "vol": 40,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "강아지자동급식",
-   "vol": 40,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "사료그릇",
+   "kw": "문학동에스아이파크",
    "vol": 40,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "아기강아지밥그릇",
+   "kw": "부평헤링턴",
+   "vol": 40,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "디피어핸드크림",
    "vol": 40,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "반려동물밥그릇",
+   "kw": "쌍계명차티백",
    "vol": 40,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "안마의자메이커",
-   "vol": 40,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "홈트도구",
-   "vol": 40,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "강아지급수기추천",
-   "vol": 40,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "고양이물그릇추천",
-   "vol": 40,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "초경량마사지건",
-   "vol": 40,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "사무실안마기",
-   "vol": 40,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "챔피온네오안마기",
-   "vol": 40,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "무선마사지",
-   "vol": 40,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "4D안마의자",
-   "vol": 40,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "펫급식기",
-   "vol": 40,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "림프부종압박스타킹",
-   "vol": 40,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "수원안마의자",
-   "vol": 40,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "티셔츠도매",
-   "vol": 40,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "소형장작난로",
-   "vol": 40,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "석유난방기",
-   "vol": 40,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "실내장작난로",
-   "vol": 40,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "강아지물컵",
-   "vol": 40,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "난로설치",
-   "vol": 40,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "석유난로추천",
-   "vol": 40,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "DSO-H168",
-   "vol": 40,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "고양이급수",
-   "vol": 40,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "전원주택화목난로",
-   "vol": 40,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "공장용화목난로",
-   "vol": 40,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "스파족욕기",
-   "vol": 35,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "파워플레이트운동기구",
-   "vol": 35,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "랩터P60A",
-   "vol": 35,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "강아지자율급식기",
+   "kw": "YG타운",
    "vol": 35,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "고양이자동배식기",
-   "vol": 35,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "스트레칭안마기",
-   "vol": 35,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "고양이무선정수기",
-   "vol": 35,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "먼치킨밥그릇",
-   "vol": 35,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "개물그릇",
-   "vol": 35,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "쿠쿠넬로급수기",
-   "vol": 35,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "강아지수반",
-   "vol": 35,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "안마의자전시장",
-   "vol": 35,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "강아지도자기",
-   "vol": 35,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "애견그릇",
-   "vol": 35,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "두잇식기",
-   "vol": 35,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "실리콘강아지밥그릇",
-   "vol": 35,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "펫식기",
-   "vol": 35,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "국산안마의자",
-   "vol": 35,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "강아지식기테이블",
-   "vol": 35,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "안마의자할인",
-   "vol": 35,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "가정용안마의자",
-   "vol": 35,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "냥쌤투명수반",
-   "vol": 35,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "인히어런트정수기",
-   "vol": 35,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "강아지물건",
-   "vol": 35,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "고급안마의자",
-   "vol": 35,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "홈쇼핑전신안마기",
-   "vol": 35,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "등받이안마기",
-   "vol": 35,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "공기압안마기",
-   "vol": 35,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "림프부종마사지기",
-   "vol": 35,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "의자안마기추천",
-   "vol": 35,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "저렴한안마의자",
-   "vol": 35,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "어깨맛사지",
-   "vol": 35,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "복부저주파",
-   "vol": 35,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "안마의자판매",
-   "vol": 35,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "안마의자행사",
+   "kw": "냉궁마마",
    "vol": 35,
    "comp": "낮음",
    "hint": false
   },
   {
-   "kw": "전신맛사지기",
+   "kw": "호텔더스테이구미",
    "vol": 35,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "종아리마사지링",
-   "vol": 35,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "종아리알마사지기",
-   "vol": 35,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "어깨목마사지기추천",
-   "vol": 35,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "복부지압기",
-   "vol": 35,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "목등마사지",
-   "vol": 35,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "무선어깨마사지",
-   "vol": 35,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "종아리마사지건",
-   "vol": 35,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "고양이물건",
-   "vol": 35,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "AH-1839",
-   "vol": 35,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "누하스누캄포안마의자",
-   "vol": 35,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "자동급식기2구",
-   "vol": 35,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "오방향전기난로",
-   "vol": 35,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "강아지휴대용간식통",
-   "vol": 35,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "독일난로",
-   "vol": 35,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "제스파안마의자렌탈",
-   "vol": 35,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "전원주택난로",
-   "vol": 35,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "AH-1839F",
+   "kw": "인천카르페디엠",
    "vol": 35,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "개물통",
-   "vol": 35,
+   "kw": "아고다우리카드",
+   "vol": 30,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "최강귀혼",
+   "vol": 30,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "숭의동센트럴뷰",
+   "vol": 30,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "반려견자동급수기",
+   "kw": "주안동어반플러스",
    "vol": 30,
-   "comp": "높음",
+   "comp": "중간",
    "hint": false
   },
   {
-   "kw": "반려견정수기",
+   "kw": "스내피캣",
    "vol": 30,
    "comp": "높음",
-   "hint": false
+   "hint": true
   },
   {
-   "kw": "안마의자회사",
+   "kw": "수피오다",
    "vol": 30,
-   "comp": "높음",
-   "hint": false
+   "comp": "중간",
+   "hint": true
   },
   {
-   "kw": "전동안마의자",
-   "vol": 30,
-   "comp": "높음",
-   "hint": false
+   "kw": "셀미닉",
+   "vol": 25,
+   "comp": "낮음",
+   "hint": true
   },
   {
-   "kw": "대구단체티",
-   "vol": 30,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "안마의자구매",
-   "vol": 30,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "홈트레이닝머신",
-   "vol": 30,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "전기라지에터",
-   "vol": 30,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "듀얼자동급식기",
-   "vol": 30,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "삿갓히터",
-   "vol": 30,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "목재난로",
-   "vol": 30,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "5방향난로",
-   "vol": 30,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "우드펠렛난로",
-   "vol": 30,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "파워플레이트중고",
+   "kw": "집행검시세",
    "vol": 25,
    "comp": "낮음",
    "hint": false
   },
   {
-   "kw": "안마베드렌탈",
-   "vol": 25,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "강아지자동급여기",
-   "vol": 25,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "대형견급식기",
+   "kw": "경주보문호수펜션",
    "vol": 25,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "홈쇼핑마사지기",
+   "kw": "DS테라스",
    "vol": 25,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "고양이도자기물그릇",
-   "vol": 25,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "안마기구",
-   "vol": 25,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "고양이식수",
-   "vol": 25,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "강아지원목밥그릇",
-   "vol": 25,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "강아지사료기계",
-   "vol": 25,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "안마의자인기순위",
-   "vol": 25,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "고양이자동급수기추천",
-   "vol": 25,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "넬로급수기",
-   "vol": 25,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "중형견물그릇",
-   "vol": 25,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "하이퍼볼트2",
-   "vol": 25,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "반려견급수기",
-   "vol": 25,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "고양이자동급여기",
-   "vol": 25,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "NPET",
-   "vol": 25,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "강아지세라믹밥그릇",
-   "vol": 25,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "안마의자할부",
-   "vol": 25,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "새끼강아지밥그릇",
-   "vol": 25,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "애완견밥그릇",
-   "vol": 25,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "강아지식기높이조절",
-   "vol": 25,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "김수자핸디안마기",
-   "vol": 25,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "핸드형안마기",
-   "vol": 25,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "안마의자어깨",
-   "vol": 25,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "고양이높이조절밥그릇",
-   "vol": 25,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "강아지보울",
-   "vol": 25,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "대형견그릇",
-   "vol": 25,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "강아지유리밥그릇",
-   "vol": 25,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "반려견식탁",
-   "vol": 25,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "고양이원목식기",
-   "vol": 25,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "부모님안마의자",
-   "vol": 25,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "체어안마기",
-   "vol": 25,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "챔피온프로",
+   "kw": "조이나라",
    "vol": 25,
    "comp": "낮음",
    "hint": false
   },
   {
-   "kw": "투명수반",
-   "vol": 25,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "최고급안마의자",
+   "kw": "경주하이펜션",
    "vol": 25,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "전신안마기대여",
+   "kw": "포항수비즈텔",
+   "vol": 25,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "에스아이파크",
    "vol": 25,
    "comp": "낮음",
    "hint": false
   },
   {
-   "kw": "파워플레이트무브",
+   "kw": "간석동원더힐",
+   "vol": 25,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "먹는피부영양제",
+   "vol": 25,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "훈즈",
+   "vol": 25,
+   "comp": "중간",
+   "hint": true
+  },
+  {
+   "kw": "아나보다",
    "vol": 25,
    "comp": "낮음",
-   "hint": false
+   "hint": true
   },
   {
-   "kw": "종아리지압기",
+   "kw": "엑스트라샷",
    "vol": 25,
    "comp": "높음",
-   "hint": false
+   "hint": true
   },
   {
-   "kw": "안마기렌트",
-   "vol": 25,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "안마의자일본",
-   "vol": 25,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "의료용안마의자",
-   "vol": 25,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "등안마의자",
-   "vol": 25,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "무선어깨마사지기",
-   "vol": 25,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "목어깨안마",
-   "vol": 25,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "제스파어깨안마기",
-   "vol": 25,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "종아리붓기마사지",
-   "vol": 25,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "매트마사지기",
-   "vol": 25,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "스트레칭안마매트",
-   "vol": 25,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "등목마사지",
-   "vol": 25,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "일자목안마기",
-   "vol": 25,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "유닉스마사지",
-   "vol": 25,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "운동기구판매",
-   "vol": 25,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "골프공초콜릿",
-   "vol": 25,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "PETWIZ",
-   "vol": 25,
-   "comp": "낮음",
-   "hint": false
-  },
-  {
-   "kw": "다묘자동급식기",
-   "vol": 25,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "정원난로",
-   "vol": 25,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "마사지기계렌탈",
-   "vol": 25,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "안마의자렌탈비",
-   "vol": 25,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "고양이반자동급수기",
-   "vol": 25,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "베르스파렌탈",
-   "vol": 25,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "안마의자내돈내산",
+   "kw": "천년도",
    "vol": 20,
-   "comp": "높음",
+   "comp": "낮음",
    "hint": false
   },
   {
-   "kw": "의자마사지",
+   "kw": "계산동아크로팰리스",
    "vol": 20,
-   "comp": "높음",
+   "comp": "낮음",
    "hint": false
   },
   {
-   "kw": "정강이마사지기",
+   "kw": "엘케이빌리지",
    "vol": 20,
-   "comp": "높음",
+   "comp": "낮음",
    "hint": false
   },
   {
-   "kw": "필드용품",
-   "vol": 20,
-   "comp": "높음",
+   "kw": "천박하게",
+   "vol": 15,
+   "comp": "낮음",
    "hint": false
   },
   {
-   "kw": "공장난방기구",
-   "vol": 20,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "20수카라티",
-   "vol": 20,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "전기원적외선히터",
-   "vol": 20,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "강아지산책용물통",
-   "vol": 20,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "에어렉스AH-730M",
-   "vol": 20,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "보일러겸용벽난로",
-   "vol": 20,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "족욕기설치",
+   "kw": "구미펀모텔",
    "vol": 15,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "족욕볼",
-   "vol": 15,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "POWERPLATE",
-   "vol": 15,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "리클라이닝안마베드",
+   "kw": "끝이없는",
    "vol": 15,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "파워플레이트가격",
+   "kw": "제노니아온라인",
+   "vol": 15,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "가평두밀두밀",
    "vol": 15,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "강아지음수",
+   "kw": "포항XYM모텔",
+   "vol": 15,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "CHERRYCOCO",
+   "vol": 15,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "간석동하누리프라자",
    "vol": 15,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "고양이스텐정수기",
+   "kw": "피부케어유산균",
    "vol": 15,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "강아지배식기",
-   "vol": 15,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "강아지사료급여기",
-   "vol": 15,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "반려견급식기",
-   "vol": 15,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "반려동물급식기",
-   "vol": 15,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "쉬안복부마사지기",
+   "kw": "다다주택",
    "vol": 15,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "센고쿠코리아",
-   "vol": 15,
-   "comp": "낮음",
-   "hint": false
-  },
-  {
-   "kw": "강아지사료자동급식기",
-   "vol": 15,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "부모님안마기",
-   "vol": 15,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "자동차안마기",
-   "vol": 15,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "반려견음수대",
-   "vol": 15,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "근육안마기",
-   "vol": 15,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "애완견자동급식기",
+   "kw": "숭의동더스타리움",
    "vol": 15,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "강아지자동배식",
-   "vol": 15,
-   "comp": "낮음",
-   "hint": false
-  },
-  {
-   "kw": "자동사료공급기",
+   "kw": "대명팰리스",
    "vol": 15,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "세라믹정수기",
-   "vol": 15,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "강아지밥주는기계",
-   "vol": 15,
-   "comp": "낮음",
-   "hint": false
-  },
-  {
-   "kw": "강아지사료자동",
-   "vol": 15,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "쿠쿠자동급식기",
-   "vol": 15,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "펫피더",
-   "vol": 15,
-   "comp": "낮음",
-   "hint": false
-  },
-  {
-   "kw": "프리미엄안마의자",
-   "vol": 15,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "고양이음수대추천",
-   "vol": 15,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "세라믹고양이정수기",
-   "vol": 15,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "고양이자동배식",
-   "vol": 15,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "반려견그릇",
-   "vol": 15,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "반려동물그릇",
-   "vol": 15,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "애완동물정수기",
-   "vol": 15,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "김수자핸드안마기",
-   "vol": 15,
-   "comp": "낮음",
-   "hint": false
-  },
-  {
-   "kw": "바디엘리먼츠",
-   "vol": 15,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "의자형안마기추천",
-   "vol": 15,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "고양이자동식기",
-   "vol": 15,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "고양이밥그릇높이조절",
+   "kw": "부평산누리빌",
    "vol": 15,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "애견식기매트",
-   "vol": 15,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "안마의자특가",
-   "vol": 15,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "개그릇",
-   "vol": 15,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "강아지실리콘그릇",
-   "vol": 15,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "헬스중고머신",
-   "vol": 15,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "반려동물식탁",
-   "vol": 15,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "안마의자세일",
-   "vol": 15,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "안마의자싸게사는법",
-   "vol": 15,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "고양이사기그릇",
-   "vol": 15,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "의자안마",
-   "vol": 15,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "챔피온클래식안마기",
-   "vol": 15,
-   "comp": "낮음",
-   "hint": false
-  },
-  {
-   "kw": "제스파등마사지기",
-   "vol": 15,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "허리마사지기기",
-   "vol": 15,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "차량용안마의자",
-   "vol": 15,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "휴게소안마의자",
-   "vol": 15,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "가성비좋은안마의자",
-   "vol": 15,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "안마의자업체",
-   "vol": 15,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "일제안마의자",
-   "vol": 15,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "저가안마의자",
-   "vol": 15,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "컴피어",
+   "kw": "숭의동삼성아트빌",
    "vol": 15,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "캠핑난로렌탈",
-   "vol": 15,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "바질코리아",
-   "vol": 15,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "전기안마의자",
-   "vol": 15,
-   "comp": "낮음",
-   "hint": false
-  },
-  {
-   "kw": "안마의자체험관",
-   "vol": 15,
-   "comp": "낮음",
-   "hint": false
-  },
-  {
-   "kw": "어깨안마의자",
-   "vol": 15,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "어르신안마의자",
-   "vol": 15,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "의료기안마의자",
-   "vol": 15,
-   "comp": "낮음",
-   "hint": false
-  },
-  {
-   "kw": "차량안마의자",
-   "vol": 15,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "콤팩트안마의자",
-   "vol": 15,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "JP2000",
-   "vol": 15,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "어깨마사지추천",
-   "vol": 15,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "고양이자동밥그릇",
-   "vol": 15,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "자율배식기",
-   "vol": 15,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "BODYLIT",
-   "vol": 15,
-   "comp": "낮음",
-   "hint": false
-  },
-  {
-   "kw": "미스터휴안마의자",
+   "kw": "숭의동시그니처",
    "vol": 15,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "무선다리마사지",
+   "kw": "피부면역력유산균",
    "vol": 15,
    "comp": "낮음",
    "hint": false
   },
   {
-   "kw": "공기압종아리마사지",
+   "kw": "알레르기유산균",
    "vol": 15,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "누워서받는마사지",
+   "kw": "럭셔리발란스",
+   "vol": 15,
+   "comp": "중간",
+   "hint": true
+  },
+  {
+   "kw": "슬릭랩",
+   "vol": 15,
+   "comp": "낮음",
+   "hint": true
+  },
+  {
+   "kw": "덴탈싹싹",
+   "vol": 15,
+   "comp": "중간",
+   "hint": true
+  },
+  {
+   "kw": "AG바이옴",
    "vol": 15,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "다리온열마사지",
+   "kw": "하동쌍계",
    "vol": 15,
-   "comp": "높음",
+   "comp": "낮음",
    "hint": false
   },
   {
-   "kw": "목어깨마사지기계",
-   "vol": 15,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "무선종아리마사지",
-   "vol": 15,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "승모근지우개",
-   "vol": 15,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "목마사지추천",
-   "vol": 15,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "무선목어깨마사지",
-   "vol": 15,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "종아리맛사지",
-   "vol": 15,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "고양이물컵",
-   "vol": 15,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "고양이투명수반",
-   "vol": 15,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "무지티도매",
-   "vol": 15,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "팀티",
-   "vol": 15,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "비거리용골프공",
-   "vol": 15,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "누하스체험",
-   "vol": 15,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "HT-P003",
-   "vol": 15,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "PETCME",
-   "vol": 15,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "강아지자동급식기카메라",
-   "vol": 15,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "오코안마의자",
-   "vol": 15,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "화목난로판매",
-   "vol": 15,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "제스파렌탈",
-   "vol": 15,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "산책용품",
-   "vol": 15,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "강아지산책물그릇",
-   "vol": 15,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "휴대용강아지물병",
-   "vol": 15,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "펠릿벽난로",
-   "vol": 15,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "10평라디에이터",
-   "vol": 15,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "휴게소난방기",
-   "vol": 15,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "벽난로보일러",
-   "vol": 15,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "덴마크벽난로",
-   "vol": 15,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "고양이간식세트",
-   "vol": 15,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "고양이사료판매",
-   "vol": 15,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "고양이왕",
-   "vol": 15,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "자동레이저",
-   "vol": 15,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "펠릿판매",
-   "vol": 15,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "삼성대형공기청정기",
-   "vol": 15,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "파워플레이트아트지",
+   "kw": "더포레스트뷰",
    "vol": 10,
    "comp": "낮음",
    "hint": false
   },
   {
-   "kw": "수입헬스기구",
-   "vol": 10,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "파워플레이트교육",
+   "kw": "경주만호고택",
    "vol": 10,
    "comp": "낮음",
    "hint": false
   },
   {
-   "kw": "쉬안장운동",
+   "kw": "천년바위풀빌라",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "공개채용와이프",
+   "vol": 10,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "밤의입맞춤",
+   "vol": 10,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "정수기점검원",
+   "vol": 10,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "경주시인의뜨락",
+   "vol": 10,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "포항메르송풀앤스파",
    "vol": 10,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "애견음수대",
-   "vol": 10,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "리클라이너안마베드",
+   "kw": "월드메르디앙커낼웨이",
    "vol": 10,
    "comp": "낮음",
    "hint": false
   },
   {
-   "kw": "마사지베드렌탈",
-   "vol": 10,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "척추온열의료기",
+   "kw": "간석동YG타운",
    "vol": 10,
    "comp": "낮음",
    "hint": false
   },
   {
-   "kw": "침상형안마기",
-   "vol": 10,
-   "comp": "낮음",
-   "hint": false
-  },
-  {
-   "kw": "안마용품",
-   "vol": 10,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "안마기선물",
-   "vol": 10,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "고양이자동물",
-   "vol": 10,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "고양이스마트정수기",
-   "vol": 10,
-   "comp": "낮음",
-   "hint": false
-  },
-  {
-   "kw": "자동급식기강아지",
-   "vol": 10,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "고양이유리밥그릇",
-   "vol": 10,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "원격급식기",
+   "kw": "부평동늘해랑아파트",
    "vol": 10,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "명품안마의자",
-   "vol": 10,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "차은우바디프랜드",
+   "kw": "검공무쌍",
    "vol": 10,
    "comp": "낮음",
    "hint": false
   },
   {
-   "kw": "NW-A10W",
-   "vol": 10,
-   "comp": "낮음",
-   "hint": false
-  },
-  {
-   "kw": "넬로펫스마트급수기",
+   "kw": "무신지로",
    "vol": 10,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "쿠쿠급수기",
-   "vol": 10,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "자동사료기",
-   "vol": 10,
-   "comp": "낮음",
-   "hint": false
-  },
-  {
-   "kw": "반려묘자동급식기",
-   "vol": 10,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "고양이급체방지식기",
-   "vol": 10,
-   "comp": "낮음",
-   "hint": false
-  },
-  {
-   "kw": "각도조절식기",
-   "vol": 10,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "안마의자전용러그",
-   "vol": 10,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "애완동물밥그릇",
-   "vol": 10,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "V-888",
-   "vol": 10,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "핸디형마사지",
-   "vol": 10,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "높이조절강아지식기",
-   "vol": 10,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "강아지접이식그릇",
-   "vol": 10,
-   "comp": "낮음",
-   "hint": false
-  },
-  {
-   "kw": "애완견식기",
-   "vol": 10,
-   "comp": "낮음",
-   "hint": false
-  },
-  {
-   "kw": "골드라이너",
-   "vol": 10,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "족욕카페창업",
-   "vol": 10,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "휴그랩목어깨마사지기",
+   "kw": "간석동미래타워",
    "vol": 10,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "휴그랩무선목어깨마사지기",
+   "kw": "검암동메종드라르떼",
    "vol": 10,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "휴그랩어깨마사지기",
+   "kw": "문학동더리치타운",
    "vol": 10,
    "comp": "낮음",
    "hint": false
   },
   {
-   "kw": "해외헬스기구",
-   "vol": 10,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "파워플레이트자격증",
+   "kw": "부평더스타",
    "vol": 10,
    "comp": "낮음",
    "hint": false
   },
   {
-   "kw": "어버이날안마의자",
+   "kw": "송림동노블리안힐스",
    "vol": 10,
    "comp": "낮음",
    "hint": false
   },
   {
-   "kw": "후지안마기",
-   "vol": 10,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "NET-8000",
-   "vol": 10,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "족열기",
+   "kw": "인천온누리정원",
    "vol": 10,
    "comp": "낮음",
    "hint": false
   },
   {
-   "kw": "옥주현운동",
+   "kw": "철벽녀",
    "vol": 10,
    "comp": "낮음",
-   "hint": false
+   "hint": true
   },
   {
-   "kw": "옥주현운동기구",
-   "vol": 10,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "안마의자체험장",
+   "kw": "디피어퍼퓸핸드크림",
    "vol": 10,
    "comp": "낮음",
-   "hint": false
-  },
-  {
-   "kw": "리프레안마의자",
-   "vol": 10,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "수입안마의자",
-   "vol": 10,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "3D안마의자",
-   "vol": 10,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "음성인식안마의자",
-   "vol": 10,
-   "comp": "낮음",
-   "hint": false
-  },
-  {
-   "kw": "저가형안마의자",
-   "vol": 10,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "회사안마의자",
-   "vol": 10,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "ZP8251",
-   "vol": 10,
-   "comp": "낮음",
-   "hint": false
-  },
-  {
-   "kw": "고양이사료자동",
-   "vol": 10,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "SL9000",
-   "vol": 10,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "미야키와SL9000",
-   "vol": 10,
-   "comp": "낮음",
-   "hint": false
-  },
-  {
-   "kw": "JP-2000",
-   "vol": 10,
-   "comp": "낮음",
-   "hint": false
-  },
-  {
-   "kw": "중소기업안마의자",
-   "vol": 10,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "무선종아리안마기",
-   "vol": 10,
-   "comp": "낮음",
-   "hint": false
-  },
-  {
-   "kw": "종아리마사지추천",
-   "vol": 10,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "종아리무선마사지기",
-   "vol": 10,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "바디릿어깨마사지기",
-   "vol": 10,
-   "comp": "낮음",
-   "hint": false
-  },
-  {
-   "kw": "등어깨안마기",
-   "vol": 10,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "후지의료기JP2000",
-   "vol": 10,
-   "comp": "낮음",
-   "hint": false
-  },
-  {
-   "kw": "어깨마사지기계추천",
-   "vol": 10,
-   "comp": "낮음",
-   "hint": false
-  },
-  {
-   "kw": "어깨목안마기추천",
-   "vol": 10,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "미라클쁘띠",
-   "vol": 10,
-   "comp": "낮음",
-   "hint": false
-  },
-  {
-   "kw": "미라클쁘티",
-   "vol": 10,
-   "comp": "낮음",
-   "hint": false
-  },
-  {
-   "kw": "반려묘인테리어",
-   "vol": 10,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "애견산책물통",
-   "vol": 10,
-   "comp": "낮음",
-   "hint": false
-  },
-  {
-   "kw": "라지에터",
-   "vol": 10,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "K7G777IA",
-   "vol": 10,
-   "comp": "낮음",
-   "hint": false
-  },
-  {
-   "kw": "오씸안마의자렌탈",
-   "vol": 10,
-   "comp": "낮음",
-   "hint": false
-  },
-  {
-   "kw": "반려견물병",
-   "vol": 10,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "캣링크자동급식기",
-   "vol": 10,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "안마기기렌탈",
-   "vol": 10,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "보일러벽난로",
-   "vol": 10,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "ZPC2138",
-   "vol": 10,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "ZPC3176",
-   "vol": 10,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "유니폼단체주문",
-   "vol": 10,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "애견산책용품",
-   "vol": 10,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "고급헬스기구",
-   "vol": 10,
-   "comp": "높음",
    "hint": false
   }
  ]
