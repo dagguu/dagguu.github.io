@@ -1,9 +1,126 @@
 {
  "note": "숙소 고르기 신호(2026-10-30 시온님): openrun = 여기어때 마케팅파트너 오픈런 상품 리스트(https://yeogimktpartner.oopy.io/2e1832f0-3f86-8073-912c-f886ce14ce5d, 매주 금요일 갱신, WebFetch 로 읽어 덮어씀) · coupang = 쿠팡트래블 상품 페이지에서 확인한 할인(후보 확인 때 적음, {이름:{rate,price,at}})",
  "openrun": {
-  "at": "2026-12-11",
+  "at": "2026-12-20",
   "src": "https://yeogimktpartner.oopy.io/2e1832f0-3f86-8073-912c-f886ce14ce5d",
   "items": [
+   {
+    "name": "호텔 몬토레 긴자",
+    "start": "2026-12-25",
+    "end": "2026-12-30",
+    "rate": 72,
+    "price": 129957,
+    "kind": "해외숙소",
+    "img": "https://oopy.lazyrockets.com/api/v2/notion/image?src=attachment%3Abeaf1882-91f6-48b4-8dc4-2fdd603c7578%3A5ffed31d951c4d04b010c324ba143e22.webp&blockId=43a832f0-3f86-81a9-91b0-efe2936753b2&width=1024"
+   },
+   {
+    "name": "호텔 한큐 레스파이어 오사카",
+    "start": "2026-12-25",
+    "end": "2026-12-30",
+    "rate": 71,
+    "price": 142770,
+    "kind": "해외숙소",
+    "img": "https://oopy.lazyrockets.com/api/v2/notion/image?src=attachment%3A5fe8aa0f-0a6a-46aa-bf1e-5b15e18b01bb%3A2654c92455db4836aca1b69b0c75a1a1.webp&blockId=43a832f0-3f86-81e8-b3cb-cf6740ee39a5&width=1024"
+   },
+   {
+    "name": "경주월드",
+    "start": "2026-12-24",
+    "end": "2026-12-27",
+    "rate": 43,
+    "price": 21900,
+    "kind": "레저티켓",
+    "img": "https://oopy.lazyrockets.com/api/v2/notion/image?src=attachment%3A050ec9bd-7123-423d-86dc-5bd611cd5714%3A%EA%B2%BD%EC%A3%BC%EC%9B%94%EB%93%9C.jpg&blockId=439832f0-3f86-8120-8769-c53eb0a69755&width=1024"
+   },
+   {
+    "name": "오크밸리리조트 힐스빌리지",
+    "start": "2026-12-24",
+    "end": "2026-12-27",
+    "rate": 67,
+    "price": 296900,
+    "kind": "국내숙소",
+    "img": "https://oopy.lazyrockets.com/api/v2/notion/image?src=https%3A%2F%2Fimage.withstatic.com%2Fgiant%2F2026%2F12%2F10%2F83%2F8357d5d001334141ab7e67830b8df4bb.jpg%3Fwidth%3D2400%26height%3D1324%26format%3Dwebp&blockId=439832f0-3f86-8173-898a-c9de131ca1ff&width=1024"
+   },
+   {
+    "name": "풀만 앰배서더 서울 이스트폴",
+    "start": "2026-12-24",
+    "end": "2026-12-27",
+    "rate": 74,
+    "price": 250900,
+    "kind": "국내숙소",
+    "img": "https://oopy.lazyrockets.com/api/v2/notion/image?src=https%3A%2F%2Fimage.withstatic.com%2Fproperty%2F2025%2F08%2F25%2Fd1%2Fd1341ad248e64cd8bc2bd6d85d545047.jpg%3Fwidth%3D2400%26height%3D1324%26format%3Dwebp&blockId=439832f0-3f86-81c1-ad8c-c93ccca52c19&width=1024"
+   },
+   {
+    "name": "스탠포드 호텔앤리조트 통영",
+    "start": "2026-12-24",
+    "end": "2026-12-27",
+    "rate": 73,
+    "price": 97000,
+    "kind": "국내숙소",
+    "img": "https://oopy.lazyrockets.com/api/v2/notion/image?src=https%3A%2F%2Fimage.withstatic.com%2F431%2F3%2F384%2Fd7ff2f8c066341d7b61474b6a644d435.jpg%3Fwidth%3D2400%26height%3D1324%26format%3Dwebp&blockId=439832f0-3f86-8163-96e4-c87d8d2e7a56&width=1024"
+   },
+   {
+    "name": "해비치 호텔&리조트",
+    "start": "2026-12-24",
+    "end": "2026-12-27",
+    "rate": 74,
+    "price": 204900,
+    "kind": "국내숙소",
+    "img": "https://oopy.lazyrockets.com/api/v2/notion/image?src=https%3A%2F%2Fimage.withstatic.com%2Fgiant%2F2026%2F09%2F16%2F21%2F21ab68695260497c844d8779b42da8d1.jpg%3Fwidth%3D2400%26height%3D1324%26format%3Dwebp&blockId=439832f0-3f86-81b1-9174-c0e96aba96fd&width=1024"
+   },
+   {
+    "name": "하이원리조트 리프트+사우나",
+    "start": "2026-12-21",
+    "end": "2026-12-23",
+    "rate": 36,
+    "price": 52900,
+    "kind": "레저티켓",
+    "img": "https://oopy.lazyrockets.com/api/v2/notion/image?src=attachment%3Aabd3d221-d694-4d41-9ee6-6240418f1353%3A%ED%95%98%EC%9D%B4%EC%9B%90%EB%A6%AC%ED%94%84%ED%8A%B8.png&blockId=439832f0-3f86-81d5-8a5d-d25dedfebf4b&width=1024"
+   },
+   {
+    "name": "남이섬",
+    "start": "2026-12-21",
+    "end": "2026-12-23",
+    "rate": 10,
+    "price": 7200,
+    "kind": "레저티켓",
+    "img": "https://oopy.lazyrockets.com/api/v2/notion/image?src=attachment%3A70ade605-61b3-4925-abc8-507e9ad1312c%3A%EB%82%A8%EC%9D%B4%EC%84%AC.jpg&blockId=439832f0-3f86-8152-9e61-d460df6976ed&width=1024"
+   },
+   {
+    "name": "체스터톤스 낙산",
+    "start": "2026-12-21",
+    "end": "2026-12-23",
+    "rate": 84,
+    "price": 50220,
+    "kind": "국내숙소",
+    "img": "https://oopy.lazyrockets.com/api/v2/notion/image?src=https%3A%2F%2Fimage.withstatic.com%2F405%2F73%2F288%2F1ac7fcfabea842fa87231707c1f8197a.jpg%3Fwidth%3D2400%26height%3D1324%26format%3Dwebp&blockId=439832f0-3f86-8146-875c-c3839a7bb10d&width=1024"
+   },
+   {
+    "name": "머큐어 앰배서더 서울 동대문",
+    "start": "2026-12-21",
+    "end": "2026-12-23",
+    "rate": 76,
+    "price": 129200,
+    "kind": "국내숙소",
+    "img": "https://oopy.lazyrockets.com/api/v2/notion/image?src=https%3A%2F%2Fimage.withstatic.com%2Fproperty%2F2026%2F07%2F29%2Fe4%2Fe44c10d7b6b24014aedbf7a1202844dc.jpg%3Fwidth%3D2400%26height%3D1324%26format%3Dwebp&blockId=439832f0-3f86-813c-8ee9-d1826986636a&width=1024"
+   },
+   {
+    "name": "엘시티(LCT) 레지던스 와이컬렉션",
+    "start": "2026-12-21",
+    "end": "2026-12-23",
+    "rate": 83,
+    "price": 199300,
+    "kind": "국내숙소",
+    "img": "https://oopy.lazyrockets.com/api/v2/notion/image?src=https%3A%2F%2Fimage.withstatic.com%2F389%2F192%2F417%2Fd74d921edc92403d876cf444f4ba66e6.jpg%3Fwidth%3D2400%26height%3D1324%26format%3Dwebp&blockId=439832f0-3f86-81a6-8eea-f00a05554352&width=1024"
+   },
+   {
+    "name": "히든베이 호텔",
+    "start": "2026-12-21",
+    "end": "2026-12-23",
+    "rate": 75,
+    "price": 97300,
+    "kind": "국내숙소",
+    "img": "https://oopy.lazyrockets.com/api/v2/notion/image?src=https%3A%2F%2Fimage.withstatic.com%2F382%2F326%2F30%2F5d064d36ce3442e2b6ba7c5d15826758.jpg%3Fwidth%3D2400%26height%3D1324%26format%3Dwebp&blockId=439832f0-3f86-8106-b440-eb7213577c5e&width=1024"
+   },
    {
     "name": "파라다이스시티 씨메르X원더박스",
     "start": "2026-12-17",
@@ -48,96 +165,6 @@
     "price": 123000,
     "kind": "국내숙소",
     "img": "https://oopy.lazyrockets.com/api/v2/notion/image?src=https%3A%2F%2Fimage.withstatic.com%2Fgiant%2F2026%2F11%2F30%2F6f%2F6ff6ce08961140df9934e65a26da9960.jpg%3Fwidth%3D2400%26height%3D1324%26format%3Dwebp&blockId=431832f0-3f86-8168-b7a0-e3ba5bae3574&width=1024"
-   },
-   {
-    "name": "볼베어파크 은평",
-    "start": "2026-12-14",
-    "end": "2026-12-16",
-    "rate": 10,
-    "price": 7200,
-    "kind": "레저티켓",
-    "img": "https://oopy.lazyrockets.com/api/v2/notion/image?src=attachment%3A71db151e-532b-4237-887d-87f0861352cc%3A%EB%B3%BC%EB%B2%A0%EC%96%B4_%EC%9D%80%ED%8F%89.jpg&blockId=431832f0-3f86-8196-9f55-db1d23686f3c&width=1024"
-   },
-   {
-    "name": "호텔 JCS 여수",
-    "start": "2026-12-14",
-    "end": "2026-12-16",
-    "rate": 80,
-    "price": 107550,
-    "kind": "국내숙소",
-    "img": "https://oopy.lazyrockets.com/api/v2/notion/image?src=https%3A%2F%2Fimage.withstatic.com%2F214%2F498%2F28%2F8b6266db0e1e4c1688481583a210e87a.jpg%3Fwidth%3D2400%26height%3D1324%26format%3Dwebp&blockId=431832f0-3f86-8135-a87d-d9554b426a5f&width=1024"
-   },
-   {
-    "name": "나인트리 바이 파르나스 서울 판교",
-    "start": "2026-12-14",
-    "end": "2026-12-16",
-    "rate": 66,
-    "price": 111650,
-    "kind": "국내숙소",
-    "img": "https://oopy.lazyrockets.com/api/v2/notion/image?src=https%3A%2F%2Fimage.withstatic.com%2Fgiant%2F2026%2F01%2F20%2Fb1%2Fb1e373193ffe4e048af2b4f5176ac7c5.jpg%3Fwidth%3D2400%26height%3D1324%26format%3Dwebp&blockId=431832f0-3f86-810a-8a1e-fce872c20f0d&width=1024"
-   },
-   {
-    "name": "라마다 속초",
-    "start": "2026-12-14",
-    "end": "2026-12-16",
-    "rate": 80,
-    "price": 73710,
-    "kind": "국내숙소",
-    "img": "https://oopy.lazyrockets.com/api/v2/notion/image?src=https%3A%2F%2Fimage.withstatic.com%2Fgiant%2F2026%2F02%2F13%2Fc8%2Fc88f77a436034af2b183fbc3884f7008.jpg%3Fwidth%3D2400%26height%3D1324%26format%3Dwebp&blockId=431832f0-3f86-8132-8397-ed9183298142&width=1024"
-   },
-   {
-    "name": "신라스테이 삼성",
-    "start": "2026-12-14",
-    "end": "2026-12-16",
-    "rate": 75,
-    "price": 115600,
-    "kind": "국내숙소",
-    "img": "https://oopy.lazyrockets.com/api/v2/notion/image?src=https%3A%2F%2Fimage.withstatic.com%2F31%2F461%2F17%2F0fdefb7713874a7eb284451dfaaa3bba.jpg%3Fwidth%3D2400%26height%3D1324%26format%3Dwebp&blockId=431832f0-3f86-81cc-9499-e0e3b7af8000&width=1024"
-   },
-   {
-    "name": "경주월드",
-    "start": "2026-12-10",
-    "end": "2026-12-13",
-    "rate": 43,
-    "price": 21900,
-    "kind": "레저티켓",
-    "img": "https://oopy.lazyrockets.com/api/v2/notion/image?src=attachment%3Afd433f7e-e5c5-4759-9e65-fd2e171303fe%3A%EA%B2%BD%EC%A3%BC%EC%9B%94%EB%93%9C.jpg&blockId=42b832f0-3f86-8122-8329-dd44fda35de0&width=1024"
-   },
-   {
-    "name": "파크로쉬 리조트&웰니스",
-    "start": "2026-12-10",
-    "end": "2026-12-13",
-    "rate": 66,
-    "price": 233600,
-    "kind": "국내숙소",
-    "img": "https://oopy.lazyrockets.com/api/v2/notion/image?src=https%3A%2F%2Fimage.withstatic.com%2F21%2F14%2F449%2Fee509f4a58f04ecb97ebbc9dc5d5a011.jpg%3Fwidth%3D2400%26height%3D1324%26format%3Dwebp&blockId=42b832f0-3f86-817d-9272-e327271b5475&width=1024"
-   },
-   {
-    "name": "더위크앤 리조트",
-    "start": "2026-12-10",
-    "end": "2026-12-13",
-    "rate": 80,
-    "price": 69120,
-    "kind": "국내숙소",
-    "img": "https://oopy.lazyrockets.com/api/v2/notion/image?src=https%3A%2F%2Fimage.withstatic.com%2F1%2F138%2F356%2Fa9616db9108547abae94610a37fd354b.jpg%3Fwidth%3D2400%26height%3D1324%26format%3Dwebp&blockId=42b832f0-3f86-8129-b07d-e65838ecf7bf&width=1024"
-   },
-   {
-    "name": "인스케이프 양양 바이 파르나스",
-    "start": "2026-12-10",
-    "end": "2026-12-13",
-    "rate": 73,
-    "price": 143060,
-    "kind": "국내숙소",
-    "img": "https://oopy.lazyrockets.com/api/v2/notion/image?src=https%3A%2F%2Fimage.withstatic.com%2Fproperty%2F2026%2F10%2F22%2Fbb%2Fbb83b783765141a98333e13cba61c39a.jpg%3Fwidth%3D2400%26height%3D1324%26format%3Dwebp&blockId=42b832f0-3f86-811f-8e02-d69ddbd99822&width=1024"
-   },
-   {
-    "name": "파라다이스 호텔 부산",
-    "start": "2026-12-10",
-    "end": "2026-12-13",
-    "rate": 73,
-    "price": 226400,
-    "kind": "국내숙소",
-    "img": "https://oopy.lazyrockets.com/api/v2/notion/image?src=https%3A%2F%2Fimage.withstatic.com%2F312%2F286%2F250%2Fae9aab04f26d44e2a90f114a597b15f2.jpg%3Fwidth%3D2400%26height%3D1324%26format%3Dwebp&blockId=42b832f0-3f86-819b-9d21-fc986790b596&width=1024"
    }
   ]
  },
