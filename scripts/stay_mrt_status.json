@@ -1,5 +1,5 @@
 {
- "at": "2026-12-20 09:10",
+ "at": "2026-12-20 17:27",
  "checkIn": "2026-12-26",
  "stays": {
   "boryeong-lava-poolvilla": {
@@ -100,7 +100,7 @@
       "page",
       "size"
      ],
-     "total": 1889
+     "total": 1890
     }
    ],
    "hit": "마티에 부산하버시티",
@@ -134,7 +134,7 @@
       "page",
       "size"
      ],
-     "total": 475
+     "total": 476
     }
    ],
    "hit": "창원 상남동 헤리티지 호텔",
@@ -849,6 +849,40 @@
     "starRating"
    ]
   },
+  "gyeongju-jieunjeong-stay": {
+   "name": "경주 지은정스테이",
+   "city": "경주",
+   "auto": [],
+   "pages": 0,
+   "tried": [
+    {
+     "kw": "경주",
+     "region": "경주",
+     "type": "CITY",
+     "pages": 18,
+     "n": 883,
+     "keys": [
+      "totalCount",
+      "page",
+      "size"
+     ],
+     "total": 1683
+    }
+   ],
+   "hit": "경주 지은정스테이",
+   "hitKeys": [
+    "deepLink",
+    "imageUrl",
+    "itemId",
+    "itemName",
+    "originalPrice",
+    "productUrl",
+    "reviewCount",
+    "reviewScore",
+    "salePrice",
+    "starRating"
+   ]
+  },
   "gyeongju-neulhaerang": {
    "name": "늘해랑",
    "city": "경주",
@@ -866,7 +900,7 @@
       "page",
       "size"
      ],
-     "total": 1682
+     "total": 1683
     }
    ],
    "hit": "경주 늘해랑 풀빌라",
@@ -900,7 +934,7 @@
       "page",
       "size"
      ],
-     "total": 1682
+     "total": 1683
     }
    ],
    "hit": "경주 포에티스풀빌라",
@@ -934,7 +968,7 @@
       "page",
       "size"
      ],
-     "total": 1682
+     "total": 1683
     }
    ],
    "hit": "경주 에스앤비풀빌라",
@@ -968,7 +1002,7 @@
       "page",
       "size"
      ],
-     "total": 1682
+     "total": 1683
     }
    ],
    "hit": "토모노야 호텔 & 료칸 경주",
@@ -996,13 +1030,13 @@
      "region": "홍천",
      "type": "CITY",
      "pages": 11,
-     "n": 435,
+     "n": 436,
      "keys": [
       "totalCount",
       "page",
       "size"
      ],
-     "total": 455
+     "total": 456
     },
     {
      "kw": "강원",
@@ -1423,7 +1457,7 @@
       "page",
       "size"
      ],
-     "total": 1383
+     "total": 1384
     }
    ],
    "hit": "담앤루리조트",
@@ -1525,7 +1559,7 @@
       "page",
       "size"
      ],
-     "total": 2941
+     "total": 2947
     }
    ]
   },
@@ -1546,7 +1580,7 @@
       "page",
       "size"
      ],
-     "total": 2941
+     "total": 2947
     }
    ],
    "hit": "프레이저 플레이스 센트럴 서울",
