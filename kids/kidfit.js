@@ -2484,7 +2484,7 @@
         var d = document.createElement("div"); d.id = "dk-nobd";
         d.style.cssText = "margin:0 0 10px;padding:10px 14px;border-radius:10px;background:#fff4f2;border:1px solid #ffd0c7;font-size:13.5px;color:#c0392b;line-height:1.5";
         d.setAttribute("data-el", String(el));
-        d.innerHTML = "📦 <b>공구 업체에서 바로 보내는 상품이에요</b><span style='display:block;font-size:12px;color:#a45a4f'>같은 업체 공구 상품끼리 묶어 보내요 · 업체별 배송비 3,500원, 같은 업체 상품 5만원 이상이면 무료 · 다꾸키즈 일반 상품과는 따로 배송돼요</span>";
+        d.innerHTML = "📦 <b>공구 업체에서 바로 보내는 상품이에요</b><span style='display:block;font-size:12px;color:#a45a4f'>같은 업체 공구 상품끼리 묶어 보내요 · 업체별 배송비 3,500원(금액 상관없이) · 5만원 이상 무료배송에 포함되지 않고, 다꾸키즈 일반 상품과는 따로 배송돼요</span>";
         if (el) { d.style.background = "#eefbf2"; d.style.borderColor = "#bfe8cc"; d.style.color = "#1a7f37"; d.innerHTML = "🏡 <b>엘리프회원은 합배송 가능해요</b><span style='display:block;font-size:12px;color:#5a8f6a'>다꾸키즈가 받아서 다른 상품과 같이 전달해 드려요</span>"; }
         act.parentNode.insertBefore(d, act);
       }
@@ -2493,7 +2493,7 @@
         if (box && !document.getElementById("dk-nobd2")) {
           var p2 = document.createElement("div"); p2.id = "dk-nobd2";
           p2.style.cssText = "margin:16px auto 0;max-width:420px;padding:12px 16px;border-radius:12px;background:#fff4f2;border:1px solid #ffd0c7;font-size:14px;color:#c0392b;line-height:1.55;text-align:center";
-          p2.innerHTML = "<b>📦 공구 업체 직배송</b><br>같은 업체 공구 상품끼리는 한 번에 보내고 배송비 3,500원(같은 업체 5만원 이상 무료)이에요. 다꾸키즈 일반 상품이나 다른 업체 상품과는 따로 배송돼요.";
+          p2.innerHTML = "<b>📦 공구 업체 직배송</b><br>같은 업체 공구 상품끼리는 한 번에 보내고 배송비는 3,500원이에요(5만원 이상 무료배송 제외). 다꾸키즈 일반 상품이나 다른 업체 상품과는 따로 배송돼요.";
           if (grp() == 7) { p2.style.background = "#eefbf2"; p2.style.borderColor = "#bfe8cc"; p2.style.color = "#1a7f37"; p2.innerHTML = "<b>🏡 엘리프회원은 합배송 가능</b><br>다꾸키즈가 받아서 다른 상품과 같이 전달해 드려요."; }
           box.appendChild(p2);
         }
