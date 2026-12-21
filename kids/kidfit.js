@@ -1314,6 +1314,7 @@
   BM_SVGI.tag = "<svg viewBox='0 0 64 64' width='78%' height='78%'><path d='M10 12h22l22 22-20 20-24-22z' fill='#8f6bf0'/><circle cx='21' cy='23' r='4' fill='#fff'/><text x='35' y='42' text-anchor='middle' font-size='11' font-weight='800' fill='#fff' font-family='sans-serif' transform='rotate(45 35 38)'>BRAND</text></svg>";
   BM_SVGI.truck = "<svg viewBox='0 0 64 64' width='82%' height='82%'><rect x='6' y='20' width='32' height='22' rx='3' fill='#4fb3a5'/><path d='M38 26h10l8 9v7H38z' fill='#7fd1c4'/><circle cx='17' cy='45' r='5' fill='#2f5f59'/><circle cx='47' cy='45' r='5' fill='#2f5f59'/><text x='22' y='35' text-anchor='middle' font-size='10' font-weight='800' fill='#fff' font-family='sans-serif'>FREE</text></svg>";
   BM_SVGI.hanbok = "<svg viewBox='0 0 64 64' width='84%' height='84%'><path d='M18 35h28l7 21H11z' fill='#e94f7c'/><path d='M18 35h28l1.6 5H16.4z' fill='#f5c542'/><path d='M22 13 7 24l5 11 9-6z' fill='#8fd3c1'/><path d='M42 13l15 11-5 11-9-6z' fill='#8fd3c1'/><path d='M9.5 28.5l5.5-3.6M10.8 31.4l5.4-3.6M54.5 28.5 49 24.9M53.2 31.4l-5.4-3.6' stroke='#f26d8f' stroke-width='2.2'/><path d='M22 13h20v24H22z' fill='#a6e0d0'/><path d='M26 13l6 9 6-9z' fill='#fff'/><path d='M26 13l6 9 6-9' fill='none' stroke='#5aa995' stroke-width='1.6'/><path d='M32 23l-5 14M32 23l4 13' stroke='#e0245e' stroke-width='3' stroke-linecap='round'/><circle cx='32' cy='23' r='2.6' fill='#e0245e'/></svg>";  /* 한복 저고리·치마(2026-12-19) */
+  BM_SVGI.set = "<svg viewBox='0 0 64 64' width='84%' height='84%'><path d='M20 8l-9 6 4 8 5-3v13h20V19l5 3 4-8-9-6h-5a6 6 0 0 1-10 0z' fill='#7fb6f0'/><path d='M27 8a5 4 0 0 0 10 0' fill='none' stroke='#4a87c9' stroke-width='2'/><path d='M21 36h22l1 20h-8l-3-13-3 13h-8z' fill='#5b6fd6'/><path d='M21 36h22v4H21z' fill='#4253b0'/></svg>";  /* 세트(상의+하의, 2026-12-21) */
   /* 홈 아이콘 순서(2026-11-17 시온님) */
   /* 쿠폰(티켓) 모양 아이콘(2026-11-17 시온님 "1+1·5%신상·BEST 는 쿠폰 아이콘으로") */
   function bmCp(t, c, fs){ return "<svg viewBox='4 4 56 56' width='96%' height='96%'><g transform='rotate(-8 32 32)'><path d='M8 20h48v8a4 4 0 0 0 0 8v8H8v-8a4 4 0 0 0 0-8z' fill='" + c + "'/><path d='M44 21v22' stroke='#fff' stroke-width='1.6' stroke-dasharray='2.5 2.5' opacity='.8'/><text x='26' y='" + (fs > 15 ? 38 : 37) + "' text-anchor='middle' font-size='" + fs + "' font-weight='900' fill='#fff' font-family='sans-serif'>" + t + "</text><circle cx='50' cy='32' r='2.2' fill='#fff' opacity='.9'/></g></svg>"; }
@@ -1325,8 +1326,8 @@
     [BM_SVGI.tag, "브랜드별", "#dk-brand", "#f1ecff"],
     [BM_SVGI.ruler, "사이즈표", "/product/brand_size.html", "#fff8d9"],
     [bmCp("공구", "#e0245e", 15), "공구", "/product/list.html?cate_no=75", "#ffeef3"],
-    [BM_SVGI.truck, "바로배송", "/product/list.html?cate_no=76", "#eaf6ec"],
-    [BM_SVGI.hanbok, "한복", "/product/list.html?cate_no=78", "#fdeef3"],  /* 2026-12-19 시온님 "빈칸 채워줘": 끝난 크리스마스 자리에 설날 한복 */
+    [BM_SVGI.hanbok, "한복", "/product/list.html?cate_no=78", "#fdeef3"],
+    [BM_SVGI.set, "세트", "/product/list.html?cate_no=70", "#eaf2fd"],  /* 2026-12-21 시온님 "바로배송칸도 빼줘" → 빈 자리에 세트 */  /* 2026-12-19 시온님 "빈칸 채워줘": 끝난 크리스마스 자리에 설날 한복 */
     [BM_SVGI.truck, "무료배송", "/product/list.html?cate_no=56", "#e8f7f4"],
     [bmCp("5%", "#7a4fe0", 18), "신상5%", "/product/list.html?cate_no=54", "#f1ecff"],
     [bmCp("BEST", "#ff7a2f", 13), "인기상품", "/product/list.html?cate_no=55", "#fff1e6"]
@@ -1337,7 +1338,7 @@
   (function(){ var t = new Date(Date.now() + 9 * 3600e3).toISOString().slice(0, 10);
     if (t <= "2026-11-27") BM_BAN = [["1", "/product/search.html?keyword=" + encodeURIComponent("크리스마스")], ["2", "/product/search.html?keyword=" + encodeURIComponent("크리스마스")], ["3", "/product/list.html?cate_no=66"], ["4", "/product/list.html?cate_no=55"]]; })();
   var BM_CATS = [
-    ["⏰타임특가", 54], ["인기상품", 55], ["🎁선물하기", 66], ["1+1", "q:1+1"], ["🚚무료배송", 56], ["🤝공구", 75], ["⚡바로배송", 76], ["1만원 이하", 77], ["1만원대", 72], ["2만원대", 73], ["3만원대", 74], ["🎄크리스마스", "q:크리스마스"], ["BABY", 52], ["KIDS", 53], ["여아", 50], ["남아", 51], ["MOM", 23],
+    ["⏰타임특가", 54], ["인기상품", 55], ["🎁선물하기", 66], ["1+1", "q:1+1"], ["🚚무료배송", 56], ["🤝공구", 75], ["1만원 이하", 77], ["1만원대", 72], ["2만원대", 73], ["3만원대", 74], ["🎄크리스마스", "q:크리스마스"], ["BABY", 52], ["KIDS", 53], ["여아", 50], ["남아", 51], ["MOM", 23],
     ["아우터", 24], ["상의", 25], ["원피스", 26], ["하의", 27], ["세트", 70], ["🎎한복", 78], ["잡화", 28], ["양말", "q:양말"], ["실내복", "q:실내복"]
   ];
   var BM_QBRANDS = ["콘", "보니토", "비비드아이", "비다이어리", "소이빈", "고유", "라라랜드", "미니로브", "아토메메", "디그린", "니니벨로", "테테코", "바코드", "몽베베", "오뜨베베", "소예"];
@@ -2205,7 +2206,7 @@
     h.parentNode.insertBefore(a, h.nextSibling);
   }
   // 상단 메뉴(2026-11-14 시온님): 신상품 → ⏰타임특가, 1+1 다음에 0원체험단·기획상품(상품명에 "기획")
-  var MENU_ADD = [["🎁선물하기", "/product/list.html?cate_no=66", "#6a3fc8"], ["👕세트", "/product/list.html?cate_no=70", ""], ["🎎한복", "/product/list.html?cate_no=78", "#b8326e"], ["👩‍👧커플룩", "/product/search.html?keyword=%EC%BB%A4%ED%94%8C%EB%A3%A9", "#c2185b"], ["🎁0원체험단", "/product/coffee.html?t=exp", ""], ["🎀기획상품", "/product/search.html?keyword=%EA%B8%B0%ED%9A%8D", "#e8792b"], ["🚚무료배송", "/product/list.html?cate_no=56", ""], ["1만원 이하", "/product/list.html?cate_no=77", ""], ["1만원대", "/product/list.html?cate_no=72", ""], ["2만원대", "/product/list.html?cate_no=73", ""], ["3만원대", "/product/list.html?cate_no=74", ""], ["🤝공구", "/product/list.html?cate_no=75", "#e0245e"], ["⚡바로배송", "/product/list.html?cate_no=76", "#1a7f37"]];
+  var MENU_ADD = [["🎁선물하기", "/product/list.html?cate_no=66", "#6a3fc8"], ["👕세트", "/product/list.html?cate_no=70", ""], ["🎎한복", "/product/list.html?cate_no=78", "#b8326e"], ["👩‍👧커플룩", "/product/search.html?keyword=%EC%BB%A4%ED%94%8C%EB%A3%A9", "#c2185b"], ["🎁0원체험단", "/product/coffee.html?t=exp", ""], ["🎀기획상품", "/product/search.html?keyword=%EA%B8%B0%ED%9A%8D", "#e8792b"], ["🚚무료배송", "/product/list.html?cate_no=56", ""], ["1만원 이하", "/product/list.html?cate_no=77", ""], ["1만원대", "/product/list.html?cate_no=72", ""], ["2만원대", "/product/list.html?cate_no=73", ""], ["3만원대", "/product/list.html?cate_no=74", ""], ["🤝공구", "/product/list.html?cate_no=75", "#e0245e"]];
   /* 적립금 사용 조건 3만원(2026-11-15): 스킨에 박힌 '5만원 이상 구매 시 사용' 글자를 화면에서 바꿈 */
   function mileFix(){ var w = document.createTreeWalker(document.body, NodeFilter.SHOW_TEXT, null), n; while ((n = w.nextNode())) { var t = n.nodeValue; /* 무료배송 다시 5만원(2026-12-11 시온님): 스킨·상품 안내에 남은 4만원 무료배송 글자 */ if (t && t.indexOf("무료") >= 0 && /4만원|40,000원/.test(t)) { t = t.replace(/4만원/g, "5만원").replace(/40,000원/g, "50,000원"); n.nodeValue = t; } if (t && t.indexOf("5만원 이상") >= 0 && /사용|쓸 수/.test(t) && t.indexOf("무료배송") < 0) n.nodeValue = t.split("5만원 이상").join("3만원 이상"); } jcFix(); setTimeout(jcFix, 1800); setTimeout(jcFix, 3500); }
   function jcFix(){ var li = document.getElementById("dk-joincp"); if (!li || li.getAttribute("data-dkm")) return; li.setAttribute("data-dkm", "1"); var t = li.querySelector(".title"), pd = li.querySelector(".period"); if (t) t.textContent = "[수신동의] 가입 적립금"; if (pd) pd.textContent = "쇼핑정보 수신 동의하고 가입하면 바로 지급 · 3만원 이상 구매 시 사용"; }
@@ -2259,7 +2260,7 @@
     ["🧸", "세트", 70, ["상하세트", "셋업", "실내복", "내복", "잠옷"]],
     ["🧦", "잡화", 28, ["양말", "모자", "장갑", "목도리", "머플러", "헤어", "신발", "가방"]],
     ["👶", "나이·성별", 0, [["BABY 0~2세", 52], ["KIDS 3세~", 53], ["여아", 50], ["남아", 51], ["MOM", 23]]],
-    ["💰", "가격·배송", 0, [["1만원 이하", 77], ["1만원대", 72], ["2만원대", 73], ["3만원대", 74], ["🤝공구", 75], ["⚡바로배송", 76], ["🚚무료배송", 56]]]
+    ["💰", "가격·배송", 0, [["1만원 이하", 77], ["1만원대", 72], ["2만원대", 73], ["3만원대", 74], ["🤝공구", 75], ["🚚무료배송", 56]]]
   ];
   var MEGA_CATS = /cate_no=(23|24|25|26|27|28|52|53|70)(&|$)/;
   var POP_BR = ["콘", "보니토", "피피", "아오스타", "제니베이직", "데일리베베", "비비드아이", "소이빈", "고유", "라라랜드", "미니로브", "아토메메", "디그린", "니니벨로", "아워", "소예", "바나나제이", "벨라밤비나", "오뜨베베", "마이베베", "린도", "헤이", "화이트스케치북", "엘리몰리", "푸아송", "씨엘드마망", "블랙빈", "하로하로", "레브", "몽베베", "피카부", "히얼아이엠", "라임앤블루", "새로빈", "오잉", "멜론스위치", "상상", "몽젤로", "백프로코튼", "슈르르까", "하이바이베베", "미미언니", "베베나인", "다조아", "더랄라", "누누비엘", "데일리데일리", "로이", "마마미", "도미니코", "파티키즈", "버니베베", "모란", "베베홀릭", "미미상회", "빠빠", "우디베베", "바닐라버니", "앙꼬", "포크칩스", "미소"]; /* 2026-12-12 시온님 '브랜드에 인기브랜드는 보라색 굵게' */
@@ -2526,7 +2527,7 @@
 
   // 홈 휴대폰 글자 메뉴(.dk-mnav)를 머리글(#header) 안으로 옮겨 고정 칸을 하나로(2026-11-15 갤럭시 네이버 앱에서 스크롤 끝날 때마다 화면이 40px쯤 위아래로 튐 — 고정 칸 두 개가 겹친 안드로이드 문제로 봄)
   // 2026-11-16 시온님 "상단메뉴바 항상 고정": 홈에만 있던 휴대폰 글자 메뉴를 모든 페이지 머리글에 만듦(홈 스킨 index.html 목록과 같게)
-  var MNAV = [["💜신상품💜","/product/list.html?cate_no=54"],["인기상품","/product/list.html?cate_no=55"],["1+1","/product/search.html?keyword=1%2B1","#e0245e"],["🎄크리스마스","/product/search.html?keyword=%ED%81%AC%EB%A6%AC%EC%8A%A4%EB%A7%88%EC%8A%A4","#1a7f37"],["👩‍👧커플룩","/product/search.html?keyword=%EC%BB%A4%ED%94%8C%EB%A3%A9","#c2185b"],["🎎한복","/product/list.html?cate_no=78","#b8326e"],["🎁선물하기","/product/list.html?cate_no=66","#6a3fc8"],["🤝공구","/product/list.html?cate_no=75","#e0245e"],["⚡바로배송","/product/list.html?cate_no=76","#1a7f37"],["1만원 이하","/product/list.html?cate_no=77"],["1만원대","/product/list.html?cate_no=72"],["2만원대","/product/list.html?cate_no=73"],["3만원대","/product/list.html?cate_no=74"],["BABY","/product/list.html?cate_no=52"],["KIDS","/product/list.html?cate_no=53"],["여아","/product/list.html?cate_no=50"],["남아","/product/list.html?cate_no=51"],["아우터","/product/list.html?cate_no=24"],["상의","/product/list.html?cate_no=25"],["원피스","/product/list.html?cate_no=26"],["하의","/product/list.html?cate_no=27"],["세트","/product/list.html?cate_no=70"],["잡화","/product/list.html?cate_no=28"],["양말","/product/search.html?keyword=%EC%96%91%EB%A7%90"],["실내복","/product/search.html?keyword=%EC%8B%A4%EB%82%B4%EB%B3%B5"],["MOM","/product/list.html?cate_no=23"],["사이즈표","/product/brand_size.html"],["공지사항","/board/free/list.html?board_no=1"]];
+  var MNAV = [["💜신상품💜","/product/list.html?cate_no=54"],["인기상품","/product/list.html?cate_no=55"],["1+1","/product/search.html?keyword=1%2B1","#e0245e"],["🎄크리스마스","/product/search.html?keyword=%ED%81%AC%EB%A6%AC%EC%8A%A4%EB%A7%88%EC%8A%A4","#1a7f37"],["👩‍👧커플룩","/product/search.html?keyword=%EC%BB%A4%ED%94%8C%EB%A3%A9","#c2185b"],["🎎한복","/product/list.html?cate_no=78","#b8326e"],["🎁선물하기","/product/list.html?cate_no=66","#6a3fc8"],["🤝공구","/product/list.html?cate_no=75","#e0245e"],["1만원 이하","/product/list.html?cate_no=77"],["1만원대","/product/list.html?cate_no=72"],["2만원대","/product/list.html?cate_no=73"],["3만원대","/product/list.html?cate_no=74"],["BABY","/product/list.html?cate_no=52"],["KIDS","/product/list.html?cate_no=53"],["여아","/product/list.html?cate_no=50"],["남아","/product/list.html?cate_no=51"],["아우터","/product/list.html?cate_no=24"],["상의","/product/list.html?cate_no=25"],["원피스","/product/list.html?cate_no=26"],["하의","/product/list.html?cate_no=27"],["세트","/product/list.html?cate_no=70"],["잡화","/product/list.html?cate_no=28"],["양말","/product/search.html?keyword=%EC%96%91%EB%A7%90"],["실내복","/product/search.html?keyword=%EC%8B%A4%EB%82%B4%EB%B3%B5"],["MOM","/product/list.html?cate_no=23"],["사이즈표","/product/brand_size.html"],["공지사항","/board/free/list.html?board_no=1"]];
   function mnavBuild(){
     if (document.querySelector(".dk-mnav") || window.innerWidth > 1024) return;
     var hd = document.getElementById("header"); if (!hd) return;
@@ -2548,7 +2549,7 @@
   /* 2026-12-12 08:25 시온님 "상단메뉴 슬라이딩 말고 메뉴 두 줄로": 휴대폰 글자 메뉴를 옆으로 미는 대신 줄바꿈 두 줄 + 더보기 ▾ 로 나머지 펼침 */
   /* 2026-12-13 02:03 시온님 "상단 메뉴가 너무 많아": 휴대폰 글자 메뉴는 기획 메뉴(MKEEP)만 두 줄로 보이고, 분류(아우터·BABY·가격대·브랜드…)는 숨김.
      지금 보고 있는 분류면 그 칸은 보임. "전체 ▾"는 펼치지 않고 카테고리 창(bmCat)을 엶. */
-  var MKEEP = [/cate_no=54\b/, /cate_no=55\b/, /1%2B1|1\+1/, /cate_no=75\b/, /cate_no=76\b/, /cate_no=66\b/, /cate_no=70\b/, /cate_no=78\b/, /%EC%BB%A4%ED%94%8C%EB%A3%A9|커플룩/, /coffee\.html(\?t=exp)?$/, /%EA%B8%B0%ED%9A%8D|기획/, /cate_no=56\b/];
+  var MKEEP = [/cate_no=54\b/, /cate_no=55\b/, /1%2B1|1\+1/, /cate_no=75\b/, /cate_no=66\b/, /cate_no=70\b/, /cate_no=78\b/, /%EC%BB%A4%ED%94%8C%EB%A3%A9|커플룩/, /coffee\.html(\?t=exp)?$/, /%EA%B8%B0%ED%9A%8D|기획/, /cate_no=56\b/];
   function mnav2(){
     if (window.innerWidth > 1024) return;
     if (!document.getElementById("dk-mnav2")) { var st = document.createElement("style"); st.id = "dk-mnav2"; st.textContent = MNAV2_CSS + "@media(max-width:1024px){html body .dk-mnav a.dk-mx{display:none!important}}"; document.head.appendChild(st); }
