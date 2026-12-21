@@ -1,0 +1,44 @@
+[Script Info]
+ScriptType: v4.00+
+WrapStyle: 2
+PlayResX: 1080
+PlayResY: 1920
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, OutlineColour, BackColour, Bold, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV
+Style: D,Jalnan,80,&H00FFFFFF,&H00000000,&H64000000,1,1,6,3,5,60,60,0
+Style: T,Jalnan,118,&H00FFFFFF,&H00000000,&H90000000,1,1,6,5,8,50,50,330
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 1,0:00:00.00,0:00:00.80,T,,0,0,0,,{\fad(0,120)}{\fs78}학교인데\N{\c&H00FFFF&}불멍하는{\fnNoto Sans CJK KR Black} {\fnJalnan}글램핑{\fnNoto Sans CJK KR Black} {\fnJalnan}숙소?!
+Dialogue: 0,0:00:00.80,0:00:01.79,D,,0,0,0,,{\i1\pos(540,830)}산속{\fnNoto Sans CJK KR Black} {\fnJalnan}이{\fnNoto Sans CJK KR Black} {\fnJalnan}하얀
+Dialogue: 0,0:00:01.79,0:00:02.23,D,,0,0,0,,{\i1\pos(540,830)}건물
+Dialogue: 0,0:00:02.23,0:00:03.14,D,,0,0,0,,{\i1\pos(540,830)}{\c&H0080FF&}정체{\c&HFFFFFF&}가{\fnNoto Sans CJK KR Black} {\fnJalnan}뭘까요?
+Dialogue: 0,0:00:03.19,0:00:04.41,D,,0,0,0,,{\i1\pos(540,830)}사실{\fnNoto Sans CJK KR Black} {\fnJalnan}문{\fnNoto Sans CJK KR Black} {\fnJalnan}닫은
+Dialogue: 0,0:00:04.41,0:00:05.10,D,,0,0,0,,{\i1\pos(540,830)}{\c&H0080FF&}시골{\fnNoto Sans CJK KR Black} {\fnJalnan}학교{\c&HFFFFFF&}예요
+Dialogue: 0,0:00:05.15,0:00:05.71,D,,0,0,0,,{\i1\pos(540,830)}긴{\fnNoto Sans CJK KR Black} {\fnJalnan}학교
+Dialogue: 0,0:00:05.71,0:00:06.67,D,,0,0,0,,{\i1\pos(540,830)}건물을{\fnNoto Sans CJK KR Black} {\fnJalnan}{\c&H0080FF&}그대로{\c&HFFFFFF&}
+Dialogue: 0,0:00:06.67,0:00:07.14,D,,0,0,0,,{\i1\pos(540,830)}살려서
+Dialogue: 0,0:00:07.19,0:00:08.01,D,,0,0,0,,{\i1\pos(540,830)}복도엔{\fnNoto Sans CJK KR Black} {\fnJalnan}{\c&H0080FF&}그림{\c&HFFFFFF&}이
+Dialogue: 0,0:00:08.01,0:00:08.52,D,,0,0,0,,{\i1\pos(540,830)}걸려{\fnNoto Sans CJK KR Black} {\fnJalnan}있고
+Dialogue: 0,0:00:08.57,0:00:09.44,D,,0,0,0,,{\i1\pos(540,830)}안에는{\fnNoto Sans CJK KR Black} {\fnJalnan}{\c&H0080FF&}카페{\c&HFFFFFF&}까지
+Dialogue: 0,0:00:09.44,0:00:09.77,D,,0,0,0,,{\i1\pos(540,830)}있어요
+Dialogue: 0,0:00:09.82,0:00:10.44,D,,0,0,0,,{\i1\pos(540,830)}그{\fnNoto Sans CJK KR Black} {\fnJalnan}옆으로
+Dialogue: 0,0:00:10.44,0:00:11.36,D,,0,0,0,,{\i1\pos(540,830)}{\c&H0080FF&}감성{\fnNoto Sans CJK KR Black} {\fnJalnan}텐트{\c&HFFFFFF&}가
+Dialogue: 0,0:00:11.36,0:00:12.15,D,,0,0,0,,{\i1\pos(540,830)}줄지어{\fnNoto Sans CJK KR Black} {\fnJalnan}있는데
+Dialogue: 0,0:00:12.20,0:00:12.80,D,,0,0,0,,{\i1\pos(540,830)}텐트{\fnNoto Sans CJK KR Black} {\fnJalnan}안엔
+Dialogue: 0,0:00:12.80,0:00:13.34,D,,0,0,0,,{\i1\pos(540,830)}{\c&H0080FF&}큰{\fnNoto Sans CJK KR Black} {\fnJalnan}침대{\c&HFFFFFF&}가
+Dialogue: 0,0:00:13.34,0:00:13.61,D,,0,0,0,,{\i1\pos(540,830)}있고
+Dialogue: 0,0:00:13.66,0:00:14.54,D,,0,0,0,,{\i1\pos(540,830)}{\c&H0080FF&}바비큐{\c&HFFFFFF&}{\fnNoto Sans CJK KR Black} {\fnJalnan}자리도
+Dialogue: 0,0:00:14.54,0:00:15.51,D,,0,0,0,,{\i1\pos(540,830)}텐트마다{\fnNoto Sans CJK KR Black} {\fnJalnan}따로예요
+Dialogue: 0,0:00:15.56,0:00:16.20,D,,0,0,0,,{\i1\pos(540,830)}해가{\fnNoto Sans CJK KR Black} {\fnJalnan}지면
+Dialogue: 0,0:00:16.20,0:00:16.92,D,,0,0,0,,{\i1\pos(540,830)}텐트마다{\fnNoto Sans CJK KR Black} {\fnJalnan}불이
+Dialogue: 0,0:00:16.92,0:00:17.33,D,,0,0,0,,{\i1\pos(540,830)}켜지고
+Dialogue: 0,0:00:17.38,0:00:17.84,D,,0,0,0,,{\i1\pos(540,830)}그{\fnNoto Sans CJK KR Black} {\fnJalnan}앞에서
+Dialogue: 0,0:00:17.84,0:00:18.80,D,,0,0,0,,{\i1\pos(540,830)}{\c&H0080FF&}장작{\fnNoto Sans CJK KR Black} {\fnJalnan}불멍{\c&HFFFFFF&}까지
+Dialogue: 0,0:00:18.80,0:00:19.23,D,,0,0,0,,{\i1\pos(540,830)}즐겨요
+Dialogue: 0,0:00:19.28,0:00:20.26,D,,0,0,0,,{\i1\pos(540,830)}후기엔{\fnNoto Sans CJK KR Black} {\fnJalnan}{\c&H0080FF&}조용하다{\c&HFFFFFF&}는
+Dialogue: 0,0:00:20.26,0:00:20.99,D,,0,0,0,,{\i1\pos(540,830)}말이{\fnNoto Sans CJK KR Black} {\fnJalnan}참{\fnNoto Sans CJK KR Black} {\fnJalnan}많아요
+Dialogue: 0,0:00:21.04,0:00:22.22,D,,0,0,0,,{\i1\pos(540,830)}겨울밤{\fnNoto Sans CJK KR Black} {\fnJalnan}{\c&H0080FF&}푹{\fnNoto Sans CJK KR Black} {\fnJalnan}쉬기{\c&HFFFFFF&}
+Dialogue: 0,0:00:22.22,0:00:23.61,D,,0,0,0,,{\i1\pos(540,830)}좋은{\fnNoto Sans CJK KR Black} {\fnJalnan}곳이에요
