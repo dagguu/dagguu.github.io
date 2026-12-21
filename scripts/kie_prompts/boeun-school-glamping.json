@@ -57,7 +57,12 @@
   "img": "Keep this photo exactly as it is (same tent, same canvas walls and ceiling, same bed, same chairs, same side table with the dark glass reed diffuser, same wreath, same woman seen from behind in the same place). Only one change: remove the round white hot tub and the small stand outside on the deck behind the woman, and show only the empty wooden deck, the wooden fence and snowy trees there. No hot tub, no water, no steam, no letters or logos. One single continuous vertical 9:16 photo.",
   "prompt": "Very slow walk forward past the white bed toward the open tent doorway. The woman stands completely still with both feet on the floor. Outside there is only an empty wooden deck, a wooden fence and snowy trees; no hot tub, no steam, nothing new appears.",
   "look": "day",
-  "prop_note": "i20261219-p14 디퓨저가 이미 사진에 있음"
+  "prop": {
+   "id": "i20261219-p14",
+   "img": "https://cdn.stylec.co.kr/data/editors/1783392439380.png",
+   "what": "a dark glass reed diffuser bottle with thin wooden sticks",
+   "where": "on the small side table between the two black chairs"
+  }
  },
  {
   "n": 8,
