@@ -531,7 +531,7 @@ function homeView(){
   h+=hrow('💜 지금 <em>인기 있는</em> 체험단','#/list?cat=all&s=pick',picks);
   var soon=open.filter(function(it){ return daysLeft(it)<=3; }).sort(function(a,b){ return daysLeft(a)-daysLeft(b); });
   h+=hrow('⏰ <em>곧 마감!</em> 지금 신청하세요','#/list?cat=all&s=closing',soon);
-  var baby=open.filter(function(it){ return catOf(it)==="baby"; }).sort(function(a,b){ return ((b.own?1:0)-(a.own?1:0)) || (b.createdAt||0)-(a.createdAt||0); });  /* 다꾸키즈 체험단(own) 맨 앞 — 2026-11-16 시온님 */
+  var baby=open.filter(function(it){ return catOf(it)==="baby"; }).sort(function(a,b){ return (topW(b)-topW(a)) || (b.createdAt||0)-(a.createdAt||0); });  /* 다꾸키즈(own)·스타일씨 맨 앞 — 2026-11-16·12-21 시온님 */
   h+=hrow('👶 <em>육아</em> 체험단도 있어요','#/list?cat=baby&s=open',baby);
   var tdy=ymd(today()), easy=open.filter(function(it){ return apRatio(it)<=1.5 && it.end!==tdy; }).sort(function(a,b){ return apRatio(a)-apRatio(b) || valOf(b)-valOf(a); });
   h+=hrow('🙌 <em>경쟁률 낮은</em> 체험단','#/list?cat=all&s=open&o=comp',easy);
@@ -789,8 +789,10 @@ function recScore(it){ if(it._r!==undefined) return it._r; var s=0, p=payOf(it);
   var ap=it.ap&&it.ap[0]; if(ap) s+=Math.min(6,Math.log(ap+1)/Math.LN10*2);
   if(isPick(it)) s+=2; if(valOf(it)>=100000) s+=1;
   return it._r=s; }
-/* 2026-11-16 시온님 "다꾸키즈 체험단이 맨 위에": own(직접 모집) 체험단은 어떤 정렬이든 먼저 */
-function sorter(){ var f=sorter0(); return function(a,b){ var x=a.own?1:0, y=b.own?1:0; return (y-x)||f(a,b); }; }
+/* 2026-11-16 시온님 "다꾸키즈 체험단이 맨 위에": own(직접 모집) 체험단은 어떤 정렬이든 먼저.
+   2026-12-21 시온님 "스타일씨 체험단 최상단 노출": 스타일씨(추천 링크 적립)도 어떤 정렬이든 맨 위(own 다음) */
+function topW(it){ return it.own?2:(it.source==="스타일씨"?1:0); }
+function sorter(){ var f=sorter0(); return function(a,b){ return (topW(b)-topW(a))||f(a,b); }; }
 function sorter0(){
   var o=state.sort;
   if(o==="rec") return function(a,b){ return recScore(b)-recScore(a) || valOf(b)-valOf(a) || daysLeft(a)-daysLeft(b); };
