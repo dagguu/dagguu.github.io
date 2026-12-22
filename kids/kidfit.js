@@ -2699,15 +2699,26 @@
      {sets:[{id,title,photo,items:[상품번호],set_no:카페24 세트상품 번호,disc}]} — 세트상품(카페24 bundle)이 할인·옵션 고르기·장바구니를 맡음.
      세트에 든 상품 상세 구매 버튼 위에 "모델 코디 그대로 · N개 한 번에 담기 · 세트로 사면 N% 할인" 카드. */
   // 추가구성상품 이름 바꾸기(2026-11-18 시온님 "코디 상품 옵션을 상품마다 넣어주고 선택으로"): 카페24 추가구성상품 칸 제목·안내 글자만 화면에서 바꿈
-  function addPrdLabel(){
+  function addPrdLabel(){ // 2026-12-22 시온님 "옵션으로 넣지 말고, 이 모델이 입은 상품 보러가기 정도로만": 추가구성상품 칸(옵션 고르기)은 숨기고 상품 카드 링크만
     var box = document.querySelector(".xans-product-addproduct"); if (!box || box.getAttribute("data-dkl")) return;
-    box.setAttribute("data-dkl", "1");
-    var w = document.createTreeWalker(box, NodeFilter.SHOW_TEXT, null), n;
-    while ((n = w.nextNode())) {
-      if (n.nodeValue.indexOf("추가구성상품") >= 0 && n.nodeValue.indexOf("닫기") < 0) n.nodeValue = n.nodeValue.replace("추가구성상품", "👗 모델이 같이 입은 상품");
-      else if (n.nodeValue.indexOf("추가로 구매를 원하시면 선택하세요") >= 0) n.nodeValue = n.nodeValue.replace("추가로 구매를 원하시면 선택하세요.", "같이 사고 싶으면 색상·사이즈를 골라 주세요 (선택)").replace("추가로 구매를 원하시면 선택하세요", "같이 사고 싶으면 색상·사이즈를 골라 주세요 (선택)");
-    }
+    box.setAttribute("data-dkl", "1"); box.style.display = "none";
+    var e = function(t){ return String(t).replace(/[&<>"']/g, function(c){ return "&#" + c.charCodeAt(0) + ";"; }); };
+    var L = [].slice.call(box.querySelectorAll("ul.product > li")).map(function(li){
+      var a = li.querySelector(".thumbnail a"), im = li.querySelector(".thumbnail img"), nm = li.querySelector(".name"), sp = li.querySelector(".salePrice"), pr = li.querySelector(".price");
+      var price = ((sp && sp.textContent.trim()) || (pr && pr.textContent.trim()) || "").replace(/\s+/g, " ");
+      return a ? { href: a.getAttribute("href"), img: im ? im.getAttribute("src") : "", name: nm ? nm.textContent.trim() : "", price: price } : null; }).filter(Boolean);
+    if (!L.length || document.getElementById("dk-mwear")) return;
+    var d = document.createElement("div"); d.id = "dk-mwear"; d.style.cssText = "margin:14px 0 6px;text-align:left";
+    d.innerHTML = "<div style='font-size:14px;font-weight:700;color:#222;margin:0 0 8px'>👗 이 모델이 입은 상품</div><div style='display:flex;gap:8px;overflow-x:auto;-webkit-overflow-scrolling:touch;scrollbar-width:none'>" + L.map(function(p){
+      return "<a href='" + e(p.href) + "' style='flex:0 0 " + (L.length > 1 ? "84%" : "100%") + ";max-width:360px;display:flex;gap:10px;align-items:center;border:1px solid #e6e0f5;border-radius:12px;padding:8px;text-decoration:none;color:#222;background:#fff'>" +
+        "<img src='" + e(p.img) + "' alt='' style='width:56px;height:56px;object-fit:cover;object-position:top;border-radius:8px;flex:0 0 auto;background:#f2f2f2'>" +
+        "<span style='flex:1;min-width:0'><span style='display:block;font-size:13px;line-height:1.35;overflow:hidden;text-overflow:ellipsis;white-space:nowrap'>" + e(p.name) + "</span>" +
+        (p.price ? "<b style='display:block;font-size:13px;margin-top:2px'>" + e(p.price) + "</b>" : "") + "</span>" +
+        "<span style='flex:0 0 auto;font-size:12.5px;font-weight:600;color:#6a3fc8;white-space:nowrap'>보러가기 ›</span></a>"; }).join("") + "</div>";
+    box.parentNode.insertBefore(d, box.nextSibling);
+    d.addEventListener("click", function(ev){ var a = ev.target.closest("a"); if (a && window.gtag) try { gtag("event", "model_wear_click", { to: a.getAttribute("href") }); } catch(x){} });
   }
+
   function coordiSet(){
     var no = pno(); if (!no || document.getElementById("dk-cset")) return;
     fetch("https://www.dagguu.com/kids/coordi_sets.json?d=" + new Date().toISOString().slice(0, 13)).then(function(r){ return r.json(); }).then(function(J){
@@ -3154,7 +3165,7 @@
       var H = Math.min(Math.round(window.innerHeight * 0.78), 640);
       if (parseInt(f.style.height) !== H) { f.style.height = H + "px"; var p = f.parentElement; if (p) { p.style.top = Math.max(10, Math.round((window.innerHeight - H) / 2)) + "px"; p.style.bottom = "auto"; } }
       L.style.maxHeight = (H - 66) + "px"; L.style.height = (H - 66) + "px"; try { optOne(d, f.contentWindow); } catch(e){}
-      if (!d.getElementById("dk-olf")) { var st = d.createElement("style"); st.id = "dk-olf"; st.textContent = "#product_detail_option_layer .xans-product-action{position:sticky;bottom:0;background:#fff;z-index:5;margin:0!important;padding:10px 0 4px;box-shadow:0 -8px 12px -6px rgba(0,0,0,.12)}#product_detail_option_layer .xans-product-action .btnSubmit{background:#6a3fc8!important;border-color:#6a3fc8!important;color:#fff!important}"; (d.head || d.body).appendChild(st); } }
+      if (!d.getElementById("dk-olf")) { var st = d.createElement("style"); st.id = "dk-olf"; st.textContent = "#product_detail_option_layer .xans-product-addproduct{display:none!important}#product_detail_option_layer .xans-product-action{position:sticky;bottom:0;background:#fff;z-index:5;margin:0!important;padding:10px 0 4px;box-shadow:0 -8px 12px -6px rgba(0,0,0,.12)}#product_detail_option_layer .xans-product-action .btnSubmit{background:#6a3fc8!important;border-color:#6a3fc8!important;color:#fff!important}"; (d.head || d.body).appendChild(st); } }
     setInterval(fit, 400); }
   // 주문서 사은품(콘양말 등): 고를 수 있는 사은품이 1개뿐이면 자동으로 골라 둠(2026-11-26 시온님 "사은품으로 콘요술양말이 안떠")
   function giftDelayNote(g){ if (document.getElementById("dk-giftnote") || !/요술양말/.test(g.innerText || "")) return; var d = document.createElement("div"); d.id = "dk-giftnote"; d.style.cssText = "margin:10px 0;padding:12px 14px;border-radius:10px;background:#fff7e0;border:1px solid #f5d27a;color:#5a4300;font-size:13px;line-height:1.6;text-align:left"; d.innerHTML = '<b>🧦 사은품 콘 요술양말 안내</b><br>사은품을 선택하시면 양말을 따로 챙겨 함께 보내 드리느라 <b>배송이 조금 늦어질 수 있어요.</b><br><span style="color:#8a6d1f">색상은 랜덤으로 보내 드려요.</span>'; var at = g.querySelector(".ec-base-table, table, ul") || g.firstElementChild; if (at && at.parentNode) at.parentNode.insertBefore(d, at); else g.insertBefore(d, g.firstChild); }
