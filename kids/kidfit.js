@@ -1166,7 +1166,7 @@
     var bar = document.createElement("div"); bar.id = "dk-ggsub";
     bar.innerHTML = "<p style='text-align:center;color:#999;font-size:12px;padding:8px 0'>소분류를 불러오는 중이에요…</p>";
     host.parentNode.insertBefore(bar, host);
-    var css = "#dk-ggsub{max-width:1240px;margin:0 auto;padding:6px 14px 4px}#dk-ggsub .ch{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin:4px 0 14px}#dk-ggsub .ch a{font-size:13px;font-weight:600;color:#444;border:1px solid #ddd;border-radius:18px;padding:6px 12px;text-decoration:none;background:#fff}#dk-ggsub .ch a.on{background:#6a3fc8;border-color:#6a3fc8;color:#fff}#dk-ggsub .ch small{font-weight:400;opacity:.75;margin-left:3px}#dk-ggsub .g{display:grid;grid-template-columns:repeat(2,1fr);gap:18px 12px;padding:6px 0 40px}@media(min-width:1025px){#dk-ggsub .g{grid-template-columns:repeat(4,1fr);gap:28px 20px}}#dk-ggsub .g a{color:#222;text-decoration:none}#dk-ggsub .pc{aspect-ratio:4/5}#dk-ggsub .nm{font-size:13px;margin-top:8px;line-height:1.4;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}#dk-ggsub .pr{font-size:14px;font-weight:700;margin-top:4px}";
+    var css = "#dk-ggsub{max-width:1240px;margin:0 auto;padding:6px 14px 4px}#dk-ggsub .ch{display:flex;flex-wrap:nowrap;gap:8px;overflow-x:auto;-webkit-overflow-scrolling:touch;scrollbar-width:none;margin:4px -14px 14px;padding:2px 14px 4px}#dk-ggsub .ch::-webkit-scrollbar{display:none}#dk-ggsub .ch a{flex:0 0 auto;white-space:nowrap}#dk-ggsub .ch a{font-size:13px;font-weight:600;color:#444;border:1px solid #ddd;border-radius:18px;padding:6px 12px;text-decoration:none;background:#fff}#dk-ggsub .ch a.on{background:#6a3fc8;border-color:#6a3fc8;color:#fff}#dk-ggsub .ch small{font-weight:400;opacity:.75;margin-left:3px}#dk-ggsub .g{display:grid;grid-template-columns:repeat(2,1fr);gap:18px 12px;padding:6px 0 40px}@media(min-width:1025px){#dk-ggsub .g{grid-template-columns:repeat(4,1fr);gap:28px 20px}}#dk-ggsub .g a{color:#222;text-decoration:none}#dk-ggsub .pc{aspect-ratio:4/5}#dk-ggsub .nm{font-size:13px;margin-top:8px;line-height:1.4;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}#dk-ggsub .pr{font-size:14px;font-weight:700;margin-top:4px}";
     /* 2026-12-22 시온님 "전체보기에 원더베베가 안 보여, 최근 올린 상품을 위로, 카톡소식 상품을 제일 위에": 전체도 직접 그림(분류 75+71, GG_TOP 먼저 → 최근 등록 순) */
     css += ".xans-product-normalpackage ul.prdList,.xans-product-listnormal,.xans-product-normalpaging,.xans-product-orderby,.normalpackage_box .prdCount{display:none!important}";
     var st = document.createElement("style"); st.textContent = css; document.head.appendChild(st);
@@ -1208,6 +1208,7 @@
         h += list.length ? "<div class='g'>" + list.map(function(x){ return "<a href='/product/detail.html?product_no=" + x.product_no + "'><span class='dk-pc pc'><img src='" + e(x.list_image || "") + "' alt='' loading='lazy'></span><div class='nm'>" + e(x.product_name) + "</div><div class='pr'>" + Math.max(0, Math.round(parseFloat(x.price) || 0) - 100).toLocaleString() + "원</div></a>"; }).join("") + "</div>" : "<p style='text-align:center;color:#888;padding:40px 0'>지금은 이 공구 상품이 없어요</p>";
       }
       bar.innerHTML = h;
+      try { var on = bar.querySelector(".ch a.on"); if (on && sel) on.parentNode.scrollLeft = on.offsetLeft - 40; } catch(x){}
     }
     page();
   }
