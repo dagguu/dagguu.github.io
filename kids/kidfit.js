@@ -1820,7 +1820,12 @@
       document.head.appendChild(st); }
     var nm = ((document.querySelector(".infoArea .headingArea h1, .infoArea .headingArea h2") || {}).textContent || "").trim(), br = nm.split(/\s+/)[0] || "";
     var logged = isLogged();
-    var h = "<div id='dk-promo'>" + (br ? "<div class='pbr'><i>" + br.charAt(0) + "</i><div><b>" + br + "</b><small>다꾸키즈에서 만나는 " + br + " 아이옷</small></div><a href='/product/search.html?keyword=" + encodeURIComponent(br) + "'>브랜드상품보기 ›</a></div>" : "") +
+    /* 2026-12-22 시온님 "보라 원형에 [ 말고 꼬 라고, 다른 공구들도": 이름이 [공구/꼬]·[바배/공구/뽀] 처럼 시작하면 원 안 글자 = 업체 글자, 링크 = 공구 화면 그 업체 */
+    var ggm = /^\[([^\]]*)\]$/.exec(br), ggc = ggm ? ggm[1].split("/").pop().trim() : "";
+    var pbr = !br ? "" : ggc
+      ? "<div class='pbr'><i>" + ggc + "</i><div><b>[공구/" + ggc + "]</b><small>다꾸키즈 [공구/" + ggc + "] 공동구매 상품 · 같은 업체끼리 합배송</small></div><a href='/product/list.html?cate_no=75&g=" + encodeURIComponent(ggc) + "'>공구상품보기 ›</a></div>"
+      : "<div class='pbr'><i>" + br.charAt(0) + "</i><div><b>" + br + "</b><small>다꾸키즈에서 만나는 " + br + " 아이옷</small></div><a href='/product/search.html?keyword=" + encodeURIComponent(br) + "'>브랜드상품보기 ›</a></div>";
+    var h = "<div id='dk-promo'>" + pbr +
       (logged
         ? "<a class='pb p1' href='/myshop/index.html#dk-invite'><span class='t'>친구에게 다꾸키즈 알려주고<br><b>친구도 나도 적립금 1,000원</b></span><span class='r'><span class='c1'>친구 초대<em>500원</em></span><span class='c2'>나도<em>500원</em></span></span></a>"
         : "<a class='pb p1' href='/member/agreement.html'><span class='t'>아직 <b>회원가입</b> 안 했다면?<br>수신 동의하면 <b>적립금 1,000원</b> 바로 지급</span><span class='r'><span class='c1'>수신 동의<em>1,000원</em></span><span class='c2'>수신 동의<em>5% 쿠폰</em></span></span></a>") +
