@@ -2333,7 +2333,7 @@
     }
   }
   // 카카오톡 채널 친구 추가 떠 있는 버튼(2026-11-15 시온님)
-  // PC 옆 사이드 배너 "아동복 창업 홈페이지 제작상담"(2026-12-12 시온님 그림) — 화면 폭 1440px 이상에서만 왼쪽 여백에, ✕ 로 이번 방문 동안 숨김
+  // PC 옆 사이드 배너 "아동복 창업 AI 자동화 쇼핑몰 운영상담"(2026-12-12 시온님 그림, 2026-12-22 글씨 바꿈) — 화면 폭 1440px 이상에서만 왼쪽 여백에, ✕ 로 이번 방문 동안 숨김
   function sideBanner(){
     if (document.getElementById("dk-sbn") || location.pathname.indexOf("/order/") === 0) return;
     try { if (sessionStorage.getItem("dk_sbn_hide")) return; } catch(e){}
@@ -2345,7 +2345,7 @@
     document.head.appendChild(st);
     var d = document.createElement("div");
     d.id = "dk-sbn";
-    d.innerHTML = "<a href='https://www.dagguu.com/kids/startup.html' target='_blank' rel='noopener' aria-label='아동복 창업 홈페이지 제작상담'><img src='https://www.dagguu.com/kids/banner/side_startup.jpg?v=2' alt='아동복 창업 홈페이지 제작상담 · 대량업로드 가능 · 브랜드별 파일 무료제공'></a><span class='x' aria-label='닫기'>✕</span>";
+    d.innerHTML = "<a href='https://www.dagguu.com/kids/startup.html' target='_blank' rel='noopener' aria-label='아동복 창업 AI 자동화 쇼핑몰 운영상담'><img src='https://www.dagguu.com/kids/banner/side_startup.jpg?v=3' alt='아동복 창업 AI 자동화 쇼핑몰 운영상담 · 대량업로드 가능 · 브랜드별 파일 무료제공'></a><span class='x' aria-label='닫기'>✕</span>";
     d.querySelector("a").addEventListener("click", function(){ try { gtag("event", "startup_banner_click", {place: "side"}); } catch(e){} });
     d.querySelector(".x").addEventListener("click", function(){ d.remove(); try { sessionStorage.setItem("dk_sbn_hide", "1"); } catch(e){} });
     document.body.appendChild(d);
