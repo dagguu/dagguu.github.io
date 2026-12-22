@@ -2367,6 +2367,7 @@
       d.style.display = "block"; d.style.left = Math.round(L - 180) + "px";
       // 위에 붙어 있는(고정) 머리 메뉴 아래로 내려서 배너 윗부분이 가려지지 않게(2026-12-22 시온님 "왼쪽에 짤려보여")
       var hb = 0;
+      try { var hd = document.getElementById("header"); if (hd && /fixed|sticky/.test(getComputedStyle(hd).position)) hb = hd.getBoundingClientRect().bottom; } catch(x){}
       try {
         var e = document.elementFromPoint(Math.round(innerWidth / 2), 3);
         while (e && e !== document.body) {
