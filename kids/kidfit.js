@@ -1185,6 +1185,13 @@
       var h = "<div class='ch'><a href='/product/list.html?cate_no=75'" + (sel ? "" : " class='on'") + ">전체<small>" + all.length + "</small></a>";
       keys.forEach(function(k){ h += "<a href='/product/list.html?cate_no=75&g=" + encodeURIComponent(k) + "'" + (sel === k ? " class='on'" : "") + ">[" + hd[k] + "/" + e(k) + "]<small>" + cnt[k] + "</small></a>"; });
       h += "</div>";
+      /* 2026-12-22 시온님 "공동구매 배송은 /노 /더 /우 /꼬 등 끼리 합배송 된다는 설명을 사이트에" */
+      var ex = keys.filter(function(k){ return GG_SHIP.indexOf(k) >= 0; }).slice(0, 5).map(function(k){ return "[공구/" + e(k) + "]"; });
+      h += "<div class='dk-ggship' style='max-width:720px;margin:0 auto 16px;padding:12px 16px;border-radius:12px;background:#f6f2ff;border:1px solid #e1d6fb;font-size:13.5px;line-height:1.6;color:#3b2a73'>" +
+        (sel && GG_SHIP.indexOf(sel) >= 0
+          ? "📦 <b>[공구/" + e(sel) + "] 상품끼리는 합배송돼요</b><br>여러 개 담아도 배송비 3,500원 한 번이에요. 다른 공구 업체 상품·다꾸키즈 일반 상품과는 따로 배송되고, 5만원 이상 무료배송에서는 빠져요."
+          : "📦 <b>공동구매 배송 안내</b><br>공구 상품은 업체에서 바로 보내 드려요. <b>같은 업체 상품끼리" + (ex.length ? "(" + ex.join("끼리, ") + "끼리 …)" : "") + "는 합배송</b>되고 배송비는 업체마다 3,500원 한 번이에요. 다른 업체 공구 상품·다꾸키즈 일반 상품과는 따로 배송되고, 5만원 이상 무료배송에서는 빠져요.") +
+        "</div>";
       if (sel) {
         var list = all.filter(function(x){ return tagOf(x.product_name) === sel && x.sold_out !== "T"; }).sort(function(a, b){ return b.product_no - a.product_no; });
         h += list.length ? "<div class='g'>" + list.map(function(x){ return "<a href='/product/detail.html?product_no=" + x.product_no + "'><span class='dk-pc pc'><img src='" + e(x.list_image || "") + "' alt='' loading='lazy'></span><div class='nm'>" + e(x.product_name) + "</div><div class='pr'>" + Math.max(0, Math.round(parseFloat(x.price) || 0) - 100).toLocaleString() + "원</div></a>"; }).join("") + "</div>" : "<p style='text-align:center;color:#888;padding:40px 0'>지금은 이 공구 상품이 없어요</p>";
@@ -2493,6 +2500,19 @@
     var m = t.match(/\[(?:[^\]]*\/)?공구\/([가-힣])\]/);
     return m && GG_SHIP.indexOf(m[1]) >= 0 ? "[공구/" + m[1] + "]" : "";
   }
+  /* 2026-12-22 시온님: 장바구니에 공구 상품이 있으면 업체별 합배송 안내 */
+  function ggCartNote(){
+    if (location.pathname.indexOf("/order/basket.html") !== 0 || document.getElementById("dk-ggcart")) return;
+    var names = [].map.call(document.querySelectorAll(".xans-order-normallist .prdBox .name a, .xans-order-normallist td.left a strong, .xans-order-list .name a, a[href*='product_no']"), function(a){ return a.textContent; }).join(" ");
+    var tags = {}, re = /\[(?:[^\]]*\/)?공구\/([가-힣])\]/g, m;
+    while ((m = re.exec(names))) tags[m[1]] = 1;
+    var ks = Object.keys(tags); if (!ks.length) return;
+    var host = document.querySelector(".xans-order-basketpackage, #contents"); if (!host) return;
+    var d = document.createElement("div"); d.id = "dk-ggcart";
+    d.style.cssText = "margin:10px 12px 14px;padding:12px 16px;border-radius:12px;background:#f6f2ff;border:1px solid #e1d6fb;font-size:13.5px;line-height:1.6;color:#3b2a73";
+    d.innerHTML = "📦 <b>공동구매 배송 안내</b><br>공구 상품은 같은 업체 상품끼리 합배송돼요(" + ks.map(function(k){ return "[공구/" + k + "]끼리"; }).join(", ") + "). 배송비는 업체마다 3,500원 한 번이고, 다꾸키즈 일반 상품과는 따로 배송돼요.";
+    host.insertBefore(d, host.firstChild);
+  }
   function noBundle(){
     var m = location.search.match(/product_no=([0-9]+)/) || location.pathname.match(/\/([0-9]+)\/(category|display|$)/); if (!m) return;
     var no = m[1];
@@ -3236,7 +3256,7 @@
     var m=document.querySelector('meta[name="apple-mobile-web-app-title"]'); if(!m){ m=document.createElement("meta"); m.name="apple-mobile-web-app-title"; h.appendChild(m); } m.content="다꾸키즈";
     var a=document.querySelector('meta[name="application-name"]'); if(!a){ a=document.createElement("meta"); a.name="application-name"; h.appendChild(a); } a.content="다꾸키즈";
   }
-  function run(){ try { homeIcon(); } catch(e){} if (window.DK_GIFT_ONLY) { try { giftKit(); } catch(e){} try { if (location.pathname.indexOf("/order/orderform") === 0 && !window.__dkGAP) { window.__dkGAP = 1; giftAutoPick(); } } catch(e){} return; } try { document.documentElement.classList.add("dk-ok"); } catch(e){} try { tidy(); } catch(e){} try { optLayerFix(); } catch(e){} try { bestBadge(); } catch(e){} try { rankNo(); } catch(e){} try { nsTimer(); } catch(e){} try { nsRateWatch(); } catch(e){} try { mnavMerge(); } catch(e){} try { kakaoFab(); } catch(e){} try { sideBanner(); } catch(e){} try { if (document.getElementById("orderFixArea")) shipFix(); } catch(e){} try { hotBubble(); } catch(e){} try { menuFix(); } catch(e){} try { coupleMenu(); } catch(e){} try { boyMenu(); } catch(e){} try { mileFix(); } catch(e){} try { inv1000(); } catch(e){} try { coffeeFix(); } catch(e){} try { giftKit(); } catch(e){} try { xmasMenuOff(); } catch(e){} try { bmStyle(); } catch(e){} try { laFont(); } catch(e){} try { tongFix(); } catch(e){} try { ageSel(); } catch(e){} loginFix(); homeBM(); try{ join10(); }catch(e){} kwAlways(); try{ xmasPage(); }catch(e){} try{ couplePage(); }catch(e){} try{ gongguSub(); }catch(e){} try{ inviteTop(); }catch(e){} infList(); homeVideos(); homeInf(); searchSug(); consentNote(); cpPage(); cpList(); pcCss(); mypage(); try{ myTop(); }catch(e){} try{ myExp(); }catch(e){} try{ inviteTop(); }catch(e){} cartBox(); cpCart(); if (document.getElementById("orderFixArea")) { try { xmasNote(); } catch(e){} try { conNote(); } catch(e){} try { reviewBadge(); } catch(e){} try { baeNote(); } catch(e){} try { noBundle(); } catch(e){} try { soldNote(); } catch(e){} try { sizeTbl(); } catch(e){} try { setTimeout(modelSpec, 1500); } catch(e){} try { coordiTags(); } catch(e){} try { coordiSet(); } catch(e){} try { addPrdLabel(); } catch(e){} try { optOne(); setTimeout(function(){ try { optOne(); } catch(e){} }, 1500); } catch(e){} try{ ggNoGrade(); setTimeout(ggNoGrade, 2000); }catch(e){} lowest(); cpDetail(); recLine(); bubble(); shipBar(); if (momSet !== null) similar(); } }
+  function run(){ try { homeIcon(); } catch(e){} if (window.DK_GIFT_ONLY) { try { giftKit(); } catch(e){} try { if (location.pathname.indexOf("/order/orderform") === 0 && !window.__dkGAP) { window.__dkGAP = 1; giftAutoPick(); } } catch(e){} return; } try { document.documentElement.classList.add("dk-ok"); } catch(e){} try { tidy(); } catch(e){} try { optLayerFix(); } catch(e){} try { bestBadge(); } catch(e){} try { rankNo(); } catch(e){} try { nsTimer(); } catch(e){} try { nsRateWatch(); } catch(e){} try { mnavMerge(); } catch(e){} try { kakaoFab(); } catch(e){} try { sideBanner(); } catch(e){} try { if (document.getElementById("orderFixArea")) shipFix(); } catch(e){} try { hotBubble(); } catch(e){} try { menuFix(); } catch(e){} try { coupleMenu(); } catch(e){} try { boyMenu(); } catch(e){} try { mileFix(); } catch(e){} try { inv1000(); } catch(e){} try { coffeeFix(); } catch(e){} try { giftKit(); } catch(e){} try { xmasMenuOff(); } catch(e){} try { bmStyle(); } catch(e){} try { laFont(); } catch(e){} try { tongFix(); } catch(e){} try { ageSel(); } catch(e){} loginFix(); homeBM(); try{ join10(); }catch(e){} kwAlways(); try{ xmasPage(); }catch(e){} try{ couplePage(); }catch(e){} try{ gongguSub(); }catch(e){} try{ inviteTop(); }catch(e){} infList(); homeVideos(); homeInf(); searchSug(); consentNote(); cpPage(); cpList(); pcCss(); mypage(); try{ myTop(); }catch(e){} try{ myExp(); }catch(e){} try{ inviteTop(); }catch(e){} cartBox(); cpCart(); try{ ggCartNote(); setTimeout(function(){ try{ ggCartNote(); }catch(e){} }, 1500); }catch(e){} if (document.getElementById("orderFixArea")) { try { xmasNote(); } catch(e){} try { conNote(); } catch(e){} try { reviewBadge(); } catch(e){} try { baeNote(); } catch(e){} try { noBundle(); } catch(e){} try { soldNote(); } catch(e){} try { sizeTbl(); } catch(e){} try { setTimeout(modelSpec, 1500); } catch(e){} try { coordiTags(); } catch(e){} try { coordiSet(); } catch(e){} try { addPrdLabel(); } catch(e){} try { optOne(); setTimeout(function(){ try { optOne(); } catch(e){} }, 1500); } catch(e){} try{ ggNoGrade(); setTimeout(ggNoGrade, 2000); }catch(e){} lowest(); cpDetail(); recLine(); bubble(); shipBar(); if (momSet !== null) similar(); } }
   if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", run); else run();
   setTimeout(run, 1200); setTimeout(run, 3000);
   document.addEventListener("change", function(e){ if (e.target && e.target.tagName === "SELECT") { setTimeout(recLine, 700); setTimeout(recLine, 1800); } }, true);
