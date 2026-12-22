@@ -1167,14 +1167,18 @@
     var css = "#dk-ggsub{max-width:1240px;margin:0 auto;padding:6px 14px 4px}#dk-ggsub .ch{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin:4px 0 14px}#dk-ggsub .ch a{font-size:13px;font-weight:600;color:#444;border:1px solid #ddd;border-radius:18px;padding:6px 12px;text-decoration:none;background:#fff}#dk-ggsub .ch a.on{background:#6a3fc8;border-color:#6a3fc8;color:#fff}#dk-ggsub .ch small{font-weight:400;opacity:.75;margin-left:3px}#dk-ggsub .g{display:grid;grid-template-columns:repeat(2,1fr);gap:18px 12px;padding:6px 0 40px}@media(min-width:1025px){#dk-ggsub .g{grid-template-columns:repeat(4,1fr);gap:28px 20px}}#dk-ggsub .g a{color:#222;text-decoration:none}#dk-ggsub .pc{aspect-ratio:4/5}#dk-ggsub .nm{font-size:13px;margin-top:8px;line-height:1.4;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}#dk-ggsub .pr{font-size:14px;font-weight:700;margin-top:4px}";
     if (sel) css += ".xans-product-normalpackage ul.prdList,.xans-product-listnormal,.xans-product-normalpaging,.xans-product-orderby{display:none!important}";
     var st = document.createElement("style"); st.textContent = css; document.head.appendChild(st);
-    var all = [], off = 0;
+    var all = [], off = 0, cat = 75, seen = {};
     function tagOf(n){ var m = /^\s*\[([^\]]*)\]/.exec(n || ""); if (!m) return ""; var p = m[1].split("/"); var t = p[p.length - 1].trim(); return (t.length === 1) ? t : ""; }
     function head(n){ var m = /^\s*\[([^\]]*)\]/.exec(n || ""); if (!m) return ""; var p = m[1].split("/"); return /단독/.test(m[1]) && !/공구/.test(m[1]) ? "단독" : "공구"; }
     function page(){
-      fetch("https://dagguu.cafe24api.com/api/v2/products?display=T&selling=T&category=75&limit=100&offset=" + off + "&fields=product_no,product_name,price,list_image,sold_out", { headers: { "X-Cafe24-Client-Id": CID } })
+      /* 2026-12-22: 새로 올린 공구가 밤 정리 전이라 분류 75 에 아직 없을 수 있어 분류 71(공구·거래처 직배송)도 같이 읽음 */
+      fetch("https://dagguu.cafe24api.com/api/v2/products?display=T&selling=T&category=" + cat + "&limit=100&offset=" + off + "&fields=product_no,product_name,price,list_image,sold_out", { headers: { "X-Cafe24-Client-Id": CID } })
         .then(function(r){ return r.json(); }).then(function(j){
-          var ps = j.products || []; all = all.concat(ps);
-          if (ps.length === 100 && off < 900) { off += 100; setTimeout(page, 350); } else draw();
+          var ps = j.products || [];
+          ps.forEach(function(x){ if (!seen[x.product_no]) { seen[x.product_no] = 1; all.push(x); } });
+          if (ps.length === 100 && off < 900) { off += 100; setTimeout(page, 350); }
+          else if (cat === 75) { cat = 71; off = 0; setTimeout(page, 350); }
+          else draw();
         }).catch(draw);
     }
     function draw(){
