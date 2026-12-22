@@ -4,6 +4,7 @@ on:
     inputs:
       title: { description: "메일 제목", required: true, default: "초안" }
       body: { description: "본문 base64", required: true }
+      files: { description: "같이 보낼 이미지 패턴(예: kids/news/20261222b/*.jpg)", required: false, default: "" }
 permissions: { contents: read }
 jobs:
   m:
@@ -15,4 +16,5 @@ jobs:
           NAVER_MAIL_PW: ${{ secrets.NAVER_MAIL_PW }}
           MAIL_TITLE: ${{ inputs.title }}
           MAIL_BODY: ${{ inputs.body }}
+          MAIL_FILES: ${{ inputs.files }}
         run: python3 scripts/mail_text.py
