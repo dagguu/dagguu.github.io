@@ -1153,6 +1153,8 @@
     }).catch(function(){ box.innerHTML = "<p style='text-align:center;color:#888;padding:40px 0'>잠시 후 다시 시도해 주세요</p>"; });
   }
   /* 2026-12-17 시온님 "상단메뉴 공구 클릭하면 아래에서 소분류로 [공구/슈] [공구/더] 이런식으로": 공구 분류(75) 화면 위에 거래처 글자별 칩, 누르면 ?g=글자 로 그 상품만 그림(공개 API 분류 75 전체에서 이름 [ … /글자] 로 거름, 가격은 공구 혜택 5 의 100원 할인을 뺀 화면 가격) */
+  /* 공구 화면 맨 위 상품 = 그 주 카톡 채널 소식에 고른 공구(시온님이 고름, 쇼핑몰 config gonggu_top 과 같게) */
+  var GG_TOP = [3937, 4285, 4177, 4511, 4096];
   function gongguSub(){
     if (location.pathname.indexOf("/product/list.html") !== 0) return;
     var sp; try { sp = new URLSearchParams(location.search); } catch(e){ return; }
@@ -1165,7 +1167,8 @@
     bar.innerHTML = "<p style='text-align:center;color:#999;font-size:12px;padding:8px 0'>소분류를 불러오는 중이에요…</p>";
     host.parentNode.insertBefore(bar, host);
     var css = "#dk-ggsub{max-width:1240px;margin:0 auto;padding:6px 14px 4px}#dk-ggsub .ch{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin:4px 0 14px}#dk-ggsub .ch a{font-size:13px;font-weight:600;color:#444;border:1px solid #ddd;border-radius:18px;padding:6px 12px;text-decoration:none;background:#fff}#dk-ggsub .ch a.on{background:#6a3fc8;border-color:#6a3fc8;color:#fff}#dk-ggsub .ch small{font-weight:400;opacity:.75;margin-left:3px}#dk-ggsub .g{display:grid;grid-template-columns:repeat(2,1fr);gap:18px 12px;padding:6px 0 40px}@media(min-width:1025px){#dk-ggsub .g{grid-template-columns:repeat(4,1fr);gap:28px 20px}}#dk-ggsub .g a{color:#222;text-decoration:none}#dk-ggsub .pc{aspect-ratio:4/5}#dk-ggsub .nm{font-size:13px;margin-top:8px;line-height:1.4;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}#dk-ggsub .pr{font-size:14px;font-weight:700;margin-top:4px}";
-    if (sel) css += ".xans-product-normalpackage ul.prdList,.xans-product-listnormal,.xans-product-normalpaging,.xans-product-orderby{display:none!important}";
+    /* 2026-12-22 시온님 "전체보기에 원더베베가 안 보여, 최근 올린 상품을 위로, 카톡소식 상품을 제일 위에": 전체도 직접 그림(분류 75+71, GG_TOP 먼저 → 최근 등록 순) */
+    css += ".xans-product-normalpackage ul.prdList,.xans-product-listnormal,.xans-product-normalpaging,.xans-product-orderby,.xans-product-menupackage .prdCount{display:none!important}";
     var st = document.createElement("style"); st.textContent = css; document.head.appendChild(st);
     var all = [], off = 0, cat = 75, seen = {};
     function tagOf(n){ var m = /^\s*\[([^\]]*)\]/.exec(n || ""); if (!m) return ""; var p = m[1].split("/"); var t = p[p.length - 1].trim(); return (t.length === 1) ? t : ""; }
@@ -1196,8 +1199,11 @@
       h += "<div class='ch'><a href='/product/list.html?cate_no=75'" + (sel ? "" : " class='on'") + ">전체<small>" + all.length + "</small></a>";
       keys.forEach(function(k){ h += "<a href='/product/list.html?cate_no=75&g=" + encodeURIComponent(k) + "'" + (sel === k ? " class='on'" : "") + ">[" + hd[k] + "/" + e(k) + "]<small>" + cnt[k] + "</small></a>"; });
       h += "</div>";
-      if (sel) {
-        var list = all.filter(function(x){ return tagOf(x.product_name) === sel && x.sold_out !== "T"; }).sort(function(a, b){ return b.product_no - a.product_no; });
+      {
+        var list = all.filter(function(x){ return (!sel || tagOf(x.product_name) === sel) && x.sold_out !== "T"; }).sort(function(a, b){
+          var ia = GG_TOP.indexOf(a.product_no), ib = GG_TOP.indexOf(b.product_no);
+          if (ia >= 0 || ib >= 0) return (ia < 0 ? 999 : ia) - (ib < 0 ? 999 : ib);
+          return b.product_no - a.product_no; });
         h += list.length ? "<div class='g'>" + list.map(function(x){ return "<a href='/product/detail.html?product_no=" + x.product_no + "'><span class='dk-pc pc'><img src='" + e(x.list_image || "") + "' alt='' loading='lazy'></span><div class='nm'>" + e(x.product_name) + "</div><div class='pr'>" + Math.max(0, Math.round(parseFloat(x.price) || 0) - 100).toLocaleString() + "원</div></a>"; }).join("") + "</div>" : "<p style='text-align:center;color:#888;padding:40px 0'>지금은 이 공구 상품이 없어요</p>";
       }
       bar.innerHTML = h;
