@@ -1,0 +1,47 @@
+[Script Info]
+ScriptType: v4.00+
+WrapStyle: 2
+PlayResX: 1080
+PlayResY: 1920
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, OutlineColour, BackColour, Bold, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV
+Style: D,Jalnan,80,&H00FFFFFF,&H00000000,&H64000000,1,1,6,3,5,60,60,0
+Style: T,Jalnan,118,&H00FFFFFF,&H00000000,&H90000000,1,1,6,5,8,50,50,330
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 1,0:00:00.00,0:00:00.80,T,,0,0,0,,{\fad(0,120)}{\fs86}지하철{\fnNoto Sans CJK KR Black} {\fnJalnan}타고{\fnNoto Sans CJK KR Black} {\fnJalnan}가는\N{\c&H00FFFF&}바비큐{\fnNoto Sans CJK KR Black} {\fnJalnan}포함{\fnNoto Sans CJK KR Black} {\fnJalnan}글램핑?!
+Dialogue: 0,0:00:00.80,0:00:01.76,D,,0,0,0,,{\i1\pos(540,830)}서울에서{\fnNoto Sans CJK KR Black} {\fnJalnan}{\c&H0080FF&}지하철{\c&HFFFFFF&}
+Dialogue: 0,0:00:01.76,0:00:02.29,D,,0,0,0,,{\i1\pos(540,830)}타고{\fnNoto Sans CJK KR Black} {\fnJalnan}가는
+Dialogue: 0,0:00:02.29,0:00:02.92,D,,0,0,0,,{\i1\pos(540,830)}글램핑
+Dialogue: 0,0:00:02.92,0:00:03.25,D,,0,0,0,,{\i1\pos(540,830)}아세요?
+Dialogue: 0,0:00:03.30,0:00:04.41,D,,0,0,0,,{\i1\pos(540,830)}도봉산역에서{\fnNoto Sans CJK KR Black} {\fnJalnan}{\c&H0080FF&}걸어서{\c&HFFFFFF&}
+Dialogue: 0,0:00:04.41,0:00:05.35,D,,0,0,0,,{\i1\pos(540,830)}가는{\fnNoto Sans CJK KR Black} {\fnJalnan}숲속이에요
+Dialogue: 0,0:00:05.40,0:00:06.41,D,,0,0,0,,{\i1\pos(540,830)}{\c&H0080FF&}카라반{\c&HFFFFFF&}부터{\fnNoto Sans CJK KR Black} {\fnJalnan}감성
+Dialogue: 0,0:00:06.41,0:00:07.16,D,,0,0,0,,{\i1\pos(540,830)}텐트까지{\fnNoto Sans CJK KR Black} {\fnJalnan}있고
+Dialogue: 0,0:00:07.21,0:00:07.82,D,,0,0,0,,{\i1\pos(540,830)}텐트{\fnNoto Sans CJK KR Black} {\fnJalnan}안엔
+Dialogue: 0,0:00:07.82,0:00:08.36,D,,0,0,0,,{\i1\pos(540,830)}큰{\fnNoto Sans CJK KR Black} {\fnJalnan}침대가
+Dialogue: 0,0:00:08.36,0:00:08.66,D,,0,0,0,,{\i1\pos(540,830)}두{\fnNoto Sans CJK KR Black} {\fnJalnan}개라
+Dialogue: 0,0:00:08.66,0:00:09.23,D,,0,0,0,,{\i1\pos(540,830)}넉넉해요
+Dialogue: 0,0:00:09.28,0:00:10.00,D,,0,0,0,,{\i1\pos(540,830)}캠핑{\fnNoto Sans CJK KR Black} {\fnJalnan}{\c&H0080FF&}짐{\fnNoto Sans CJK KR Black} {\fnJalnan}없이{\c&HFFFFFF&}
+Dialogue: 0,0:00:10.00,0:00:10.49,D,,0,0,0,,{\i1\pos(540,830)}가도{\fnNoto Sans CJK KR Black} {\fnJalnan}돼요
+Dialogue: 0,0:00:10.54,0:00:11.34,D,,0,0,0,,{\i1\pos(540,830)}작은{\fnNoto Sans CJK KR Black} {\fnJalnan}{\c&H0080FF&}강아지{\c&HFFFFFF&}랑
+Dialogue: 0,0:00:11.34,0:00:11.81,D,,0,0,0,,{\i1\pos(540,830)}같이{\fnNoto Sans CJK KR Black} {\fnJalnan}묵는
+Dialogue: 0,0:00:11.81,0:00:12.42,D,,0,0,0,,{\i1\pos(540,830)}텐트도{\fnNoto Sans CJK KR Black} {\fnJalnan}있고
+Dialogue: 0,0:00:12.47,0:00:13.09,D,,0,0,0,,{\i1\pos(540,830)}바로{\fnNoto Sans CJK KR Black} {\fnJalnan}뒤가
+Dialogue: 0,0:00:13.09,0:00:13.62,D,,0,0,0,,{\i1\pos(540,830)}{\c&H0080FF&}도봉산{\c&HFFFFFF&}
+Dialogue: 0,0:00:13.62,0:00:14.41,D,,0,0,0,,{\i1\pos(540,830)}국립공원이에요
+Dialogue: 0,0:00:14.46,0:00:15.39,D,,0,0,0,,{\i1\pos(540,830)}저녁엔{\fnNoto Sans CJK KR Black} {\fnJalnan}{\c&H0080FF&}바비큐{\c&HFFFFFF&}가
+Dialogue: 0,0:00:15.39,0:00:15.84,D,,0,0,0,,{\i1\pos(540,830)}포함이고
+Dialogue: 0,0:00:15.89,0:00:16.69,D,,0,0,0,,{\i1\pos(540,830)}다음{\fnNoto Sans CJK KR Black} {\fnJalnan}날{\fnNoto Sans CJK KR Black} {\fnJalnan}{\c&H0080FF&}아침{\c&HFFFFFF&}
+Dialogue: 0,0:00:16.69,0:00:17.59,D,,0,0,0,,{\i1\pos(540,830)}해장국까지{\fnNoto Sans CJK KR Black} {\fnJalnan}나와요
+Dialogue: 0,0:00:17.64,0:00:18.18,D,,0,0,0,,{\i1\pos(540,830)}해가{\fnNoto Sans CJK KR Black} {\fnJalnan}지면
+Dialogue: 0,0:00:18.18,0:00:18.83,D,,0,0,0,,{\i1\pos(540,830)}텐트마다{\fnNoto Sans CJK KR Black} {\fnJalnan}불이
+Dialogue: 0,0:00:18.83,0:00:19.23,D,,0,0,0,,{\i1\pos(540,830)}켜지고
+Dialogue: 0,0:00:19.28,0:00:20.07,D,,0,0,0,,{\i1\pos(540,830)}숲속{\fnNoto Sans CJK KR Black} {\fnJalnan}캠핑장이
+Dialogue: 0,0:00:20.07,0:00:20.90,D,,0,0,0,,{\i1\pos(540,830)}조용히{\fnNoto Sans CJK KR Black} {\fnJalnan}{\c&H0080FF&}반짝여요{\c&HFFFFFF&}
+Dialogue: 0,0:00:20.95,0:00:21.69,D,,0,0,0,,{\i1\pos(540,830)}멀리{\fnNoto Sans CJK KR Black} {\fnJalnan}안{\fnNoto Sans CJK KR Black} {\fnJalnan}가도
+Dialogue: 0,0:00:21.69,0:00:22.20,D,,0,0,0,,{\i1\pos(540,830)}{\c&H0080FF&}캠핑{\fnNoto Sans CJK KR Black} {\fnJalnan}기분{\c&HFFFFFF&}
+Dialogue: 0,0:00:22.20,0:00:22.63,D,,0,0,0,,{\i1\pos(540,830)}내기{\fnNoto Sans CJK KR Black} {\fnJalnan}좋은
+Dialogue: 0,0:00:22.63,0:00:23.76,D,,0,0,0,,{\i1\pos(540,830)}곳이에요
