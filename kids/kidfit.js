@@ -1176,13 +1176,13 @@
     function page(){
       /* 2026-12-22: 새로 올린 공구가 밤 정리 전이라 분류 75 에 아직 없을 수 있어 분류 71(공구·거래처 직배송)도 같이 읽음 */
       fetch("https://dagguu.cafe24api.com/api/v2/products?display=T&selling=T&category=" + cat + "&limit=100&offset=" + off + "&fields=product_no,product_name,price,list_image,sold_out", { headers: { "X-Cafe24-Client-Id": CID } })
-        .then(function(r){ return r.json(); }).then(function(j){
+        .then(function(r){ if (!r.ok) throw r.status; return r.json(); }).then(function(j){
           var ps = j.products || [];
           ps.forEach(function(x){ if (!seen[x.product_no]) { seen[x.product_no] = 1; all.push(x); } });
-          if (ps.length === 100 && off < 900) { off += 100; setTimeout(page, 350); }
-          else if (cat === 75) { cat = 71; off = 0; setTimeout(page, 350); }
+          if (ps.length === 100 && off < 900) { off += 100; setTimeout(page, 700); }
+          else if (cat === 75) { cat = 71; off = 0; setTimeout(page, 700); }
           else draw();
-        }).catch(draw);
+        }).catch(function(){ if ((page.r = (page.r || 0) + 1) <= 4) setTimeout(page, 1500); else draw(); });
     }
     function draw(){
       var cnt = {}, hd = {};
@@ -1191,11 +1191,12 @@
       var e = function(v){ return String(v).replace(/[&<>"']/g, function(c){ return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]; }); };
       /* 2026-12-22 시온님 "공동구매 배송은 /노 /더 /우 /꼬 등 끼리 합배송 된다는 설명을 사이트에" */
       var ex = keys.filter(function(k){ return GG_SHIP.indexOf(k) >= 0; }).slice(0, 5).map(function(k){ return "[공구/" + e(k) + "]"; });
-      var h = "<div class='dk-ggship' style='max-width:720px;margin:0 auto 16px;padding:12px 16px;border-radius:12px;background:#f6f2ff;border:1px solid #e1d6fb;font-size:13.5px;line-height:1.6;color:#3b2a73'>" +
-        (sel && GG_SHIP.indexOf(sel) >= 0
-          ? "📦 <b>[공구/" + e(sel) + "] 상품끼리는 합배송돼요</b><br>여러 개 담아도 배송비 3,500원 한 번이에요. 다른 공구 업체 상품·다꾸키즈 일반 상품과는 따로 배송되고, 5만원 이상 무료배송에서는 빠져요."
-          : "📦 <b>공동구매 배송 안내</b><br>공구 상품은 업체에서 바로 보내 드려요. <b>같은 업체 상품끼리" + (ex.length ? "(" + ex.join("끼리, ") + "끼리 …)" : "") + "는 합배송</b>되고 배송비는 업체마다 3,500원 한 번이에요. 다른 업체 공구 상품·다꾸키즈 일반 상품과는 따로 배송되고, 5만원 이상 무료배송에서는 빠져요.") +
-        "<br>" + ggFreeBtn("gglist") + "</div>";
+      var tg0 = sel && GG_SHIP.indexOf(sel) >= 0 ? "[공구/" + e(sel) + "]" : "";
+      var h = "<div class='dk-ggship' style='max-width:720px;margin:0 auto 16px;padding:12px 16px;border-radius:12px;background:#f6f2ff;border:1px solid #e1d6fb;font-size:14px;line-height:1.8;color:#3b2a73'>" +
+        "<b>📦 공구 배송 안내</b><br>" +
+        "✔ " + (tg0 ? "<b>" + tg0 + "끼리 합배송</b>" : "<b>같은 업체끼리 합배송</b> <span style='color:#8a7bb8'>(예: [공구/노]+[공구/노])</span>") + "<br>" +
+        "✔ 배송비 업체별 <b>3,500원</b><br>" +
+        "✔ 일반 상품과 따로 배송 · 5만원 무료배송 제외<br>" + ggFreeBtn("gglist") + "</div>";
       h += "<div class='ch'><a href='/product/list.html?cate_no=75'" + (sel ? "" : " class='on'") + ">전체<small>" + all.length + "</small></a>";
       keys.forEach(function(k){ h += "<a href='/product/list.html?cate_no=75&g=" + encodeURIComponent(k) + "'" + (sel === k ? " class='on'" : "") + ">[" + hd[k] + "/" + e(k) + "]<small>" + cnt[k] + "</small></a>"; });
       h += "</div>";
@@ -2530,7 +2531,7 @@
     var host = document.querySelector(".xans-order-basketpackage, #contents"); if (!host) return;
     var d = document.createElement("div"); d.id = "dk-ggcart";
     d.style.cssText = "margin:10px 12px 14px;padding:12px 16px;border-radius:12px;background:#f6f2ff;border:1px solid #e1d6fb;font-size:13.5px;line-height:1.6;color:#3b2a73";
-    d.innerHTML = "📦 <b>공동구매 배송 안내</b><br>공구 상품은 같은 업체 상품끼리 합배송돼요(" + ks.map(function(k){ return "[공구/" + k + "]끼리"; }).join(", ") + "). 배송비는 업체마다 3,500원 한 번이고, 다꾸키즈 일반 상품과는 따로 배송돼요.<br>" + ggFreeBtn("cart");
+    d.innerHTML = "<b>📦 공구 배송 안내</b><br>✔ " + ks.map(function(k){ return "[공구/" + k + "]끼리"; }).join(", ") + " 합배송<br>✔ 배송비 업체별 3,500원<br>✔ 일반 상품과 따로 배송<br>" + ggFreeBtn("cart");
     host.insertBefore(d, host.firstChild);
   }
   function noBundle(){
@@ -2548,7 +2549,7 @@
         d.setAttribute("data-el", String(el));
         var tg = ggTag();
         d.innerHTML = tg
-          ? "📦 <b>" + tg + " 상품끼리는 합배송돼요</b><span style='display:block;font-size:12px;color:#a45a4f'>" + tg + " 상품은 여러 개 담아도 배송비 3,500원 한 번 · 5만원 이상 무료배송에 포함되지 않고, 다꾸키즈 일반 상품·다른 공구 업체 상품과는 따로 배송돼요 · <a href='/product/search.html?keyword=" + encodeURIComponent(tg.replace(/[\[\]]/g, "")) + "' style='color:#c0392b;text-decoration:underline'>" + tg + " 상품 모아보기 ›</a></span>" + ggFreeBtn("detail")
+          ? "📦 <b>" + tg + "끼리 합배송</b><span style='display:block;font-size:12.5px;color:#a45a4f'>배송비 업체별 3,500원 · 일반 상품과 따로 배송 · <a href='/product/list.html?cate_no=75&g=" + encodeURIComponent(tg.slice(4, -1)) + "' style='color:#c0392b;text-decoration:underline'>" + tg + " 더 보기 ›</a></span>" + ggFreeBtn("detail")
           : "📦 <b>공구 업체에서 바로 보내는 상품이에요</b><span style='display:block;font-size:12px;color:#a45a4f'>같은 업체 공구 상품끼리 묶어 보내요 · 업체별 배송비 3,500원(금액 상관없이) · 5만원 이상 무료배송에 포함되지 않고, 다꾸키즈 일반 상품과는 따로 배송돼요</span>" + ggFreeBtn("detail");
         if (el) { d.style.background = "#eefbf2"; d.style.borderColor = "#bfe8cc"; d.style.color = "#1a7f37"; d.innerHTML = "🏡 <b>엘리프회원은 합배송 가능해요</b><span style='display:block;font-size:12px;color:#5a8f6a'>다꾸키즈가 받아서 다른 상품과 같이 전달해 드려요</span>"; }
         act.parentNode.insertBefore(d, act);
@@ -2560,7 +2561,7 @@
           p2.style.cssText = "margin:16px auto 0;max-width:420px;padding:12px 16px;border-radius:12px;background:#fff4f2;border:1px solid #ffd0c7;font-size:14px;color:#c0392b;line-height:1.55;text-align:center";
           var tg2 = ggTag();
           p2.innerHTML = tg2
-            ? "<b>📦 " + tg2 + " 상품끼리 합배송</b><br>" + tg2 + " 상품은 여러 개 주문해도 한 번에 보내고 배송비는 3,500원 한 번이에요(5만원 이상 무료배송 제외). 다꾸키즈 일반 상품이나 다른 공구 업체 상품과는 따로 배송돼요."
+            ? "<b>📦 " + tg2 + "끼리 합배송</b><br>배송비 업체별 3,500원 · 일반 상품과 따로 배송 · 5만원 무료배송 제외"
             : "<b>📦 공구 업체 직배송</b><br>같은 업체 공구 상품끼리는 한 번에 보내고 배송비는 3,500원이에요(5만원 이상 무료배송 제외). 다꾸키즈 일반 상품이나 다른 업체 상품과는 따로 배송돼요.";
           if (grp() == 7) { p2.style.background = "#eefbf2"; p2.style.borderColor = "#bfe8cc"; p2.style.color = "#1a7f37"; p2.innerHTML = "<b>🏡 엘리프회원은 합배송 가능</b><br>다꾸키즈가 받아서 다른 상품과 같이 전달해 드려요."; }
           box.appendChild(p2);
