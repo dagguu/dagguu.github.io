@@ -1186,16 +1186,16 @@
       all.forEach(function(x){ var t = tagOf(x.product_name); if (t) { cnt[t] = (cnt[t] || 0) + 1; hd[t] = hd[t] || head(x.product_name); } });
       var keys = Object.keys(cnt).sort(function(a, b){ return cnt[b] - cnt[a]; });
       var e = function(v){ return String(v).replace(/[&<>"']/g, function(c){ return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]; }); };
-      var h = "<div class='ch'><a href='/product/list.html?cate_no=75'" + (sel ? "" : " class='on'") + ">전체<small>" + all.length + "</small></a>";
-      keys.forEach(function(k){ h += "<a href='/product/list.html?cate_no=75&g=" + encodeURIComponent(k) + "'" + (sel === k ? " class='on'" : "") + ">[" + hd[k] + "/" + e(k) + "]<small>" + cnt[k] + "</small></a>"; });
-      h += "</div>";
       /* 2026-12-22 시온님 "공동구매 배송은 /노 /더 /우 /꼬 등 끼리 합배송 된다는 설명을 사이트에" */
       var ex = keys.filter(function(k){ return GG_SHIP.indexOf(k) >= 0; }).slice(0, 5).map(function(k){ return "[공구/" + e(k) + "]"; });
-      h += "<div class='dk-ggship' style='max-width:720px;margin:0 auto 16px;padding:12px 16px;border-radius:12px;background:#f6f2ff;border:1px solid #e1d6fb;font-size:13.5px;line-height:1.6;color:#3b2a73'>" +
+      var h = "<div class='dk-ggship' style='max-width:720px;margin:0 auto 16px;padding:12px 16px;border-radius:12px;background:#f6f2ff;border:1px solid #e1d6fb;font-size:13.5px;line-height:1.6;color:#3b2a73'>" +
         (sel && GG_SHIP.indexOf(sel) >= 0
           ? "📦 <b>[공구/" + e(sel) + "] 상품끼리는 합배송돼요</b><br>여러 개 담아도 배송비 3,500원 한 번이에요. 다른 공구 업체 상품·다꾸키즈 일반 상품과는 따로 배송되고, 5만원 이상 무료배송에서는 빠져요."
           : "📦 <b>공동구매 배송 안내</b><br>공구 상품은 업체에서 바로 보내 드려요. <b>같은 업체 상품끼리" + (ex.length ? "(" + ex.join("끼리, ") + "끼리 …)" : "") + "는 합배송</b>되고 배송비는 업체마다 3,500원 한 번이에요. 다른 업체 공구 상품·다꾸키즈 일반 상품과는 따로 배송되고, 5만원 이상 무료배송에서는 빠져요.") +
         "<br>" + ggFreeBtn("gglist") + "</div>";
+      h += "<div class='ch'><a href='/product/list.html?cate_no=75'" + (sel ? "" : " class='on'") + ">전체<small>" + all.length + "</small></a>";
+      keys.forEach(function(k){ h += "<a href='/product/list.html?cate_no=75&g=" + encodeURIComponent(k) + "'" + (sel === k ? " class='on'" : "") + ">[" + hd[k] + "/" + e(k) + "]<small>" + cnt[k] + "</small></a>"; });
+      h += "</div>";
       if (sel) {
         var list = all.filter(function(x){ return tagOf(x.product_name) === sel && x.sold_out !== "T"; }).sort(function(a, b){ return b.product_no - a.product_no; });
         h += list.length ? "<div class='g'>" + list.map(function(x){ return "<a href='/product/detail.html?product_no=" + x.product_no + "'><span class='dk-pc pc'><img src='" + e(x.list_image || "") + "' alt='' loading='lazy'></span><div class='nm'>" + e(x.product_name) + "</div><div class='pr'>" + Math.max(0, Math.round(parseFloat(x.price) || 0) - 100).toLocaleString() + "원</div></a>"; }).join("") + "</div>" : "<p style='text-align:center;color:#888;padding:40px 0'>지금은 이 공구 상품이 없어요</p>";
