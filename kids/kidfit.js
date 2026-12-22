@@ -3255,6 +3255,33 @@
       var sold = v.is_selling !== "T" || (v.use_soldout === "T" && +v.stock_number <= 0) || v.is_auto_soldout === "T";
       var add = Math.round((+v.option_price || 0) - base); list.push({ vals: vals, sold: sold, add: add }); });
     if (!list.length) return;
+    var $ = win.jQuery || win.$;
+    function pick(s, val){ for (var i = 0; i < s.options.length; i++) if (s.options[i].value === val || s.options[i].text.replace(/\s*\(.*$/, "").trim() === val) { s.selectedIndex = i; if ($) $(s).trigger("change"); else s.dispatchEvent(new Event("change", { bubbles: true })); return true; } return false; }
+    function apply(o, done){ var k = 0;
+      (function step(){ if (k >= sels.length) { setTimeout(done, 300); return; } var tries = 0;
+        (function tryIt(){ if (pick(sels[k], o.vals[k])) { k++; setTimeout(step, 60); } else if (++tries < 25) setTimeout(tryIt, 60); else { rows.forEach(function(r){ r.style.display = ""; }); [].forEach.call(doc.querySelectorAll(".dk-opt-row"), function(x){ x.style.display = "none"; }); } })(); })(); }
+    function addTxt(a){ return a > 0 ? " (+" + a.toLocaleString() + "원)" : a < 0 ? " (" + a.toLocaleString() + "원)" : ""; }
+    function mkRow(label, sel){ var r = rows[0].tagName === "TR" ? doc.createElement("tr") : doc.createElement("div"); r.className = "dk-opt-row";
+      if (r.tagName === "TR") r.innerHTML = '<th scope="row">' + label + '</th><td></td>'; else r.innerHTML = '<div></div>';
+      (r.querySelector("td") || r.firstChild).appendChild(sel); rows[0].parentNode.insertBefore(r, rows[0]); return r; }
+    /* 2026-12-22 시온님 "1+1 같은 경우에는 선택하는 칸을 두 개로": 옵션이 첫번째 색상·두번째 색상·사이즈면 칸 둘(1번 옷 색상 / 2번 옷 색상-사이즈) */
+    if (sels.length === 3 && /첫/.test(names[0]) && /두/.test(names[1])) {
+      var A = doc.createElement("select"), B = doc.createElement("select"); A.id = "dk-opt1"; A.className = B.className = sels[0].className; A.style.cssText = B.style.cssText = "width:100%";
+      var av = [], bv = []; list.forEach(function(o){ if (av.indexOf(o.vals[0]) < 0) av.push(o.vals[0]); var b = o.vals[1] + "-" + o.vals[2]; if (bv.indexOf(b) < 0) bv.push(b); });
+      A.innerHTML = '<option value="">- [필수] 첫번째 옷 색상 -</option>' + av.map(function(v, i){ return '<option value="' + i + '">' + v.replace(/</g, "&lt;") + "</option>"; }).join("");
+      function fillB(){ var a = av[+A.value]; B.innerHTML = '<option value="">- [필수] 두번째 옷 색상-사이즈 -</option>' + bv.map(function(v, i){
+          var o = a == null ? null : list.filter(function(x){ return x.vals[0] === a && x.vals[1] + "-" + x.vals[2] === v; })[0];
+          var sold = a != null && (!o || o.sold); return '<option value="' + i + '"' + (sold ? " disabled" : "") + ">" + (v + (o ? addTxt(o.add) : "") + (sold ? " [품절]" : "")).replace(/</g, "&lt;") + "</option>"; }).join(""); }
+      fillB();
+      mkRow("첫번째 옷", A); mkRow("두번째 옷", B);
+      rows.forEach(function(r){ r.style.display = "none"; });
+      function go(){ if (A.value === "" || B.value === "") return; var a = av[+A.value], b = bv[+B.value];
+        var o = list.filter(function(x){ return x.vals[0] === a && x.vals[1] + "-" + x.vals[2] === b; })[0]; if (!o || o.sold) return;
+        apply(o, function(){ A.value = ""; fillB(); }); }
+      A.addEventListener("change", function(){ fillB(); });
+      B.addEventListener("change", go); A.addEventListener("change", go);
+      return;
+    }
     var one = doc.createElement("select"); one.id = "dk-opt1"; one.className = sels[0].className; one.style.cssText = "width:100%";
     one.innerHTML = '<option value="">- [필수] 옵션을 선택해 주세요 -</option>' + list.map(function(o, i){ var t = o.vals.join("-") + (o.add > 0 ? " (+" + o.add.toLocaleString() + "원)" : o.add < 0 ? " (" + o.add.toLocaleString() + "원)" : "") + (o.sold ? " [품절]" : ""); return '<option value="' + i + '"' + (o.sold ? " disabled" : "") + ">" + t.replace(/</g, "&lt;") + "</option>"; }).join("");
     var tr = rows[0].tagName === "TR" ? doc.createElement("tr") : doc.createElement("div");
@@ -3263,11 +3290,8 @@
     (tr.querySelector("td") || tr.firstChild).appendChild(one);
     rows[0].parentNode.insertBefore(tr, rows[0]);
     rows.forEach(function(r){ r.style.display = "none"; });
-    var $ = win.jQuery || win.$;
-    function pick(s, val){ for (var i = 0; i < s.options.length; i++) if (s.options[i].value === val || s.options[i].text.replace(/\s*\(.*$/, "").trim() === val) { s.selectedIndex = i; if ($) $(s).trigger("change"); else s.dispatchEvent(new Event("change", { bubbles: true })); return true; } return false; }
-    one.addEventListener("change", function(){ var o = list[+one.value]; if (one.value === "" || !o) return; var k = 0;
-      (function step(){ if (k >= sels.length) { setTimeout(function(){ one.value = ""; }, 300); return; } var tries = 0;
-        (function tryIt(){ if (pick(sels[k], o.vals[k])) { k++; setTimeout(step, 60); } else if (++tries < 25) setTimeout(tryIt, 60); else { rows.forEach(function(r){ r.style.display = ""; }); tr.style.display = "none"; } })(); })(); });
+    tr.className = "dk-opt-row";
+    one.addEventListener("change", function(){ var o = list[+one.value]; if (one.value === "" || !o) return; apply(o, function(){ one.value = ""; }); });
   }
   function homeIcon(){ // 휴대폰 홈 화면 추가 아이콘·이름 (2026-12-19 시온님)
     var h=document.head; if(!h||document.getElementById("dk-ati")) return;
