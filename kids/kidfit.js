@@ -2358,9 +2358,21 @@
       });
       if (L === 99999 || L < 196) { d.style.display = "none"; return; }
       d.style.display = "block"; d.style.left = Math.round(L - 180) + "px";
+      // 위에 붙어 있는(고정) 머리 메뉴 아래로 내려서 배너 윗부분이 가려지지 않게(2026-12-22 시온님 "왼쪽에 짤려보여")
+      var hb = 0;
+      try {
+        var e = document.elementFromPoint(Math.round(innerWidth / 2), 3);
+        while (e && e !== document.body) {
+          var ps = getComputedStyle(e).position;
+          if (ps === "fixed" || ps === "sticky") { hb = Math.max(hb, e.getBoundingClientRect().bottom); }
+          e = e.parentElement;
+        }
+      } catch(x){}
+      d.style.top = Math.max(190, Math.round(hb + 20)) + "px";
     }
     place(); setTimeout(place, 1500); setTimeout(place, 4000);
     var rt; window.addEventListener("resize", function(){ clearTimeout(rt); rt = setTimeout(place, 200); });
+    var sr; window.addEventListener("scroll", function(){ clearTimeout(sr); sr = setTimeout(place, 80); }, {passive: true});
   }
 
   function kakaoFab(){
