@@ -2485,6 +2485,14 @@
     }, 500);
   }
   /* 2026-12-20 업체별 배송비(같은 업체 3,500원·5만원↑ 무료)로 문구 바꿈. 2026-12-11 시온님 "공구상품 상세페이지에 합배불가": 숨은 분류 71(단독·거래처 직배송, 개별배송비 3,500원) 상품이면 구매 버튼 위·배송 안내 칸에 합배송 불가 안내 */
+  /* 2026-12-22 시온님 "공구/뽀 끼리는 합배송 가능하다는 설명": 상품명 앞 [공구/뽀]·[바배/공구/뽀] 의 업체 글자 → "[공구/뽀]".
+     업체(공급사)별 배송비가 걸린 곳만(블=블랙빈은 상품마다 3,500원이라 뺌) */
+  var GG_SHIP = "슈더꼬우올키노미시뽀원";
+  function ggTag(){
+    var t = (document.querySelector(".infoArea .headingArea h2, .infoArea h2, .xans-product-detail h2") || {}).textContent || ((document.querySelector("meta[property='og:title']") || {}).content || "");
+    var m = t.match(/\[(?:[^\]]*\/)?공구\/([가-힣])\]/);
+    return m && GG_SHIP.indexOf(m[1]) >= 0 ? "[공구/" + m[1] + "]" : "";
+  }
   function noBundle(){
     var m = location.search.match(/product_no=([0-9]+)/) || location.pathname.match(/\/([0-9]+)\/(category|display|$)/); if (!m) return;
     var no = m[1];
@@ -2498,7 +2506,10 @@
         var d = document.createElement("div"); d.id = "dk-nobd";
         d.style.cssText = "margin:0 0 10px;padding:10px 14px;border-radius:10px;background:#fff4f2;border:1px solid #ffd0c7;font-size:13.5px;color:#c0392b;line-height:1.5";
         d.setAttribute("data-el", String(el));
-        d.innerHTML = "📦 <b>공구 업체에서 바로 보내는 상품이에요</b><span style='display:block;font-size:12px;color:#a45a4f'>같은 업체 공구 상품끼리 묶어 보내요 · 업체별 배송비 3,500원(금액 상관없이) · 5만원 이상 무료배송에 포함되지 않고, 다꾸키즈 일반 상품과는 따로 배송돼요</span>";
+        var tg = ggTag();
+        d.innerHTML = tg
+          ? "📦 <b>" + tg + " 상품끼리는 합배송돼요</b><span style='display:block;font-size:12px;color:#a45a4f'>" + tg + " 상품은 여러 개 담아도 배송비 3,500원 한 번 · 5만원 이상 무료배송에 포함되지 않고, 다꾸키즈 일반 상품·다른 공구 업체 상품과는 따로 배송돼요 · <a href='/product/search.html?keyword=" + encodeURIComponent(tg.replace(/[\[\]]/g, "")) + "' style='color:#c0392b;text-decoration:underline'>" + tg + " 상품 모아보기 ›</a></span>"
+          : "📦 <b>공구 업체에서 바로 보내는 상품이에요</b><span style='display:block;font-size:12px;color:#a45a4f'>같은 업체 공구 상품끼리 묶어 보내요 · 업체별 배송비 3,500원(금액 상관없이) · 5만원 이상 무료배송에 포함되지 않고, 다꾸키즈 일반 상품과는 따로 배송돼요</span>";
         if (el) { d.style.background = "#eefbf2"; d.style.borderColor = "#bfe8cc"; d.style.color = "#1a7f37"; d.innerHTML = "🏡 <b>엘리프회원은 합배송 가능해요</b><span style='display:block;font-size:12px;color:#5a8f6a'>다꾸키즈가 받아서 다른 상품과 같이 전달해 드려요</span>"; }
         act.parentNode.insertBefore(d, act);
       }
@@ -2507,18 +2518,27 @@
         if (box && !document.getElementById("dk-nobd2")) {
           var p2 = document.createElement("div"); p2.id = "dk-nobd2";
           p2.style.cssText = "margin:16px auto 0;max-width:420px;padding:12px 16px;border-radius:12px;background:#fff4f2;border:1px solid #ffd0c7;font-size:14px;color:#c0392b;line-height:1.55;text-align:center";
-          p2.innerHTML = "<b>📦 공구 업체 직배송</b><br>같은 업체 공구 상품끼리는 한 번에 보내고 배송비는 3,500원이에요(5만원 이상 무료배송 제외). 다꾸키즈 일반 상품이나 다른 업체 상품과는 따로 배송돼요.";
+          var tg2 = ggTag();
+          p2.innerHTML = tg2
+            ? "<b>📦 " + tg2 + " 상품끼리 합배송</b><br>" + tg2 + " 상품은 여러 개 주문해도 한 번에 보내고 배송비는 3,500원 한 번이에요(5만원 이상 무료배송 제외). 다꾸키즈 일반 상품이나 다른 공구 업체 상품과는 따로 배송돼요."
+            : "<b>📦 공구 업체 직배송</b><br>같은 업체 공구 상품끼리는 한 번에 보내고 배송비는 3,500원이에요(5만원 이상 무료배송 제외). 다꾸키즈 일반 상품이나 다른 업체 상품과는 따로 배송돼요.";
           if (grp() == 7) { p2.style.background = "#eefbf2"; p2.style.borderColor = "#bfe8cc"; p2.style.color = "#1a7f37"; p2.innerHTML = "<b>🏡 엘리프회원은 합배송 가능</b><br>다꾸키즈가 받아서 다른 상품과 같이 전달해 드려요."; }
           box.appendChild(p2);
         }
         if (document.getElementById("dk-nobd2") || ++n > 20) clearInterval(t);
       }, 500);
     }
-    var key = "dk_nobd71";
+    var key = "dk_nobd71b";
     try { var c = JSON.parse(sessionStorage.getItem(key) || "null"); if (c && Date.now() - c.t < 1800000) { if (c.l.indexOf(+no) >= 0) { show(); setTimeout(show, 2500); setTimeout(show, 6000); } return; } } catch(e){}
-    fetch("https://dagguu.cafe24api.com/api/v2/products?category=71&limit=100&fields=product_no", { headers: { "X-Cafe24-Client-Id": CID } })
-      .then(function(r){ return r.json(); }).then(function(j){
-        var l = (j.products || []).map(function(x){ return x.product_no; });
+    // 분류 71 이 100개가 넘어서 여러 쪽을 읽는다(2026-12-22)
+    function page(off, acc){
+      return fetch("https://dagguu.cafe24api.com/api/v2/products?category=71&limit=100&offset=" + off + "&fields=product_no", { headers: { "X-Cafe24-Client-Id": CID } })
+        .then(function(r){ return r.json(); }).then(function(j){
+          var a = acc.concat((j.products || []).map(function(x){ return x.product_no; }));
+          return (j.products || []).length === 100 && off < 900 ? page(off + 100, a) : a;
+        });
+    }
+    page(0, []).then(function(l){
         try { sessionStorage.setItem(key, JSON.stringify({ t: Date.now(), l: l })); } catch(e){}
         if (l.indexOf(+no) >= 0) { show(); setTimeout(show, 2500); setTimeout(show, 6000); }
       }).catch(function(){});
