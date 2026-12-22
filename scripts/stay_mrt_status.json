@@ -1,5 +1,5 @@
 {
- "at": "2026-12-22 11:54",
+ "at": "2026-12-22 17:21",
  "checkIn": "2026-12-26",
  "stays": {
   "boeun-school-glamping": {
@@ -134,7 +134,7 @@
       "page",
       "size"
      ],
-     "total": 1895
+     "total": 1896
     }
    ],
    "hit": "마티에 부산하버시티",
@@ -351,7 +351,7 @@
       "page",
       "size"
      ],
-     "total": 446
+     "total": 448
     }
    ],
    "hit": "대전 유천 스테이 패스포트 키노사키 료칸 by 아늑",
@@ -1607,7 +1607,7 @@
       "page",
       "size"
      ],
-     "total": 2950
+     "total": 2952
     }
    ]
   },
@@ -1628,7 +1628,7 @@
       "page",
       "size"
      ],
-     "total": 2950
+     "total": 2952
     }
    ],
    "hit": "프레이저 플레이스 센트럴 서울",
@@ -1666,6 +1666,40 @@
     }
    ],
    "hit": "호텔 캐시미르",
+   "hitKeys": [
+    "deepLink",
+    "imageUrl",
+    "itemId",
+    "itemName",
+    "originalPrice",
+    "productUrl",
+    "reviewCount",
+    "reviewScore",
+    "salePrice",
+    "starRating"
+   ]
+  },
+  "uijeongbu-dobongsan-glamping": {
+   "name": "의정부 피카푸피크닉앤글램핑 서울YMCA도봉산점",
+   "city": "의정부",
+   "auto": [],
+   "pages": 0,
+   "tried": [
+    {
+     "kw": "의정부",
+     "region": "의정부",
+     "type": "CITY",
+     "pages": 1,
+     "n": 50,
+     "keys": [
+      "totalCount",
+      "page",
+      "size"
+     ],
+     "total": 98
+    }
+   ],
+   "hit": "의정부 피카푸피크닉앤글램핑 서울YMCA도봉산점",
    "hitKeys": [
     "deepLink",
     "imageUrl",
