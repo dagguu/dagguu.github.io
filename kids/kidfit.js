@@ -1173,15 +1173,19 @@
     var all = [], off = 0, cat = 75, seen = {};
     function tagOf(n){ var m = /^\s*\[([^\]]*)\]/.exec(n || ""); if (!m) return ""; var p = m[1].split("/"); var t = p[p.length - 1].trim(); return (t.length === 1) ? t : ""; }
     function head(n){ var m = /^\s*\[([^\]]*)\]/.exec(n || ""); if (!m) return ""; var p = m[1].split("/"); return /단독/.test(m[1]) && !/공구/.test(m[1]) ? "단독" : "공구"; }
+    /* 2026-12-23 시온님 "공구 메뉴 상품이 너무 느리게 로딩": 예전엔 100개씩 6번(0.7초 쉬며) 다 받은 뒤에야 그려서 약 7초 → 첫 100개 받자마자 그리고 받을 때마다 이어 그림, 다 받은 목록은 30분 sessionStorage(dk_gg_all)에 기억해 다시 들어오면 바로 그림 */
+    var GG_ALL = "dk_gg_all";
+    try { var c0 = JSON.parse(sessionStorage.getItem(GG_ALL) || "null"); if (c0 && Date.now() - c0.t < 1800000 && c0.l && c0.l.length) { all = c0.l; draw(); return; } } catch(x){}
     function page(){
       /* 2026-12-22: 새로 올린 공구가 밤 정리 전이라 분류 75 에 아직 없을 수 있어 분류 71(공구·거래처 직배송)도 같이 읽음 */
       fetch("https://dagguu.cafe24api.com/api/v2/products?display=T&selling=T&category=" + cat + "&limit=100&offset=" + off + "&fields=product_no,product_name,price,list_image,sold_out", { headers: { "X-Cafe24-Client-Id": CID } })
         .then(function(r){ if (!r.ok) throw r.status; return r.json(); }).then(function(j){
-          var ps = j.products || [];
+          var ps = j.products || [], n0 = all.length;
           ps.forEach(function(x){ if (!seen[x.product_no]) { seen[x.product_no] = 1; all.push(x); } });
+          if (all.length > n0) draw();
           if (ps.length === 100 && off < 900) { off += 100; setTimeout(page, 700); }
           else if (cat === 75) { cat = 71; off = 0; setTimeout(page, 700); }
-          else draw();
+          else { draw(); try { sessionStorage.setItem(GG_ALL, JSON.stringify({ t: Date.now(), l: all })); } catch(x){} }
         }).catch(function(){ if ((page.r = (page.r || 0) + 1) <= 4) setTimeout(page, 1500); else draw(); });
     }
     function draw(){
