@@ -1,8276 +1,1000 @@
 {
- "updated": "2026-12-23 11:13",
+ "updated": "2026-12-23 11:16",
  "hints": [
-  "캐스키드슨",
-  "벨킨",
-  "광동",
-  "비어썸",
-  "위칙",
-  "로티르",
-  "헤르티아",
-  "메디큐온",
-  "플레인팟",
-  "화미사",
-  "닥터올가",
-  "런허",
-  "물랑루즈",
-  "올썸",
-  "키디수",
-  "피닉스",
-  "대천김",
-  "레모너리",
-  "퍼즈듀",
-  "헤이렌",
-  "메종드스위트",
-  "랩씨",
-  "더한올",
-  "백년농가",
-  "호시절",
-  "썸잇",
-  "아이워크",
-  "도온도프",
-  "뱅네프생토노레",
-  "라이킨스",
-  "밀크바오밥",
-  "스노우위시",
-  "릴리이브",
-  "이사잘",
-  "비알머드",
-  "유쏘풀",
-  "할렉스",
-  "하아르",
-  "리토니아",
-  "스킨웨더",
-  "핏유어스킨",
-  "더마펌",
-  "에필스킨",
-  "베르왈",
-  "디오딧",
-  "클리오네",
-  "더마유스",
-  "꼬똥드베베",
-  "포몽드",
-  "아이누리",
-  "뉴베러",
-  "닥터하이드로픽",
-  "구본초",
-  "한담명가",
-  "참좋은강황"
+  "콜라비타",
+  "닥터핏",
+  "파카이",
+  "아이스터디",
+  "잔비오",
+  "킹스텐",
+  "블룸순",
+  "비바쿡",
+  "화이트글렌",
+  "프로라미",
+  "루시드슬립",
+  "와이플리",
+  "홈키안",
+  "티오브",
+  "힐링스쿱",
+  "스튜디오뉴",
+  "탱이하우스",
+  "만복당",
+  "아이로베",
+  "새알두알",
+  "포티니",
+  "마치홈",
+  "프롬더셀",
+  "하이드롭",
+  "몽셰펫",
+  "도도퍼피스",
+  "농심태경",
+  "디베르",
+  "프로티카",
+  "뱅땅",
+  "존잘라스",
+  "홈린",
+  "잔비오"
  ],
  "rows": [
   {
-   "kw": "DART",
-   "vol": 75800,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "커큐민",
-   "vol": 65340,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "세탁세제",
-   "vol": 57360,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "TWS",
-   "vol": 39870,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "당뇨에좋은음식",
-   "vol": 39490,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "PX화장품",
-   "vol": 36750,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "캡슐세제",
-   "vol": 28520,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "충전기",
-   "vol": 28290,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "벨킨",
-   "vol": 25900,
-   "comp": "높음",
-   "hint": true
-  },
-  {
-   "kw": "치아씨드",
-   "vol": 25780,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "C타입허브",
-   "vol": 24180,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "USB허브",
-   "vol": 23030,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "상황버섯",
-   "vol": 22560,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "생수2L",
-   "vol": 21810,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "달팽이크림",
-   "vol": 21040,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "식기세척기세제",
-   "vol": 20030,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "대천김",
-   "vol": 18100,
-   "comp": "높음",
-   "hint": true
-  },
-  {
-   "kw": "포몽드",
-   "vol": 17880,
-   "comp": "중간",
-   "hint": true
-  },
-  {
-   "kw": "현미",
-   "vol": 17030,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "위칙",
-   "vol": 16930,
-   "comp": "중간",
-   "hint": true
-  },
-  {
-   "kw": "게임기",
-   "vol": 16010,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "상황버섯효능",
-   "vol": 14910,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "릴리이브",
-   "vol": 14520,
-   "comp": "중간",
-   "hint": true
-  },
-  {
-   "kw": "에디파이어",
-   "vol": 13770,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "생수500",
-   "vol": 13070,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "올리브영추천템",
-   "vol": 12830,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "뉴베러",
-   "vol": 12460,
-   "comp": "중간",
-   "hint": true
-  },
-  {
-   "kw": "앙코르와트",
-   "vol": 11400,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "링케",
-   "vol": 10940,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "레모너리",
-   "vol": 10720,
-   "comp": "중간",
-   "hint": true
-  },
-  {
-   "kw": "피닉스",
-   "vol": 10010,
-   "comp": "높음",
-   "hint": true
-  },
-  {
-   "kw": "즉석밥",
-   "vol": 9790,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "캄보디아여행",
-   "vol": 9690,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "테라큐민",
-   "vol": 9460,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "PX달팽이크림",
-   "vol": 8890,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "메모리카드",
-   "vol": 8880,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "중국시안",
-   "vol": 8450,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "신지모루케이스",
-   "vol": 8310,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "물랑루즈",
-   "vol": 7860,
-   "comp": "중간",
-   "hint": true
-  },
-  {
-   "kw": "피엑스화장품",
-   "vol": 7830,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "구글네스트",
-   "vol": 7820,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "밀크바오밥",
-   "vol": 7730,
-   "comp": "높음",
-   "hint": true
-  },
-  {
-   "kw": "상황버섯쌀",
-   "vol": 7320,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "대천곱창김",
-   "vol": 7250,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "유쏘풀",
-   "vol": 7250,
-   "comp": "중간",
-   "hint": true
-  },
-  {
-   "kw": "파워서플라이",
-   "vol": 6930,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "바나듐쌀",
-   "vol": 6270,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "홍국쌀",
-   "vol": 6210,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "물500ML",
-   "vol": 6210,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "캐스키드슨",
-   "vol": 6160,
-   "comp": "높음",
-   "hint": true
-  },
-  {
-   "kw": "식후혈당",
-   "vol": 5980,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "목발",
-   "vol": 5970,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "에티튜드",
-   "vol": 5910,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "차가버섯효능",
-   "vol": 5770,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "혼합잡곡",
-   "vol": 5730,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "맥콜",
-   "vol": 5650,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "아이누리",
-   "vol": 5600,
-   "comp": "중간",
-   "hint": true
-  },
-  {
-   "kw": "SURGE",
-   "vol": 5400,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "생수500ML",
-   "vol": 5360,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "엘렌실라달팽이크림",
-   "vol": 5340,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "닥터스베스트마그네슘",
-   "vol": 5340,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "WATER",
-   "vol": 5330,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "물2L",
-   "vol": 5000,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "벨킨보조배터리",
-   "vol": 4820,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "리토니아",
-   "vol": 4730,
-   "comp": "낮음",
-   "hint": true
-  },
-  {
-   "kw": "USB-C허브",
-   "vol": 4710,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "오락실게임기",
-   "vol": 4690,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "좁쌀",
-   "vol": 4670,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "풀무원생수",
-   "vol": 4570,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "당뇨간식",
-   "vol": 4540,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "상황버섯진액",
-   "vol": 4470,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "5핀충전기",
-   "vol": 4370,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "가래빼는법",
-   "vol": 4290,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "밧드",
-   "vol": 4280,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "드라이클리닝가격",
-   "vol": 4160,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "치앙마이골프",
-   "vol": 4160,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "당뇨에좋은잡곡",
-   "vol": 4080,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "토레타",
-   "vol": 4020,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "슈피겐케이스",
-   "vol": 4010,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "치아시드",
-   "vol": 3960,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "평창수",
-   "vol": 3940,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "맥세이프스티커",
-   "vol": 3920,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "하아르",
-   "vol": 3880,
-   "comp": "중간",
-   "hint": true
-  },
-  {
-   "kw": "플레인팟",
-   "vol": 3870,
-   "comp": "중간",
-   "hint": true
-  },
-  {
-   "kw": "안전한생수",
-   "vol": 3690,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "세재",
-   "vol": 3620,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "벨킨충전기",
-   "vol": 3550,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "벨킨3IN1",
-   "vol": 3510,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "EMBEDDED",
-   "vol": 3470,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "상황버섯먹는방법",
-   "vol": 3470,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "더마펌",
-   "vol": 3460,
-   "comp": "높음",
-   "hint": true
-  },
-  {
-   "kw": "C타입멀티허브",
-   "vol": 3450,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "페닌슐라",
-   "vol": 3360,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "발아현미",
-   "vol": 3260,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "퀴노아효능",
-   "vol": 3180,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "아티타야",
-   "vol": 3090,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "아이누리한의원",
-   "vol": 3030,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "라이노쉴드",
-   "vol": 2990,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "워터",
-   "vol": 2970,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "클리오네",
-   "vol": 2940,
-   "comp": "중간",
-   "hint": true
-  },
-  {
-   "kw": "PHOENIX",
-   "vol": 2930,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "링케케이스",
-   "vol": 2910,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "멀티허브",
-   "vol": 2890,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "미네랄워터",
-   "vol": 2890,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "올리브영수분크림",
-   "vol": 2860,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "닭사료",
-   "vol": 2830,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "앤커충전기",
-   "vol": 2820,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "스네일크림",
-   "vol": 2660,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "아티타야CC",
-   "vol": 2640,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "특가",
-   "vol": 2560,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "MOUNT",
-   "vol": 2550,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "유기농쌀",
-   "vol": 2500,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "생수1L",
-   "vol": 2420,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "삼성충전기정품",
-   "vol": 2400,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "광동",
-   "vol": 2300,
-   "comp": "높음",
-   "hint": true
-  },
-  {
-   "kw": "아이시스생수",
-   "vol": 2290,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "단자대",
-   "vol": 2250,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "저당",
-   "vol": 2220,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "제주용암수",
-   "vol": 2130,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "미니생수",
-   "vol": 2120,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "올리브영수분크림추천",
-   "vol": 2090,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "바나듐",
-   "vol": 2080,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "광동상회",
-   "vol": 2060,
+   "kw": "타래퀸",
+   "vol": 21360,
    "comp": "낮음",
    "hint": false
   },
   {
-   "kw": "멕세이프",
-   "vol": 2030,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "구마모토골프",
-   "vol": 2030,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "닥터스베스트",
-   "vol": 2030,
+   "kw": "그레이스뮤즈",
+   "vol": 14140,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "라이킨스",
-   "vol": 2020,
-   "comp": "낮음",
-   "hint": true
+   "kw": "북극해고등어",
+   "vol": 11970,
+   "comp": "중간",
+   "hint": false
   },
   {
-   "kw": "KYYB",
-   "vol": 2000,
+   "kw": "고향옥얼큰순대국",
+   "vol": 9360,
    "comp": "낮음",
    "hint": false
   },
   {
-   "kw": "엘렌실라크림",
-   "vol": 2000,
-   "comp": "높음",
+   "kw": "본좌김밥",
+   "vol": 6870,
+   "comp": "낮음",
    "hint": false
   },
   {
-   "kw": "레디큐",
-   "vol": 1980,
+   "kw": "영칼로리포케",
+   "vol": 6310,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "하나돈까스",
+   "vol": 6260,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "홍익돈가스",
+   "vol": 5710,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "생수500ML40개",
-   "vol": 1960,
+   "kw": "진부엉이꼬마김밥",
+   "vol": 5460,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "싸움의고수",
+   "vol": 3800,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "천안옛날호두과자",
+   "vol": 3680,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "USBC허브",
-   "vol": 1940,
-   "comp": "높음",
+   "kw": "동두천솥뚜껑삼겹살",
+   "vol": 3100,
+   "comp": "낮음",
    "hint": false
   },
   {
-   "kw": "USB멀티허브",
-   "vol": 1940,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "방콕아티타야CC",
-   "vol": 1920,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "500ML생수",
-   "vol": 1900,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "엘라고폰케이스",
-   "vol": 1890,
+   "kw": "88제육",
+   "vol": 2670,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "삼성DEX",
-   "vol": 1880,
-   "comp": "중간",
+   "kw": "국민우유집",
+   "vol": 2200,
+   "comp": "낮음",
    "hint": false
   },
   {
-   "kw": "해양심층수",
-   "vol": 1880,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "못난이파프리카",
-   "vol": 1870,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "C타입USB허브",
-   "vol": 1830,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "아이폰정품충전기",
-   "vol": 1830,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "넘버즈인세럼",
-   "vol": 1780,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "비알머드",
-   "vol": 1770,
+   "kw": "닥터핏",
+   "vol": 1790,
    "comp": "중간",
    "hint": true
   },
   {
-   "kw": "닥터올가",
-   "vol": 1760,
-   "comp": "중간",
-   "hint": true
-  },
-  {
-   "kw": "엘렌실라",
-   "vol": 1760,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "잡곡종류",
-   "vol": 1750,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "뱅네프생토노레",
-   "vol": 1750,
-   "comp": "중간",
-   "hint": true
-  },
-  {
-   "kw": "썬더볼트독",
-   "vol": 1730,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "쌀종류",
-   "vol": 1710,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "스타벅스더블샷",
-   "vol": 1710,
+   "kw": "스텐다라이",
+   "vol": 1630,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "더마유스",
-   "vol": 1700,
-   "comp": "중간",
-   "hint": true
-  },
-  {
-   "kw": "메리바커큐민",
-   "vol": 1680,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "평창수2L",
-   "vol": 1670,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "리포좀커큐민",
-   "vol": 1670,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "호시절",
+   "kw": "고동경양",
    "vol": 1610,
-   "comp": "중간",
-   "hint": true
-  },
-  {
-   "kw": "상황버섯차",
-   "vol": 1600,
-   "comp": "높음",
+   "comp": "낮음",
    "hint": false
   },
   {
-   "kw": "목발가격",
-   "vol": 1580,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "생수2리터",
-   "vol": 1570,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "누룽지차",
-   "vol": 1530,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "생수300ML",
-   "vol": 1530,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "노트북모니터2개연결",
-   "vol": 1490,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "임산부식단",
-   "vol": 1480,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "센테카솔연고",
-   "vol": 1480,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "KEF",
-   "vol": 1460,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "바세린마스크팩",
-   "vol": 1460,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "당뇨에좋은간식",
-   "vol": 1440,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "올썸",
+   "kw": "미사리밀빛초계국수",
    "vol": 1430,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "만복당",
+   "vol": 1420,
    "comp": "중간",
    "hint": true
   },
   {
-   "kw": "개복숭아효소효능",
-   "vol": 1410,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "야채가루",
-   "vol": 1410,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "USBTOC",
-   "vol": 1400,
+   "kw": "농심태경",
+   "vol": 1380,
    "comp": "중간",
-   "hint": false
+   "hint": true
   },
   {
-   "kw": "NVMESSD",
-   "vol": 1400,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "여드름수분크림",
-   "vol": 1390,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "아이패드9세대케이스",
-   "vol": 1360,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "피닉스수경",
-   "vol": 1340,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "데이터전송케이블",
-   "vol": 1330,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "HDMI허브",
-   "vol": 1330,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "다트게임",
-   "vol": 1330,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "당뇨식",
-   "vol": 1320,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "표고버섯가루",
-   "vol": 1320,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "종이세제",
-   "vol": 1300,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "드라이세제",
-   "vol": 1300,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "테프",
+   "kw": "질러스타노래타운",
    "vol": 1280,
-   "comp": "중간",
+   "comp": "낮음",
    "hint": false
   },
   {
-   "kw": "당뇨쌀",
-   "vol": 1260,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "화미사",
-   "vol": 1240,
-   "comp": "중간",
-   "hint": true
-  },
-  {
-   "kw": "다이어트밥",
-   "vol": 1210,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "아이시스200",
-   "vol": 1190,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "키토다이어트",
+   "kw": "풍바오",
    "vol": 1180,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "광동맑은365",
-   "vol": 1170,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "벨킨케이스",
-   "vol": 1170,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "올리브영세럼",
-   "vol": 1170,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "생수330ML",
-   "vol": 1170,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "애플충전기정품",
-   "vol": 1150,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "USB3.0허브",
-   "vol": 1150,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "UGREEN",
-   "vol": 1140,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "군대PX화장품",
-   "vol": 1140,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "올리브영아이크림",
-   "vol": 1140,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "노트북보안필름",
-   "vol": 1130,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "저혈당음식",
-   "vol": 1130,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "올리브영추천",
-   "vol": 1130,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "올리브영크림",
-   "vol": 1130,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "구마모토골프여행",
-   "vol": 1120,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "벨킨무선충전기",
-   "vol": 1110,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "맑은365면역보감",
-   "vol": 1110,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "달팽이마스크팩",
-   "vol": 1110,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "브로딧거치대",
-   "vol": 1100,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "맥세이프스탠드",
-   "vol": 1100,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "USB어댑터",
-   "vol": 1100,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "당뇨도시락",
-   "vol": 1100,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "건성크림",
-   "vol": 1100,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "아이시스8.0",
-   "vol": 1090,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "뽕나무상황버섯",
-   "vol": 1080,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "발아",
-   "vol": 1080,
    "comp": "낮음",
    "hint": false
   },
   {
-   "kw": "삼성3IN1충전기",
-   "vol": 1060,
+   "kw": "발리다포차",
+   "vol": 1120,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "와드커피",
+   "vol": 1080,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "먼작귀폰케이스",
+   "kw": "젓가락질잘해야만밥을먹나요",
    "vol": 1050,
-   "comp": "중간",
+   "comp": "낮음",
    "hint": false
   },
   {
-   "kw": "시트세제",
-   "vol": 1020,
-   "comp": "중간",
-   "hint": false
+   "kw": "비바쿡",
+   "vol": 950,
+   "comp": "낮음",
+   "hint": true
   },
   {
-   "kw": "2리터생수",
-   "vol": 1020,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "광동생활건강",
-   "vol": 1010,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "토너사용법",
-   "vol": 1010,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "생수200ML",
-   "vol": 1010,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "구글AI스피커",
-   "vol": 1000,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "생수추천",
-   "vol": 1000,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "서리태콩가격",
-   "vol": 990,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "더마유스90초크림",
-   "vol": 980,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "구글네스트미니",
-   "vol": 970,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "에어태그케이스",
-   "vol": 970,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "백년농가",
-   "vol": 960,
+   "kw": "프롬더셀",
+   "vol": 860,
    "comp": "중간",
    "hint": true
   },
   {
-   "kw": "저당밥",
-   "vol": 960,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "달팽이크림효능",
-   "vol": 960,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "아이시스2L",
-   "vol": 960,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "맥북허브",
-   "vol": 930,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "상황버섯종류",
-   "vol": 930,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "노트북멀티허브",
-   "vol": 920,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "맥북도킹스테이션",
-   "vol": 920,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "벨킨허브",
-   "vol": 900,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "노트북사생활필름",
-   "vol": 900,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "애플워치보조배터리",
-   "vol": 880,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "아이패드6세대케이스",
-   "vol": 880,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "500미리생수",
-   "vol": 870,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "BELKIN",
-   "vol": 860,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "당뇨에좋은쌀",
-   "vol": 860,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "광동몰",
+   "kw": "벤티버거",
    "vol": 850,
    "comp": "낮음",
    "hint": false
   },
   {
-   "kw": "QI2",
-   "vol": 850,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "당뇨음식",
-   "vol": 850,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "보배마을",
-   "vol": 850,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "식수",
-   "vol": 850,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "알카리수",
+   "kw": "브리즈번버거",
    "vol": 840,
-   "comp": "높음",
+   "comp": "낮음",
    "hint": false
   },
   {
-   "kw": "아이시스300",
-   "vol": 830,
-   "comp": "높음",
+   "kw": "제로밥상",
+   "vol": 840,
+   "comp": "낮음",
    "hint": false
   },
   {
-   "kw": "생수1리터",
-   "vol": 830,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "치앙마이골프여행",
-   "vol": 820,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "오터박스",
-   "vol": 810,
+   "kw": "스텐대야",
+   "vol": 750,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "다트판",
-   "vol": 810,
+   "kw": "엽기떡볶이창업비용",
+   "vol": 750,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "군대달팽이크림",
-   "vol": 810,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "올리브영크림추천",
-   "vol": 810,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "캐스키드슨가방",
-   "vol": 800,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "카누마일드",
-   "vol": 800,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "닥터베스트",
-   "vol": 800,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "벨킨케이블",
-   "vol": 790,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "아이폰충전기C타입",
-   "vol": 790,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "노트북허브",
-   "vol": 790,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "당뇨식배달",
-   "vol": 790,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "강황쌀",
-   "vol": 790,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "물300ML",
-   "vol": 790,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "캐스키드슨세트",
-   "vol": 780,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "7분도미",
-   "vol": 780,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "500생수",
-   "vol": 770,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "아이시스500",
+   "kw": "파카이",
    "vol": 730,
    "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "리모와케이스",
-   "vol": 720,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "런허",
-   "vol": 720,
-   "comp": "중간",
    "hint": true
   },
   {
-   "kw": "퀴노아밥",
-   "vol": 720,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "캐스키드슨백팩",
-   "vol": 710,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "벨킨강화유리",
-   "vol": 710,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "생수300",
-   "vol": 700,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "노트북USB허브",
+   "kw": "우마이타코야끼",
    "vol": 680,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "CF카드",
-   "vol": 670,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "당뇨밥",
-   "vol": 670,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "유기농현미",
-   "vol": 670,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "아소그랑브리오CC",
-   "vol": 660,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "마그네틱케이스",
-   "vol": 640,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "셀퓨전씨센테카솔연고",
-   "vol": 640,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "용암수",
-   "vol": 640,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "2IN1충전기",
+   "kw": "디베르",
    "vol": 630,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "페닌슐라방콕",
-   "vol": 630,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "맥북USB허브",
-   "vol": 620,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "USBC타입허브",
-   "vol": 620,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "ALLSUM",
-   "vol": 620,
    "comp": "낮음",
-   "hint": false
-  },
-  {
-   "kw": "올리브영에센스",
-   "vol": 620,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "올리브영아이패치",
-   "vol": 620,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "갤럭시3IN1충전기",
-   "vol": 610,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "다이어트쌀",
-   "vol": 610,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "썸잇",
-   "vol": 610,
-   "comp": "중간",
    "hint": true
   },
   {
-   "kw": "올리브영토너",
-   "vol": 600,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "전자다트",
-   "vol": 590,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "트랜센드",
-   "vol": 590,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "뮤조2",
-   "vol": 580,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "올리브영세럼추천",
-   "vol": 580,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "삼다수330",
-   "vol": 580,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "밸킨",
-   "vol": 570,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "구글네스트미니2세대",
-   "vol": 570,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "올리브영토너추천",
-   "vol": 570,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "저항성전분",
-   "vol": 560,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "가바현미",
-   "vol": 560,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "올리브영여드름로션",
+   "kw": "서브웨이창업비용",
    "vol": 550,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "웃긴케이스",
-   "vol": 540,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "서버컴퓨터",
-   "vol": 540,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "올리브영패치",
-   "vol": 540,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "생수330",
-   "vol": 540,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "햅쌀현미",
-   "vol": 530,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "현미추천",
-   "vol": 530,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "메디비",
-   "vol": 530,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "올리브영스킨",
-   "vol": 530,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "황금버섯",
-   "vol": 520,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "오터박스케이스",
-   "vol": 510,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "맥세이프충전",
-   "vol": 510,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "유기농치아씨드",
-   "vol": 510,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "셀퓨전씨레이저리쥬버네이션크림",
-   "vol": 510,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "물200ML",
-   "vol": 510,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "알칼리수효능",
-   "vol": 510,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "벨킨AS",
-   "vol": 500,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "갤럭시워치4충전기",
+   "kw": "맘스터치창업비용",
    "vol": 500,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "아이폰C타입충전기",
-   "vol": 500,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "유기농귀리",
-   "vol": 500,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "갤럭시워치거치대",
+   "kw": "세계맥주할인점",
    "vol": 490,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "릴충전기",
-   "vol": 490,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "노트북사생활보호필름",
-   "vol": 490,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "WAGO커넥터",
-   "vol": 490,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "저당쌀",
-   "vol": 490,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "POWERSUPPLY",
-   "vol": 480,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "서천재래김",
+   "kw": "봉명가닭도리탕",
    "vol": 480,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "마이크로컨트롤러",
-   "vol": 480,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "당뇨반찬",
-   "vol": 480,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "유기농서리태",
-   "vol": 480,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "스마트워치충전기",
-   "vol": 470,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "대천재래김",
-   "vol": 470,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "가바쌀",
-   "vol": 470,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "300ML생수",
-   "vol": 470,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "애플카플레이케이블",
-   "vol": 460,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "ANKER충전기",
-   "vol": 460,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "집적회로",
-   "vol": 460,
-   "comp": "낮음",
-   "hint": false
-  },
-  {
-   "kw": "상황버섯가격",
-   "vol": 460,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "버섯선물세트",
-   "vol": 460,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "1리터생수",
-   "vol": 460,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "맑은365",
-   "vol": 450,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "스킨웨더",
+   "kw": "포티니",
    "vol": 450,
    "comp": "중간",
    "hint": true
   },
   {
-   "kw": "갤럭시워치충전독",
-   "vol": 440,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "스수아끌레르",
-   "vol": 440,
-   "comp": "낮음",
-   "hint": false
-  },
-  {
-   "kw": "셀퓨전씨카밍다운크림",
-   "vol": 440,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "애플워치충전기정품",
-   "vol": 430,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "올썸잠옷",
-   "vol": 430,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "유기농잡곡",
-   "vol": 430,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "뱅네프생토노레비누",
-   "vol": 430,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "올리브영에센스추천",
-   "vol": 430,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "링케스트랩",
-   "vol": 420,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "썬더볼트4독",
-   "vol": 420,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "아이패드충전기정품",
-   "vol": 420,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "맥북필름",
-   "vol": 420,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "휴대폰충전거치대",
-   "vol": 420,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "다트기계",
-   "vol": 420,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "대천도시락김",
-   "vol": 420,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "강원평창수",
-   "vol": 420,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "델몬트주스",
-   "vol": 420,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "하이뮨파이토좀커큐민",
-   "vol": 420,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "뱅앤올룹슨베오사운드2",
-   "vol": 410,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "슈피겐강화유리",
+   "kw": "구울계",
    "vol": 410,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "목편한세상",
+   "kw": "조부자매운순대가",
    "vol": 410,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "터미널블럭",
-   "vol": 410,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "대천파래김",
-   "vol": 410,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "당뇨토마토",
-   "vol": 410,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "생수종류",
-   "vol": 410,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "생수페트병",
-   "vol": 410,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "프롬갓",
-   "vol": 400,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "귀리차",
-   "vol": 400,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "올리브영영양크림",
-   "vol": 400,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "지리산생수",
-   "vol": 400,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "물1리터",
-   "vol": 400,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "리모와아이폰케이스",
-   "vol": 390,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "유플러스AI스피커",
-   "vol": 390,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "저당혼합곡",
-   "vol": 390,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "광동메모리365",
-   "vol": 380,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "HDMI단자",
-   "vol": 380,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "게트리",
-   "vol": 380,
    "comp": "낮음",
    "hint": false
   },
   {
-   "kw": "셀프빨래방세제",
-   "vol": 380,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "당뇨잡곡",
-   "vol": 380,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "당일도정쌀",
-   "vol": 380,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "대천캔김",
-   "vol": 370,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "백년농가상황버섯쌀",
-   "vol": 370,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "애플워치충전케이블",
-   "vol": 360,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "USB멀티충전기",
-   "vol": 360,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "피닉스도수수경",
-   "vol": 360,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "저당잡곡",
-   "vol": 360,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "위드잇야채볼",
-   "vol": 360,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "아이워크",
-   "vol": 360,
-   "comp": "중간",
-   "hint": true
-  },
-  {
-   "kw": "백년초글루코사민",
-   "vol": 360,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "벨킨보조배터리10000",
-   "vol": 350,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "한차",
-   "vol": 350,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "올리브영패드",
-   "vol": 350,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "트로피카나딸기라떼",
-   "vol": 350,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "광동제약몰",
-   "vol": 340,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "맥미니허브",
-   "vol": 340,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "벨킨공식몰",
-   "vol": 340,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "IOT멀티탭",
-   "vol": 340,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "컴퓨터허브",
-   "vol": 340,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "파로엠머밀",
-   "vol": 340,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "구본초",
-   "vol": 340,
-   "comp": "낮음",
-   "hint": true
-  },
-  {
-   "kw": "캐스키드슨파우치",
-   "vol": 330,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "썬더볼트허브",
-   "vol": 330,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "오이쇼잠옷",
-   "vol": 330,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "MSATA",
-   "vol": 330,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "랩씨",
-   "vol": 330,
-   "comp": "중간",
-   "hint": true
-  },
-  {
-   "kw": "올리브영시카크림",
-   "vol": 330,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "2L생수",
-   "vol": 330,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "삼다수물",
-   "vol": 330,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "생수가격",
-   "vol": 330,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "벨킨도킹스테이션",
-   "vol": 320,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "갤럭시워치충전거치대",
+   "kw": "청년냉면",
    "vol": 320,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "맥북보호필름",
-   "vol": 320,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "고체세제",
-   "vol": 320,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "네이처인트로",
-   "vol": 320,
-   "comp": "낮음",
-   "hint": false
-  },
-  {
-   "kw": "DIN레일",
-   "vol": 320,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "신장식단",
-   "vol": 320,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "유기농상황버섯",
-   "vol": 320,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "바나듐계란",
-   "vol": 320,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "표고버섯분말",
-   "vol": 320,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "2%",
-   "vol": 320,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "아이패드마그네틱케이스",
-   "vol": 310,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "상황버섯가루",
-   "vol": 310,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "바라미",
-   "vol": 310,
-   "comp": "낮음",
-   "hint": false
-  },
-  {
-   "kw": "생수정기배송",
-   "vol": 310,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "디지월드",
+   "kw": "마약낙곱새",
    "vol": 300,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "병맛폰케이스",
+   "kw": "와이플리",
    "vol": 300,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "SINJIMORU",
-   "vol": 300,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "HDMI멀티허브",
-   "vol": 300,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "아소그랑비리오CC",
-   "vol": 300,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "더페닌슐라방콕",
-   "vol": 300,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "올리브영화장품추천",
-   "vol": 300,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "시카엑소좀",
-   "vol": 300,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "버바팀",
-   "vol": 290,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "ILOUDMM",
-   "vol": 290,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "OTTERBOX",
-   "vol": 290,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "에어태그키링",
-   "vol": 290,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "CTYPE충전기",
-   "vol": 290,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "페닌슐라호텔",
-   "vol": 290,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "저염식단",
-   "vol": 290,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "셀퓨전씨약산성패리어수분크림",
-   "vol": 290,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "꼬똥드베베",
-   "vol": 290,
-   "comp": "중간",
-   "hint": true
-  },
-  {
-   "kw": "아이시스200ML",
-   "vol": 290,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "벨킨이어폰",
-   "vol": 280,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "링케퓨전케이스",
-   "vol": 280,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "항암에좋은차",
-   "vol": 280,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "오색현미",
-   "vol": 280,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "저칼로리음식",
-   "vol": 280,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "아이시스300ML",
-   "vol": 280,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "물500",
-   "vol": 280,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "생수무라벨",
-   "vol": 280,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "면역수",
-   "vol": 280,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "벨킨스토어",
-   "vol": 270,
-   "comp": "낮음",
-   "hint": false
-  },
-  {
-   "kw": "유그린케이블",
-   "vol": 270,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "라브르베르",
-   "vol": 270,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "트록세덤",
-   "vol": 270,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "PEREGRINE",
-   "vol": 270,
-   "comp": "낮음",
-   "hint": false
-  },
-  {
-   "kw": "당뇨에좋은밥",
-   "vol": 270,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "올리브영탄력크림",
-   "vol": 270,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "300미리생수",
-   "vol": 270,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "물배달",
-   "vol": 270,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "갤럭시워치무선충전기",
-   "vol": 260,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "보조배터리브랜드",
-   "vol": 260,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "USB독",
-   "vol": 260,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "에폭시폰케이스",
-   "vol": 260,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "바리스터",
-   "vol": 260,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "트랜시버",
-   "vol": 260,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "유기농찹쌀",
-   "vol": 260,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "자연산버섯",
-   "vol": 260,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "마그네슘물",
-   "vol": 260,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "광동365",
-   "vol": 250,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "유에스비허브",
-   "vol": 250,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "아이패드9세대펜슬",
-   "vol": 250,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "목기침",
-   "vol": 250,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "자석다트",
-   "vol": 250,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "엘렌실라마스크팩",
-   "vol": 250,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "생수200",
-   "vol": 250,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "미네랄물",
-   "vol": 250,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "캐스키드슨북백",
-   "vol": 240,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "미니캡슐세제",
-   "vol": 240,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "노란쌀",
-   "vol": 240,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "유기농보리",
-   "vol": 240,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "개부밧드",
-   "vol": 240,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "달팽이크림가격",
-   "vol": 240,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "핏유어스킨",
-   "vol": 240,
-   "comp": "중간",
-   "hint": true
-  },
-  {
-   "kw": "아이시스무라벨",
-   "vol": 240,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "솔라레이",
-   "vol": 240,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "캐스키드슨지갑",
-   "vol": 230,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "캐스키드슨선물세트",
-   "vol": 230,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "핸드폰충전기5핀",
-   "vol": 230,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "맥북HDMI",
-   "vol": 230,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "시나모롤키즈폰케이스",
-   "vol": 230,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "애프터나인",
-   "vol": 230,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "저염",
-   "vol": 230,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "상황버섯즙",
-   "vol": 230,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "당뇨잡곡밥",
-   "vol": 230,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "디오딧",
-   "vol": 230,
-   "comp": "중간",
-   "hint": true
-  },
-  {
-   "kw": "비어썸",
-   "vol": 220,
    "comp": "낮음",
    "hint": true
   },
   {
-   "kw": "보스사운드링크미니2SE",
-   "vol": 220,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "올썸파자마",
-   "vol": 220,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "워커바",
-   "vol": 220,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "올리브영마스크팩순위",
-   "vol": 220,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "1L생수",
-   "vol": 220,
+   "kw": "애플라떼",
+   "vol": 280,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "황기추출물",
-   "vol": 220,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "USB허브C타입",
-   "vol": 210,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "120W충전기",
-   "vol": 210,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "QI2충전기",
-   "vol": 210,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "스노우위시",
-   "vol": 210,
+   "kw": "티오브",
+   "vol": 260,
    "comp": "낮음",
    "hint": true
   },
   {
-   "kw": "아이시스1L",
+   "kw": "몽셰펫",
+   "vol": 260,
+   "comp": "낮음",
+   "hint": true
+  },
+  {
+   "kw": "루시드슬립",
+   "vol": 250,
+   "comp": "중간",
+   "hint": true
+  },
+  {
+   "kw": "다소고시",
+   "vol": 240,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "써브웨이창업",
+   "vol": 230,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "크로엔젤",
+   "vol": 230,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "아이로베",
    "vol": 210,
    "comp": "중간",
-   "hint": false
+   "hint": true
   },
   {
-   "kw": "생수브랜드",
-   "vol": 210,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "고급생수",
+   "kw": "마치홈",
    "vol": 210,
    "comp": "중간",
-   "hint": false
+   "hint": true
   },
   {
-   "kw": "저자극스킨",
-   "vol": 205,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "캐스키드슨매장",
+   "kw": "아이스터디",
    "vol": 200,
    "comp": "중간",
-   "hint": false
+   "hint": true
   },
   {
-   "kw": "PLAINPOD",
-   "vol": 200,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "해피데이파자마",
-   "vol": 200,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "아소그랑브리오",
-   "vol": 200,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "릴레이모듈",
-   "vol": 200,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "벨킨어댑터",
+   "kw": "스튜디오뉴",
    "vol": 190,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "맥북멀티허브",
-   "vol": 190,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "면역보감",
-   "vol": 190,
-   "comp": "낮음",
-   "hint": false
-  },
-  {
-   "kw": "병맛케이스",
-   "vol": 190,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "멜팅라운지",
-   "vol": 190,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "PHOENIXCONTACT",
-   "vol": 190,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "유기농퀴노아",
-   "vol": 190,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "건성피부크림",
-   "vol": 190,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "아이시스500ML",
-   "vol": 190,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "생수250ML",
-   "vol": 190,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "심층수",
-   "vol": 190,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "벨킨아이폰케이스",
-   "vol": 180,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "갤럭시충전기정품",
-   "vol": 180,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "코쿼드케이스",
-   "vol": 180,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "르슈아",
-   "vol": 180,
-   "comp": "낮음",
-   "hint": false
-  },
-  {
-   "kw": "KETO",
-   "vol": 180,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "유기농현미쌀",
-   "vol": 180,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "토종쌀",
-   "vol": 180,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "저당햇반",
-   "vol": 180,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "고령친화식품",
-   "vol": 180,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "상황버섯의효능",
-   "vol": 180,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "도온도프",
-   "vol": 180,
    "comp": "중간",
    "hint": true
   },
   {
-   "kw": "몸에좋은물",
-   "vol": 180,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "아이패드HDMI",
+   "kw": "별컵맥주",
    "vol": 170,
-   "comp": "중간",
+   "comp": "낮음",
    "hint": false
   },
   {
-   "kw": "광동맑은365스틱",
-   "vol": 170,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "광동맑은365면역보감",
-   "vol": 170,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "MFI인증케이블",
-   "vol": 170,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "미피핸드폰케이스",
-   "vol": 170,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "원형커넥터",
-   "vol": 170,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "발효홍국",
-   "vol": 170,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "당박사쌀",
-   "vol": 170,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "1리터물",
-   "vol": 170,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "프리미엄생수",
-   "vol": 170,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "파이토좀커큐민",
-   "vol": 170,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "아이폰고속충전기정품",
+   "kw": "써브웨이창업비용",
    "vol": 160,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "후라이팬폰케이스",
+   "kw": "왓더버거창업비용",
    "vol": 160,
-   "comp": "높음",
+   "comp": "낮음",
    "hint": false
   },
   {
-   "kw": "아이폰리모와케이스",
-   "vol": 160,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "맥북젠더",
-   "vol": 160,
+   "kw": "노브랜드버거창업비용",
+   "vol": 150,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "MOPHIE",
-   "vol": 160,
+   "kw": "버거피아",
+   "vol": 140,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "헤르티아",
-   "vol": 160,
+   "kw": "그리니데이",
+   "vol": 130,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "하이드롭",
+   "vol": 130,
    "comp": "중간",
    "hint": true
   },
   {
-   "kw": "산업용미니PC",
-   "vol": 160,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "피닉스컨텍트",
-   "vol": 160,
+   "kw": "블룸순",
+   "vol": 120,
    "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "멀티플렉서",
-   "vol": 160,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "상황버섯액기스",
-   "vol": 160,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "저당음식",
-   "vol": 160,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "롯데아이시스",
-   "vol": 160,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "작은생수",
-   "vol": 160,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "좋은물",
-   "vol": 160,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "유기농발아현미",
-   "vol": 155,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "상황버섯가루효능",
-   "vol": 155,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "하루커큐민",
-   "vol": 155,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "벨킨아이패드케이스",
-   "vol": 150,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "RINGKE",
-   "vol": 150,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "FRAMEBY",
-   "vol": 150,
-   "comp": "낮음",
-   "hint": false
-  },
-  {
-   "kw": "메디큐온",
-   "vol": 150,
-   "comp": "낮음",
    "hint": true
   },
   {
-   "kw": "아토99",
-   "vol": 150,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "글리터샵",
-   "vol": 150,
-   "comp": "낮음",
-   "hint": false
-  },
-  {
-   "kw": "클로렐라쌀",
-   "vol": 150,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "캄보디아상황버섯",
-   "vol": 150,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "엠머밀",
-   "vol": 150,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "올리브영주름패치",
-   "vol": 150,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "퍼밍크림",
-   "vol": 150,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "도킹스테이션추천",
-   "vol": 140,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "벨킨몰",
-   "vol": 140,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "썬더볼트2케이블",
-   "vol": 140,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "아이패드무선충전기",
-   "vol": 140,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "RINGKE케이스",
-   "vol": 140,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "맥세이프하드케이스",
-   "vol": 140,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "POMONA",
-   "vol": 140,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "산업용파워서플라이",
-   "vol": 140,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "당뇨식사",
-   "vol": 140,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "혈당에좋은잡곡",
-   "vol": 140,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "일품쌀",
-   "vol": 140,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "홍국미",
-   "vol": 140,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "리베스킨마스크팩",
-   "vol": 140,
-   "comp": "낮음",
-   "hint": false
-  },
-  {
-   "kw": "올리브영리프팅크림",
-   "vol": 140,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "바이오던스스킨글로우에센스크림",
-   "vol": 140,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "미네랄생수",
-   "vol": 140,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "맑은365가격",
-   "vol": 135,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "고야드핸드폰케이스",
-   "vol": 135,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "캐스키드슨우산",
-   "vol": 130,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "맥세이프정품",
-   "vol": 130,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "벨킨고객센터",
-   "vol": 130,
-   "comp": "낮음",
-   "hint": false
-  },
-  {
-   "kw": "빛반사방지필름",
-   "vol": 130,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "아이패드분리형케이스",
-   "vol": 130,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "아이폰보조배터리맥세이프",
-   "vol": 130,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "CTYPE허브",
-   "vol": 130,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "바른팩토리",
-   "vol": 130,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "고체세탁세제",
-   "vol": 130,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "에프터나인",
-   "vol": 130,
-   "comp": "낮음",
-   "hint": false
-  },
-  {
-   "kw": "달팽이크림추천",
-   "vol": 130,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "아이시스물",
-   "vol": 130,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "무라벨생수2L",
-   "vol": 130,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "암환자물",
-   "vol": 130,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "생수대량주문",
-   "vol": 130,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "청담뉴트리션",
-   "vol": 130,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "캐스키드슨크리스마스",
-   "vol": 125,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "링케퓨전",
-   "vol": 120,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "벨킨아이폰충전기",
-   "vol": 120,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "아이패드충전거치대",
-   "vol": 120,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "맥북허브추천",
-   "vol": 120,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "맥허브",
-   "vol": 120,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "디자인스킨폰케이스",
+   "kw": "폴인라떼",
    "vol": 120,
    "comp": "낮음",
    "hint": false
   },
   {
-   "kw": "맥북사생활보호필름",
+   "kw": "더제이케이키친박스",
    "vol": 120,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "바디버든",
-   "vol": 120,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "4테라",
-   "vol": 120,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "장수상황버섯",
-   "vol": 120,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "국산상황버섯",
-   "vol": 120,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "쌀소포장",
-   "vol": 120,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "친환경쌀",
-   "vol": 120,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "스폰지캔",
-   "vol": 120,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "드레싱밧드",
-   "vol": 120,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "남자수분크림추천",
-   "vol": 120,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "홍조팩",
-   "vol": 120,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "먹는물",
-   "vol": 120,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "캐스키드슨앞치마",
-   "vol": 115,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "더한올",
-   "vol": 115,
    "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "탱이하우스",
+   "vol": 120,
+   "comp": "중간",
    "hint": true
   },
   {
-   "kw": "상황버섯현미쌀",
-   "vol": 115,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "상황버섯분말효능",
-   "vol": 115,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "초등종합비타민",
-   "vol": 115,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "맥풀케이스",
-   "vol": 110,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "링케베젤링",
-   "vol": 110,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "딸기폰케이스",
-   "vol": 110,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "아이폰어댑터정품",
-   "vol": 110,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "아이패드허브",
-   "vol": 110,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "맥북C타입허브",
-   "vol": 110,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "만성기침약",
-   "vol": 110,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "헤이렌",
+   "kw": "오름해장국",
    "vol": 110,
    "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "신전떡볶이창업비용",
+   "vol": 110,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "프롬더셀유레날",
+   "vol": 110,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "뱅땅",
+   "vol": 110,
+   "comp": "중간",
    "hint": true
   },
   {
-   "kw": "피닉스물안경",
-   "vol": 110,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "조명제어시스템",
-   "vol": 110,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "CABLETIE",
-   "vol": 110,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "장수양행",
-   "vol": 110,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "당뇨식단관리",
-   "vol": 110,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "상황버섯재배",
-   "vol": 110,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "소독캔",
-   "vol": 110,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "의료용석션기",
-   "vol": 110,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "올리브영판테놀",
-   "vol": 110,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "대용량아이크림",
-   "vol": 110,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "아이시스생수500",
-   "vol": 110,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "롯데생수",
-   "vol": 110,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "생수주문",
-   "vol": 110,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "커큐민골드",
-   "vol": 110,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "맛있는물",
-   "vol": 105,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "벨킨코리아",
-   "vol": 100,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "벤츠송풍구거치대",
-   "vol": 100,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "노트북C타입허브",
+   "kw": "노브랜드버거창업",
    "vol": 100,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "회로차단기",
-   "vol": 100,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "피닉스단자대",
-   "vol": 100,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "상황쌀",
-   "vol": 100,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "혈당강하쌀",
-   "vol": 100,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "산삼환",
-   "vol": 100,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "당뇨병음식",
-   "vol": 100,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "햅찹쌀",
-   "vol": 100,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "콩스킨",
-   "vol": 100,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "뮤신크림",
-   "vol": 100,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "달팽이팩",
-   "vol": 100,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "이사잘",
+   "kw": "힐링스쿱",
    "vol": 100,
    "comp": "중간",
    "hint": true
   },
   {
-   "kw": "거즈패드",
-   "vol": 100,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "아이시스생수300",
-   "vol": 100,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "생수500미리",
-   "vol": 100,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "생수물",
-   "vol": 100,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "캐스키드슨크로스백",
-   "vol": 95,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "아페리레모공팩",
-   "vol": 95,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "쌀스킨",
-   "vol": 95,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "맥세이프충전스탠드",
-   "vol": 90,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "벨킨매장",
-   "vol": 90,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "벨킨시거잭",
-   "vol": 90,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "벨킨충전케이블",
-   "vol": 90,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "ELAGO케이스",
-   "vol": 90,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "잉크케이스",
-   "vol": 90,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "메타몽폰케이스",
-   "vol": 90,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "온케이스",
-   "vol": 90,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "애플케이블정품",
-   "vol": 90,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "AI제품",
-   "vol": 90,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "ESR강화유리",
-   "vol": 90,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "아이패드10.5케이스",
-   "vol": 90,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "AFTER9",
-   "vol": 90,
-   "comp": "낮음",
-   "hint": false
-  },
-  {
-   "kw": "M12커넥터",
-   "vol": 90,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "아소그랑비리오",
-   "vol": 90,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "태국아티타야",
-   "vol": 90,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "당뇨몰",
-   "vol": 90,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "무농약현미",
-   "vol": 90,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "업소용쌀",
-   "vol": 90,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "배아현미",
-   "vol": 90,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "울금차",
-   "vol": 90,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "수분진정팩",
-   "vol": 90,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "아이누리성장원",
-   "vol": 90,
-   "comp": "낮음",
-   "hint": false
-  },
-  {
-   "kw": "성장원",
-   "vol": 90,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "캐스키드슨에코백",
+   "kw": "DEBER",
    "vol": 85,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "캐스키드슨카드지갑",
-   "vol": 85,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "전자다트게임기",
-   "vol": 85,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "무농약서리태",
-   "vol": 85,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "벨킨보조배터리5000",
+   "kw": "킹스텐",
    "vol": 80,
    "comp": "높음",
-   "hint": false
+   "hint": true
   },
   {
-   "kw": "썬더볼트2",
-   "vol": 80,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "광동직영",
-   "vol": 80,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "슈피겐아이폰케이스",
-   "vol": 80,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "티피티포",
-   "vol": 80,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "멀티허브추천",
-   "vol": 80,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "케이스키링",
-   "vol": 80,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "호랑이폰케이스",
-   "vol": 80,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "아이폰거치대충전기",
-   "vol": 80,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "WIRELESSSPEAKER",
-   "vol": 80,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "GETRI",
+   "kw": "하와이안포케1971",
    "vol": 80,
    "comp": "낮음",
    "hint": false
   },
   {
-   "kw": "아이패드9케이스",
+   "kw": "수입과자전문점",
    "vol": 80,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "다이노펫",
-   "vol": 80,
-   "comp": "낮음",
-   "hint": false
-  },
-  {
-   "kw": "온오프미",
-   "vol": 80,
-   "comp": "낮음",
-   "hint": false
-  },
-  {
-   "kw": "다트게임기",
-   "vol": 80,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "다트머신",
-   "vol": 80,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "피닉스노패킹수경",
+   "kw": "프로티카",
    "vol": 80,
    "comp": "중간",
-   "hint": false
+   "hint": true
   },
   {
-   "kw": "와고단자대",
-   "vol": 80,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "모렉스커넥터",
-   "vol": 80,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "오색미",
-   "vol": 80,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "실버푸드",
-   "vol": 80,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "유기농검은콩",
-   "vol": 80,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "버섯세트",
-   "vol": 80,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "건강차티백",
-   "vol": 80,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "의료용목발",
-   "vol": 80,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "달팽이점액",
-   "vol": 80,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "엑소좀팩",
-   "vol": 80,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "아이시스8.02L",
-   "vol": 80,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "300생수",
-   "vol": 80,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "생수350",
-   "vol": 80,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "와일드플라워폰케이스",
+   "kw": "노마세야매운갈비찜",
    "vol": 75,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "시나모롤핸드폰케이스",
-   "vol": 75,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "동충하초가루",
-   "vol": 75,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "엘렌시아달팽이크림",
-   "vol": 75,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "몸애좋은물",
-   "vol": 75,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "청담뉴트리션콘드로이친",
-   "vol": 75,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "맥세이프2IN1",
-   "vol": 70,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "벨킨무선보조배터리",
-   "vol": 70,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "벨킨사생활보호필름",
-   "vol": 70,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "벨킨액정필름",
-   "vol": 70,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "스테레오라디오",
-   "vol": 70,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "닥터핏케이스",
-   "vol": 70,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "생폰느낌케이스",
-   "vol": 70,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "OTTERBOX케이스",
-   "vol": 70,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "기부케이스",
-   "vol": 70,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "맥북액정보호필름",
-   "vol": 70,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "세제브랜드",
-   "vol": 70,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "가싼쿤탄",
-   "vol": 70,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "피닉스미러수경",
-   "vol": 70,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "스탭모터",
-   "vol": 70,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "기능성쌀",
-   "vol": 70,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "오색쌀",
-   "vol": 70,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "상황버섯농장",
-   "vol": 70,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "IWALK",
-   "vol": 70,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "할렉스",
-   "vol": 70,
-   "comp": "중간",
-   "hint": true
-  },
-  {
-   "kw": "브링그린홈페이지",
-   "vol": 70,
    "comp": "낮음",
    "hint": false
   },
   {
-   "kw": "히알루론크림",
-   "vol": 70,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "아하스킨",
-   "vol": 70,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "안티세범P",
+   "kw": "써브웨이양도양수",
    "vol": 70,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "황기추출물영양제",
+   "kw": "무쏘체인",
    "vol": 70,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "생수묶음",
+   "kw": "크리스피도넛창업",
+   "vol": 70,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "서브웨이양도양수",
    "vol": 70,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "한담명가",
+   "kw": "프롬더셀오메가3",
    "vol": 70,
-   "comp": "중간",
-   "hint": true
-  },
-  {
-   "kw": "하이칙스폰케이스",
-   "vol": 65,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "소랜디",
+   "kw": "얌샘김밥창업비용",
    "vol": 65,
    "comp": "낮음",
    "hint": false
   },
   {
-   "kw": "혈당낮추는쌀",
-   "vol": 65,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "낫또분말",
-   "vol": 65,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "유기농찰현미",
-   "vol": 65,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "마리포사달팽이크림",
-   "vol": 65,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "금크림",
-   "vol": 65,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "노트북멀티포트",
-   "vol": 60,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "무선충전기아이폰",
-   "vol": 60,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "벨킨썬더볼트",
-   "vol": 60,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "슈피겐차량용충전기",
-   "vol": 60,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "스마텍스",
-   "vol": 60,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "맥북에어허브",
-   "vol": 60,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "갤럭시워치휴대용충전기",
+   "kw": "롯데리아가맹점",
    "vol": 60,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "아이맥허브",
+   "kw": "굽네치킨창업",
    "vol": 60,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "맥북C타입케이블",
-   "vol": 60,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "QI무선충전기",
-   "vol": 60,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "HBS-PL7",
-   "vol": 60,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "맥북액정필름",
-   "vol": 60,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "다트기계렌탈",
-   "vol": 60,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "저칼로리밥",
-   "vol": 60,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "유기농보리쌀",
-   "vol": 60,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "현미쌀추천",
-   "vol": 60,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "부드러운현미",
-   "vol": 60,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "달팽이화장품",
-   "vol": 60,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "세수팩",
-   "vol": 60,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "물주문",
-   "vol": 60,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "해양심층수딥스",
-   "vol": 60,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "바로큐민",
-   "vol": 60,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "캐스키드슨스몰북백",
-   "vol": 55,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "광동제약유산균",
-   "vol": 55,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "맑은365효능",
-   "vol": 55,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "뽀글이폰케이스",
-   "vol": 55,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "화려한폰케이스",
-   "vol": 55,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "에이블리케이스",
-   "vol": 55,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "PHOENIX수경",
-   "vol": 55,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "백년농가상황버섯",
-   "vol": 55,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "발효쌀",
-   "vol": 55,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "당뇨곡물",
-   "vol": 55,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "혈압에좋은잡곡",
-   "vol": 55,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "테프곡물",
-   "vol": 55,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "유방암에좋은약초",
-   "vol": 55,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "폐암에좋은버섯",
-   "vol": 55,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "병풀추출물크림",
-   "vol": 55,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "올영패치",
-   "vol": 55,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "팔자주름패치추천",
-   "vol": 55,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "메모리365",
-   "vol": 50,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "광동음료",
-   "vol": 50,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "갤럭시버즈무선충전",
-   "vol": 50,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "도킹허브",
-   "vol": 50,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "엘라고아이폰케이스",
-   "vol": 50,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "아이패드세로거치케이스",
-   "vol": 50,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "맑음365",
-   "vol": 50,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "C타입독",
-   "vol": 50,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "MFI충전기",
-   "vol": 50,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "초등학생핸드폰케이스",
-   "vol": 50,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "에어태그홀더",
-   "vol": 50,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "C타입듀얼충전기",
-   "vol": 50,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "HDMI멀티",
-   "vol": 50,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "잇섭충전기",
+   "kw": "고샌드",
    "vol": 50,
    "comp": "낮음",
    "hint": false
   },
   {
-   "kw": "맥북프로필름",
+   "kw": "GTSBURGER",
    "vol": 50,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "아이패드9.7케이스",
-   "vol": 50,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "피닉스컨택트대리점",
-   "vol": 50,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "전자다트기계",
-   "vol": 50,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "미니ITX",
-   "vol": 50,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "어레스터",
-   "vol": 50,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "PCB단자대",
-   "vol": 50,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "컬러쌀",
-   "vol": 50,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "색깔쌀",
-   "vol": 50,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "저속노화식사법",
-   "vol": 50,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "전통차티백",
-   "vol": 50,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "베르왈",
-   "vol": 50,
-   "comp": "중간",
-   "hint": true
-  },
-  {
-   "kw": "생수특가",
-   "vol": 50,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "생수구매",
-   "vol": 50,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "석수2L",
-   "vol": 50,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "약알칼리수",
-   "vol": 50,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "생수정기구독",
-   "vol": 50,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "생수대량구매",
-   "vol": 50,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "참좋은강황",
-   "vol": 50,
-   "comp": "중간",
-   "hint": true
-  },
-  {
-   "kw": "캐스키드슨동전지갑",
+   "kw": "라이온PC",
    "vol": 45,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "캐스키드슨안경케이스",
+   "kw": "이삭토스트매물",
    "vol": 45,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "아이패드케이스분리형",
-   "vol": 45,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "아더에러폰케이스",
-   "vol": 45,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "아이패드케이스투명",
-   "vol": 45,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "핸드폰케이스제작기계",
-   "vol": 45,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "맑은365프리미엄",
-   "vol": 45,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "백년농가상황버섯진액",
-   "vol": 45,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "무가루",
-   "vol": 45,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "국내산상황버섯",
-   "vol": 45,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "진흙버섯",
-   "vol": 45,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "나무목발",
-   "vol": 45,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "엘렌실라태반크림",
-   "vol": 45,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "달팽이영양크림",
-   "vol": 45,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "더마펌토닝세럼",
-   "vol": 45,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "갤럭시충전독",
-   "vol": 40,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "노트북도킹스테이션추천",
-   "vol": 40,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "벨킨USB",
-   "vol": 40,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "벨킨차량용",
-   "vol": 40,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "아이패드세로케이스",
+   "kw": "엽기떡볶이매매",
    "vol": 40,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "광동면역보감",
-   "vol": 40,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "춘식이핸드폰케이스",
-   "vol": 40,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "애플펜슬거치대",
+   "kw": "파파존스창업",
    "vol": 40,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "맥북외부보호필름",
-   "vol": 40,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "맥북프로보호필름",
-   "vol": 40,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "애플거치대",
-   "vol": 40,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "올마스크스토리",
-   "vol": 40,
+   "kw": "젠버거",
+   "vol": 35,
    "comp": "낮음",
    "hint": false
   },
   {
-   "kw": "키디수",
-   "vol": 40,
+   "kw": "88국제시장",
+   "vol": 35,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "하입볼",
+   "vol": 35,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "피자마루창업비용",
+   "vol": 35,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "롯데리아인수",
+   "vol": 35,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "컵밥체인점",
+   "vol": 35,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "식당양도양수",
+   "vol": 35,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "심리상담센터창업",
+   "vol": 30,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "잔비오",
+   "vol": 25,
    "comp": "낮음",
    "hint": true
   },
   {
-   "kw": "포그니포",
-   "vol": 40,
+   "kw": "노브랜드버거매출",
+   "vol": 25,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "퍼즈듀",
-   "vol": 40,
-   "comp": "낮음",
-   "hint": true
-  },
-  {
-   "kw": "피닉스컨택트코리아",
-   "vol": 40,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "난연케이블타이",
-   "vol": 40,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "목발구매",
-   "vol": 40,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "물350ML",
-   "vol": 40,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "프리미엄워터",
-   "vol": 40,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "생수구입",
-   "vol": 40,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "캐스키드슨캐리어",
-   "vol": 35,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "캐스키드슨토트백",
-   "vol": 35,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "바이퍼럭스거치대",
-   "vol": 35,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "벨킨8핀",
-   "vol": 35,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "벨킨듀얼젠더",
-   "vol": 35,
+   "kw": "샌드어스",
+   "vol": 25,
    "comp": "낮음",
    "hint": false
   },
   {
-   "kw": "링케아이폰케이스",
-   "vol": 35,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "휴대폰충전기타입",
-   "vol": 35,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "아이패드탈부착케이스",
-   "vol": 35,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "광동365스틱",
-   "vol": 35,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "ZEM폰케이스",
-   "vol": 35,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "아가타폰케이스",
-   "vol": 35,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "MFI인증충전기",
-   "vol": 35,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "아이폰3충전기",
-   "vol": 35,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "아이패드충전기C타입",
-   "vol": 35,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "맨유케이스",
-   "vol": 35,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "로티르",
-   "vol": 35,
-   "comp": "높음",
-   "hint": true
-  },
-  {
-   "kw": "라모수",
-   "vol": 35,
+   "kw": "셰프의국수앤육개장",
+   "vol": 25,
    "comp": "낮음",
    "hint": false
   },
   {
-   "kw": "투프루트",
-   "vol": 35,
+   "kw": "빽다방매물",
+   "vol": 25,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "교촌창업",
+   "vol": 25,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "죠스떡볶이창업비용",
+   "vol": 25,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "탑플레이스PC",
+   "vol": 25,
    "comp": "낮음",
    "hint": false
   },
   {
-   "kw": "올가화장품",
-   "vol": 35,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "유기농찹쌀현미",
-   "vol": 35,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "저당잡곡밥",
-   "vol": 35,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "흥국쌀",
-   "vol": 35,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "파로쌀가격",
-   "vol": 35,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "유기농귀리가루",
-   "vol": 35,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "마리포사연고",
-   "vol": 35,
+   "kw": "보드람치킨창업",
+   "vol": 25,
    "comp": "낮음",
    "hint": false
   },
   {
-   "kw": "장민호크림",
-   "vol": 35,
+   "kw": "석봉토스트창업",
+   "vol": 25,
    "comp": "낮음",
    "hint": false
   },
   {
-   "kw": "천연보습제",
-   "vol": 35,
+   "kw": "롯데리아매물",
+   "vol": 25,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "레이저리쥬버네이션크림",
-   "vol": 35,
+   "kw": "김밥천국창업",
+   "vol": 25,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "잇츠스킨달팽이크림",
-   "vol": 35,
+   "kw": "이삭토스트매매",
+   "vol": 25,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "더마펌주름패치",
-   "vol": 35,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "유수분밸런스크림",
-   "vol": 35,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "여드름피부토너",
-   "vol": 35,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "미네랄워터추천",
-   "vol": 35,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "황기키성장",
-   "vol": 35,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "라이트닝이어폰젠더",
-   "vol": 30,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "맥북프로도킹스테이션",
-   "vol": 30,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "벨킨핸드폰거치대",
-   "vol": 30,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "벨킨HDMI케이블",
-   "vol": 30,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "벨킨충전거치대",
-   "vol": 30,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "벨킨초고속충전기",
-   "vol": 30,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "썬더볼트USB",
-   "vol": 30,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "리어스링케",
-   "vol": 30,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "아이폰고속무선충전",
-   "vol": 30,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "CAROTA",
-   "vol": 30,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "WEMO",
-   "vol": 30,
-   "comp": "낮음",
-   "hint": false
-  },
-  {
-   "kw": "맥북프로허브",
-   "vol": 30,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "맥북프로14인치필름",
-   "vol": 30,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "면역보감프리미엄",
-   "vol": 30,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "가온도담",
-   "vol": 30,
-   "comp": "낮음",
-   "hint": false
-  },
-  {
-   "kw": "황산트레킹",
-   "vol": 30,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "M12케이블",
-   "vol": 30,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "M8커넥터",
-   "vol": 30,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "이노디스크",
-   "vol": 30,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "타이머회로",
-   "vol": 30,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "저염식품",
-   "vol": 30,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "저당혼합잡곡",
-   "vol": 30,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "나이아신아마이드앰플추천",
-   "vol": 30,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "에필스킨",
-   "vol": 30,
+   "kw": "홈키안",
+   "vol": 25,
    "comp": "중간",
    "hint": true
   },
   {
-   "kw": "메디필아이패치",
-   "vol": 30,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "샤베트크림",
-   "vol": 30,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "아이시스에코",
-   "vol": 30,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "생수1.5",
-   "vol": 30,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "모닝캄생수",
-   "vol": 30,
-   "comp": "낮음",
-   "hint": false
-  },
-  {
-   "kw": "생수회사",
-   "vol": 30,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "캐스키드슨우비",
-   "vol": 25,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "캐스키드슨원피스",
-   "vol": 25,
-   "comp": "낮음",
-   "hint": false
-  },
-  {
-   "kw": "캐스키드슨잠옷",
-   "vol": 25,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "캐스키드슨키즈",
-   "vol": 25,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "캐스키드슨키즈백팩",
-   "vol": 25,
-   "comp": "낮음",
-   "hint": false
-  },
-  {
-   "kw": "마르지엘라아이폰케이스",
-   "vol": 25,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "매킨토시RS100",
-   "vol": 25,
-   "comp": "낮음",
-   "hint": false
-  },
-  {
-   "kw": "무선충전기벨킨",
-   "vol": 25,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "벨킨듀얼충전기",
-   "vol": 25,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "벨킨차량용무선충전기",
-   "vol": 25,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "벨킨사생활",
-   "vol": 25,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "벨킨아이폰필름",
-   "vol": 25,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "벨킨템퍼드글라스",
-   "vol": 25,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "광동제약건강기능식품",
-   "vol": 25,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "광동스펀몰",
-   "vol": 25,
-   "comp": "낮음",
-   "hint": false
-  },
-  {
-   "kw": "어프어프아이폰케이스",
-   "vol": 25,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "아이패드커버분리케이스",
-   "vol": 25,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "아이패드케이스세로",
-   "vol": 25,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "UAG폰케이스",
-   "vol": 25,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "면역365",
-   "vol": 25,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "물고기폰케이스",
-   "vol": 25,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "자수핸드폰케이스",
-   "vol": 25,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "폰케이스랜덤박스",
-   "vol": 25,
-   "comp": "낮음",
-   "hint": false
-  },
-  {
-   "kw": "핸드폰키링케이스",
-   "vol": 25,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "아이폰링케",
-   "vol": 25,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "아이폰벨킨케이스",
-   "vol": 25,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "아이폰정품무선충전기",
-   "vol": 25,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "애플정품무선충전기",
-   "vol": 25,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "맥북유에스비",
-   "vol": 25,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "모모스틱케이스",
-   "vol": 25,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "케이스맛집",
-   "vol": 25,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "버즈케이스만들기",
-   "vol": 25,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "부산다트",
-   "vol": 25,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "사조재래김",
-   "vol": 25,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "피닉스부품",
-   "vol": 25,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "산업용장비",
-   "vol": 25,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "INNODISK",
-   "vol": 25,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "PC서버",
-   "vol": 25,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "AC인버터",
-   "vol": 25,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "당당몰",
-   "vol": 25,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "상황버섯현미",
-   "vol": 25,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "당뇨쇼핑몰",
-   "vol": 25,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "송이버섯가루",
-   "vol": 25,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "청국장공장",
-   "vol": 25,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "당뇨즉석밥",
-   "vol": 25,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "당뇨환자에좋은음식",
-   "vol": 25,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "당뇨식밥",
-   "vol": 25,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "저당곡물",
-   "vol": 25,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "강대인쌀",
-   "vol": 25,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "발효홍국쌀",
-   "vol": 25,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "갈색가바현미",
-   "vol": 25,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "카무트곡물",
-   "vol": 25,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "유기농검정콩",
-   "vol": 25,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "유방암에좋은버섯",
-   "vol": 25,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "죽로",
-   "vol": 25,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "한방약차",
-   "vol": 25,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "엘리시나달팽이크림",
-   "vol": 25,
-   "comp": "낮음",
-   "hint": false
-  },
-  {
-   "kw": "아쿠아포린크림",
-   "vol": 25,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "달팽이젤",
-   "vol": 25,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "스네일마스크팩",
-   "vol": 25,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "더마펌세럼",
-   "vol": 25,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "주름패치효과",
-   "vol": 25,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "토너순위",
-   "vol": 25,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "악건성토너",
-   "vol": 25,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "롯데아이시스2L",
-   "vol": 25,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "아이시스2리터",
-   "vol": 25,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "산청수",
-   "vol": 25,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "생수할인",
-   "vol": 25,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "삼다수주문",
-   "vol": 25,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "황기영양제",
-   "vol": 25,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "바이칼생수",
-   "vol": 25,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "맥북썬더볼트독",
-   "vol": 20,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "벨킨3IN1케이블",
-   "vol": 20,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "벨킨CTO라이트닝",
-   "vol": 20,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "벨킨USBC케이블",
-   "vol": 20,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "벨킨무선충전거치대",
-   "vol": 20,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "벨킨PD충전기",
-   "vol": 20,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "벨킨휴대폰거치대",
-   "vol": 20,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "아이패드충전독",
-   "vol": 20,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "모피충전기",
-   "vol": 20,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "맥북프라이버시필름",
-   "vol": 20,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "애플워치아이폰충전기",
-   "vol": 20,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "아이폰무선충전기거치대",
-   "vol": 20,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "C타입USB포트",
-   "vol": 20,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "후원케이스",
-   "vol": 20,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "맥북보안필름",
-   "vol": 20,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "광동맑은365면역보감더프리미엄",
-   "vol": 20,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "다트대여",
-   "vol": 20,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "다트렌탈",
-   "vol": 20,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "산업용SSD",
-   "vol": 20,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "대두분말",
-   "vol": 20,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "버섯진액",
-   "vol": 20,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "저당제품",
-   "vol": 20,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "암예방식품",
-   "vol": 20,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "롯데칠성아이시스",
-   "vol": 20,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "500M생수",
-   "vol": 20,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "광동마트",
-   "vol": 15,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "캐스키드슨미니백팩",
+   "kw": "VIVACOOK",
    "vol": 15,
    "comp": "낮음",
    "hint": false
   },
   {
-   "kw": "캐스키드슨양산",
-   "vol": 15,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "캐스키드슨직구",
-   "vol": 15,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "고릴라액정",
-   "vol": 15,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "고속충전기GAN",
-   "vol": 15,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "맥북USB어댑터",
-   "vol": 15,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "맥북USB허브추천",
-   "vol": 15,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "맥북에어USB허브",
-   "vol": 15,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "무선충전3IN1",
-   "vol": 15,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "벨킨USBC허브",
-   "vol": 15,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "벨킨고속충전케이블",
-   "vol": 15,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "벨킨데이터케이블",
-   "vol": 15,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "벨킨8핀케이블",
-   "vol": 15,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "벨킨맥북",
-   "vol": 15,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "벨킨락스타",
-   "vol": 15,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "벨킨아이폰무선충전기",
-   "vol": 15,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "벨킨차량거치대",
-   "vol": 15,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "벨킨C타입어댑터",
-   "vol": 15,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "벨킨아이패드키보드",
-   "vol": 15,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "벨킨아이패드필름",
-   "vol": 15,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "벨킨갤럭시충전기",
-   "vol": 15,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "벨킨충전어댑터",
-   "vol": 15,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "벨킨휴대용충전기",
-   "vol": 15,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "벨킨아이패드",
-   "vol": 15,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "벨킨프라이버시",
-   "vol": 15,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "벨킨프라이버시필름",
-   "vol": 15,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "블루라이트차단강화유리",
-   "vol": 15,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "아이패드벨킨",
-   "vol": 15,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "갤럭시워치5충전거치대",
-   "vol": 15,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "아이패드케이스분리",
-   "vol": 15,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "아이패드케이스세로거치",
-   "vol": 15,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "아이패드케이스탈부착",
-   "vol": 15,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "맥북프로16인치보호필름",
-   "vol": 15,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "광동맑은",
-   "vol": 15,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "광동제약맑은365",
+   "kw": "올드맨필리샌드위치",
    "vol": 15,
    "comp": "낮음",
    "hint": false
   },
   {
-   "kw": "피부에좋은즙",
-   "vol": 15,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "맥북프로사생활보호필름",
-   "vol": 15,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "광동건강식품",
-   "vol": 15,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "맥북프로16인치필름",
-   "vol": 15,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "광동365면역보감",
-   "vol": 15,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "아이폰C타입어댑터",
-   "vol": 15,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "ZEM키즈폰케이스",
-   "vol": 15,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "귀여운카드케이스",
-   "vol": 15,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "맥세이프캐릭터케이스",
-   "vol": 15,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "범퍼형케이스",
-   "vol": 15,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "블랙베리클래식케이스",
-   "vol": 15,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "성경말씀케이스",
-   "vol": 15,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "실리콘젤리케이스",
-   "vol": 15,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "키즈폰폰케이스",
-   "vol": 15,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "키치폰케이스",
-   "vol": 15,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "폰케이스그림",
-   "vol": 15,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "풀커버하드케이스",
-   "vol": 15,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "아이폰벨킨충전기",
-   "vol": 15,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "아이폰애플워치에어팟충전기",
-   "vol": 15,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "아이폰충전기벨킨",
-   "vol": 15,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "아이폰케이스슈피겐",
-   "vol": 15,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "애플워치충전스탠드",
-   "vol": 15,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "BLUECUBE",
-   "vol": 15,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "PORTABLEBATTERY",
+   "kw": "써브웨이가맹점",
    "vol": 15,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "반려묘케이스",
+   "kw": "부동산프랜차이즈",
    "vol": 15,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "맥북보호",
+   "kw": "세계과자할인점창업",
    "vol": 15,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "맥북에어13인치필름",
-   "vol": 15,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "맥북프로14인치보호필름",
-   "vol": 15,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "C타입멀티허브추천",
-   "vol": 15,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "아이패드3세대12.9케이스",
-   "vol": 15,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "아이패드6세대9.7케이스",
+   "kw": "한신우동창업",
    "vol": 15,
    "comp": "낮음",
    "hint": false
   },
   {
-   "kw": "강아지제작케이스",
-   "vol": 15,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "핑거링케이스",
-   "vol": 15,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "면역보감더프리미엄",
-   "vol": 15,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "광동프리미엄",
-   "vol": 15,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "셀피움",
+   "kw": "서브웨이양도",
    "vol": 15,
    "comp": "낮음",
    "hint": false
   },
   {
-   "kw": "친환경쇼핑몰",
-   "vol": 15,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "닥터앤",
+   "kw": "맘스터치매물",
    "vol": 15,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "라뚜이",
+   "kw": "파스쿠찌가맹",
+   "vol": 15,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "프랭크버거양도양수",
+   "vol": 15,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "삼송빵집창업",
    "vol": 15,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "캐리오피",
-   "vol": 15,
-   "comp": "낮음",
-   "hint": false
-  },
-  {
-   "kw": "베베럽",
-   "vol": 15,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "워터클리닝",
-   "vol": 15,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "DR.ORGA",
-   "vol": 15,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "오늘도더그레이",
-   "vol": 15,
-   "comp": "낮음",
-   "hint": false
-  },
-  {
-   "kw": "다트기계대여",
-   "vol": 15,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "업소용다트",
-   "vol": 15,
-   "comp": "낮음",
-   "hint": false
-  },
-  {
-   "kw": "피닉스노패킹",
-   "vol": 15,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "M8케이블",
-   "vol": 15,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "메인서버",
-   "vol": 15,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "백업서버",
-   "vol": 15,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "아이씨파트",
-   "vol": 15,
-   "comp": "낮음",
-   "hint": false
-  },
-  {
-   "kw": "산업용SD카드",
-   "vol": 15,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "다트동호회",
-   "vol": 15,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "IC부품",
-   "vol": 15,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "당뇨마켓",
-   "vol": 15,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "린테우스상황버섯",
-   "vol": 15,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "혈당강화쌀",
-   "vol": 15,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "냉이분말",
-   "vol": 15,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "라임분말",
-   "vol": 15,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "차가버섯환",
-   "vol": 15,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "상황버섯판매",
-   "vol": 15,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "발아현미추천",
-   "vol": 15,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "유기농가바현미",
-   "vol": 15,
-   "comp": "낮음",
-   "hint": false
-  },
-  {
-   "kw": "고급전통차",
-   "vol": 15,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "헬스케어제품",
-   "vol": 15,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "엘리시나",
-   "vol": 15,
-   "comp": "낮음",
-   "hint": false
-  },
-  {
-   "kw": "잇츠스킨달팽이",
-   "vol": 15,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "잇츠스킨데스까르고",
-   "vol": 15,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "약산성패리어수분크림",
-   "vol": 15,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "스네일화장품",
-   "vol": 15,
-   "comp": "낮음",
-   "hint": false
-  },
-  {
-   "kw": "시드물달팽이",
-   "vol": 15,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "버섯화장품",
-   "vol": 15,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "더마펌토닝패드",
-   "vol": 15,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "홍조진정팩",
-   "vol": 15,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "건성용스킨",
-   "vol": 15,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "수분진정패드",
-   "vol": 15,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "수부지화장품",
-   "vol": 15,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "성장원키플러스",
-   "vol": 15,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "키성장황기",
-   "vol": 15,
-   "comp": "낮음",
-   "hint": false
-  },
-  {
-   "kw": "생수몰",
-   "vol": 15,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "삼다수250ML",
-   "vol": 15,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "생수판매",
-   "vol": 15,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "아연물",
-   "vol": 15,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "해양심층수추천",
-   "vol": 15,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "영양물",
-   "vol": 15,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "닥터하이드로픽",
+   "kw": "도도퍼피스",
    "vol": 15,
    "comp": "낮음",
    "hint": true
   },
   {
-   "kw": "큐코민",
-   "vol": 15,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "캐스키드슨스커트",
+   "kw": "콜라비타",
    "vol": 10,
    "comp": "높음",
-   "hint": false
+   "hint": true
   },
   {
-   "kw": "노트북USB멀티",
-   "vol": 10,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "노트북멀티USB",
-   "vol": 10,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "라이트닝이더넷",
+   "kw": "프로라미",
    "vol": 10,
    "comp": "낮음",
-   "hint": false
+   "hint": true
   },
   {
-   "kw": "레드빈오토스퀘어",
-   "vol": 10,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "마운텍",
-   "vol": 10,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "맥북PD충전기",
-   "vol": 10,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "맥북멀티허브추천",
-   "vol": 10,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "무선스탠드충전기",
-   "vol": 10,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "무선충전기정품",
-   "vol": 10,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "베어스어스",
-   "vol": 10,
-   "comp": "낮음",
-   "hint": false
-  },
-  {
-   "kw": "벨킨2M",
-   "vol": 10,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "벨킨AUX",
-   "vol": 10,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "벨킨F2CU029BT",
-   "vol": 10,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "벨킨MFI",
-   "vol": 10,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "벨킨PD",
-   "vol": 10,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "벨킨USB-C허브",
-   "vol": 10,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "벨킨듀라텍",
-   "vol": 10,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "벨킨마운트",
-   "vol": 10,
-   "comp": "낮음",
-   "hint": false
-  },
-  {
-   "kw": "벨킨무선배터리",
-   "vol": 10,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "벨킨도킹",
-   "vol": 10,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "벨킨독프로",
-   "vol": 10,
-   "comp": "낮음",
-   "hint": false
-  },
-  {
-   "kw": "벨킨멀티케이블",
-   "vol": 10,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "벨킨아이폰보조배터리",
-   "vol": 10,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "벨킨애플충전기",
-   "vol": 10,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "벨킨자동차거치대",
-   "vol": 10,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "벨킨차량",
-   "vol": 10,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "벨킨C타입젠더",
-   "vol": 10,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "벨킨샵",
-   "vol": 10,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "벨킨아이패드강화유리",
-   "vol": 10,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "벨킨HDMI젠더",
-   "vol": 10,
-   "comp": "낮음",
-   "hint": false
-  },
-  {
-   "kw": "벨킨액정",
-   "vol": 10,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "벨킨충전패드",
-   "vol": 10,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "벨킨총판",
-   "vol": 10,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "벨킨아이패드거치대",
-   "vol": 10,
-   "comp": "낮음",
-   "hint": false
-  },
-  {
-   "kw": "벨킨숏케이블",
-   "vol": 10,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "벨킨썬더볼트3독프로",
-   "vol": 10,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "벨킨썬더볼트독프로",
-   "vol": 10,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "벨킨썬더볼트허브",
-   "vol": 10,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "벨킨아이패드충전기",
-   "vol": 10,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "벨킨아이폰강화유리",
-   "vol": 10,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "벨킨인비지",
-   "vol": 10,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "벨킨템퍼드",
-   "vol": 10,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "스마트워치무선충전",
-   "vol": 10,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "아이맥멀티허브",
-   "vol": 10,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "아이맥액세서리",
-   "vol": 10,
-   "comp": "낮음",
-   "hint": false
-  },
-  {
-   "kw": "아이패드강화유리추천",
-   "vol": 10,
-   "comp": "낮음",
-   "hint": false
-  },
-  {
-   "kw": "아이폰12PRO정품케이스",
-   "vol": 10,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "갤럭시워치4거치대",
-   "vol": 10,
-   "comp": "낮음",
-   "hint": false
-  },
-  {
-   "kw": "갤럭시워치4충전거치대",
-   "vol": 10,
-   "comp": "낮음",
-   "hint": false
-  },
-  {
-   "kw": "갤럭시워치4충전독",
-   "vol": 10,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "갤럭시워치5충전독",
-   "vol": 10,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "광동공식몰",
-   "vol": 10,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "광동상회고객센터",
-   "vol": 10,
-   "comp": "낮음",
-   "hint": false
-  },
-  {
-   "kw": "광동제약공식몰",
-   "vol": 10,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "광동제약직영몰",
-   "vol": 10,
-   "comp": "낮음",
-   "hint": false
-  },
-  {
-   "kw": "광클럽",
-   "vol": 10,
-   "comp": "낮음",
-   "hint": false
-  },
-  {
-   "kw": "스펀몰",
-   "vol": 10,
-   "comp": "낮음",
-   "hint": false
-  },
-  {
-   "kw": "광동제약메모리365",
-   "vol": 10,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "REARTH",
-   "vol": 10,
-   "comp": "낮음",
-   "hint": false
-  },
-  {
-   "kw": "링케리어스",
-   "vol": 10,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "링케아이폰16",
-   "vol": 10,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "휴대폰충전포트",
-   "vol": 10,
-   "comp": "낮음",
-   "hint": false
-  },
-  {
-   "kw": "아이패드분리케이스",
-   "vol": 10,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "맥북모니터필름",
-   "vol": 10,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "맥북USBC허브",
-   "vol": 10,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "맥북컨버터",
-   "vol": 10,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "부기우기케이스",
-   "vol": 10,
-   "comp": "낮음",
-   "hint": false
-  },
-  {
-   "kw": "AKFRDMS365",
-   "vol": 10,
-   "comp": "낮음",
-   "hint": false
-  },
-  {
-   "kw": "멀티케이블충전기",
-   "vol": 10,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "광동제약365",
-   "vol": 10,
-   "comp": "낮음",
-   "hint": false
-  },
-  {
-   "kw": "MFI보조배터리",
-   "vol": 10,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "THUNDERBOLT3케이블",
-   "vol": 10,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "아이패드C타입허브",
-   "vol": 10,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "아이폰MFI",
-   "vol": 10,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "아이폰애플워치거치대",
-   "vol": 10,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "차량용아이폰케이블",
-   "vol": 10,
-   "comp": "낮음",
-   "hint": false
-  },
-  {
-   "kw": "델리스케이스",
-   "vol": 10,
-   "comp": "낮음",
-   "hint": false
-  },
-  {
-   "kw": "디디케이스",
-   "vol": 10,
-   "comp": "낮음",
-   "hint": false
-  },
-  {
-   "kw": "멜팅케이스",
-   "vol": 10,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "무채색폰케이스",
-   "vol": 10,
-   "comp": "낮음",
-   "hint": false
-  },
-  {
-   "kw": "물감폰케이스",
-   "vol": 10,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "소소한케이스",
-   "vol": 10,
-   "comp": "낮음",
-   "hint": false
-  },
-  {
-   "kw": "수박폰케이스",
-   "vol": 10,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "스키즈케이스",
-   "vol": 10,
-   "comp": "낮음",
-   "hint": false
-  },
-  {
-   "kw": "예쁘다백화점케이스",
-   "vol": 10,
-   "comp": "낮음",
-   "hint": false
-  },
-  {
-   "kw": "지비츠폰케이스",
-   "vol": 10,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "춘식이휴대폰케이스",
-   "vol": 10,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "케이스웨어",
-   "vol": 10,
-   "comp": "낮음",
-   "hint": false
-  },
-  {
-   "kw": "케이스파인",
-   "vol": 10,
-   "comp": "낮음",
-   "hint": false
-  },
-  {
-   "kw": "화투케이스",
-   "vol": 10,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "아이폰2IN1",
-   "vol": 10,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "아이폰AUX케이블",
-   "vol": 10,
-   "comp": "낮음",
-   "hint": false
-  },
-  {
-   "kw": "아이폰무선충전기벨킨",
-   "vol": 10,
-   "comp": "낮음",
-   "hint": false
-  },
-  {
-   "kw": "아이폰워치에어팟충전기",
-   "vol": 10,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "아이폰차량용케이블",
-   "vol": 10,
-   "comp": "낮음",
-   "hint": false
-  },
-  {
-   "kw": "애플무선충전거치대",
-   "vol": 10,
-   "comp": "낮음",
-   "hint": false
-  },
-  {
-   "kw": "애플워치충전기추천",
-   "vol": 10,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "애플워치휴대용충전",
-   "vol": 10,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "3IN1애플",
-   "vol": 10,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "F2CU036BT",
-   "vol": 10,
-   "comp": "낮음",
-   "hint": false
-  },
-  {
-   "kw": "FOXLAB",
-   "vol": 10,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "MFI무선충전기",
-   "vol": 10,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "QI인증무선충전기",
-   "vol": 10,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "USBC허브추천",
-   "vol": 10,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "갤럭시C타입젠더",
-   "vol": 10,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "타입C허브",
-   "vol": 10,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "MFI인증보조배터리",
-   "vol": 10,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "맥북13인치필름",
-   "vol": 10,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "맥북에어M2보호필름",
-   "vol": 10,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "맥북힐링쉴드",
-   "vol": 10,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "신비폰케이스",
-   "vol": 10,
-   "comp": "낮음",
-   "hint": false
-  },
-  {
-   "kw": "맥북지문방지필름",
-   "vol": 10,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "아이폰블루라이트필름",
-   "vol": 10,
-   "comp": "낮음",
-   "hint": false
-  },
-  {
-   "kw": "기부브랜드",
-   "vol": 10,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "기부쇼핑몰",
-   "vol": 10,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "맑은365면역보감더프리미엄",
-   "vol": 10,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "광동맑은365프리미엄",
-   "vol": 10,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "광동면역보감프리미엄",
-   "vol": 10,
-   "comp": "낮음",
-   "hint": false
-  },
-  {
-   "kw": "광동면역보감더프리미엄",
-   "vol": 10,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "광동맑은365면역보감프리미엄",
-   "vol": 10,
-   "comp": "낮음",
-   "hint": false
-  },
-  {
-   "kw": "스위스퓨어",
-   "vol": 10,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "간나나기",
-   "vol": 10,
-   "comp": "낮음",
-   "hint": false
-  },
-  {
-   "kw": "내몸에안심",
-   "vol": 10,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "아토나인",
-   "vol": 10,
-   "comp": "낮음",
-   "hint": false
-  },
-  {
-   "kw": "끌로드엠",
-   "vol": 10,
-   "comp": "낮음",
-   "hint": false
-  },
-  {
-   "kw": "빅토리숲",
-   "vol": 10,
-   "comp": "낮음",
-   "hint": false
-  },
-  {
-   "kw": "럭스킨",
-   "vol": 10,
-   "comp": "낮음",
-   "hint": false
-  },
-  {
-   "kw": "노브엑스퍼트",
-   "vol": 10,
-   "comp": "낮음",
-   "hint": false
-  },
-  {
-   "kw": "바베노",
-   "vol": 10,
-   "comp": "낮음",
-   "hint": false
-  },
-  {
-   "kw": "엘제이룸",
-   "vol": 10,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "콩지스토어",
-   "vol": 10,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "전자다트렌탈",
-   "vol": 10,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "피닉스컨넥터",
-   "vol": 10,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "전자다트대여",
-   "vol": 10,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "피닉스파워서플라이",
-   "vol": 10,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "다트임대",
-   "vol": 10,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "방폭단자대",
-   "vol": 10,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "다이오드단자대",
-   "vol": 10,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "PHOENIXCONTACT대리점",
-   "vol": 10,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "SERCOS",
-   "vol": 10,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "산업용태블릿PC",
-   "vol": 10,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "드라이브모듈",
-   "vol": 10,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "인텔서버",
-   "vol": 10,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "M23커넥터",
-   "vol": 10,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "서버파트",
-   "vol": 10,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "AETINA",
-   "vol": 10,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "PATASSD",
-   "vol": 10,
-   "comp": "낮음",
-   "hint": false
-  },
-  {
-   "kw": "SATADOM",
-   "vol": 10,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "산업용메모리카드",
-   "vol": 10,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "PHIHONG",
-   "vol": 10,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "펜듀이트",
-   "vol": 10,
-   "comp": "낮음",
-   "hint": false
-  },
-  {
-   "kw": "MAKEPCB",
-   "vol": 10,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "CAGECLAMP",
-   "vol": 10,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "IC판매",
-   "vol": 10,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "다트쇼핑몰",
-   "vol": 10,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "메종드스위트",
+   "kw": "화이트글렌",
    "vol": 10,
    "comp": "중간",
    "hint": true
   },
   {
-   "kw": "바나듐당뇨",
-   "vol": 10,
-   "comp": "낮음",
-   "hint": false
-  },
-  {
-   "kw": "바나듐당뇨마켓",
+   "kw": "영칼로리포케창업",
    "vol": 10,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "쌀분말",
-   "vol": 10,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "청국장제조",
-   "vol": 10,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "표고버섯환",
-   "vol": 10,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "내려간당",
+   "kw": "고맨드버거",
    "vol": 10,
    "comp": "낮음",
    "hint": false
   },
   {
-   "kw": "다당미",
+   "kw": "샐러디아창업",
    "vol": 10,
    "comp": "낮음",
    "hint": false
   },
   {
-   "kw": "닥터다당미",
+   "kw": "킹덤버거",
    "vol": 10,
    "comp": "낮음",
    "hint": false
   },
   {
-   "kw": "상황버섯세트",
+   "kw": "대구파리바게뜨창업",
    "vol": 10,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "이택몰",
-   "vol": 10,
-   "comp": "낮음",
-   "hint": false
-  },
-  {
-   "kw": "발효홍국미",
-   "vol": 10,
-   "comp": "낮음",
-   "hint": false
-  },
-  {
-   "kw": "저당지수잡곡",
-   "vol": 10,
-   "comp": "낮음",
-   "hint": false
-  },
-  {
-   "kw": "금탑가바쌀",
+   "kw": "365플러스편의점",
    "vol": 10,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "이탈리아고대곡물",
+   "kw": "조슈아버거팩토리",
    "vol": 10,
    "comp": "낮음",
    "hint": false
   },
   {
-   "kw": "쌀쇼핑몰",
-   "vol": 10,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "상황버섯분양",
+   "kw": "피제리아나인로드",
    "vol": 10,
    "comp": "낮음",
    "hint": false
   },
   {
-   "kw": "한약재차",
+   "kw": "핵밥창업",
    "vol": 10,
-   "comp": "높음",
+   "comp": "중간",
    "hint": false
   },
   {
-   "kw": "ICS크림",
+   "kw": "브라운도트호텔창업",
+   "vol": 10,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "써브웨이양수",
    "vol": 10,
    "comp": "낮음",
    "hint": false
   },
   {
-   "kw": "장애인목발",
-   "vol": 10,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "데스까르고",
-   "vol": 10,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "홀리더마펌",
+   "kw": "서브웨이체인",
    "vol": 10,
    "comp": "낮음",
    "hint": false
   },
   {
-   "kw": "더마펌글루타치온",
+   "kw": "프랭크버거가맹점",
+   "vol": 10,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "써브웨이매매",
    "vol": 10,
    "comp": "낮음",
    "hint": false
   },
   {
-   "kw": "더마펌크리스탈패치",
-   "vol": 10,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "더마펌토너패드",
-   "vol": 10,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "피부유익균",
+   "kw": "돈까스쿨",
    "vol": 10,
    "comp": "낮음",
    "hint": false
   },
   {
-   "kw": "오리지널클리어패드",
+   "kw": "미스터힐링창업",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "락볼링장창업",
    "vol": 10,
    "comp": "낮음",
    "hint": false
   },
   {
-   "kw": "원스텝오리지널클리어패드",
+   "kw": "육수당창업",
    "vol": 10,
    "comp": "낮음",
    "hint": false
   },
   {
-   "kw": "메디필레드락토콜라겐아이패치",
-   "vol": 10,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "아이누리성장원키플러스",
+   "kw": "육회만새",
    "vol": 10,
    "comp": "낮음",
    "hint": false
   },
   {
-   "kw": "성장원키플러스042",
+   "kw": "피자알볼로창업",
    "vol": 10,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "황기추출물HT042",
+   "kw": "에그스탑",
    "vol": 10,
    "comp": "낮음",
    "hint": false
   },
   {
-   "kw": "황기추출물등복합물(HT042)",
+   "kw": "깐부치킨창업",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "제육제황",
    "vol": 10,
    "comp": "낮음",
    "hint": false
   },
   {
-   "kw": "산림수",
-   "vol": 10,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "생수500ML40",
-   "vol": 10,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "생수싼곳",
+   "kw": "서브웨이매매",
    "vol": 10,
    "comp": "낮음",
    "hint": false
   },
   {
-   "kw": "싼생수",
+   "kw": "새알두알",
    "vol": 10,
-   "comp": "높음",
+   "comp": "낮음",
+   "hint": true
+  },
+  {
+   "kw": "프롬더셀시니어",
+   "vol": 10,
+   "comp": "중간",
    "hint": false
   },
   {
-   "kw": "무라벨생수1L",
-   "vol": 10,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "대량생수",
-   "vol": 10,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "레쓰비솔트커피",
-   "vol": 10,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "레쓰비연유커피",
-   "vol": 10,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "경도300",
+   "kw": "프롬더셀시니어에이징라인3000MGX30캡슐",
    "vol": 10,
    "comp": "낮음",
    "hint": false
+  },
+  {
+   "kw": "애르쉬",
+   "vol": 10,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "존잘라스",
+   "vol": 10,
+   "comp": "낮음",
+   "hint": true
+  },
+  {
+   "kw": "홈린",
+   "vol": 10,
+   "comp": "낮음",
+   "hint": true
   }
  ]
 }
