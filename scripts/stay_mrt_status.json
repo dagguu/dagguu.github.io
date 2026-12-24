@@ -1,9 +1,5 @@
 {
-<<<<<<< Updated upstream
- "at": "2026-12-24 17:13",
-=======
- "at": "2026-12-24 17:44",
->>>>>>> Stashed changes
+ "at": "2026-12-24 19:50",
  "checkIn": "2027-01-02",
  "stays": {
   "boeun-school-glamping": {
@@ -210,6 +206,40 @@
     }
    ],
    "hit": "청도 477풀빌라",
+   "hitKeys": [
+    "deepLink",
+    "imageUrl",
+    "itemId",
+    "itemName",
+    "originalPrice",
+    "productUrl",
+    "reviewCount",
+    "reviewScore",
+    "salePrice",
+    "starRating"
+   ]
+  },
+  "cheongdo-the-foret-poolvilla": {
+   "name": "청도 더포레풀빌라",
+   "city": "청도",
+   "auto": [],
+   "pages": 0,
+   "tried": [
+    {
+     "kw": "청도",
+     "region": "청도",
+     "type": "CITY",
+     "pages": 1,
+     "n": 50,
+     "keys": [
+      "totalCount",
+      "page",
+      "size"
+     ],
+     "total": 192
+    }
+   ],
+   "hit": "청도 더포레풀빌라",
    "hitKeys": [
     "deepLink",
     "imageUrl",
