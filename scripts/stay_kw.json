@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23 11:08",
+ "updated": "2026-12-24 11:24",
  "note": "vol=네이버 검색광고 월간 검색 수(최근 30일, PC+모바일) · jump=데이터랩 최근 7일 평균 ÷ 그전 28일(어제까지)",
  "stays": [
   {
@@ -7,8 +7,8 @@
    "area": "",
    "slug": "",
    "kw": "소노캄경주",
-   "vol": 104600,
-   "jump": 0.93,
+   "vol": 104100,
+   "jump": 0.91,
    "done": false
   },
   {
@@ -16,8 +16,8 @@
    "area": "",
    "slug": "",
    "kw": "소노벨청송",
-   "vol": 82800,
-   "jump": 1.7,
+   "vol": 83500,
+   "jump": 1.58,
    "done": false
   },
   {
@@ -25,7 +25,7 @@
    "area": "충북 제천시",
    "slug": "",
    "kw": "포레스트리솜",
-   "vol": 40550,
+   "vol": 40190,
    "jump": 0.84,
    "done": false
   },
@@ -34,8 +34,8 @@
    "area": "경북 문경",
    "slug": "",
    "kw": "문경STX리조트",
-   "vol": 39070,
-   "jump": 1.29,
+   "vol": 39170,
+   "jump": 1.3,
    "done": false
   },
   {
@@ -43,8 +43,8 @@
    "area": "경북 경주시",
    "slug": "",
    "kw": "라한셀렉트경주",
-   "vol": 33360,
-   "jump": 0.98,
+   "vol": 33090,
+   "jump": 0.99,
    "done": false
   },
   {
@@ -52,17 +52,8 @@
    "area": "",
    "slug": "",
    "kw": "파크하얏트부산",
-   "vol": 28660,
-   "jump": 1.33,
-   "done": false
-  },
-  {
-   "name": "쏠비치 남해",
-   "area": "",
-   "slug": "",
-   "kw": "쏠비치남해",
-   "vol": 26220,
-   "jump": 0.92,
+   "vol": 28840,
+   "jump": null,
    "done": false
   },
   {
@@ -70,8 +61,17 @@
    "area": "",
    "slug": "",
    "kw": "메이필드호텔서울",
-   "vol": 25960,
-   "jump": 0.94,
+   "vol": 26370,
+   "jump": null,
+   "done": false
+  },
+  {
+   "name": "쏠비치 남해",
+   "area": "",
+   "slug": "",
+   "kw": "쏠비치남해",
+   "vol": 26150,
+   "jump": null,
    "done": false
   },
   {
@@ -79,8 +79,8 @@
    "area": "충북 단양",
    "slug": "",
    "kw": "소노벨단양",
-   "vol": 22500,
-   "jump": 1.16,
+   "vol": 22840,
+   "jump": null,
    "done": false
   },
   {
@@ -88,8 +88,8 @@
    "area": "",
    "slug": "",
    "kw": "안토",
-   "vol": 21310,
-   "jump": 0.89,
+   "vol": 21370,
+   "jump": null,
    "done": false
   },
   {
@@ -97,17 +97,8 @@
    "area": "강원 양양",
    "slug": "",
    "kw": "오색그린야드호텔",
-   "vol": 17980,
-   "jump": 3.06,
-   "done": false
-  },
-  {
-   "name": "한화리조트 해운대",
-   "area": "부산 해운대",
-   "slug": "",
-   "kw": "한화리조트해운대",
-   "vol": 17860,
-   "jump": 0.96,
+   "vol": 19180,
+   "jump": null,
    "done": false
   },
   {
@@ -115,17 +106,26 @@
    "area": "",
    "slug": "",
    "kw": "세인트더스위트양양",
-   "vol": 17730,
-   "jump": 1.05,
+   "vol": 18030,
+   "jump": null,
    "done": true
+  },
+  {
+   "name": "한화리조트 해운대",
+   "area": "부산 해운대",
+   "slug": "",
+   "kw": "한화리조트해운대",
+   "vol": 17690,
+   "jump": null,
+   "done": false
   },
   {
    "name": "그랜드 하얏트 제주",
    "area": "",
    "slug": "",
    "kw": "그랜드하얏트제주",
-   "vol": 15520,
-   "jump": 1.01,
+   "vol": 15420,
+   "jump": null,
    "done": false
   },
   {
@@ -133,8 +133,8 @@
    "area": "",
    "slug": "",
    "kw": "이제남해",
-   "vol": 13210,
-   "jump": 0.71,
+   "vol": 13190,
+   "jump": null,
    "done": false
   },
   {
@@ -142,8 +142,8 @@
    "area": "",
    "slug": "",
    "kw": "한화리조트경주",
-   "vol": 12350,
-   "jump": 1.03,
+   "vol": 12280,
+   "jump": 1.06,
    "done": false
   },
   {
@@ -151,8 +151,8 @@
    "area": "",
    "slug": "",
    "kw": "에코랜드호텔",
-   "vol": 11320,
-   "jump": 1.07,
+   "vol": 11500,
+   "jump": 1.14,
    "done": true
   },
   {
@@ -160,8 +160,8 @@
    "area": "",
    "slug": "",
    "kw": "비스타워커힐서울",
-   "vol": 10950,
-   "jump": 0.8,
+   "vol": 10800,
+   "jump": 0.81,
    "done": false
   },
   {
@@ -169,7 +169,7 @@
    "area": "",
    "slug": "",
    "kw": "도미인서울강남",
-   "vol": 9310,
+   "vol": 9280,
    "jump": 1.03,
    "done": false
   },
@@ -178,8 +178,8 @@
    "area": "",
    "slug": "",
    "kw": "유니아일랜드더스파빌",
-   "vol": 9200,
-   "jump": 0.88,
+   "vol": 9110,
+   "jump": 0.91,
    "done": false
   },
   {
@@ -187,8 +187,8 @@
    "area": "",
    "slug": "",
    "kw": "이제경주",
-   "vol": 8310,
-   "jump": 0.93,
+   "vol": 8280,
+   "jump": 0.86,
    "done": false
   },
   {
@@ -196,8 +196,8 @@
    "area": "",
    "slug": "",
    "kw": "더앤리조트",
-   "vol": 8300,
-   "jump": 0.71,
+   "vol": 8230,
+   "jump": 0.7,
    "done": false
   },
   {
@@ -205,8 +205,8 @@
    "area": "",
    "slug": "",
    "kw": "호텔수성",
-   "vol": 7880,
-   "jump": 1.08,
+   "vol": 7850,
+   "jump": 1.1,
    "done": true
   },
   {
@@ -214,8 +214,8 @@
    "area": "경기 가평",
    "slug": "gapyeong-hanoktake",
    "kw": "가평하녹타케",
-   "vol": 7810,
-   "jump": 1.09,
+   "vol": 7500,
+   "jump": 1.08,
    "done": true
   },
   {
@@ -223,8 +223,8 @@
    "area": "충북 청주시",
    "slug": "",
    "kw": "엔포드호텔",
-   "vol": 7150,
-   "jump": 1.47,
+   "vol": 7220,
+   "jump": 1.41,
    "done": true
   },
   {
@@ -232,17 +232,8 @@
    "area": "인천 영종구",
    "slug": "",
    "kw": "제이앤파크호텔",
-   "vol": 6840,
-   "jump": 1.06,
-   "done": true
-  },
-  {
-   "name": "마티에 부산하버시티",
-   "area": "",
-   "slug": "busan-matie-harbor",
-   "kw": "마티에부산하버시티",
-   "vol": 6320,
-   "jump": 0.94,
+   "vol": 6870,
+   "jump": null,
    "done": true
   },
   {
@@ -250,17 +241,26 @@
    "area": "강원 양양군",
    "slug": "",
    "kw": "플라트더각양양",
-   "vol": 6070,
-   "jump": 1.25,
+   "vol": 6140,
+   "jump": null,
    "done": false
+  },
+  {
+   "name": "마티에 부산하버시티",
+   "area": "",
+   "slug": "busan-matie-harbor",
+   "kw": "마티에부산하버시티",
+   "vol": 6080,
+   "jump": null,
+   "done": true
   },
   {
    "name": "이제 부산",
    "area": "",
    "slug": "",
    "kw": "이제부산",
-   "vol": 5800,
-   "jump": 0.95,
+   "vol": 5760,
+   "jump": null,
    "done": false
   },
   {
@@ -268,8 +268,8 @@
    "area": "",
    "slug": "",
    "kw": "아난티앳강남",
-   "vol": 5710,
-   "jump": 0.76,
+   "vol": 5630,
+   "jump": null,
    "done": false
   },
   {
@@ -277,8 +277,8 @@
    "area": "",
    "slug": "",
    "kw": "가평메종드글램",
-   "vol": 5560,
-   "jump": 0.58,
+   "vol": 5580,
+   "jump": null,
    "done": false
   },
   {
@@ -286,8 +286,8 @@
    "area": "",
    "slug": "",
    "kw": "소노벨경주감포",
-   "vol": 5120,
-   "jump": 0.94,
+   "vol": 5130,
+   "jump": null,
    "done": false
   },
   {
@@ -295,8 +295,8 @@
    "area": "",
    "slug": "",
    "kw": "포항슬로우오션풀빌라",
-   "vol": 4940,
-   "jump": 2.14,
+   "vol": 5070,
+   "jump": null,
    "done": false
   },
   {
@@ -304,8 +304,8 @@
    "area": "",
    "slug": "",
    "kw": "일랑일랑",
-   "vol": 4630,
-   "jump": 0.96,
+   "vol": 4640,
+   "jump": null,
    "done": false
   },
   {
@@ -313,8 +313,8 @@
    "area": "",
    "slug": "",
    "kw": "평창시작",
-   "vol": 4610,
-   "jump": 0.75,
+   "vol": 4560,
+   "jump": null,
    "done": false
   },
   {
@@ -322,8 +322,8 @@
    "area": "강원 고성",
    "slug": "",
    "kw": "옥수온천캠핑랜드",
-   "vol": 4200,
-   "jump": 0.42,
+   "vol": 3930,
+   "jump": null,
    "done": false
   },
   {
@@ -331,8 +331,8 @@
    "area": "",
    "slug": "",
    "kw": "제주부영호텔리조트",
-   "vol": 3880,
-   "jump": 0.98,
+   "vol": 3850,
+   "jump": null,
    "done": false
   },
   {
@@ -340,8 +340,8 @@
    "area": "",
    "slug": "",
    "kw": "스타스케이프풀빌라",
-   "vol": 3820,
-   "jump": 0.11,
+   "vol": 3800,
+   "jump": null,
    "done": false
   },
   {
@@ -349,8 +349,8 @@
    "area": "충남 아산시",
    "slug": "",
    "kw": "아르띠에도고",
-   "vol": 3590,
-   "jump": 1.02,
+   "vol": 3620,
+   "jump": null,
    "done": true
   },
   {
@@ -358,26 +358,17 @@
    "area": "",
    "slug": "",
    "kw": "동해신비호텔",
-   "vol": 3480,
-   "jump": 0.62,
+   "vol": 3450,
+   "jump": null,
    "done": true
-  },
-  {
-   "name": "파르나스 호텔 제주",
-   "area": "",
-   "slug": "",
-   "kw": "파르나스호텔제주",
-   "vol": 3360,
-   "jump": 1.24,
-   "done": false
   },
   {
    "name": "윈덤 강원 고성",
    "area": "",
    "slug": "",
    "kw": "윈덤강원고성",
-   "vol": 3350,
-   "jump": 1.23,
+   "vol": 3410,
+   "jump": null,
    "done": false
   },
   {
@@ -385,8 +376,17 @@
    "area": "",
    "slug": "",
    "kw": "플럼바고양양",
-   "vol": 3330,
-   "jump": 0.93,
+   "vol": 3400,
+   "jump": null,
+   "done": false
+  },
+  {
+   "name": "파르나스 호텔 제주",
+   "area": "",
+   "slug": "",
+   "kw": "파르나스호텔제주",
+   "vol": 3390,
+   "jump": null,
    "done": false
   },
   {
@@ -394,8 +394,8 @@
    "area": "",
    "slug": "",
    "kw": "광안리호텔1",
-   "vol": 3190,
-   "jump": 0.85,
+   "vol": 3150,
+   "jump": null,
    "done": true
   },
   {
@@ -403,8 +403,8 @@
    "area": "",
    "slug": "",
    "kw": "전주솔호텔",
-   "vol": 3120,
-   "jump": 0.86,
+   "vol": 3080,
+   "jump": null,
    "done": true
   },
   {
@@ -412,8 +412,8 @@
    "area": "경북 울진",
    "slug": "",
    "kw": "울진덕구온천콘도",
-   "vol": 2720,
-   "jump": 0.88,
+   "vol": 2680,
+   "jump": null,
    "done": false
   },
   {
@@ -421,8 +421,8 @@
    "area": "경기 동두천",
    "slug": "",
    "kw": "니지모리스튜디오료칸",
-   "vol": 2620,
-   "jump": 0.83,
+   "vol": 2590,
+   "jump": null,
    "done": false
   },
   {
@@ -430,8 +430,8 @@
    "area": "서울 강남",
    "slug": "",
    "kw": "구도컬렉티브강남",
-   "vol": 2540,
-   "jump": 0.86,
+   "vol": 2480,
+   "jump": null,
    "done": false
   },
   {
@@ -439,17 +439,8 @@
    "area": "경기 가평",
    "slug": "",
    "kw": "카이프리미엄글램핑",
-   "vol": 2430,
-   "jump": 2.76,
-   "done": false
-  },
-  {
-   "name": "헤리티지 글램핑",
-   "area": "경남 창원시",
-   "slug": "",
-   "kw": "헤리티지글램핑",
-   "vol": 2400,
-   "jump": 0.74,
+   "vol": 2450,
+   "jump": null,
    "done": false
   },
   {
@@ -458,7 +449,7 @@
    "slug": "",
    "kw": "크라크라낚시펜션",
    "vol": 2390,
-   "jump": 1.09,
+   "jump": null,
    "done": false
   },
   {
@@ -466,8 +457,17 @@
    "area": "",
    "slug": "",
    "kw": "파나크영덕바이소노벨",
-   "vol": 2340,
-   "jump": 1.34,
+   "vol": 2390,
+   "jump": null,
+   "done": false
+  },
+  {
+   "name": "헤리티지 글램핑",
+   "area": "경남 창원시",
+   "slug": "",
+   "kw": "헤리티지글램핑",
+   "vol": 2390,
+   "jump": null,
    "done": false
   },
   {
@@ -476,16 +476,7 @@
    "slug": "",
    "kw": "젠하이드어웨이제주",
    "vol": 2320,
-   "jump": 0.88,
-   "done": false
-  },
-  {
-   "name": "경주 데메테르풀빌라",
-   "area": "경북 경주시",
-   "slug": "",
-   "kw": "경주데메테르풀빌라",
-   "vol": 2310,
-   "jump": 0.83,
+   "jump": null,
    "done": false
   },
   {
@@ -493,17 +484,26 @@
    "area": "",
    "slug": "",
    "kw": "하이바이풀빌라",
-   "vol": 2250,
-   "jump": 1.78,
+   "vol": 2310,
+   "jump": null,
    "done": false
+  },
+  {
+   "name": "경주 데메테르풀빌라",
+   "area": "경북 경주시",
+   "slug": "gyeongju-demeter-poolvilla",
+   "kw": "경주데메테르풀빌라",
+   "vol": 2290,
+   "jump": null,
+   "done": true
   },
   {
    "name": "소담채",
    "area": "경남 합천군",
    "slug": "",
    "kw": "소담채",
-   "vol": 2230,
-   "jump": 1.13,
+   "vol": 2220,
+   "jump": null,
    "done": false
   },
   {
@@ -511,17 +511,8 @@
    "area": "",
    "slug": "",
    "kw": "포항코랄트리풀빌라",
-   "vol": 2190,
-   "jump": 1.09,
-   "done": false
-  },
-  {
-   "name": "남해 여여담",
-   "area": "",
-   "slug": "",
-   "kw": "남해여여담",
-   "vol": 2060,
-   "jump": 1.45,
+   "vol": 2200,
+   "jump": null,
    "done": false
   },
   {
@@ -530,7 +521,25 @@
    "slug": "",
    "kw": "월하담",
    "vol": 2050,
-   "jump": 1.29,
+   "jump": null,
+   "done": false
+  },
+  {
+   "name": "남해 여여담",
+   "area": "",
+   "slug": "",
+   "kw": "남해여여담",
+   "vol": 2020,
+   "jump": null,
+   "done": false
+  },
+  {
+   "name": "L7 해운대 바이 롯데호텔",
+   "area": "",
+   "slug": "",
+   "kw": "L7해운대바이롯데호텔",
+   "vol": 2000,
+   "jump": null,
    "done": false
   },
   {
@@ -539,16 +548,7 @@
    "slug": "",
    "kw": "부산온유지스테이",
    "vol": 1990,
-   "jump": 0.96,
-   "done": false
-  },
-  {
-   "name": "L7 해운대 바이 롯데호텔",
-   "area": "",
-   "slug": "",
-   "kw": "L7해운대바이롯데호텔",
-   "vol": 1970,
-   "jump": 1.07,
+   "jump": null,
    "done": false
   },
   {
@@ -556,8 +556,8 @@
    "area": "서울 중구",
    "slug": "seoul-fraser-place",
    "kw": "프레이저플레이스센트럴서울",
-   "vol": 1850,
-   "jump": 1.04,
+   "vol": 1860,
+   "jump": null,
    "done": true
   },
   {
@@ -565,8 +565,8 @@
    "area": "",
    "slug": "",
    "kw": "발레리조트",
-   "vol": 1800,
-   "jump": 0.86,
+   "vol": 1850,
+   "jump": null,
    "done": false
   },
   {
@@ -574,8 +574,17 @@
    "area": "",
    "slug": "pohang-daytona",
    "kw": "포항데이토나풀빌라",
-   "vol": 1780,
-   "jump": 1.51,
+   "vol": 1810,
+   "jump": null,
+   "done": true
+  },
+  {
+   "name": "가평 글램하바나",
+   "area": "",
+   "slug": "gapyeong-glamhavana",
+   "kw": "가평글램하바나",
+   "vol": 1810,
+   "jump": null,
    "done": true
   },
   {
@@ -583,8 +592,8 @@
    "area": "경북 경주시",
    "slug": "",
    "kw": "시나브로경주",
-   "vol": 1770,
-   "jump": 0.47,
+   "vol": 1790,
+   "jump": null,
    "done": false
   },
   {
@@ -592,53 +601,8 @@
    "area": "경남 하동",
    "slug": "",
    "kw": "아름다운산골",
-   "vol": 1730,
-   "jump": 1.11,
-   "done": false
-  },
-  {
-   "name": "가평 글램하바나",
-   "area": "",
-   "slug": "gapyeong-glamhavana",
-   "kw": "가평글램하바나",
-   "vol": 1730,
-   "jump": 4.38,
-   "done": true
-  },
-  {
-   "name": "창원 헤리티지글램핑",
-   "area": "경남 창원",
-   "slug": "changwon-heritage-glamping",
-   "kw": "창원헤리티지글램핑",
-   "vol": 1670,
-   "jump": 0.48,
-   "done": true
-  },
-  {
-   "name": "스페이스 영덕",
-   "area": "경북 영덕군",
-   "slug": "",
-   "kw": "스페이스영덕",
-   "vol": 1650,
-   "jump": 1.06,
-   "done": false
-  },
-  {
-   "name": "소노펠리체 빌리지 델피노",
-   "area": "",
-   "slug": "",
-   "kw": "소노펠리체빌리지델피노",
-   "vol": 1630,
-   "jump": 1.14,
-   "done": false
-  },
-  {
-   "name": "보령 엘리스테이",
-   "area": "",
-   "slug": "",
-   "kw": "보령엘리스테이",
-   "vol": 1620,
-   "jump": 0.97,
+   "vol": 1700,
+   "jump": null,
    "done": false
   },
   {
@@ -646,8 +610,44 @@
    "area": "",
    "slug": "",
    "kw": "파크로쉬리조트앤웰니스",
-   "vol": 1610,
-   "jump": 0.78,
+   "vol": 1630,
+   "jump": null,
+   "done": false
+  },
+  {
+   "name": "스페이스 영덕",
+   "area": "경북 영덕군",
+   "slug": "",
+   "kw": "스페이스영덕",
+   "vol": 1630,
+   "jump": null,
+   "done": false
+  },
+  {
+   "name": "창원 헤리티지글램핑",
+   "area": "경남 창원",
+   "slug": "changwon-heritage-glamping",
+   "kw": "창원헤리티지글램핑",
+   "vol": 1630,
+   "jump": null,
+   "done": true
+  },
+  {
+   "name": "보령 엘리스테이",
+   "area": "",
+   "slug": "",
+   "kw": "보령엘리스테이",
+   "vol": 1620,
+   "jump": null,
+   "done": false
+  },
+  {
+   "name": "소노펠리체 빌리지 델피노",
+   "area": "",
+   "slug": "",
+   "kw": "소노펠리체빌리지델피노",
+   "vol": 1620,
+   "jump": null,
    "done": false
   },
   {
@@ -655,35 +655,8 @@
    "area": "경기 가평군",
    "slug": "",
    "kw": "포레브",
-   "vol": 1590,
-   "jump": 1.03,
-   "done": false
-  },
-  {
-   "name": "UH 컨티넨탈 센터포인트",
-   "area": "",
-   "slug": "",
-   "kw": "UH컨티넨탈센터포인트",
-   "vol": 1480,
-   "jump": 1.38,
-   "done": true
-  },
-  {
-   "name": "태안(안면도) 지중해아침펜션",
-   "area": "",
-   "slug": "",
-   "kw": "태안지중해아침펜션",
-   "vol": 1460,
-   "jump": 1.25,
-   "done": false
-  },
-  {
-   "name": "호텔 센트럴베이 광안리",
-   "area": "",
-   "slug": "",
-   "kw": "호텔센트럴베이광안리",
-   "vol": 1460,
-   "jump": 0.75,
+   "vol": 1620,
+   "jump": null,
    "done": false
   },
   {
@@ -691,17 +664,44 @@
    "area": "",
    "slug": "",
    "kw": "포항더리브풀빌라",
-   "vol": 1450,
-   "jump": 0.95,
+   "vol": 1470,
+   "jump": null,
    "done": false
+  },
+  {
+   "name": "UH 컨티넨탈 센터포인트",
+   "area": "",
+   "slug": "",
+   "kw": "UH컨티넨탈센터포인트",
+   "vol": 1460,
+   "jump": null,
+   "done": true
   },
   {
    "name": "플라트 더 원 속초자이엘라 더 비치",
    "area": "강원 속초시",
    "slug": "",
    "kw": "플라트더원속초자이엘라더비치",
+   "vol": 1460,
+   "jump": null,
+   "done": false
+  },
+  {
+   "name": "태안(안면도) 지중해아침펜션",
+   "area": "",
+   "slug": "",
+   "kw": "태안지중해아침펜션",
    "vol": 1450,
-   "jump": 0.96,
+   "jump": null,
+   "done": false
+  },
+  {
+   "name": "호텔 센트럴베이 광안리",
+   "area": "",
+   "slug": "",
+   "kw": "호텔센트럴베이광안리",
+   "vol": 1450,
+   "jump": null,
    "done": false
   },
   {
@@ -709,8 +709,8 @@
    "area": "",
    "slug": "",
    "kw": "가평기억의사원",
-   "vol": 1360,
-   "jump": 0.99,
+   "vol": 1350,
+   "jump": null,
    "done": false
   },
   {
@@ -718,8 +718,8 @@
    "area": "경기 가평군",
    "slug": "",
    "kw": "엠포레키즈풀빌라",
-   "vol": 1290,
-   "jump": 1.11,
+   "vol": 1280,
+   "jump": null,
    "done": false
   },
   {
@@ -727,35 +727,8 @@
    "area": "",
    "slug": "",
    "kw": "료칸하치스노이토",
-   "vol": 1250,
-   "jump": 0.8,
-   "done": false
-  },
-  {
-   "name": "정선 모모의숲",
-   "area": "강원 정선",
-   "slug": "jeongseon-momo-forest",
-   "kw": "정선모모의숲",
-   "vol": 1180,
-   "jump": 0.44,
-   "done": true
-  },
-  {
-   "name": "경주오루한옥스테이",
-   "area": "경북 경주시",
-   "slug": "",
-   "kw": "경주오루한옥스테이",
-   "vol": 1170,
-   "jump": 0.95,
-   "done": false
-  },
-  {
-   "name": "동해 다온스테이",
-   "area": "",
-   "slug": "",
-   "kw": "동해다온스테이",
-   "vol": 1140,
-   "jump": 0.69,
+   "vol": 1210,
+   "jump": null,
    "done": false
   },
   {
@@ -763,17 +736,44 @@
    "area": "강원 강릉시",
    "slug": "",
    "kw": "강릉머뭄풀빌라",
-   "vol": 1140,
-   "jump": 1.73,
+   "vol": 1180,
+   "jump": null,
    "done": false
+  },
+  {
+   "name": "경주오루한옥스테이",
+   "area": "경북 경주시",
+   "slug": "",
+   "kw": "경주오루한옥스테이",
+   "vol": 1160,
+   "jump": null,
+   "done": false
+  },
+  {
+   "name": "정선 모모의숲",
+   "area": "강원 정선",
+   "slug": "jeongseon-momo-forest",
+   "kw": "정선모모의숲",
+   "vol": 1160,
+   "jump": null,
+   "done": true
   },
   {
    "name": "라궁호텔",
    "area": "경북 경주",
    "slug": "",
    "kw": "라궁호텔",
+   "vol": 1130,
+   "jump": null,
+   "done": false
+  },
+  {
+   "name": "동해 다온스테이",
+   "area": "",
+   "slug": "",
+   "kw": "동해다온스테이",
    "vol": 1120,
-   "jump": 1.17,
+   "jump": null,
    "done": false
   },
   {
@@ -781,8 +781,17 @@
    "area": "강원 춘천",
    "slug": "",
    "kw": "춘천크라크라낚시펜션",
-   "vol": 1110,
-   "jump": 0.45,
+   "vol": 1120,
+   "jump": null,
+   "done": false
+  },
+  {
+   "name": "켄싱턴리조트 지리산하동",
+   "area": "",
+   "slug": "",
+   "kw": "켄싱턴리조트지리산하동",
+   "vol": 1090,
+   "jump": null,
    "done": false
   },
   {
@@ -791,25 +800,16 @@
    "slug": "",
    "kw": "태안비비체풀빌라",
    "vol": 1080,
-   "jump": 0.69,
+   "jump": null,
    "done": false
   },
   {
-   "name": "켄싱턴리조트 지리산하동",
+   "name": "울산 미므미므풀빌라",
    "area": "",
    "slug": "",
-   "kw": "켄싱턴리조트지리산하동",
+   "kw": "울산미므미므풀빌라",
    "vol": 1070,
-   "jump": 0.99,
-   "done": false
-  },
-  {
-   "name": "연화도감",
-   "area": "경기 양평군",
-   "slug": "",
-   "kw": "연화도감",
-   "vol": 1060,
-   "jump": 0.75,
+   "jump": null,
    "done": false
   },
   {
@@ -817,8 +817,17 @@
    "area": "부산 서구",
    "slug": "",
    "kw": "어반스테이부산송도해변",
+   "vol": 1060,
+   "jump": null,
+   "done": false
+  },
+  {
+   "name": "연화도감",
+   "area": "경기 양평군",
+   "slug": "",
+   "kw": "연화도감",
    "vol": 1050,
-   "jump": 0.92,
+   "jump": null,
    "done": false
   },
   {
@@ -827,7 +836,7 @@
    "slug": "",
    "kw": "리세스",
    "vol": 1040,
-   "jump": 0.91,
+   "jump": null,
    "done": false
   },
   {
@@ -835,17 +844,17 @@
    "area": "",
    "slug": "",
    "kw": "홍천올라운드원벨라펜션",
-   "vol": 1030,
-   "jump": 1.24,
+   "vol": 1010,
+   "jump": null,
    "done": false
   },
   {
-   "name": "울산 미므미므풀빌라",
-   "area": "",
+   "name": "스테이 느릇",
+   "area": "제주 서귀포시",
    "slug": "",
-   "kw": "울산미므미므풀빌라",
-   "vol": 1020,
-   "jump": 4.84,
+   "kw": "스테이느릇",
+   "vol": 990,
+   "jump": null,
    "done": false
   },
   {
@@ -853,8 +862,8 @@
    "area": "경북 청도군",
    "slug": "cheongdo-477-poolvilla",
    "kw": "청도477풀빌라",
-   "vol": 1010,
-   "jump": 0.86,
+   "vol": 990,
+   "jump": null,
    "done": true
   },
   {
@@ -862,18 +871,9 @@
    "area": "충북 청주시",
    "slug": "cheongju-laon-poolvilla",
    "kw": "라온풀빌라",
-   "vol": 1000,
-   "jump": 1.1,
-   "done": true
-  },
-  {
-   "name": "쉐르빌 온천관광호텔",
-   "area": "",
-   "slug": "",
-   "kw": "쉐르빌온천관광호텔",
    "vol": 990,
-   "jump": 1.16,
-   "done": false
+   "jump": null,
+   "done": true
   },
   {
    "name": "포항 모딜레풀빌라",
@@ -881,16 +881,34 @@
    "slug": "pohang-modille-poolvilla",
    "kw": "포항모딜레풀빌라",
    "vol": 990,
-   "jump": 1.06,
+   "jump": null,
    "done": true
   },
   {
-   "name": "스테이 느릇",
-   "area": "제주 서귀포시",
+   "name": "경주 지은정스테이",
+   "area": "경북 경주",
+   "slug": "gyeongju-jieunjeong-stay",
+   "kw": "경주지은정스테이",
+   "vol": 980,
+   "jump": null,
+   "done": true
+  },
+  {
+   "name": "쉐르빌 온천관광호텔",
+   "area": "",
    "slug": "",
-   "kw": "스테이느릇",
-   "vol": 970,
-   "jump": 1.04,
+   "kw": "쉐르빌온천관광호텔",
+   "vol": 980,
+   "jump": null,
+   "done": false
+  },
+  {
+   "name": "청도굿스파키즈풀빌라",
+   "area": "경북 청도군",
+   "slug": "",
+   "kw": "청도굿스파키즈풀빌라",
+   "vol": 950,
+   "jump": null,
    "done": false
   },
   {
@@ -898,26 +916,8 @@
    "area": "부산 중구",
    "slug": "",
    "kw": "매그넘남포호텔",
-   "vol": 970,
-   "jump": 1.16,
-   "done": true
-  },
-  {
-   "name": "청도굿스파키즈풀빌라",
-   "area": "경북 청도군",
-   "slug": "",
-   "kw": "청도굿스파키즈풀빌라",
-   "vol": 960,
-   "jump": 0.81,
-   "done": false
-  },
-  {
-   "name": "경주 지은정스테이",
-   "area": "경북 경주",
-   "slug": "gyeongju-jieunjeong-stay",
-   "kw": "경주지은정스테이",
-   "vol": 950,
-   "jump": 1.43,
+   "vol": 940,
+   "jump": null,
    "done": true
   },
   {
@@ -925,8 +925,8 @@
    "area": "",
    "slug": "",
    "kw": "남해이안풀빌라",
-   "vol": 900,
-   "jump": 0.6,
+   "vol": 880,
+   "jump": null,
    "done": false
   },
   {
@@ -934,17 +934,8 @@
    "area": "",
    "slug": "",
    "kw": "애월더선셋리조트",
-   "vol": 880,
-   "jump": 0.81,
-   "done": false
-  },
-  {
-   "name": "레이키푸이스토 풀빌라",
-   "area": "경기 가평군",
-   "slug": "",
-   "kw": "레이키푸이스토풀빌라",
-   "vol": 850,
-   "jump": 0.29,
+   "vol": 860,
+   "jump": null,
    "done": false
   },
   {
@@ -952,8 +943,8 @@
    "area": "경기 가평군",
    "slug": "",
    "kw": "디에펠",
-   "vol": 830,
-   "jump": 0.9,
+   "vol": 820,
+   "jump": null,
    "done": false
   },
   {
@@ -961,8 +952,8 @@
    "area": "경기 가평군",
    "slug": "",
    "kw": "음악의숲",
-   "vol": 820,
-   "jump": 0.9,
+   "vol": 810,
+   "jump": null,
    "done": false
   },
   {
@@ -970,17 +961,17 @@
    "area": "강원 속초시",
    "slug": "",
    "kw": "르컬렉티브속초해변",
-   "vol": 820,
-   "jump": 0.96,
+   "vol": 810,
+   "jump": null,
    "done": false
   },
   {
-   "name": "경주잇다스테이",
-   "area": "",
+   "name": "레이키푸이스토 풀빌라",
+   "area": "경기 가평군",
    "slug": "",
-   "kw": "경주잇다스테이",
-   "vol": 770,
-   "jump": 1.07,
+   "kw": "레이키푸이스토풀빌라",
+   "vol": 800,
+   "jump": null,
    "done": false
   },
   {
@@ -989,7 +980,25 @@
    "slug": "",
    "kw": "금빛채풀빌라",
    "vol": 770,
-   "jump": 1.52,
+   "jump": null,
+   "done": false
+  },
+  {
+   "name": "음영스테이",
+   "area": "",
+   "slug": "",
+   "kw": "음영스테이",
+   "vol": 760,
+   "jump": null,
+   "done": false
+  },
+  {
+   "name": "경주잇다스테이",
+   "area": "",
+   "slug": "",
+   "kw": "경주잇다스테이",
+   "vol": 760,
+   "jump": null,
    "done": false
   },
   {
@@ -997,26 +1006,8 @@
    "area": "부산",
    "slug": "",
    "kw": "흘로부산",
-   "vol": 760,
-   "jump": 0.64,
-   "done": false
-  },
-  {
-   "name": "담앤루리조트",
-   "area": "제주 서귀포",
-   "slug": "seogwipo-damnroo",
-   "kw": "담앤루리조트",
-   "vol": 760,
-   "jump": 0.79,
-   "done": true
-  },
-  {
-   "name": "음영스테이",
-   "area": "",
-   "slug": "",
-   "kw": "음영스테이",
-   "vol": 740,
-   "jump": 1.47,
+   "vol": 750,
+   "jump": null,
    "done": false
   },
   {
@@ -1024,17 +1015,26 @@
    "area": "",
    "slug": "",
    "kw": "펄베이풀빌라",
-   "vol": 740,
-   "jump": 1.13,
+   "vol": 750,
+   "jump": null,
    "done": false
   },
   {
-   "name": "소소유유",
-   "area": "경기 양평군",
+   "name": "담앤루리조트",
+   "area": "제주 서귀포",
+   "slug": "seogwipo-damnroo",
+   "kw": "담앤루리조트",
+   "vol": 740,
+   "jump": null,
+   "done": true
+  },
+  {
+   "name": "보스케토삼동",
+   "area": "울산 울주군",
    "slug": "",
-   "kw": "소소유유",
+   "kw": "보스케토삼동",
    "vol": 730,
-   "jump": 0.6,
+   "jump": null,
    "done": false
   },
   {
@@ -1042,26 +1042,26 @@
    "area": "제주 제주시",
    "slug": "",
    "kw": "풀빌라소랑",
-   "vol": 710,
-   "jump": 1.4,
+   "vol": 720,
+   "jump": null,
    "done": true
+  },
+  {
+   "name": "소소유유",
+   "area": "경기 양평군",
+   "slug": "",
+   "kw": "소소유유",
+   "vol": 710,
+   "jump": null,
+   "done": false
   },
   {
    "name": "모리엔스테이",
    "area": "",
    "slug": "",
    "kw": "모리엔스테이",
-   "vol": 710,
-   "jump": 1.08,
-   "done": false
-  },
-  {
-   "name": "보스케토삼동",
-   "area": "울산 울주군",
-   "slug": "",
-   "kw": "보스케토삼동",
-   "vol": 690,
-   "jump": 1.48,
+   "vol": 700,
+   "jump": null,
    "done": false
   },
   {
@@ -1070,7 +1070,7 @@
    "slug": "",
    "kw": "춘천인터스텔라풀빌라",
    "vol": 680,
-   "jump": 1.06,
+   "jump": null,
    "done": false
   },
   {
@@ -1078,8 +1078,8 @@
    "area": "",
    "slug": "",
    "kw": "강릉별별별장",
-   "vol": 640,
-   "jump": 2.05,
+   "vol": 670,
+   "jump": null,
    "done": false
   },
   {
@@ -1088,7 +1088,7 @@
    "slug": "",
    "kw": "하운드호텔부산역",
    "vol": 630,
-   "jump": 0.81,
+   "jump": null,
    "done": true
   },
   {
@@ -1096,17 +1096,8 @@
    "area": "",
    "slug": "",
    "kw": "영흥도메리글램핑",
-   "vol": 620,
-   "jump": 1.21,
-   "done": false
-  },
-  {
-   "name": "스테이살랑",
-   "area": "",
-   "slug": "",
-   "kw": "스테이살랑",
-   "vol": 620,
-   "jump": 0.48,
+   "vol": 610,
+   "jump": null,
    "done": false
   },
   {
@@ -1114,26 +1105,17 @@
    "area": "부산 기장군",
    "slug": "",
    "kw": "스테이화가",
-   "vol": 590,
-   "jump": 0.88,
+   "vol": 600,
+   "jump": null,
    "done": false
   },
   {
-   "name": "유달리한옥",
+   "name": "스테이살랑",
    "area": "",
    "slug": "",
-   "kw": "유달리한옥",
-   "vol": 580,
-   "jump": 0.63,
-   "done": false
-  },
-  {
-   "name": "경주 천북빌리지",
-   "area": "",
-   "slug": "",
-   "kw": "경주천북빌리지",
-   "vol": 570,
-   "jump": 1.24,
+   "kw": "스테이살랑",
+   "vol": 600,
+   "jump": null,
    "done": false
   },
   {
@@ -1141,8 +1123,8 @@
    "area": "제주 서귀포시",
    "slug": "",
    "kw": "유앤아이제주",
-   "vol": 570,
-   "jump": 1.06,
+   "vol": 590,
+   "jump": null,
    "done": false
   },
   {
@@ -1150,17 +1132,44 @@
    "area": "전남 구례",
    "slug": "gurye-dohwa-onsen",
    "kw": "구례도화온천풀빌라",
-   "vol": 570,
-   "jump": 1.11,
+   "vol": 580,
+   "jump": null,
    "done": true
+  },
+  {
+   "name": "경주 천북빌리지",
+   "area": "",
+   "slug": "",
+   "kw": "경주천북빌리지",
+   "vol": 570,
+   "jump": null,
+   "done": false
+  },
+  {
+   "name": "유달리한옥",
+   "area": "",
+   "slug": "",
+   "kw": "유달리한옥",
+   "vol": 570,
+   "jump": null,
+   "done": false
+  },
+  {
+   "name": "덕두글램핑",
+   "area": "강원 춘천시",
+   "slug": "",
+   "kw": "덕두글램핑",
+   "vol": 560,
+   "jump": null,
+   "done": false
   },
   {
    "name": "가평자작나무글램핑",
    "area": "경기 가평군",
    "slug": "",
    "kw": "가평자작나무글램핑",
-   "vol": 540,
-   "jump": 1.29,
+   "vol": 550,
+   "jump": null,
    "done": false
   },
   {
@@ -1169,17 +1178,8 @@
    "slug": "boryeong-lava-poolvilla",
    "kw": "라바풀빌라",
    "vol": 530,
-   "jump": 0.93,
+   "jump": null,
    "done": true
-  },
-  {
-   "name": "덕두글램핑",
-   "area": "강원 춘천시",
-   "slug": "",
-   "kw": "덕두글램핑",
-   "vol": 530,
-   "jump": 2.98,
-   "done": false
   },
   {
    "name": "유온스테이",
@@ -1187,7 +1187,7 @@
    "slug": "",
    "kw": "유온스테이",
    "vol": 530,
-   "jump": 0.98,
+   "jump": null,
    "done": false
   },
   {
@@ -1196,25 +1196,16 @@
    "slug": "",
    "kw": "스테이선광",
    "vol": 520,
-   "jump": 0.68,
+   "jump": null,
    "done": false
-  },
-  {
-   "name": "하얏트 플레이스 부산 연산",
-   "area": "",
-   "slug": "",
-   "kw": "하얏트플레이스부산연산",
-   "vol": 510,
-   "jump": 0.77,
-   "done": true
   },
   {
    "name": "코튼글램핑",
    "area": "경기 가평군",
    "slug": "",
    "kw": "코튼글램핑",
-   "vol": 510,
-   "jump": 1.35,
+   "vol": 520,
+   "jump": null,
    "done": true
   },
   {
@@ -1222,9 +1213,18 @@
    "area": "",
    "slug": "",
    "kw": "영덕엑시트풀빌라",
-   "vol": 500,
-   "jump": 1.5,
+   "vol": 510,
+   "jump": null,
    "done": false
+  },
+  {
+   "name": "하얏트 플레이스 부산 연산",
+   "area": "",
+   "slug": "",
+   "kw": "하얏트플레이스부산연산",
+   "vol": 500,
+   "jump": null,
+   "done": true
   },
   {
    "name": "일상화글램핑",
@@ -1232,7 +1232,25 @@
    "slug": "boeun-school-glamping",
    "kw": "일상화글램핑",
    "vol": 500,
-   "jump": 1.03,
+   "jump": null,
+   "done": true
+  },
+  {
+   "name": "잠깨고키즈풀빌라",
+   "area": "",
+   "slug": "",
+   "kw": "잠깨고키즈풀빌라",
+   "vol": 490,
+   "jump": null,
+   "done": false
+  },
+  {
+   "name": "루셀로펜션",
+   "area": "경남 거제",
+   "slug": "geoje-ruscello",
+   "kw": "루셀로펜션",
+   "vol": 490,
+   "jump": null,
    "done": true
   },
   {
@@ -1240,17 +1258,8 @@
    "area": "",
    "slug": "",
    "kw": "페어필드바이메리어트부산송도비치",
-   "vol": 480,
-   "jump": 1.5,
-   "done": false
-  },
-  {
-   "name": "잠깨고키즈풀빌라",
-   "area": "",
-   "slug": "",
-   "kw": "잠깨고키즈풀빌라",
    "vol": 470,
-   "jump": 1.49,
+   "jump": null,
    "done": false
   },
   {
@@ -1258,17 +1267,8 @@
    "area": "",
    "slug": "",
    "kw": "부산광안리애프터챕터",
-   "vol": 470,
-   "jump": 0.88,
-   "done": true
-  },
-  {
-   "name": "루셀로펜션",
-   "area": "경남 거제",
-   "slug": "geoje-ruscello",
-   "kw": "루셀로펜션",
-   "vol": 470,
-   "jump": 1.0,
+   "vol": 460,
+   "jump": null,
    "done": true
   },
   {
@@ -1277,16 +1277,7 @@
    "slug": "",
    "kw": "휴먼그라운드풀빌라",
    "vol": 460,
-   "jump": 0.66,
-   "done": false
-  },
-  {
-   "name": "제주 스테이휘움",
-   "area": "",
-   "slug": "",
-   "kw": "제주스테이휘움",
-   "vol": 430,
-   "jump": 0.91,
+   "jump": null,
    "done": false
   },
   {
@@ -1295,25 +1286,16 @@
    "slug": "",
    "kw": "반월풀빌라",
    "vol": 430,
-   "jump": 0.72,
+   "jump": null,
    "done": false
   },
   {
-   "name": "광안리 잔울림",
+   "name": "제주 스테이휘움",
    "area": "",
    "slug": "",
-   "kw": "광안리잔울림",
-   "vol": 430,
-   "jump": 0.92,
-   "done": false
-  },
-  {
-   "name": "글램트리리조트",
-   "area": "",
-   "slug": "",
-   "kw": "글램트리리조트",
+   "kw": "제주스테이휘움",
    "vol": 420,
-   "jump": 1.0,
+   "jump": null,
    "done": false
   },
   {
@@ -1322,8 +1304,26 @@
    "slug": "",
    "kw": "UH스위트더명동",
    "vol": 420,
-   "jump": 0.85,
+   "jump": null,
    "done": true
+  },
+  {
+   "name": "광안리 잔울림",
+   "area": "",
+   "slug": "",
+   "kw": "광안리잔울림",
+   "vol": 420,
+   "jump": null,
+   "done": false
+  },
+  {
+   "name": "글램트리리조트",
+   "area": "",
+   "slug": "",
+   "kw": "글램트리리조트",
+   "vol": 410,
+   "jump": null,
+   "done": false
   },
   {
    "name": "경주 세이워터코히",
@@ -1331,16 +1331,7 @@
    "slug": "",
    "kw": "경주세이워터코히",
    "vol": 410,
-   "jump": 0.42,
-   "done": false
-  },
-  {
-   "name": "가평 케이팝풀빌라",
-   "area": "",
-   "slug": "",
-   "kw": "가평케이팝풀빌라",
-   "vol": 380,
-   "jump": 0.42,
+   "jump": null,
    "done": false
   },
   {
@@ -1348,8 +1339,8 @@
    "area": "",
    "slug": "",
    "kw": "제주수수미미",
-   "vol": 370,
-   "jump": 0.67,
+   "vol": 380,
+   "jump": null,
    "done": false
   },
   {
@@ -1357,15 +1348,15 @@
    "area": "강원 강릉시",
    "slug": "",
    "kw": "하랑한옥",
-   "vol": 370,
+   "vol": 380,
    "jump": null,
    "done": false
   },
   {
-   "name": "거제도 비커밍펜션",
+   "name": "가평 케이팝풀빌라",
    "area": "",
    "slug": "",
-   "kw": "거제도비커밍펜션",
+   "kw": "가평케이팝풀빌라",
    "vol": 360,
    "jump": null,
    "done": false
@@ -1389,11 +1380,29 @@
    "done": false
   },
   {
+   "name": "거제도 비커밍펜션",
+   "area": "",
+   "slug": "",
+   "kw": "거제도비커밍펜션",
+   "vol": 350,
+   "jump": null,
+   "done": false
+  },
+  {
    "name": "엠버 퓨어힐 호텔 앤 리조트 제주",
    "area": "",
    "slug": "",
    "kw": "엠버퓨어힐호텔앤리조트제주",
-   "vol": 340,
+   "vol": 330,
+   "jump": null,
+   "done": false
+  },
+  {
+   "name": "스테이서몽",
+   "area": "부산 해운대구",
+   "slug": "",
+   "kw": "스테이서몽",
+   "vol": 330,
    "jump": null,
    "done": false
   },
@@ -1416,15 +1425,6 @@
    "done": false
   },
   {
-   "name": "태안 풀빌라아마레",
-   "area": "",
-   "slug": "",
-   "kw": "태안풀빌라아마레",
-   "vol": 310,
-   "jump": null,
-   "done": false
-  },
-  {
    "name": "오로시에 호텔",
    "area": "서울 송파구",
    "slug": "",
@@ -1443,6 +1443,15 @@
    "done": false
   },
   {
+   "name": "태안 풀빌라아마레",
+   "area": "",
+   "slug": "",
+   "kw": "태안풀빌라아마레",
+   "vol": 300,
+   "jump": null,
+   "done": false
+  },
+  {
    "name": "노마드 호텔",
    "area": "경기 안성시",
    "slug": "",
@@ -1452,29 +1461,38 @@
    "done": true
   },
   {
-   "name": "스테이서몽",
-   "area": "부산 해운대구",
+   "name": "공주 모들(modeul)",
+   "area": "",
    "slug": "",
-   "kw": "스테이서몽",
-   "vol": 300,
+   "kw": "공주모들",
+   "vol": 290,
    "jump": null,
    "done": false
+  },
+  {
+   "name": "설리와카라반",
+   "area": "경남 남해군",
+   "slug": "",
+   "kw": "설리와카라반",
+   "vol": 280,
+   "jump": null,
+   "done": true
+  },
+  {
+   "name": "가평 플로팅웨일 가평 풀빌라 스파 리조트",
+   "area": "경기 가평",
+   "slug": "gapyeong-floating-whale",
+   "kw": "가평플로팅웨일가평풀빌라스파리조트",
+   "vol": 270,
+   "jump": null,
+   "done": true
   },
   {
    "name": "당신의안목펜션",
    "area": "",
    "slug": "",
    "kw": "당신의안목펜션",
-   "vol": 280,
-   "jump": null,
-   "done": false
-  },
-  {
-   "name": "공주 모들(modeul)",
-   "area": "",
-   "slug": "",
-   "kw": "공주모들",
-   "vol": 280,
+   "vol": 270,
    "jump": null,
    "done": false
   },
@@ -1488,13 +1506,13 @@
    "done": false
   },
   {
-   "name": "설리와카라반",
-   "area": "경남 남해군",
+   "name": "드레피인펜션",
+   "area": "경남 통영시",
    "slug": "",
-   "kw": "설리와카라반",
+   "kw": "드레피인펜션",
    "vol": 270,
    "jump": null,
-   "done": true
+   "done": false
   },
   {
    "name": "까사델문도",
@@ -1502,15 +1520,6 @@
    "slug": "geoje-casadelmundo",
    "kw": "까사델문도",
    "vol": 270,
-   "jump": null,
-   "done": true
-  },
-  {
-   "name": "가평 플로팅웨일 가평 풀빌라 스파 리조트",
-   "area": "경기 가평",
-   "slug": "gapyeong-floating-whale",
-   "kw": "가평플로팅웨일가평풀빌라스파리조트",
-   "vol": 260,
    "jump": null,
    "done": true
   },
@@ -1542,6 +1551,15 @@
    "done": false
   },
   {
+   "name": "경주 포에티스풀빌라",
+   "area": "경북 경주",
+   "slug": "gyeongju-poetis-poolvilla",
+   "kw": "경주포에티스풀빌라",
+   "vol": 250,
+   "jump": null,
+   "done": true
+  },
+  {
    "name": "1979 풀빌라",
    "area": "경북 경주시",
    "slug": "",
@@ -1551,22 +1569,13 @@
    "done": false
   },
   {
-   "name": "경주 에스앤비 풀빌라",
-   "area": "경북 경주시",
-   "slug": "gyeongju-snb-poolvilla",
-   "kw": "경주에스앤비풀빌라",
+   "name": "스텔라달마레",
+   "area": "충남 태안군",
+   "slug": "",
+   "kw": "스텔라달마레",
    "vol": 250,
    "jump": null,
    "done": true
-  },
-  {
-   "name": "드레피인펜션",
-   "area": "경남 통영시",
-   "slug": "",
-   "kw": "드레피인펜션",
-   "vol": 250,
-   "jump": null,
-   "done": false
   },
   {
    "name": "아늑 료칸 호텔 송탄점",
@@ -1578,15 +1587,6 @@
    "done": false
   },
   {
-   "name": "경주 포에티스풀빌라",
-   "area": "경북 경주",
-   "slug": "gyeongju-poetis-poolvilla",
-   "kw": "경주포에티스풀빌라",
-   "vol": 240,
-   "jump": null,
-   "done": true
-  },
-  {
    "name": "속초 플로팅웨일설악도적폭포스테이",
    "area": "",
    "slug": "",
@@ -1596,10 +1596,19 @@
    "done": false
   },
   {
-   "name": "스텔라달마레",
-   "area": "충남 태안군",
+   "name": "072스테이",
+   "area": "강원 고성군",
    "slug": "",
-   "kw": "스텔라달마레",
+   "kw": "072스테이",
+   "vol": 240,
+   "jump": null,
+   "done": false
+  },
+  {
+   "name": "웨일로 서울김포공항점",
+   "area": "서울 강서구",
+   "slug": "",
+   "kw": "웨일로서울김포공항점",
    "vol": 240,
    "jump": null,
    "done": true
@@ -1614,46 +1623,19 @@
    "done": false
   },
   {
-   "name": "파크오브드림글램핑",
-   "area": "",
-   "slug": "",
-   "kw": "파크오브드림글램핑",
-   "vol": 230,
-   "jump": null,
-   "done": false
-  },
-  {
-   "name": "스테이하늘연달",
-   "area": "부산 기장군",
-   "slug": "",
-   "kw": "스테이하늘연달",
-   "vol": 230,
-   "jump": null,
-   "done": false
-  },
-  {
-   "name": "072스테이",
-   "area": "강원 고성군",
-   "slug": "",
-   "kw": "072스테이",
-   "vol": 230,
-   "jump": null,
-   "done": false
-  },
-  {
-   "name": "웨일로 서울김포공항점",
-   "area": "서울 강서구",
-   "slug": "",
-   "kw": "웨일로서울김포공항점",
-   "vol": 230,
-   "jump": null,
-   "done": true
-  },
-  {
    "name": "보엠 유황스파앤리조트",
    "area": "전북 완주",
    "slug": "wanju-boheme-spa",
    "kw": "보엠유황스파앤리조트",
+   "vol": 240,
+   "jump": null,
+   "done": true
+  },
+  {
+   "name": "경주 에스앤비 풀빌라",
+   "area": "경북 경주시",
+   "slug": "gyeongju-snb-poolvilla",
+   "kw": "경주에스앤비풀빌라",
    "vol": 230,
    "jump": null,
    "done": true
@@ -1668,6 +1650,33 @@
    "done": false
   },
   {
+   "name": "스테이하늘연달",
+   "area": "부산 기장군",
+   "slug": "",
+   "kw": "스테이하늘연달",
+   "vol": 220,
+   "jump": null,
+   "done": false
+  },
+  {
+   "name": "하버빌펜션",
+   "area": "강원 고성군",
+   "slug": "",
+   "kw": "하버빌펜션",
+   "vol": 220,
+   "jump": null,
+   "done": false
+  },
+  {
+   "name": "라스뗄라펜션",
+   "area": "강원 홍천",
+   "slug": "",
+   "kw": "라스뗄라펜션",
+   "vol": 210,
+   "jump": null,
+   "done": false
+  },
+  {
    "name": "메타버스풀빌라",
    "area": "",
    "slug": "",
@@ -1677,19 +1686,10 @@
    "done": false
   },
   {
-   "name": "산청 앤더포레 글램핑",
-   "area": "경남 산청",
-   "slug": "sancheong-andforet",
-   "kw": "산청앤더포레글램핑",
-   "vol": 210,
-   "jump": null,
-   "done": true
-  },
-  {
-   "name": "하버빌펜션",
-   "area": "강원 고성군",
+   "name": "파크오브드림글램핑",
+   "area": "",
    "slug": "",
-   "kw": "하버빌펜션",
+   "kw": "파크오브드림글램핑",
    "vol": 210,
    "jump": null,
    "done": false
@@ -1713,22 +1713,31 @@
    "done": true
   },
   {
-   "name": "라스뗄라펜션",
-   "area": "강원 홍천",
+   "name": "하운드호텔 대천해수욕장",
+   "area": "",
    "slug": "",
-   "kw": "라스뗄라펜션",
+   "kw": "하운드호텔대천해수욕장",
+   "vol": 200,
+   "jump": null,
+   "done": true
+  },
+  {
+   "name": "델마르 풀빌라",
+   "area": "",
+   "slug": "",
+   "kw": "델마르풀빌라",
    "vol": 200,
    "jump": null,
    "done": false
   },
   {
-   "name": "빌라드우",
-   "area": "",
-   "slug": "",
-   "kw": "빌라드우",
+   "name": "산청 앤더포레 글램핑",
+   "area": "경남 산청",
+   "slug": "sancheong-andforet",
+   "kw": "산청앤더포레글램핑",
    "vol": 200,
    "jump": null,
-   "done": false
+   "done": true
   },
   {
    "name": "오션 그랜드 호텔",
@@ -1749,19 +1758,10 @@
    "done": false
   },
   {
-   "name": "하운드호텔 대천해수욕장",
+   "name": "빌라드우",
    "area": "",
    "slug": "",
-   "kw": "하운드호텔대천해수욕장",
-   "vol": 190,
-   "jump": null,
-   "done": true
-  },
-  {
-   "name": "델마르 풀빌라",
-   "area": "",
-   "slug": "",
-   "kw": "델마르풀빌라",
+   "kw": "빌라드우",
    "vol": 190,
    "jump": null,
    "done": false
@@ -1875,28 +1875,10 @@
    "done": false
   },
   {
-   "name": "풀빌라 태안히",
-   "area": "충남 태안군",
+   "name": "참좋은글램핑",
+   "area": "충북 제천시",
    "slug": "",
-   "kw": "풀빌라태안히",
-   "vol": 150,
-   "jump": null,
-   "done": false
-  },
-  {
-   "name": "골드문풀빌라글램핑",
-   "area": "경기 가평군",
-   "slug": "",
-   "kw": "골드문풀빌라글램핑",
-   "vol": 140,
-   "jump": null,
-   "done": false
-  },
-  {
-   "name": "월함지한옥",
-   "area": "충남 부여군",
-   "slug": "",
-   "kw": "월함지한옥",
+   "kw": "참좋은글램핑",
    "vol": 140,
    "jump": null,
    "done": false
@@ -1920,11 +1902,11 @@
    "done": false
   },
   {
-   "name": "풀앤문한옥스테이",
-   "area": "",
+   "name": "풀빌라 태안히",
+   "area": "충남 태안군",
    "slug": "",
-   "kw": "풀앤문한옥스테이",
-   "vol": 130,
+   "kw": "풀빌라태안히",
+   "vol": 140,
    "jump": null,
    "done": false
   },
@@ -1933,15 +1915,6 @@
    "area": "",
    "slug": "",
    "kw": "사천아빌라더오아시스",
-   "vol": 130,
-   "jump": null,
-   "done": false
-  },
-  {
-   "name": "이도스테이",
-   "area": "강원 삼척시",
-   "slug": "",
-   "kw": "이도스테이",
    "vol": 130,
    "jump": null,
    "done": false
@@ -1956,10 +1929,19 @@
    "done": false
   },
   {
-   "name": "참좋은글램핑",
-   "area": "충북 제천시",
+   "name": "골드문풀빌라글램핑",
+   "area": "경기 가평군",
    "slug": "",
-   "kw": "참좋은글램핑",
+   "kw": "골드문풀빌라글램핑",
+   "vol": 130,
+   "jump": null,
+   "done": false
+  },
+  {
+   "name": "월함지한옥",
+   "area": "충남 부여군",
+   "slug": "",
+   "kw": "월함지한옥",
    "vol": 130,
    "jump": null,
    "done": false
@@ -1974,10 +1956,37 @@
    "done": true
   },
   {
+   "name": "풀앤문한옥스테이",
+   "area": "",
+   "slug": "",
+   "kw": "풀앤문한옥스테이",
+   "vol": 120,
+   "jump": null,
+   "done": false
+  },
+  {
+   "name": "더쏠풀빌라",
+   "area": "",
+   "slug": "",
+   "kw": "더쏠풀빌라",
+   "vol": 120,
+   "jump": null,
+   "done": false
+  },
+  {
    "name": "가평 188다산트라풀빌라",
    "area": "",
    "slug": "",
    "kw": "가평188다산트라풀빌라",
+   "vol": 120,
+   "jump": null,
+   "done": false
+  },
+  {
+   "name": "이도스테이",
+   "area": "강원 삼척시",
+   "slug": "",
+   "kw": "이도스테이",
    "vol": 120,
    "jump": null,
    "done": false
@@ -2001,29 +2010,11 @@
    "done": true
   },
   {
-   "name": "더쏠풀빌라",
+   "name": "풀빌라봄날",
    "area": "",
    "slug": "",
-   "kw": "더쏠풀빌라",
+   "kw": "풀빌라봄날",
    "vol": 110,
-   "jump": null,
-   "done": false
-  },
-  {
-   "name": "분황스테이",
-   "area": "경북 경주시",
-   "slug": "",
-   "kw": "분황스테이",
-   "vol": 110,
-   "jump": null,
-   "done": false
-  },
-  {
-   "name": "까미노데플로레스타 독채풀빌라",
-   "area": "강원 홍천",
-   "slug": "",
-   "kw": "까미노데플로레스타독채풀빌라",
-   "vol": 100,
    "jump": null,
    "done": false
   },
@@ -2046,10 +2037,19 @@
    "done": false
   },
   {
-   "name": "풀빌라봄날",
+   "name": "그로브펜션",
    "area": "",
    "slug": "",
-   "kw": "풀빌라봄날",
+   "kw": "그로브펜션",
+   "vol": 100,
+   "jump": null,
+   "done": false
+  },
+  {
+   "name": "분황스테이",
+   "area": "경북 경주시",
+   "slug": "",
+   "kw": "분황스테이",
    "vol": 100,
    "jump": null,
    "done": false
@@ -2073,19 +2073,19 @@
    "done": false
   },
   {
-   "name": "온더비치 풀빌라&글램핑",
-   "area": "인천 옹진",
+   "name": "까미노데플로레스타 독채풀빌라",
+   "area": "강원 홍천",
    "slug": "",
-   "kw": "온더비치풀빌라글램핑",
-   "vol": 90,
+   "kw": "까미노데플로레스타독채풀빌라",
+   "vol": 95,
    "jump": null,
    "done": false
   },
   {
-   "name": "그로브펜션",
-   "area": "",
+   "name": "온더비치 풀빌라&글램핑",
+   "area": "인천 옹진",
    "slug": "",
-   "kw": "그로브펜션",
+   "kw": "온더비치풀빌라글램핑",
    "vol": 90,
    "jump": null,
    "done": false
@@ -2100,10 +2100,28 @@
    "done": false
   },
   {
+   "name": "마이꾸따풀빌라",
+   "area": "경남 거제시",
+   "slug": "",
+   "kw": "마이꾸따풀빌라",
+   "vol": 90,
+   "jump": null,
+   "done": false
+  },
+  {
    "name": "라파밀리아 풀빌라",
    "area": "경북 경주시",
    "slug": "",
    "kw": "라파밀리아풀빌라",
+   "vol": 90,
+   "jump": null,
+   "done": false
+  },
+  {
+   "name": "873스테이",
+   "area": "강원 강릉시",
+   "slug": "",
+   "kw": "873스테이",
    "vol": 90,
    "jump": null,
    "done": false
@@ -2136,19 +2154,28 @@
    "done": true
   },
   {
-   "name": "마이꾸따풀빌라",
-   "area": "경남 거제시",
+   "name": "물결카라반캠핑장",
+   "area": "충남 태안",
    "slug": "",
-   "kw": "마이꾸따풀빌라",
+   "kw": "물결카라반캠핑장",
    "vol": 80,
    "jump": null,
    "done": false
   },
   {
-   "name": "873스테이",
-   "area": "강원 강릉시",
+   "name": "경주 그레이선셋 풀빌라",
+   "area": "경북 경주시",
    "slug": "",
-   "kw": "873스테이",
+   "kw": "경주그레이선셋풀빌라",
+   "vol": 80,
+   "jump": null,
+   "done": false
+  },
+  {
+   "name": "동백마루",
+   "area": "전남 보성군",
+   "slug": "",
+   "kw": "동백마루",
    "vol": 80,
    "jump": null,
    "done": false
@@ -2172,10 +2199,10 @@
    "done": false
   },
   {
-   "name": "물결카라반캠핑장",
-   "area": "충남 태안",
+   "name": "화성 더오션풀빌라",
+   "area": "",
    "slug": "",
-   "kw": "물결카라반캠핑장",
+   "kw": "화성더오션풀빌라",
    "vol": 70,
    "jump": null,
    "done": false
@@ -2217,33 +2244,6 @@
    "done": true
   },
   {
-   "name": "경주 그레이선셋 풀빌라",
-   "area": "경북 경주시",
-   "slug": "",
-   "kw": "경주그레이선셋풀빌라",
-   "vol": 70,
-   "jump": null,
-   "done": false
-  },
-  {
-   "name": "동백마루",
-   "area": "전남 보성군",
-   "slug": "",
-   "kw": "동백마루",
-   "vol": 70,
-   "jump": null,
-   "done": false
-  },
-  {
-   "name": "화성 더오션풀빌라",
-   "area": "",
-   "slug": "",
-   "kw": "화성더오션풀빌라",
-   "vol": 60,
-   "jump": null,
-   "done": false
-  },
-  {
    "name": "호텔 솔",
    "area": "",
    "slug": "",
@@ -2275,15 +2275,6 @@
    "area": "경남 남해군",
    "slug": "",
    "kw": "인누드",
-   "vol": 60,
-   "jump": null,
-   "done": false
-  },
-  {
-   "name": "경주풀빌라 스테이태평",
-   "area": "경북 경주시",
-   "slug": "",
-   "kw": "경주풀빌라스테이태평",
    "vol": 60,
    "jump": null,
    "done": false
@@ -2352,6 +2343,15 @@
    "done": false
   },
   {
+   "name": "경주풀빌라 스테이태평",
+   "area": "경북 경주시",
+   "slug": "",
+   "kw": "경주풀빌라스테이태평",
+   "vol": 50,
+   "jump": null,
+   "done": false
+  },
+  {
    "name": "성주 네모나무펜션",
    "area": "경북 성주",
    "slug": "seongju-nemonamu",
@@ -2359,15 +2359,6 @@
    "vol": 50,
    "jump": null,
    "done": true
-  },
-  {
-   "name": "가평 서락나인펜션",
-   "area": "",
-   "slug": "",
-   "kw": "가평서락나인펜션",
-   "vol": 40,
-   "jump": null,
-   "done": false
   },
   {
    "name": "포항 제주인포항풀빌라",
@@ -2397,13 +2388,13 @@
    "done": false
   },
   {
-   "name": "너에게감동해펜션",
-   "area": "강원 동해",
+   "name": "위고고 제천점",
+   "area": "충북 제천시",
    "slug": "",
-   "kw": "너에게감동해펜션",
-   "vol": 35,
+   "kw": "위고고제천점",
+   "vol": 40,
    "jump": null,
-   "done": false
+   "done": true
   },
   {
    "name": "윤슬한옥펜션",
@@ -2424,6 +2415,15 @@
    "done": false
   },
   {
+   "name": "가평 서락나인펜션",
+   "area": "",
+   "slug": "",
+   "kw": "가평서락나인펜션",
+   "vol": 30,
+   "jump": null,
+   "done": false
+  },
+  {
    "name": "에코랜드 호텔, 월드호텔 엘리트",
    "area": "",
    "slug": "",
@@ -2433,10 +2433,10 @@
    "done": true
   },
   {
-   "name": "안녕제주풀빌라",
+   "name": "포항 르파빌리온풀빌라",
    "area": "",
    "slug": "",
-   "kw": "안녕제주풀빌라",
+   "kw": "포항르파빌리온풀빌라",
    "vol": 30,
    "jump": null,
    "done": false
@@ -2460,19 +2460,19 @@
    "done": true
   },
   {
-   "name": "호수창이예쁜가 키즈풀빌라",
-   "area": "경기 포천시",
+   "name": "티앤지펜션",
+   "area": "경기 안산시",
    "slug": "",
-   "kw": "호수창이예쁜가키즈풀빌라",
+   "kw": "티앤지펜션",
    "vol": 30,
    "jump": null,
    "done": false
   },
   {
-   "name": "운악채한옥마을 가평",
-   "area": "경기 가평군",
+   "name": "호수창이예쁜가 키즈풀빌라",
+   "area": "경기 포천시",
    "slug": "",
-   "kw": "운악채한옥마을가평",
+   "kw": "호수창이예쁜가키즈풀빌라",
    "vol": 30,
    "jump": null,
    "done": false
@@ -2487,15 +2487,6 @@
    "done": true
   },
   {
-   "name": "위고고 제천점",
-   "area": "충북 제천시",
-   "slug": "",
-   "kw": "위고고제천점",
-   "vol": 30,
-   "jump": null,
-   "done": true
-  },
-  {
    "name": "토모노야 호텔 & 료칸 경주",
    "area": "경북 경주",
    "slug": "gyeongju-tomonoya",
@@ -2503,6 +2494,15 @@
    "vol": 30,
    "jump": null,
    "done": true
+  },
+  {
+   "name": "너에게감동해펜션",
+   "area": "강원 동해",
+   "slug": "",
+   "kw": "너에게감동해펜션",
+   "vol": 25,
+   "jump": null,
+   "done": false
   },
   {
    "name": "드위트리펜션&카라반가든",
@@ -2550,15 +2550,6 @@
    "done": false
   },
   {
-   "name": "포항 르파빌리온풀빌라",
-   "area": "",
-   "slug": "",
-   "kw": "포항르파빌리온풀빌라",
-   "vol": 25,
-   "jump": null,
-   "done": false
-  },
-  {
    "name": "대부도(영흥도) 브릿지스테이",
    "area": "",
    "slug": "",
@@ -2577,6 +2568,15 @@
    "done": false
   },
   {
+   "name": "운악채한옥마을 가평",
+   "area": "경기 가평군",
+   "slug": "",
+   "kw": "운악채한옥마을가평",
+   "vol": 25,
+   "jump": null,
+   "done": false
+  },
+  {
    "name": "평창 루체포레 풀빌라",
    "area": "강원 평창군",
    "slug": "",
@@ -2586,10 +2586,10 @@
    "done": true
   },
   {
-   "name": "한옥펜션고운재",
+   "name": "안녕제주풀빌라",
    "area": "",
    "slug": "",
-   "kw": "한옥펜션고운재",
+   "kw": "안녕제주풀빌라",
    "vol": 20,
    "jump": null,
    "done": false
@@ -2631,19 +2631,19 @@
    "done": false
   },
   {
-   "name": "티앤지펜션",
-   "area": "경기 안산시",
-   "slug": "",
-   "kw": "티앤지펜션",
-   "vol": 20,
-   "jump": null,
-   "done": false
-  },
-  {
    "name": "플로팅웨일 설악도적폭포스테이 펜션",
    "area": "강원 속초",
    "slug": "",
    "kw": "플로팅웨일설악도적폭포스테이펜션",
+   "vol": 15,
+   "jump": null,
+   "done": false
+  },
+  {
+   "name": "한옥펜션고운재",
+   "area": "",
+   "slug": "",
+   "kw": "한옥펜션고운재",
    "vol": 15,
    "jump": null,
    "done": false
@@ -2707,6 +2707,15 @@
    "area": "경남 남해군",
    "slug": "",
    "kw": "위고고남해점",
+   "vol": 15,
+   "jump": null,
+   "done": true
+  },
+  {
+   "name": "STAY윤슬",
+   "area": "전북 전주",
+   "slug": "jeonju-stay-yunseul",
+   "kw": "STAY윤슬",
    "vol": 15,
    "jump": null,
    "done": true
@@ -3072,15 +3081,6 @@
    "done": true
   },
   {
-   "name": "STAY윤슬",
-   "area": "전북 전주",
-   "slug": "jeonju-stay-yunseul",
-   "kw": "STAY윤슬",
-   "vol": 10,
-   "jump": null,
-   "done": true
-  },
-  {
    "name": "포항 안도 by 네이처",
    "area": "경북 포항",
    "slug": "pohang-ando-by-nature",
@@ -3110,294 +3110,294 @@
  ],
  "trend": [
   {
+   "kw": "풀빌라",
+   "vol": 28010,
+   "jump": null
+  },
+  {
+   "kw": "키즈풀빌라",
+   "vol": 28660,
+   "jump": null
+  },
+  {
    "kw": "애견동반펜션",
-   "vol": 15100,
-   "jump": 1.22
+   "vol": 15330,
+   "jump": null
+  },
+  {
+   "kw": "독채펜션",
+   "vol": 7810,
+   "jump": null
+  },
+  {
+   "kw": "글램핑",
+   "vol": 119700,
+   "jump": null
+  },
+  {
+   "kw": "료칸",
+   "vol": 19030,
+   "jump": null
+  },
+  {
+   "kw": "한옥스테이",
+   "vol": 3130,
+   "jump": null
+  },
+  {
+   "kw": "온천호텔",
+   "vol": 15630,
+   "jump": null
+  },
+  {
+   "kw": "스파펜션",
+   "vol": 4290,
+   "jump": null
+  },
+  {
+   "kw": "노천탕숙소",
+   "vol": 2000,
+   "jump": null
+  },
+  {
+   "kw": "히노끼숙소",
+   "vol": 380,
+   "jump": null
   },
   {
    "kw": "오션뷰호텔",
    "vol": 610,
-   "jump": 1.22
-  },
-  {
-   "kw": "풀빌라",
-   "vol": 27810,
-   "jump": 1.15
-  },
-  {
-   "kw": "스파펜션",
-   "vol": 4280,
-   "jump": 1.15
-  },
-  {
-   "kw": "홍천펜션",
-   "vol": 4740,
-   "jump": 1.14
-  },
-  {
-   "kw": "포항풀빌라",
-   "vol": 12340,
-   "jump": 1.13
-  },
-  {
-   "kw": "키즈풀빌라",
-   "vol": 28450,
-   "jump": 1.12
-  },
-  {
-   "kw": "태안펜션",
-   "vol": 17990,
-   "jump": 1.11
-  },
-  {
-   "kw": "강릉호텔",
-   "vol": 54900,
-   "jump": 1.08
-  },
-  {
-   "kw": "경주한옥",
-   "vol": 1330,
-   "jump": 1.08
-  },
-  {
-   "kw": "인천호텔",
-   "vol": 18510,
-   "jump": 1.08
-  },
-  {
-   "kw": "제주풀빌라",
-   "vol": 4810,
-   "jump": 1.07
-  },
-  {
-   "kw": "속초호텔",
-   "vol": 48380,
-   "jump": 1.06
-  },
-  {
-   "kw": "남해펜션",
-   "vol": 13600,
-   "jump": 1.06
-  },
-  {
-   "kw": "글램핑",
-   "vol": 119400,
-   "jump": 1.04
-  },
-  {
-   "kw": "가평펜션",
-   "vol": 26850,
-   "jump": 1.04
-  },
-  {
-   "kw": "여수풀빌라",
-   "vol": 11010,
-   "jump": 1.04
+   "jump": null
   },
   {
    "kw": "가평풀빌라",
-   "vol": 12560,
-   "jump": 1.03
+   "vol": 12640,
+   "jump": null
   },
   {
-   "kw": "료칸",
-   "vol": 19070,
-   "jump": 1.02
+   "kw": "가평펜션",
+   "vol": 27010,
+   "jump": null
   },
   {
-   "kw": "거제풀빌라",
-   "vol": 4310,
-   "jump": 1.02
+   "kw": "양평펜션",
+   "vol": 11240,
+   "jump": null
   },
   {
-   "kw": "대부도펜션",
-   "vol": 41680,
-   "jump": 1.02
-  },
-  {
-   "kw": "노천탕숙소",
+   "kw": "포천풀빌라",
    "vol": 1990,
-   "jump": 1.01
+   "jump": null
   },
   {
    "kw": "강릉풀빌라",
    "vol": 6320,
-   "jump": 1.01
+   "jump": null
   },
   {
-   "kw": "한옥스테이",
-   "vol": 3110,
-   "jump": 0.99
+   "kw": "강릉호텔",
+   "vol": 55100,
+   "jump": null
   },
   {
-   "kw": "포천풀빌라",
-   "vol": 1980,
-   "jump": 0.98
+   "kw": "속초호텔",
+   "vol": 48720,
+   "jump": null
+  },
+  {
+   "kw": "양양풀빌라",
+   "vol": 830,
+   "jump": null
   },
   {
    "kw": "경주풀빌라",
-   "vol": 22310,
-   "jump": 0.97
+   "vol": 22460,
+   "jump": null
+  },
+  {
+   "kw": "경주한옥",
+   "vol": 1320,
+   "jump": null
   },
   {
    "kw": "부산호텔",
    "vol": 68600,
-   "jump": 0.97
+   "jump": null
   },
   {
-   "kw": "서울호캉스",
-   "vol": 10720,
-   "jump": 0.97
+   "kw": "거제풀빌라",
+   "vol": 4280,
+   "jump": null
+  },
+  {
+   "kw": "남해펜션",
+   "vol": 13600,
+   "jump": null
+  },
+  {
+   "kw": "여수풀빌라",
+   "vol": 11020,
+   "jump": null
+  },
+  {
+   "kw": "제주풀빌라",
+   "vol": 4880,
+   "jump": null
   },
   {
    "kw": "제주독채",
    "vol": 890,
-   "jump": 0.94
+   "jump": null
   },
   {
-   "kw": "양평펜션",
-   "vol": 11300,
-   "jump": 0.91
+   "kw": "태안펜션",
+   "vol": 18270,
+   "jump": null
   },
   {
-   "kw": "독채펜션",
-   "vol": 7870,
-   "jump": 0.89
+   "kw": "대부도펜션",
+   "vol": 41510,
+   "jump": null
   },
   {
-   "kw": "온천호텔",
-   "vol": 15800,
-   "jump": 0.8
+   "kw": "인천호텔",
+   "vol": 18600,
+   "jump": null
   },
   {
-   "kw": "양양풀빌라",
-   "vol": 820,
-   "jump": 0.78
+   "kw": "서울호캉스",
+   "vol": 10620,
+   "jump": null
   },
   {
-   "kw": "히노끼숙소",
-   "vol": 400,
-   "jump": 0.72
+   "kw": "홍천펜션",
+   "vol": 4760,
+   "jump": null
+  },
+  {
+   "kw": "포항풀빌라",
+   "vol": 12440,
+   "jump": null
   }
  ],
  "related": [
   {
    "kw": "덕구온천",
-   "vol": 123900,
-   "pc": 20700,
-   "mo": 103200,
+   "vol": 124000,
+   "pc": 20500,
+   "mo": 103500,
    "comp": "높음",
    "clk": 2149.5
   },
   {
    "kw": "국내온천여행",
-   "vol": 101700,
-   "pc": 17500,
-   "mo": 84200,
+   "vol": 101600,
+   "pc": 17200,
+   "mo": 84400,
    "comp": "높음",
    "clk": 2077.7
   },
   {
    "kw": "인스파이어",
-   "vol": 84200,
-   "pc": 17300,
-   "mo": 66900,
+   "vol": 85600,
+   "pc": 17500,
+   "mo": 68100,
    "comp": "높음",
    "clk": 649.8
   },
   {
    "kw": "인스파이어리조트",
-   "vol": 70000,
-   "pc": 13700,
-   "mo": 56300,
+   "vol": 71500,
+   "pc": 13800,
+   "mo": 57700,
    "comp": "높음",
    "clk": 273.1
   },
   {
    "kw": "호텔",
    "vol": 68300,
-   "pc": 15200,
-   "mo": 53100,
+   "pc": 15100,
+   "mo": 53200,
    "comp": "높음",
    "clk": 765.4
   },
   {
    "kw": "부산파라다이스호텔",
-   "vol": 66820,
-   "pc": 9220,
-   "mo": 57600,
+   "vol": 66880,
+   "pc": 9080,
+   "mo": 57800,
    "comp": "높음",
    "clk": 138.3
   },
   {
    "kw": "수안보온천",
-   "vol": 66800,
-   "pc": 11800,
-   "mo": 55000,
+   "vol": 66400,
+   "pc": 11500,
+   "mo": 54900,
    "comp": "높음",
    "clk": 1488.9
   },
   {
    "kw": "온천",
-   "vol": 61500,
-   "pc": 8200,
-   "mo": 53300,
+   "vol": 62140,
+   "pc": 8240,
+   "mo": 53900,
    "comp": "높음",
    "clk": 305.6
   },
   {
    "kw": "강릉숙소",
-   "vol": 60100,
+   "vol": 60600,
    "pc": 11400,
-   "mo": 48700,
+   "mo": 49200,
    "comp": "높음",
    "clk": 1346.9
   },
   {
    "kw": "부산숙소",
-   "vol": 59200,
+   "vol": 59500,
    "pc": 11900,
-   "mo": 47300,
+   "mo": 47600,
    "comp": "높음",
    "clk": 1484.7
   },
   {
    "kw": "강릉호텔",
-   "vol": 54900,
+   "vol": 55100,
    "pc": 10200,
-   "mo": 44700,
+   "mo": 44900,
    "comp": "높음",
    "clk": 830.5
   },
   {
    "kw": "펜션",
-   "vol": 54100,
-   "pc": 10800,
-   "mo": 43300,
+   "vol": 54600,
+   "pc": 10900,
+   "mo": 43700,
    "comp": "높음",
    "clk": 417.9
   },
   {
    "kw": "경주숙소",
-   "vol": 49700,
-   "pc": 10800,
-   "mo": 38900,
+   "vol": 49600,
+   "pc": 10600,
+   "mo": 39000,
    "comp": "높음",
    "clk": 1025.8
   },
   {
    "kw": "속초호텔",
-   "vol": 48380,
-   "pc": 8480,
-   "mo": 39900,
+   "vol": 48720,
+   "pc": 8520,
+   "mo": 40200,
    "comp": "높음",
    "clk": 1102.0
   },
   {
    "kw": "강릉세인트존스호텔",
-   "vol": 48250,
-   "pc": 8550,
-   "mo": 39700,
+   "vol": 48370,
+   "pc": 8570,
+   "mo": 39800,
    "comp": "높음",
    "clk": 234.8
   },
@@ -3419,480 +3419,480 @@
   },
   {
    "kw": "울진덕구온천",
-   "vol": 40540,
-   "pc": 6440,
-   "mo": 34100,
+   "vol": 40660,
+   "pc": 6360,
+   "mo": 34300,
    "comp": "높음",
    "clk": 1018.2
   },
   {
-   "kw": "문경STX리조트",
-   "vol": 39070,
-   "pc": 5070,
-   "mo": 34000,
+   "kw": "지산리조트",
+   "vol": 39700,
+   "pc": 10800,
+   "mo": 28900,
    "comp": "높음",
-   "clk": 170.4
+   "clk": 175.6
   },
   {
    "kw": "속초숙소",
-   "vol": 38750,
-   "pc": 7850,
-   "mo": 30900,
+   "vol": 39370,
+   "pc": 7970,
+   "mo": 31400,
    "comp": "높음",
    "clk": 803.1
   },
   {
+   "kw": "문경STX리조트",
+   "vol": 39170,
+   "pc": 5070,
+   "mo": 34100,
+   "comp": "높음",
+   "clk": 170.4
+  },
+  {
    "kw": "제주도숙소",
-   "vol": 38600,
-   "pc": 13100,
+   "vol": 38300,
+   "pc": 12800,
    "mo": 25500,
    "comp": "높음",
    "clk": 805.1
   },
   {
    "kw": "캠핑카",
-   "vol": 38190,
-   "pc": 7790,
-   "mo": 30400,
+   "vol": 37800,
+   "pc": 7700,
+   "mo": 30100,
    "comp": "높음",
    "clk": 1430.0
   },
   {
-   "kw": "지산리조트",
-   "vol": 37600,
-   "pc": 10300,
-   "mo": 27300,
-   "comp": "높음",
-   "clk": 175.6
-  },
-  {
    "kw": "후쿠오카호텔",
-   "vol": 37420,
-   "pc": 9720,
-   "mo": 27700,
+   "vol": 36880,
+   "pc": 9580,
+   "mo": 27300,
    "comp": "높음",
    "clk": 569.0
   },
   {
    "kw": "서울파르나스호텔",
-   "vol": 36020,
-   "pc": 4420,
-   "mo": 31600,
+   "vol": 35850,
+   "pc": 4350,
+   "mo": 31500,
    "comp": "중간",
    "clk": 49.1
   },
   {
    "kw": "수안보온천호텔",
-   "vol": 35090,
-   "pc": 4390,
+   "vol": 35100,
+   "pc": 4400,
    "mo": 30700,
    "comp": "높음",
    "clk": 966.6
   },
   {
    "kw": "경주호텔",
-   "vol": 34780,
-   "pc": 6680,
-   "mo": 28100,
+   "vol": 34830,
+   "pc": 6630,
+   "mo": 28200,
    "comp": "높음",
    "clk": 566.8
   },
   {
    "kw": "여수라테라스리조트",
-   "vol": 33650,
-   "pc": 3850,
-   "mo": 29800,
+   "vol": 33230,
+   "pc": 3730,
+   "mo": 29500,
    "comp": "높음",
    "clk": 155.4
   },
   {
    "kw": "무주티롤호텔",
-   "vol": 33190,
-   "pc": 3190,
-   "mo": 30000,
+   "vol": 32920,
+   "pc": 3120,
+   "mo": 29800,
    "comp": "높음",
    "clk": 1521.8
   },
   {
    "kw": "여수숙소",
-   "vol": 32650,
-   "pc": 7050,
-   "mo": 25600,
+   "vol": 32830,
+   "pc": 6930,
+   "mo": 25900,
    "comp": "높음",
    "clk": 827.8
   },
   {
-   "kw": "일본온천여행",
-   "vol": 32570,
-   "pc": 7470,
-   "mo": 25100,
-   "comp": "중간",
-   "clk": 1067.3
-  },
-  {
    "kw": "제주도호텔",
-   "vol": 32550,
-   "pc": 8450,
-   "mo": 24100,
+   "vol": 32350,
+   "pc": 8350,
+   "mo": 24000,
    "comp": "높음",
    "clk": 425.9
   },
   {
+   "kw": "일본온천여행",
+   "vol": 32000,
+   "pc": 7200,
+   "mo": 24800,
+   "comp": "중간",
+   "clk": 1067.3
+  },
+  {
    "kw": "조선호텔아리아",
-   "vol": 30920,
-   "pc": 4620,
-   "mo": 26300,
+   "vol": 30630,
+   "pc": 4530,
+   "mo": 26100,
    "comp": "중간",
    "clk": 14.9
   },
   {
-   "kw": "제주호텔",
-   "vol": 30520,
-   "pc": 6720,
-   "mo": 23800,
-   "comp": "높음",
-   "clk": 491.0
-  },
-  {
    "kw": "덕구온천호텔",
-   "vol": 30280,
-   "pc": 4480,
-   "mo": 25800,
+   "vol": 30460,
+   "pc": 4460,
+   "mo": 26000,
    "comp": "높음",
    "clk": 922.6
   },
   {
-   "kw": "유후인료칸",
-   "vol": 29650,
-   "pc": 6850,
-   "mo": 22800,
+   "kw": "제주호텔",
+   "vol": 30410,
+   "pc": 6710,
+   "mo": 23700,
    "comp": "높음",
-   "clk": 571.9
+   "clk": 491.0
   },
   {
    "kw": "키즈펜션",
-   "vol": 29260,
-   "pc": 4060,
-   "mo": 25200,
+   "vol": 29590,
+   "pc": 4090,
+   "mo": 25500,
    "comp": "높음",
    "clk": 858.2
   },
   {
+   "kw": "유후인료칸",
+   "vol": 29380,
+   "pc": 6780,
+   "mo": 22600,
+   "comp": "높음",
+   "clk": 571.9
+  },
+  {
    "kw": "덕산리솜리조트",
-   "vol": 28970,
-   "pc": 3670,
+   "vol": 28950,
+   "pc": 3650,
    "mo": 25300,
    "comp": "높음",
    "clk": 192.9
   },
   {
    "kw": "라마다호텔",
-   "vol": 28880,
-   "pc": 3780,
-   "mo": 25100,
+   "vol": 28930,
+   "pc": 3730,
+   "mo": 25200,
    "comp": "높음",
    "clk": 281.9
   },
   {
    "kw": "키즈풀빌라",
-   "vol": 28450,
-   "pc": 3750,
-   "mo": 24700,
+   "vol": 28660,
+   "pc": 3760,
+   "mo": 24900,
    "comp": "높음",
    "clk": 972.3
   },
   {
+   "kw": "풀빌라",
+   "vol": 28010,
+   "pc": 4110,
+   "mo": 23900,
+   "comp": "높음",
+   "clk": 655.8
+  },
+  {
    "kw": "제주숙소",
-   "vol": 27920,
-   "pc": 7520,
-   "mo": 20400,
+   "vol": 27880,
+   "pc": 7380,
+   "mo": 20500,
    "comp": "높음",
    "clk": 735.7
   },
   {
    "kw": "속초롯데리조트",
-   "vol": 27850,
-   "pc": 4850,
-   "mo": 23000,
+   "vol": 27660,
+   "pc": 4760,
+   "mo": 22900,
    "comp": "높음",
    "clk": 108.4
   },
   {
-   "kw": "풀빌라",
-   "vol": 27810,
-   "pc": 4110,
-   "mo": 23700,
-   "comp": "높음",
-   "clk": 655.8
-  },
-  {
    "kw": "대구인터불고호텔",
-   "vol": 27400,
-   "pc": 3800,
+   "vol": 27340,
+   "pc": 3740,
    "mo": 23600,
    "comp": "높음",
    "clk": 82.6
   },
   {
-   "kw": "서울숙소",
-   "vol": 27030,
-   "pc": 5730,
-   "mo": 21300,
-   "comp": "높음",
-   "clk": 666.7
-  },
-  {
    "kw": "가평펜션",
-   "vol": 26850,
-   "pc": 4850,
-   "mo": 22000,
+   "vol": 27010,
+   "pc": 4810,
+   "mo": 22200,
    "comp": "높음",
    "clk": 549.8
   },
   {
    "kw": "경주펜션",
-   "vol": 26790,
-   "pc": 5590,
-   "mo": 21200,
+   "vol": 26910,
+   "pc": 5610,
+   "mo": 21300,
    "comp": "높음",
    "clk": 333.0
   },
   {
+   "kw": "서울숙소",
+   "vol": 26890,
+   "pc": 5690,
+   "mo": 21200,
+   "comp": "높음",
+   "clk": 666.7
+  },
+  {
+   "kw": "메이필드호텔서울",
+   "vol": 26370,
+   "pc": 4170,
+   "mo": 22200,
+   "comp": "높음",
+   "clk": 66.2
+  },
+  {
    "kw": "국내료칸숙소",
-   "vol": 26220,
-   "pc": 4920,
+   "vol": 26070,
+   "pc": 4770,
    "mo": 21300,
    "comp": "높음",
    "clk": 503.4
   },
   {
-   "kw": "메이필드호텔서울",
-   "vol": 25960,
-   "pc": 4160,
-   "mo": 21800,
-   "comp": "높음",
-   "clk": 66.2
-  },
-  {
    "kw": "여수호텔",
-   "vol": 25910,
-   "pc": 5110,
-   "mo": 20800,
+   "vol": 26040,
+   "pc": 5140,
+   "mo": 20900,
    "comp": "높음",
    "clk": 500.9
   },
   {
-   "kw": "대전호텔",
-   "vol": 25490,
-   "pc": 5090,
-   "mo": 20400,
-   "comp": "높음",
-   "clk": 370.8
-  },
-  {
    "kw": "글램핑장",
-   "vol": 25430,
-   "pc": 3330,
-   "mo": 22100,
+   "vol": 25580,
+   "pc": 3280,
+   "mo": 22300,
    "comp": "높음",
    "clk": 414.0
   },
   {
+   "kw": "대전호텔",
+   "vol": 25320,
+   "pc": 5020,
+   "mo": 20300,
+   "comp": "높음",
+   "clk": 370.8
+  },
+  {
    "kw": "네이버숙소예약",
-   "vol": 24490,
-   "pc": 5490,
+   "vol": 24470,
+   "pc": 5470,
    "mo": 19000,
    "comp": "중간",
    "clk": 707.2
   },
   {
-   "kw": "화성롤링힐스호텔",
-   "vol": 24260,
-   "pc": 4160,
-   "mo": 20100,
+   "kw": "숙소",
+   "vol": 24430,
+   "pc": 6030,
+   "mo": 18400,
    "comp": "높음",
-   "clk": 59.5
+   "clk": 588.7
   },
   {
    "kw": "해운대호텔",
-   "vol": 24230,
-   "pc": 4430,
+   "vol": 24170,
+   "pc": 4370,
    "mo": 19800,
    "comp": "높음",
    "clk": 399.4
   },
   {
-   "kw": "숙소",
-   "vol": 24190,
-   "pc": 5990,
-   "mo": 18200,
+   "kw": "화성롤링힐스호텔",
+   "vol": 24120,
+   "pc": 4120,
+   "mo": 20000,
    "comp": "높음",
-   "clk": 588.7
-  },
-  {
-   "kw": "경주힐튼호텔",
-   "vol": 24030,
-   "pc": 3430,
-   "mo": 20600,
-   "comp": "중간",
-   "clk": 128.6
+   "clk": 59.5
   },
   {
    "kw": "제주도펜션",
-   "vol": 23860,
-   "pc": 5460,
-   "mo": 18400,
+   "vol": 23950,
+   "pc": 5450,
+   "mo": 18500,
    "comp": "높음",
    "clk": 581.9
   },
   {
+   "kw": "경주힐튼호텔",
+   "vol": 23880,
+   "pc": 3380,
+   "mo": 20500,
+   "comp": "중간",
+   "clk": 128.6
+  },
+  {
    "kw": "강화도펜션",
-   "vol": 23140,
+   "vol": 23240,
    "pc": 4440,
-   "mo": 18700,
+   "mo": 18800,
    "comp": "높음",
    "clk": 700.2
   },
   {
    "kw": "캠핑",
-   "vol": 22960,
-   "pc": 4160,
+   "vol": 22940,
+   "pc": 4140,
    "mo": 18800,
    "comp": "중간",
    "clk": 137.2
   },
   {
-   "kw": "제주롯데호텔",
-   "vol": 22600,
-   "pc": 4200,
-   "mo": 18400,
-   "comp": "높음",
-   "clk": 112.7
-  },
-  {
    "kw": "경주풀빌라",
-   "vol": 22310,
-   "pc": 3210,
-   "mo": 19100,
+   "vol": 22460,
+   "pc": 3160,
+   "mo": 19300,
    "comp": "높음",
    "clk": 522.9
   },
   {
+   "kw": "제주롯데호텔",
+   "vol": 22350,
+   "pc": 4150,
+   "mo": 18200,
+   "comp": "높음",
+   "clk": 112.7
+  },
+  {
    "kw": "전주숙소",
-   "vol": 21550,
-   "pc": 3850,
+   "vol": 21540,
+   "pc": 3840,
    "mo": 17700,
    "comp": "높음",
    "clk": 516.8
   },
   {
+   "kw": "영종도호텔",
+   "vol": 21240,
+   "pc": 4140,
+   "mo": 17100,
+   "comp": "높음",
+   "clk": 250.0
+  },
+  {
    "kw": "대구호텔",
-   "vol": 21090,
-   "pc": 4690,
+   "vol": 21050,
+   "pc": 4650,
    "mo": 16400,
    "comp": "높음",
    "clk": 204.1
   },
   {
-   "kw": "영종도호텔",
-   "vol": 21020,
-   "pc": 4120,
-   "mo": 16900,
-   "comp": "높음",
-   "clk": 250.0
-  },
-  {
    "kw": "후쿠오카온천",
-   "vol": 20900,
-   "pc": 5000,
-   "mo": 15900,
+   "vol": 20720,
+   "pc": 4920,
+   "mo": 15800,
    "comp": "중간",
    "clk": 113.9
   },
   {
    "kw": "켄싱턴호텔",
-   "vol": 20680,
-   "pc": 3380,
+   "vol": 20650,
+   "pc": 3350,
    "mo": 17300,
    "comp": "높음",
    "clk": 107.6
   },
   {
    "kw": "캠핑용품",
-   "vol": 20200,
-   "pc": 6300,
+   "vol": 20070,
+   "pc": 6170,
    "mo": 13900,
    "comp": "중간",
    "clk": 469.3
   },
   {
    "kw": "메리어트호텔",
-   "vol": 19920,
-   "pc": 4220,
-   "mo": 15700,
+   "vol": 19990,
+   "pc": 4190,
+   "mo": 15800,
    "comp": "높음",
    "clk": 82.8
   },
   {
    "kw": "STX문경리조트",
-   "vol": 19060,
-   "pc": 2360,
-   "mo": 16700,
+   "vol": 19180,
+   "pc": 2380,
+   "mo": 16800,
    "comp": "높음",
    "clk": 86.5
   },
   {
    "kw": "포항숙소",
-   "vol": 18900,
-   "pc": 3500,
-   "mo": 15400,
+   "vol": 19120,
+   "pc": 3520,
+   "mo": 15600,
    "comp": "높음",
    "clk": 431.8
   },
   {
    "kw": "광안리숙소",
-   "vol": 18820,
-   "pc": 3220,
-   "mo": 15600,
+   "vol": 18670,
+   "pc": 3170,
+   "mo": 15500,
    "comp": "높음",
    "clk": 525.4
   },
   {
    "kw": "인천호텔",
-   "vol": 18510,
-   "pc": 3510,
-   "mo": 15000,
+   "vol": 18600,
+   "pc": 3500,
+   "mo": 15100,
    "comp": "높음",
    "clk": 109.9
   },
   {
-   "kw": "포항펜션",
-   "vol": 18190,
-   "pc": 3290,
-   "mo": 14900,
-   "comp": "높음",
-   "clk": 548.0
-  },
-  {
    "kw": "태안펜션",
-   "vol": 17990,
-   "pc": 2990,
-   "mo": 15000,
+   "vol": 18270,
+   "pc": 2970,
+   "mo": 15300,
    "comp": "높음",
    "clk": 426.1
   },
   {
-   "kw": "수안보수호텔",
-   "vol": 17910,
-   "pc": 2910,
+   "kw": "포항펜션",
+   "vol": 18260,
+   "pc": 3260,
    "mo": 15000,
+   "comp": "높음",
+   "clk": 548.0
+  },
+  {
+   "kw": "수안보수호텔",
+   "vol": 17690,
+   "pc": 2890,
+   "mo": 14800,
    "comp": "높음",
    "clk": 148.5
   },
   {
    "kw": "더앤리조트양양",
-   "vol": 17620,
-   "pc": 2320,
+   "vol": 17610,
+   "pc": 2310,
    "mo": 15300,
    "comp": "높음",
    "clk": 108.5
@@ -3907,16 +3907,16 @@
   },
   {
    "kw": "경주키즈풀빌라",
-   "vol": 17380,
-   "pc": 1680,
-   "mo": 15700,
+   "vol": 17490,
+   "pc": 1690,
+   "mo": 15800,
    "comp": "높음",
    "clk": 852.0
   },
   {
    "kw": "서울호텔뷔페",
-   "vol": 17010,
-   "pc": 3510,
+   "vol": 16930,
+   "pc": 3430,
    "mo": 13500,
    "comp": "높음",
    "clk": 91.7
