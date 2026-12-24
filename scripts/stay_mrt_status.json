@@ -1,5 +1,9 @@
 {
+<<<<<<< Updated upstream
  "at": "2026-12-24 17:13",
+=======
+ "at": "2026-12-24 17:44",
+>>>>>>> Stashed changes
  "checkIn": "2027-01-02",
  "stays": {
   "boeun-school-glamping": {
@@ -1461,6 +1465,40 @@
     }
    ],
    "hit": "포항 모딜레풀빌라",
+   "hitKeys": [
+    "deepLink",
+    "imageUrl",
+    "itemId",
+    "itemName",
+    "originalPrice",
+    "productUrl",
+    "reviewCount",
+    "reviewScore",
+    "salePrice",
+    "starRating"
+   ]
+  },
+  "pyeongtaek-aneuk-ryokan": {
+   "name": "아늑 료칸 호텔 송탄점",
+   "city": "평택",
+   "auto": [],
+   "pages": 0,
+   "tried": [
+    {
+     "kw": "평택",
+     "region": "평택",
+     "type": "CITY",
+     "pages": 1,
+     "n": 50,
+     "keys": [
+      "totalCount",
+      "page",
+      "size"
+     ],
+     "total": 169
+    }
+   ],
+   "hit": "아늑 료칸 호텔 송탄점",
    "hitKeys": [
     "deepLink",
     "imageUrl",
