@@ -1356,7 +1356,9 @@
     [bmCp("BEST", "#ff7a2f", 13), "인기상품", "/product/list.html?cate_no=55", "#fff1e6"]
   ];
   /* 2026-12-21 시온님 "롤링배너 중 바로배송 상품 모아보기 빼줘" → B3 뺌 */
-  var BM_BAN = [["6", "/product/list.html?cate_no=75"], ["1", "/product/list.html?cate_no=55"], ["2", "/product/list.html?cate_no=75"], ["4", "/product/list.html?cate_no=52"], ["5", "/product/list.html?cate_no=47"]];
+  /* 연말 SALE(B6)은 12/31까지(2026-12-24 시온님 "연말세일은 12/31일에 내릴게") */
+  var BM_BAN = (new Date(Date.now() + 9 * 3600e3).toISOString().slice(0, 10) <= "2026-12-31" ? [["6", "/product/list.html?cate_no=75"]] : []).concat([
+    ["1", "/product/list.html?cate_no=55"], ["2", "/product/list.html?cate_no=75"], ["4", "/product/list.html?cate_no=52"], ["5", "/product/list.html?cate_no=47"]]);
   // 2026-11-22 크리스마스 배너(scripts/kids_cards.py XMAS_BAN)는 11/27까지 — 링크도 같은 날짜로
   (function(){ var t = new Date(Date.now() + 9 * 3600e3).toISOString().slice(0, 10);
     if (t <= "2026-11-27") BM_BAN = [["1", "/product/search.html?keyword=" + encodeURIComponent("크리스마스")], ["2", "/product/search.html?keyword=" + encodeURIComponent("크리스마스")], ["3", "/product/list.html?cate_no=66"], ["4", "/product/list.html?cate_no=55"]]; })();
