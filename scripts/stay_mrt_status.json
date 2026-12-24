@@ -1,5 +1,5 @@
 {
- "at": "2026-12-23 17:23",
+ "at": "2026-12-24 10:59",
  "checkIn": "2027-01-02",
  "stays": {
   "boeun-school-glamping": {
@@ -47,13 +47,13 @@
      "region": "보령",
      "type": "CITY",
      "pages": 11,
-     "n": 430,
+     "n": 429,
      "keys": [
       "totalCount",
       "page",
       "size"
      ],
-     "total": 454
+     "total": 453
     },
     {
      "kw": "충남",
@@ -73,13 +73,13 @@
      "region": "태안",
      "type": "CITY",
      "pages": 27,
-     "n": 1243,
+     "n": 1244,
      "keys": [
       "totalCount",
       "page",
       "size"
      ],
-     "total": 1282
+     "total": 1283
     }
    ]
   },
@@ -100,7 +100,7 @@
       "page",
       "size"
      ],
-     "total": 250
+     "total": 251
     }
    ],
    "hit": "부안 오션빌리지104풀빌라 펜션",
@@ -202,7 +202,7 @@
       "page",
       "size"
      ],
-     "total": 191
+     "total": 192
     }
    ],
    "hit": "청도 477풀빌라",
@@ -317,7 +317,7 @@
       "page",
       "size"
      ],
-     "total": 679
+     "total": 683
     }
    ],
    "hit": "춘천 스테이 마이캐빈 펜션",
@@ -453,7 +453,7 @@
       "page",
       "size"
      ],
-     "total": 1329
+     "total": 1330
     }
    ],
    "hit": "강릉 디오네스파펜션",
@@ -487,7 +487,7 @@
       "page",
       "size"
      ],
-     "total": 1389
+     "total": 1391
     }
    ],
    "hit": "강릉 다케노모리글램핑&료칸",
@@ -521,7 +521,7 @@
       "page",
       "size"
      ],
-     "total": 1690
+     "total": 1693
     }
    ],
    "hit": "플로팅웨일 가평풀빌라 스파리조트",
@@ -555,7 +555,7 @@
       "page",
       "size"
      ],
-     "total": 1690
+     "total": 1693
     }
    ],
    "hit": "가평 글램하바나",
@@ -589,7 +589,7 @@
       "page",
       "size"
      ],
-     "total": 1690
+     "total": 1693
     }
    ],
    "hit": "가평 하녹타케",
@@ -629,14 +629,14 @@
      "kw": "가평",
      "region": "가평",
      "type": "CITY",
-     "pages": 6,
-     "n": 300,
+     "pages": 5,
+     "n": 250,
      "keys": [
       "totalCount",
       "page",
       "size"
      ],
-     "total": 1690
+     "total": 1693
     }
    ],
    "hit": "가평 슈가풀빌라&스파글램핑",
@@ -772,7 +772,7 @@
       "page",
       "size"
      ],
-     "total": 375
+     "total": 376
     }
    ],
    "hit": "고성 072스테이",
@@ -800,39 +800,39 @@
      "region": "고성",
      "type": "CITY",
      "pages": 9,
-     "n": 366,
+     "n": 367,
      "keys": [
       "totalCount",
       "page",
       "size"
      ],
-     "total": 375
+     "total": 376
     },
     {
      "kw": "고성",
      "region": "고성",
      "type": "CITY",
-     "pages": 3,
-     "n": 97,
+     "pages": 4,
+     "n": 98,
      "keys": [
       "totalCount",
       "page",
       "size"
      ],
-     "total": 100
+     "total": 101
     },
     {
      "kw": "강원",
      "region": "강릉",
      "type": "CITY",
      "pages": 28,
-     "n": 1307,
+     "n": 1308,
      "keys": [
       "totalCount",
       "page",
       "size"
      ],
-     "total": 1329
+     "total": 1330
     },
     {
      "kw": "강원",
@@ -900,7 +900,7 @@
       "page",
       "size"
      ],
-     "total": 1687
+     "total": 1688
     }
    ],
    "hit": "경주 데메테르풀빌라",
@@ -927,43 +927,29 @@
      "kw": "경주",
      "region": "경주",
      "type": "CITY",
-     "pages": 35,
-     "n": 1661,
+     "pages": 34,
+     "n": 1662,
      "keys": [
       "totalCount",
       "page",
       "size"
      ],
-     "total": 1687
-    },
-    {
-     "kw": "경북",
-     "region": "경주",
-     "type": "CITY",
-     "pages": 35,
-     "n": 1661,
-     "keys": [
-      "totalCount",
-      "page",
-      "size"
-     ],
-     "total": 1687
-    },
-    {
-     "kw": "경북",
-     "region": "포항",
-     "type": "CITY",
-     "pages": 18,
-     "n": 822,
-     "keys": [
-      "totalCount",
-      "page",
-      "size"
-     ],
-     "total": 844
+     "total": 1688
     }
    ],
-   "kept": true
+   "hit": "경주 지은정 스테이",
+   "hitKeys": [
+    "deepLink",
+    "imageUrl",
+    "itemId",
+    "itemName",
+    "originalPrice",
+    "productUrl",
+    "reviewCount",
+    "reviewScore",
+    "salePrice",
+    "starRating"
+   ]
   },
   "gyeongju-neulhaerang": {
    "name": "늘해랑",
@@ -982,7 +968,7 @@
       "page",
       "size"
      ],
-     "total": 1687
+     "total": 1688
     }
    ],
    "hit": "경주 늘해랑 풀빌라",
@@ -1016,7 +1002,7 @@
       "page",
       "size"
      ],
-     "total": 1687
+     "total": 1688
     }
    ],
    "hit": "경주 포에티스풀빌라",
@@ -1050,7 +1036,7 @@
       "page",
       "size"
      ],
-     "total": 1687
+     "total": 1688
     }
    ],
    "hit": "경주 에스앤비풀빌라",
@@ -1084,7 +1070,7 @@
       "page",
       "size"
      ],
-     "total": 1687
+     "total": 1688
     }
    ],
    "hit": "토모노야 호텔 & 료칸 경주",
@@ -1112,26 +1098,26 @@
      "region": "홍천",
      "type": "CITY",
      "pages": 11,
-     "n": 435,
+     "n": 437,
      "keys": [
       "totalCount",
       "page",
       "size"
      ],
-     "total": 455
+     "total": 457
     },
     {
      "kw": "강원",
      "region": "강릉",
      "type": "CITY",
      "pages": 28,
-     "n": 1307,
+     "n": 1308,
      "keys": [
       "totalCount",
       "page",
       "size"
      ],
-     "total": 1329
+     "total": 1330
     },
     {
      "kw": "강원",
@@ -1199,7 +1185,7 @@
       "page",
       "size"
      ],
-     "total": 685
+     "total": 688
     }
    ],
    "hit": "전주한옥마을호텔",
@@ -1233,7 +1219,7 @@
       "page",
       "size"
      ],
-     "total": 685
+     "total": 688
     }
    ],
    "hit": "전주한옥마을호텔",
@@ -1301,7 +1287,7 @@
       "page",
       "size"
      ],
-     "total": 695
+     "total": 696
     }
    ],
    "hit": "소울메이트 펜션",
@@ -1431,7 +1417,7 @@
      "region": "포항",
      "type": "CITY",
      "pages": 2,
-     "n": 97,
+     "n": 98,
      "keys": [
       "totalCount",
       "page",
@@ -1573,7 +1559,7 @@
       "page",
       "size"
      ],
-     "total": 1392
+     "total": 1391
     }
    ],
    "hit": "담앤루리조트",
@@ -1641,7 +1627,7 @@
       "page",
       "size"
      ],
-     "total": 2102
+     "total": 2101
     }
    ],
    "hit": "대부도(선재도)선재담글램핑&카라반 리조트",
@@ -1675,7 +1661,7 @@
       "page",
       "size"
      ],
-     "total": 2959
+     "total": 2964
     }
    ],
    "hit": "케이브 료칸 호텔 by 아늑 성신여대점",
@@ -1702,14 +1688,14 @@
      "kw": "서울",
      "region": "서울",
      "type": "CITY",
-     "pages": 11,
-     "n": 550,
+     "pages": 10,
+     "n": 500,
      "keys": [
       "totalCount",
       "page",
       "size"
      ],
-     "total": 2959
+     "total": 2964
     }
    ],
    "hit": "프레이저 플레이스 센트럴 서울",
@@ -1743,7 +1729,7 @@
       "page",
       "size"
      ],
-     "total": 1282
+     "total": 1283
     }
    ],
    "hit": "호텔 캐시미르",
@@ -1817,27 +1803,27 @@
      "kw": "전북",
      "region": "전주",
      "type": "CITY",
-     "pages": 15,
-     "n": 678,
+     "pages": 9,
+     "n": 396,
      "keys": [
       "totalCount",
       "page",
       "size"
      ],
-     "total": 685
+     "total": 688
     },
     {
      "kw": "전북",
      "region": "군산",
      "type": "CITY",
      "pages": 6,
-     "n": 226,
+     "n": 228,
      "keys": [
       "totalCount",
       "page",
       "size"
      ],
-     "total": 228
+     "total": 230
     }
    ]
   },
@@ -1851,8 +1837,8 @@
      "kw": "영덕",
      "region": "영덕",
      "type": "CITY",
-     "pages": 5,
-     "n": 242,
+     "pages": 4,
+     "n": 194,
      "keys": [
       "totalCount",
       "page",
