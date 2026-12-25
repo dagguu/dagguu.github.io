@@ -1,0 +1,108 @@
+[
+ {
+  "n": 1,
+  "src": "https://image.coupangcdn.com/image/travelConnect/hotel/A00935655/e0b9aeef-241d-4c41-bcf9-8a7f50676ffa.jpg",
+  "time": "day",
+  "move": "reveal",
+  "img": "Keep the place exactly as it is (same buildings, same walls, same windows, same pools, same furniture, same layout); do not add new buildings, signs, text or logos. Photorealistic. Keep the original photo area unchanged, only extend naturally above and below to fill a vertical 9:16 frame. No people anywhere. The sea is deep blue and not frozen; snow only on rocks, roofs edges and ground, never on the water. Wide aerial establishing view from high above of a cluster of white cubic modern villas with private turquoise pools on a rocky coastline, deep blue sea with white waves all around, the villas centered in the lower-middle third, lots of sea and coast around them, sharp, high detail. One single continuous vertical 9:16 photo, not a collage, no split frames, no second picture above or below.",
+  "prompt": "The view rises very slowly and backward, revealing the whole cluster of white villas on the rocky coast and the wide blue sea.",
+  "look": "day"
+ },
+ {
+  "n": 2,
+  "src": "https://image.coupangcdn.com/image/travelConnect/hotel/A00935655/46e6f8ee-d21f-4eb9-a9b4-40d8da2b1bae.jpg",
+  "time": "day",
+  "img": "Keep the place exactly as it is (same buildings, same walls, same windows, same pools, same furniture, same layout); do not add new buildings, signs, text or logos. Photorealistic. Keep the original photo area unchanged, only extend naturally above and below to fill a vertical 9:16 frame. No people anywhere. The sea is deep blue and not frozen; snow only on rocks, roofs edges and ground, never on the water. White cubic villa buildings with small square windows and open terraces, a wide paved white courtyard between them, the deep blue sea and rocks visible between the buildings, clear blue sky. Below the original area continue only the same flat white paved ground; there is no pool and no water below. One single continuous vertical 9:16 photo, not a collage, no split frames, no second picture above or below.",
+  "prompt": "Very slow walk forward through the white courtyard toward the sea between the buildings.",
+  "look": "day"
+ },
+ {
+  "n": 3,
+  "src": "https://image.coupangcdn.com/image/travelConnect/hotel/A00935655/3f6b7d38-8fd9-4708-be56-0b0148907a8a.jpg",
+  "time": "day",
+  "img": "Keep the place exactly as it is (same buildings, same walls, same windows, same pools, same furniture, same layout); do not add new buildings, signs, text or logos. Photorealistic. Keep the original photo area unchanged, only extend naturally above and below to fill a vertical 9:16 frame. No people anywhere. The sea is deep blue and not frozen; snow only on rocks, roofs edges and ground, never on the water. A private infinity pool with clear turquoise water on a white terrace whose edge seems to meet the sea, white walls on the left, dark rocks and the deep blue sea beyond, clear blue sky, gentle steam over the warm water. One single continuous vertical 9:16 photo, not a collage, no split frames, no second picture above or below.",
+  "prompt": "Very slow push forward toward the edge of the infinity pool and the sea, a little steam rising gently from the water.",
+  "look": "day"
+ },
+ {
+  "n": 4,
+  "src": "https://image.coupangcdn.com/image/travelConnect/hotel/A00935655/3493a352-8342-4d0a-a545-b37d70a4cf70.jpg",
+  "time": "day",
+  "move": "dolly",
+  "img": "Keep the place exactly as it is (same buildings, same walls, same windows, same pools, same furniture, same layout); do not add new buildings, signs, text or logos. Photorealistic. Keep the original photo area unchanged, only extend naturally above and below to fill a vertical 9:16 frame. No people anywhere. This is an indoor room with a solid ceiling: extend only the same ceiling above and the same floor below; absolutely no sky and no new windows. Outside the windows only the sea and sky. Keep all furniture exactly as in the photo. A bright white living room with a long white sofa with orange and teal cushions, a glass coffee table, floor-to-ceiling glass windows on two sides with the private pool and the deep blue sea right outside, soft daylight. One single continuous vertical 9:16 photo, not a collage, no split frames, no second picture above or below.",
+  "prompt": "Very slow walk forward past the sofa toward the big glass windows and the sea outside.",
+  "look": "day"
+ },
+ {
+  "n": 5,
+  "src": "https://image.coupangcdn.com/image/travelConnect/hotel/A00935655/f16022b8-e445-4891-b87c-d5bd26c00d19.jpg",
+  "time": "day",
+  "img": "Keep the place exactly as it is (same buildings, same walls, same windows, same pools, same furniture, same layout); do not add new buildings, signs, text or logos. Photorealistic. Keep the original photo area unchanged, only extend naturally above and below to fill a vertical 9:16 frame. No people anywhere. This is an indoor room with a solid ceiling: extend only the same ceiling above and the same floor below; absolutely no sky and no new windows. Outside the windows only the sea and sky. Keep all furniture exactly as in the photo. A white dining area with a dark wooden dining table and black chairs, a dark kitchen counter on the left, a framed picture on the white wall, and large glass doors opening onto the private pool terrace with the sea beyond, soft daylight. One single continuous vertical 9:16 photo, not a collage, no split frames, no second picture above or below.",
+  "prompt": "Very slow walk forward toward the dining table and the glass doors with the pool and sea outside.",
+  "prop": {
+   "id": "i20261222-p35",
+   "img": "https://cdn.cdnreviewplace.co.kr/data/file/product/2026/12/22/thumb-328407_885aabf1efe34939651c1d65c723c61d310852dc_420x420.jpg",
+   "what": "two clear plastic water bottles with no label and white caps",
+   "where": "standing together on the dark wooden dining table"
+  },
+  "look": "day"
+ },
+ {
+  "n": 6,
+  "src": "https://image.coupangcdn.com/image/travelConnect/hotel/A00935655/a952c671-da68-443c-b0de-93880fe19f0b.jpg",
+  "time": "day",
+  "img": "Keep the place exactly as it is (same buildings, same walls, same windows, same pools, same furniture, same layout); do not add new buildings, signs, text or logos. Photorealistic. Keep the original photo area unchanged, only extend naturally above and below to fill a vertical 9:16 frame. No people anywhere. This is an indoor room with a solid ceiling: extend only the same ceiling above and the same floor below; absolutely no sky and no new windows. Outside the windows only the sea and sky. Keep all furniture exactly as in the photo. A white bedroom with a white bed and fluffy white pillows in the foreground, a big corner window looking straight at the deep blue sea and rocks, soft bright daylight. One single continuous vertical 9:16 photo, not a collage, no split frames, no second picture above or below.",
+  "prompt": "Very slow, very small push forward from the bed toward the sea window; the room and the view stay exactly the same.",
+  "look": "day"
+ },
+ {
+  "n": 7,
+  "src": "https://image.coupangcdn.com/image/travelConnect/hotel/A00935655/4e84cf91-5dfc-41e6-8f21-64c2cf631ee7.jpg",
+  "time": "day",
+  "people": true,
+  "img": "Keep the place exactly as it is (same buildings, same walls, same windows, same pools, same furniture, same layout); do not add new buildings, signs, text or logos. Photorealistic. Keep the original photo area unchanged, only extend naturally above and below to fill a vertical 9:16 frame. The sea is deep blue and not frozen; snow only on rocks, roofs edges and ground, never on the water. A private infinity pool terrace with clear turquoise water, a white woven sun lounger beside it, a glass wall on the left, low green-grey coastal shrubs with a little snow and the deep blue sea beyond, clear blue sky, gentle steam over the warm water. A young Korean woman stands far away at the far end of the pool deck near the sea, small in the frame, seen from behind, looking at the sea. One single continuous vertical 9:16 photo, not a collage, no split frames, no second picture above or below.",
+  "prompt": "Very slow walk forward along the pool toward the sea; the woman stands completely still.",
+  "look": "day"
+ },
+ {
+  "n": 8,
+  "src": "https://image.coupangcdn.com/image/travelConnect/hotel/A00935655/5cb637cc-0312-497b-a827-ef01ee9f48de.jpg",
+  "time": "day",
+  "img": "Keep the place exactly as it is (same buildings, same walls, same windows, same pools, same furniture, same layout); do not add new buildings, signs, text or logos. Photorealistic. Keep the original photo area unchanged, only extend naturally above and below to fill a vertical 9:16 frame. No people anywhere. The sea is deep blue and not frozen; snow only on rocks, roofs edges and ground, never on the water. Low view across the bright turquoise water of an infinity pool whose edge blends into the deep blue sea, white walls and steps on the left, coastal shrubs with a little snow along the edge, clear blue sky, gentle steam over the water. One single continuous vertical 9:16 photo, not a collage, no split frames, no second picture above or below.",
+  "prompt": "Very slow push forward over the pool water toward the sea, soft ripples and a little steam.",
+  "look": "day"
+ },
+ {
+  "n": 9,
+  "src": "https://image.coupangcdn.com/image/travelConnect/hotel/A00935655/b506e04f-2f74-4e53-aee1-c3aa04a6020d.jpg",
+  "time": "sunset",
+  "people": true,
+  "img": "Keep the place exactly as it is (same buildings, same walls, same windows, same pools, same furniture, same layout); do not add new buildings, signs, text or logos. Photorealistic. Keep the original photo area unchanged, only extend naturally above and below to fill a vertical 9:16 frame. The sea is deep blue and not frozen; snow only on rocks, roofs edges and ground, never on the water. A rooftop pool glowing turquoise under an open white concrete frame, a glass railing, the calm sea and a pink and purple evening sky beyond, gentle steam over the warm water. A young Korean woman stands far away on the pool deck by the glass railing, small in the frame, seen from behind, looking at the evening sea. One single continuous vertical 9:16 photo, not a collage, no split frames, no second picture above or below.",
+  "prompt": "Very slow walk forward toward the glowing rooftop pool and the evening sea; the woman stands completely still.",
+  "look": "day"
+ },
+ {
+  "n": 10,
+  "src": "https://image.coupangcdn.com/image/travelConnect/hotel/A00935655/43b03a1d-e85f-455e-b693-01d3f4d62d73.jpg",
+  "time": "sunset",
+  "img": "Keep the place exactly as it is (same buildings, same walls, same windows, same pools, same furniture, same layout); do not add new buildings, signs, text or logos. Photorealistic. Keep the original photo area unchanged, only extend naturally above and below to fill a vertical 9:16 frame. No people anywhere. The sea is deep blue and not frozen; snow only on rocks, roofs edges and ground, never on the water. A hillside of white cubic villas stacked like a village at dusk, warm yellow lights glowing from many windows, the calm sea behind, soft pink evening sky, snowy ground in front. Below the original area continue only the same snowy ground; there is no pool and no water below. One single continuous vertical 9:16 photo, not a collage, no split frames, no second picture above or below.",
+  "prompt": "Very slow walk forward toward the white villas glowing at dusk.",
+  "look": "day"
+ },
+ {
+  "n": 11,
+  "src": "https://image.coupangcdn.com/image/travelConnect/hotel/A00935655/cf63eac2-8eb9-4445-b661-ce9e59b364bd.jpg",
+  "time": "night",
+  "img": "Keep the place exactly as it is (same buildings, same walls, same windows, same pools, same furniture, same layout); do not add new buildings, signs, text or logos. Photorealistic. Keep the original photo area unchanged, only extend naturally above and below to fill a vertical 9:16 frame. No people anywhere. The sea is deep blue and not frozen; snow only on rocks, roofs edges and ground, never on the water. Aerial view from above at night of white cubic villas with warm glowing windows and terraces, a large rectangular turquoise pool in the middle and small lit private pools, dark sea and rocks around, snow on the rooftops. One single continuous vertical 9:16 photo, not a collage, no split frames, no second picture above or below.",
+  "prompt": "Very slow descent and push forward over the glowing villas and pools at night.",
+  "look": "day"
+ },
+ {
+  "n": 12,
+  "src": "https://image.coupangcdn.com/image/travelConnect/hotel/A00935655/60607208-1a24-45bd-bb3f-a051d2d3abb3.jpg",
+  "time": "night",
+  "img": "Keep the place exactly as it is (same buildings, same walls, same windows, same pools, same furniture, same layout); do not add new buildings, signs, text or logos. Photorealistic. Keep the original photo area unchanged, only extend naturally above and below to fill a vertical 9:16 frame. No people anywhere. A private pool glowing bright turquoise at blue hour in front of a white modern villa with warm lit windows, a terrace table and chairs and two white sun loungers beside the pool, deep blue night sky, snow on the ground edges, gentle steam over the water. Below the original area continue only the same pool deck. One single continuous vertical 9:16 photo, not a collage, no split frames, no second picture above or below.",
+  "prompt": "Very slow walk forward along the glowing pool toward the lit villa, gentle steam rising, the water rippling softly.",
+  "look": "day"
+ }
+]
