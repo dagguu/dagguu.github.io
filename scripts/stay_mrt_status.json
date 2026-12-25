@@ -1,5 +1,5 @@
 {
- "at": "2026-12-25 10:56",
+ "at": "2026-12-25 17:28",
  "checkIn": "2027-01-02",
  "stays": {
   "boeun-school-glamping": {
@@ -453,7 +453,7 @@
       "page",
       "size"
      ],
-     "total": 752
+     "total": 753
     }
    ],
    "hit": "강화도펜션AND",
@@ -1508,6 +1508,40 @@
     "starRating"
    ]
   },
+  "pohang-starscape-poolvilla": {
+   "name": "포항 스타스케이프 풀빌라",
+   "city": "포항",
+   "auto": [],
+   "pages": 0,
+   "tried": [
+    {
+     "kw": "포항",
+     "region": "포항",
+     "type": "CITY",
+     "pages": 4,
+     "n": 197,
+     "keys": [
+      "totalCount",
+      "page",
+      "size"
+     ],
+     "total": 847
+    }
+   ],
+   "hit": "스타스케이프 풀 빌라",
+   "hitKeys": [
+    "deepLink",
+    "imageUrl",
+    "itemId",
+    "itemName",
+    "originalPrice",
+    "productUrl",
+    "reviewCount",
+    "reviewScore",
+    "salePrice",
+    "starRating"
+   ]
+  },
   "pyeongtaek-aneuk-ryokan": {
    "name": "아늑 료칸 호텔 송탄점",
    "city": "평택",
@@ -1695,7 +1729,7 @@
       "page",
       "size"
      ],
-     "total": 2103
+     "total": 2104
     }
    ],
    "hit": "대부도(선재도)선재담글램핑&카라반 리조트",
@@ -1729,7 +1763,7 @@
       "page",
       "size"
      ],
-     "total": 2967
+     "total": 2968
     }
    ],
    "hit": "케이브 료칸 호텔 by 아늑 성신여대점",
@@ -1763,7 +1797,7 @@
       "page",
       "size"
      ],
-     "total": 2967
+     "total": 2968
     }
    ],
    "hit": "프레이저 플레이스 센트럴 서울",
