@@ -1,4460 +1,1680 @@
 {
- "updated": "2026-12-25 11:13",
+ "updated": "2026-12-25 11:19",
  "hints": [
-  "메디힐",
-  "SKIN1004",
-  "오휘",
-  "캐스키드슨",
-  "홈리아",
-  "코닥",
-  "브리츠",
-  "담터",
-  "광동",
-  "사조대림",
-  "엔케이365",
-  "LKB",
-  "비타민마을",
-  "루니엘",
-  "마이어",
-  "위칙",
-  "비어썸",
-  "멀티락",
-  "로티르",
-  "리브펫",
-  "뉴앤힐",
-  "케어브이",
-  "휴그로",
-  "드아티장",
-  "닥스메디",
-  "오픈랩",
-  "테리크",
-  "에이블루",
-  "힐러랩",
-  "디오딧",
-  "센텔라모어",
-  "르버브",
-  "앙방",
-  "아이앤어스",
-  "정직한실험실",
-  "DHFoods",
-  "모먼튼",
-  "뉴트리킷",
-  "아포테",
-  "에필스킨",
-  "닥터토비아",
-  "올바스",
-  "낫띵베럴",
-  "리앤핏",
-  "요거로",
-  "토빈즈",
-  "글림퍼",
-  "베이비드래곤",
-  "모니즈",
-  "헤인즈",
-  "보야통"
+  "블룸순",
+  "심퍼센트",
+  "루로브",
+  "머그비",
+  "로얄드벨",
+  "스카비올",
+  "보고바이오",
+  "허밍테라피",
+  "베르왈",
+  "멜라비스",
+  "온다다시",
+  "아이아로",
+  "티오브",
+  "모하",
+  "아이스터디",
+  "몬스터겔",
+  "비아임",
+  "미키라",
+  "제로갭",
+  "파카이",
+  "웬즈데이오프",
+  "마스테인",
+  "마르비니",
+  "킹스텐",
+  "포티니",
+  "오클레",
+  "벨리곰",
+  "DH푸드",
+  "래디웰",
+  "비타젠",
+  "비바쿡",
+  "로문드",
+  "필로지",
+  "라코세차",
+  "가꾸기",
+  "마그데이",
+  "레파젠",
+  "무쿠컷",
+  "마스코타",
+  "하누와",
+  "농부와강아지",
+  "챙겨멍냥",
+  "하놀하놀",
+  "닥터퍼피365",
+  "오미프로",
+  "펫루션",
+  "워크온바디오프",
+  "꼼지락",
+  "벨리나",
+  "덴탈싹싹",
+  "휘게",
+  "셀라",
+  "싸이언티픽",
+  "스텔온",
+  "마치홈",
+  "와이플리",
+  "세이프웰",
+  "트라이본",
+  "로에네",
+  "기프트인포",
+  "에이메디코스"
  ],
  "rows": [
   {
-   "kw": "무선청소기",
-   "vol": 127000,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "CJ",
-   "vol": 83900,
+   "kw": "유산균",
+   "vol": 96800,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "청소기",
-   "vol": 81000,
+   "kw": "착한구두",
+   "vol": 78300,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "무선이어폰",
-   "vol": 76900,
+   "kw": "러브패리스",
+   "vol": 48200,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "이어폰",
-   "vol": 60600,
+   "kw": "분홍코끼리",
+   "vol": 38590,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "블루투스이어폰",
-   "vol": 52400,
+   "kw": "프로바이오틱스",
+   "vol": 27590,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "프로바이오틱스유산균",
+   "vol": 23650,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "카무트효소",
-   "vol": 47540,
+   "kw": "인형",
+   "vol": 22720,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "오까네",
-   "vol": 44300,
+   "kw": "구두",
+   "vol": 22160,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "말본",
-   "vol": 38580,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "메디힐",
-   "vol": 37520,
-   "comp": "높음",
-   "hint": true
-  },
-  {
-   "kw": "효소",
-   "vol": 35620,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "코닥",
-   "vol": 31270,
-   "comp": "높음",
-   "hint": true
-  },
-  {
-   "kw": "강아지사료",
-   "vol": 31010,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "라보에이치샴푸",
-   "vol": 28460,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "고피플",
-   "vol": 28340,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "치아씨드",
-   "vol": 25600,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "스킨1004",
-   "vol": 20580,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "아베다",
-   "vol": 17600,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "아윤채샴푸",
-   "vol": 17210,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "바이모노",
-   "vol": 17160,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "QCY이어폰",
-   "vol": 17130,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "말본골프웨어",
-   "vol": 16980,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "룩플",
-   "vol": 16830,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "유선청소기",
-   "vol": 16670,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "위칙",
-   "vol": 16540,
-   "comp": "중간",
-   "hint": true
-  },
-  {
-   "kw": "칠성몰",
-   "vol": 16430,
+   "kw": "타래퀸",
+   "vol": 21580,
    "comp": "낮음",
    "hint": false
   },
   {
-   "kw": "해태",
-   "vol": 15660,
+   "kw": "지젤슈즈",
+   "vol": 18480,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "실크테라피",
-   "vol": 15280,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "아베다샴푸",
-   "vol": 13320,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "율무차",
-   "vol": 12570,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "케라시스샴푸",
-   "vol": 11900,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "바이도",
-   "vol": 11780,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "아모스녹차실감샴푸",
-   "vol": 11660,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "코닥패딩",
-   "vol": 11630,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "오휘",
-   "vol": 11410,
-   "comp": "높음",
-   "hint": true
-  },
-  {
-   "kw": "핫초코",
-   "vol": 11380,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "왁골프웨어",
-   "vol": 11240,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "무선청소기추천",
-   "vol": 10910,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "브리츠무선이어폰",
-   "vol": 10790,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "마일드마켓",
-   "vol": 10720,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "롯데칠성",
-   "vol": 10560,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "려샴푸",
-   "vol": 10080,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "마먹는법",
-   "vol": 9980,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "쿤달샴푸",
-   "vol": 9750,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "아로마티카샴푸",
-   "vol": 9650,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "코닥필름카메라",
-   "vol": 9530,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "브리츠스피커",
-   "vol": 9000,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "브리츠",
-   "vol": 8940,
-   "comp": "높음",
-   "hint": true
-  },
-  {
-   "kw": "비타민마을",
-   "vol": 8760,
+   "kw": "몬스터겔",
+   "vol": 15880,
    "comp": "중간",
    "hint": true
   },
   {
-   "kw": "라보에이치",
-   "vol": 8610,
+   "kw": "유산균추천",
+   "vol": 14570,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "블라우풍트이어폰",
-   "vol": 8490,
+   "kw": "북극해고등어",
+   "vol": 11970,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "담터율무차",
-   "vol": 8370,
+   "kw": "바닐라슈",
+   "vol": 10170,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "제이린드버그",
-   "vol": 8350,
+   "kw": "여자구두",
+   "vol": 9700,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "마이녹셀샴푸",
-   "vol": 8130,
-   "comp": "중간",
+   "kw": "고향옥얼큰순대국",
+   "vol": 9320,
+   "comp": "낮음",
    "hint": false
   },
   {
-   "kw": "지포어골프웨어",
-   "vol": 8030,
+   "kw": "여성구두",
+   "vol": 9020,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "클립형이어폰",
-   "vol": 7770,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "오휘기초세트",
-   "vol": 7750,
+   "kw": "도시락배달",
+   "vol": 8080,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "율무효능",
-   "vol": 7600,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "아이리버무선이어폰",
-   "vol": 7370,
+   "kw": "그림자극장",
+   "vol": 7060,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "레모네이드",
-   "vol": 7040,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "미떼",
-   "vol": 7020,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "프리바이오틱스",
+   "kw": "본좌김밥",
    "vol": 6890,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "사조대림",
-   "vol": 6820,
-   "comp": "중간",
-   "hint": true
-  },
-  {
-   "kw": "일렉트로룩스무선청소기",
-   "vol": 6710,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "코닥포토프린터",
-   "vol": 6610,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "실크테라피헤어에센스",
-   "vol": 6420,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "담터",
-   "vol": 6340,
-   "comp": "높음",
-   "hint": true
-  },
-  {
-   "kw": "캐스키드슨",
-   "vol": 6300,
-   "comp": "높음",
-   "hint": true
-  },
-  {
-   "kw": "청소기추천",
-   "vol": 6170,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "바이브레이터",
-   "vol": 6140,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "커블체어",
-   "vol": 6060,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "때필링",
-   "vol": 5960,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "코닥카메라",
-   "vol": 5680,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "코닥미니샷3",
-   "vol": 5620,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "원룸청소기",
-   "vol": 5570,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "마샬이어폰",
-   "vol": 5370,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "타란토",
-   "vol": 4620,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "강아지사료등급",
-   "vol": 4480,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "저렴한청소기",
-   "vol": 4470,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "당뇨간식",
-   "vol": 4470,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "홈리아",
-   "vol": 4340,
-   "comp": "중간",
-   "hint": true
-  },
-  {
-   "kw": "가래빼는법",
-   "vol": 4270,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "카페인샴푸",
-   "vol": 4230,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "파탈앤트",
-   "vol": 4170,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "애즈클로",
-   "vol": 4150,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "위타드핫초코",
-   "vol": 4080,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "하이라이트브랜즈",
-   "vol": 4050,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "병목",
-   "vol": 4020,
    "comp": "낮음",
    "hint": false
   },
   {
-   "kw": "효소의기능",
-   "vol": 3880,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "닥터방기원샴푸",
-   "vol": 3880,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "르네휘테르샴푸",
-   "vol": 3770,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "개사료",
-   "vol": 3750,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "가이룩",
-   "vol": 3740,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "담터생강차",
-   "vol": 3600,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "브리츠블루투스스피커",
-   "vol": 3540,
+   "kw": "키크는영양제",
+   "vol": 6860,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "스킨천사",
-   "vol": 3440,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "헤인즈",
-   "vol": 3370,
+   "kw": "꼼지락",
+   "vol": 6620,
    "comp": "중간",
    "hint": true
   },
   {
-   "kw": "오휘쿠션",
-   "vol": 3350,
+   "kw": "에코플로우",
+   "vol": 6560,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "골전도보청기",
-   "vol": 3350,
+   "kw": "UCLA",
+   "vol": 6380,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "브리츠블루투스이어폰",
+   "kw": "하나돈까스",
+   "vol": 6320,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "영칼로리포케",
+   "vol": 6260,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "휘게",
+   "vol": 6220,
+   "comp": "높음",
+   "hint": true
+  },
+  {
+   "kw": "머그비",
+   "vol": 6000,
+   "comp": "낮음",
+   "hint": true
+  },
+  {
+   "kw": "제이슈",
+   "vol": 5950,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "홍익돈가스",
+   "vol": 5790,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "꼼지락탄소매트",
+   "vol": 5720,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "진부엉이꼬마김밥",
+   "vol": 5600,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "어학연수",
+   "vol": 5400,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "루프탑텐트",
+   "vol": 5180,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "아이비리그",
+   "vol": 5060,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "벨리곰",
+   "vol": 4840,
+   "comp": "중간",
+   "hint": true
+  },
+  {
+   "kw": "뉴욕대학교",
+   "vol": 4600,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "피부유산균",
+   "vol": 4240,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "토르박스",
+   "vol": 4100,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "싸움의고수",
+   "vol": 3690,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "천안옛날호두과자",
+   "vol": 3690,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "키성장기영양제",
+   "vol": 3500,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "몬테라",
+   "vol": 3460,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "아이비리그대학",
+   "vol": 3460,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "위글위글우산",
+   "vol": 3420,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "예일대학교",
    "vol": 3210,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "스킨1004선크림",
-   "vol": 3180,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "코닥필름",
-   "vol": 3180,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "로아인",
-   "vol": 3110,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "KODAK",
-   "vol": 3070,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "일회용카메라",
-   "vol": 3070,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "스위스미스",
-   "vol": 3060,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "GINGER",
-   "vol": 3040,
    "comp": "낮음",
    "hint": false
   },
   {
-   "kw": "와이드앵글골프웨어",
-   "vol": 2970,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "이어폰추천",
-   "vol": 2930,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "제이린드버그골프웨어",
-   "vol": 2860,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "브리츠이어폰",
-   "vol": 2810,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "율무차효능",
-   "vol": 2800,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "코닥옷",
-   "vol": 2790,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "강아지눈물사료",
-   "vol": 2720,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "브리츠CD플레이어",
-   "vol": 2620,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "아베다트리트먼트",
-   "vol": 2590,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "코닥미니샷2",
-   "vol": 2530,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "호두아몬드율무차",
-   "vol": 2470,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "삼성블루투스이어폰",
-   "vol": 2430,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "미니스피커",
-   "vol": 2390,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "CARPENTER",
-   "vol": 2380,
+   "kw": "동두천솥뚜껑삼겹살",
+   "vol": 3150,
    "comp": "낮음",
    "hint": false
   },
   {
-   "kw": "멘토리",
+   "kw": "비바슈",
+   "vol": 2960,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "어린이날",
+   "vol": 2740,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "노스웨스턴대학교",
+   "vol": 2660,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "88제육",
+   "vol": 2650,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "백진삼",
+   "vol": 2510,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "스탠포드대학교",
+   "vol": 2420,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "UCLA대학",
+   "vol": 2410,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "UC버클리",
    "vol": 2360,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "인형제작",
+   "vol": 2320,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "피부영양제",
+   "vol": 2320,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "휘게언더웨어",
+   "vol": 2320,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "포레스트유",
+   "vol": 2290,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "국민우유집",
+   "vol": 2220,
    "comp": "낮음",
    "hint": false
   },
   {
-   "kw": "인켈",
-   "vol": 2340,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "사무실청소기",
-   "vol": 2290,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "맨스스토어",
-   "vol": 2290,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "지르코늄",
-   "vol": 2290,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "광동",
-   "vol": 2280,
-   "comp": "높음",
-   "hint": true
-  },
-  {
-   "kw": "어성초샴푸",
-   "vol": 2260,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "사우스케이프골프웨어",
-   "vol": 2240,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "테이스터스초이스",
-   "vol": 2240,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "율무가루",
-   "vol": 2160,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "히스테모샴푸",
-   "vol": 2140,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "루톤",
+   "kw": "소형발전기",
    "vol": 2130,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "마이어",
-   "vol": 2100,
-   "comp": "중간",
-   "hint": true
-  },
-  {
-   "kw": "꿀생강차",
-   "vol": 2080,
-   "comp": "중간",
+   "kw": "피부면역유산균",
+   "vol": 2110,
+   "comp": "높음",
    "hint": false
   },
   {
-   "kw": "아이리버이어폰",
-   "vol": 2080,
-   "comp": "중간",
+   "kw": "벨락",
+   "vol": 2000,
+   "comp": "높음",
    "hint": false
   },
   {
-   "kw": "광동상회",
-   "vol": 2070,
+   "kw": "시카고대학교",
+   "vol": 1960,
    "comp": "낮음",
    "hint": false
   },
   {
-   "kw": "코코아가루",
-   "vol": 2070,
+   "kw": "프린스턴대학교",
+   "vol": 1950,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "부모님생신식당",
+   "vol": 1890,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "루톤샴푸",
-   "vol": 2070,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "아이리버블루투스이어폰",
-   "vol": 2060,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "코닥맨투맨",
-   "vol": 2050,
+   "kw": "네이처하이크에어매트",
+   "vol": 1880,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "반사테이프",
-   "vol": 2050,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "코닥일회용카메라",
-   "vol": 2030,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "미니프린터",
-   "vol": 2010,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "오휘포맨",
-   "vol": 1990,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "BRITZ",
-   "vol": 1940,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "지포어모자",
-   "vol": 1940,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "코닥미니샷",
-   "vol": 1920,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "가성비청소기",
+   "kw": "셀라",
    "vol": 1850,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "코닥어페럴",
-   "vol": 1820,
    "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "말본골프모자",
-   "vol": 1810,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "키위청",
-   "vol": 1780,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "루니엘",
-   "vol": 1770,
-   "comp": "낮음",
    "hint": true
   },
   {
-   "kw": "제이린드버그골프백",
-   "vol": 1760,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "코닥후리스",
+   "kw": "인형주문제작",
    "vol": 1730,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "웰케어유산균",
-   "vol": 1710,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "코닥미니2",
-   "vol": 1690,
+   "kw": "키성장영양제",
+   "vol": 1720,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "아이리버골전도이어폰",
-   "vol": 1620,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "가수분해사료",
-   "vol": 1620,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "게리오",
-   "vol": 1610,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "오휘선크림",
-   "vol": 1600,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "시세이도프로페셔널",
-   "vol": 1570,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "담터호두아몬드율무차",
-   "vol": 1560,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "오휘에이지리커버리",
-   "vol": 1530,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "코닥가방",
-   "vol": 1530,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "MALBON",
-   "vol": 1500,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "캔스톤",
-   "vol": 1490,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "강아지가수분해사료",
-   "vol": 1490,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "레날어드밴스드캣",
-   "vol": 1480,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "에어필터",
-   "vol": 1450,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "저당시리얼",
-   "vol": 1430,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "네임프린터",
-   "vol": 1420,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "개복숭아효소효능",
-   "vol": 1410,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "낫띵베럴",
-   "vol": 1410,
-   "comp": "높음",
-   "hint": true
-  },
-  {
-   "kw": "가벼운무선청소기",
-   "vol": 1380,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "코닥미니카메라",
-   "vol": 1380,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "SKIN1004",
-   "vol": 1360,
-   "comp": "높음",
-   "hint": true
-  },
-  {
-   "kw": "BRITZ스피커",
-   "vol": 1360,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "코닥패딩조끼",
-   "vol": 1360,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "브리츠헤드폰",
-   "vol": 1350,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "스텔라이트",
-   "vol": 1340,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "매실차",
-   "vol": 1320,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "오휘더퍼스트제너츄어",
-   "vol": 1300,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "려루트젠",
-   "vol": 1300,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "엘지화장품",
-   "vol": 1290,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "KODAKAPPAREL",
-   "vol": 1290,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "안동참마가루",
-   "vol": 1280,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "미감수클렌징폼",
-   "vol": 1250,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "남자옷장",
-   "vol": 1250,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "촉촉한쿠션",
-   "vol": 1240,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "코닥후드티",
-   "vol": 1240,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "파리게이츠패딩",
-   "vol": 1240,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "마주스",
-   "vol": 1210,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "광동맑은365",
-   "vol": 1190,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "메르헨트샴푸",
-   "vol": 1190,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "코닥미니샷3레트로",
-   "vol": 1120,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "피엑스지",
-   "vol": 1110,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "룩파인",
-   "vol": 1110,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "맑은365면역보감",
-   "vol": 1100,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "블루투스사운드바",
-   "vol": 1100,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "담터콤부차",
-   "vol": 1090,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "코닥폴라로이드",
-   "vol": 1080,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "핫초코추천",
-   "vol": 1080,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "파리게이츠캐디백",
-   "vol": 1070,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "휴그로",
-   "vol": 1070,
-   "comp": "중간",
-   "hint": true
-  },
-  {
-   "kw": "METABOLIC",
-   "vol": 1060,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "스킨천사센텔라앰플",
-   "vol": 1040,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "오휘미라클모이스처",
-   "vol": 1040,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "지포어캐디백",
-   "vol": 1040,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "소니블루투스이어폰",
-   "vol": 1040,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "복음자리유자차",
-   "vol": 1030,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "미감수클렌징크림",
-   "vol": 1010,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "광동생활건강",
-   "vol": 1000,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "마크앤로나아울렛",
-   "vol": 990,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "멀티락",
-   "vol": 990,
-   "comp": "중간",
-   "hint": true
-  },
-  {
-   "kw": "벳플러스",
-   "vol": 990,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "닥스메디",
-   "vol": 990,
-   "comp": "중간",
-   "hint": true
-  },
-  {
-   "kw": "이어폰파는곳",
-   "vol": 980,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "코닥매장",
-   "vol": 970,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "JBL무선이어폰",
-   "vol": 970,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "불루투스이어폰",
-   "vol": 960,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "맨인스토어",
-   "vol": 960,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "제이린드버그모자",
-   "vol": 950,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "동서샵",
-   "vol": 940,
+   "kw": "고동경양",
+   "vol": 1650,
    "comp": "낮음",
    "hint": false
   },
   {
-   "kw": "이어마이크",
+   "kw": "스텐다라이",
+   "vol": 1550,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "빵빵이의일상",
+   "vol": 1540,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "그로밋키링",
+   "vol": 1530,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "파워뱅크대여",
+   "vol": 1530,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "쥬드",
+   "vol": 1510,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "에모리대학교",
+   "vol": 1510,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "로얄드벨",
+   "vol": 1500,
+   "comp": "낮음",
+   "hint": true
+  },
+  {
+   "kw": "미사리밀빛초계국수",
+   "vol": 1460,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "살반",
+   "vol": 1420,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "NYU",
+   "vol": 1410,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "네이쳐하이크",
+   "vol": 1390,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "컬럼비아대학교",
+   "vol": 1350,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "꼼지락차박매트",
+   "vol": 1330,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "허밍테라피",
+   "vol": 1320,
+   "comp": "낮음",
+   "hint": true
+  },
+  {
+   "kw": "다주미샵",
+   "vol": 1310,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "질러스타노래타운",
+   "vol": 1290,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "마운트리버야전침대",
+   "vol": 1240,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "풍바오",
+   "vol": 1230,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "빵빵이팝업",
+   "vol": 1160,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "발리다포차",
+   "vol": 1160,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "와드커피",
+   "vol": 1100,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "워크온바디오프",
+   "vol": 1080,
+   "comp": "낮음",
+   "hint": true
+  },
+  {
+   "kw": "슈마루",
+   "vol": 1060,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "젓가락질잘해야만밥을먹나요",
+   "vol": 1040,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "마르비니",
+   "vol": 1030,
+   "comp": "낮음",
+   "hint": true
+  },
+  {
+   "kw": "청소년키크는영양제",
+   "vol": 1020,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "네이처하이크자충매트",
+   "vol": 970,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "기프트인포",
+   "vol": 970,
+   "comp": "낮음",
+   "hint": true
+  },
+  {
+   "kw": "모하",
    "vol": 940,
-   "comp": "높음",
-   "hint": false
+   "comp": "낮음",
+   "hint": true
   },
   {
-   "kw": "코닥즉석카메라",
+   "kw": "비바쿡",
+   "vol": 940,
+   "comp": "낮음",
+   "hint": true
+  },
+  {
+   "kw": "어린이날선물",
    "vol": 920,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "담터핫초코",
-   "vol": 920,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "아이폰무선이어폰",
-   "vol": 910,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "홈쇼핑무선청소기",
+   "kw": "조지아텍",
    "vol": 900,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "오휘크림",
-   "vol": 900,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "리얼비피더스",
-   "vol": 900,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "캐스키드슨세트",
-   "vol": 890,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "오휘립스틱",
-   "vol": 890,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "지포어패딩",
-   "vol": 890,
+   "kw": "파카이",
+   "vol": 870,
    "comp": "중간",
-   "hint": false
+   "hint": true
   },
   {
-   "kw": "코닥브라우니패딩",
-   "vol": 880,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "JBL블루투스이어폰",
-   "vol": 880,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "아이앤어스",
+   "kw": "장인정신에브리데이",
    "vol": 860,
    "comp": "중간",
-   "hint": true
-  },
-  {
-   "kw": "말본아울렛",
-   "vol": 850,
-   "comp": "중간",
    "hint": false
   },
   {
-   "kw": "커피메이트",
+   "kw": "광주도시락배달",
    "vol": 850,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "해태음료",
-   "vol": 840,
-   "comp": "높음",
+   "kw": "제로밥상",
+   "vol": 850,
+   "comp": "낮음",
    "hint": false
   },
   {
-   "kw": "코닥신발",
-   "vol": 840,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "코닥골드200",
-   "vol": 840,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "광동몰",
+   "kw": "브리즈번버거",
    "vol": 840,
    "comp": "낮음",
    "hint": false
   },
   {
-   "kw": "지포어여성골프화",
-   "vol": 840,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "네임스티커기계",
-   "vol": 830,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "코닥어패럴패딩",
+   "kw": "광주도시락",
    "vol": 820,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "가벼운청소기",
+   "kw": "벤티버거",
    "vol": 810,
-   "comp": "중간",
+   "comp": "낮음",
    "hint": false
   },
   {
-   "kw": "오휘앰플",
-   "vol": 810,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "코닥미니샷2레트로",
+   "kw": "차량용어닝",
    "vol": 800,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "담터유자차",
-   "vol": 800,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "캐스키드슨가방",
+   "kw": "백진삼삼기력",
    "vol": 790,
-   "comp": "높음",
+   "comp": "낮음",
    "hint": false
   },
   {
-   "kw": "오휘화장품",
-   "vol": 780,
-   "comp": "높음",
+   "kw": "모노어딕트",
+   "vol": 790,
+   "comp": "낮음",
    "hint": false
   },
   {
-   "kw": "오휘프라임어드밴서",
-   "vol": 770,
-   "comp": "중간",
-   "hint": false
+   "kw": "가꾸기",
+   "vol": 790,
+   "comp": "낮음",
+   "hint": true
   },
   {
-   "kw": "샤오미블루투스스피커",
-   "vol": 770,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "골전도헤드폰",
-   "vol": 760,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "이어폰브랜드",
-   "vol": 760,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "무설탕시리얼",
-   "vol": 740,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "원룸무선청소기",
-   "vol": 730,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "진공물걸레청소기",
-   "vol": 730,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "스킨1004마다가스카르센텔라앰플",
-   "vol": 730,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "오휘더퍼스트",
-   "vol": 730,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "보들보들때필링",
-   "vol": 730,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "비건음식",
-   "vol": 730,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "미감수",
-   "vol": 720,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "코닥플리스",
+   "kw": "광주소규모돌잔치",
    "vol": 720,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "핫쵸코",
+   "kw": "엽기떡볶이창업비용",
    "vol": 720,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "캐스키드슨백팩",
-   "vol": 710,
-   "comp": "높음",
+   "kw": "유펜",
+   "vol": 720,
+   "comp": "낮음",
    "hint": false
   },
   {
-   "kw": "코닥미니샷3카트리지",
-   "vol": 710,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "양극재",
-   "vol": 710,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "OHUI",
-   "vol": 700,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "코닥카트리지",
-   "vol": 700,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "헤드마이크",
+   "kw": "단골언니",
    "vol": 700,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "LG넥밴드이어폰",
-   "vol": 700,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "티트리토너패드",
-   "vol": 690,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "꽃샘생강차",
+   "kw": "스텐대야",
    "vol": 690,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "스킨1004토너",
+   "kw": "광주샌드위치",
    "vol": 680,
-   "comp": "높음",
+   "comp": "중간",
    "hint": false
   },
   {
-   "kw": "오휘에센스",
+   "kw": "네이처하이크야전침대",
+   "vol": 670,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "우마이타코야끼",
    "vol": 660,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "교통안전표지판",
-   "vol": 660,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "립스크럽",
-   "vol": 650,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "인켈스피커",
-   "vol": 650,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "핸드폰이어폰",
-   "vol": 650,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "저칼로리시리얼",
-   "vol": 650,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "녹차앰플",
-   "vol": 640,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "이어폰마이크",
-   "vol": 640,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "미니라벨프린터",
-   "vol": 640,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "네슬레핫초코",
-   "vol": 640,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "바이오틴탈모샴푸",
-   "vol": 640,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "스킨1004앰플",
-   "vol": 630,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "카메라앱",
-   "vol": 630,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "처방식",
+   "kw": "여드름유산균",
    "vol": 630,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "에이블루",
-   "vol": 610,
-   "comp": "낮음",
-   "hint": true
-  },
-  {
-   "kw": "흑곡샴푸",
-   "vol": 610,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "닥터토비아",
-   "vol": 610,
-   "comp": "중간",
-   "hint": true
-  },
-  {
-   "kw": "오휘얼티밋쿠션",
-   "vol": 600,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "코닥티셔츠",
-   "vol": 600,
+   "kw": "모노바비",
+   "vol": 620,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "인이어마이크",
-   "vol": 600,
+   "kw": "슈즈오프닝",
+   "vol": 620,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "LKB",
-   "vol": 600,
-   "comp": "중간",
-   "hint": true
+   "kw": "출장돌상대여",
+   "vol": 610,
+   "comp": "높음",
+   "hint": false
   },
   {
-   "kw": "정직한실험실",
-   "vol": 600,
-   "comp": "중간",
-   "hint": true
-  },
-  {
-   "kw": "코닥뮬",
+   "kw": "위글위글양말",
    "vol": 590,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "코닥미니3",
-   "vol": 590,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "민감성앰플",
+   "kw": "보고바이오",
    "vol": 580,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "코닥니트",
-   "vol": 580,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "이어셋",
-   "vol": 580,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "지포어매장",
-   "vol": 580,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "BRITZ블루투스이어폰",
-   "vol": 580,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "사무실무선청소기",
-   "vol": 570,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "말본매장",
-   "vol": 570,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "단호박마차",
-   "vol": 570,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "코닥사진인화기",
-   "vol": 560,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "담터대추차",
-   "vol": 560,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "담터단호박마차",
-   "vol": 560,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "꽃샘꿀생강차",
-   "vol": 560,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "강아지처방식",
-   "vol": 560,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "오휘폼클렌징",
-   "vol": 550,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "미니라벨프린터기",
-   "vol": 550,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "역가수치",
-   "vol": 550,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "강아지당뇨사료",
-   "vol": 550,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "마이크이어폰",
-   "vol": 540,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "커블체어와이더",
-   "vol": 540,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "오휘썬크림",
-   "vol": 530,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "코닥점퍼",
-   "vol": 530,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "청우김치",
-   "vol": 530,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "코닥어패럴매장",
-   "vol": 520,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "코닥크로스백",
-   "vol": 520,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "코닥미니샷2카트리지",
-   "vol": 520,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "네슬레커피",
-   "vol": 520,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "블루투스라벨프린터",
-   "vol": 520,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "단백질분해효소",
-   "vol": 510,
-   "comp": "낮음",
-   "hint": false
-  },
-  {
-   "kw": "아포테",
-   "vol": 510,
    "comp": "중간",
    "hint": true
   },
   {
-   "kw": "코닥C300R",
-   "vol": 500,
+   "kw": "빵빵이인형",
+   "vol": 580,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "오휘팩트",
+   "kw": "쏘쿨",
+   "vol": 570,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "래디웰",
+   "vol": 560,
+   "comp": "중간",
+   "hint": true
+  },
+  {
+   "kw": "상차림",
+   "vol": 560,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "언니구두",
+   "vol": 550,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "벨리곰인형",
+   "vol": 550,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "광주케이터링",
+   "vol": 550,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "서브웨이창업비용",
+   "vol": 540,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "위글위글키링",
+   "vol": 520,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "칠순식당",
+   "vol": 520,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "세계맥주할인점",
+   "vol": 510,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "맘스터치창업비용",
    "vol": 490,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "코닥바지",
-   "vol": 490,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "호두율무차",
-   "vol": 490,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "핫초코가루",
+   "kw": "봉명가닭도리탕",
    "vol": 480,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "파우더파운데이션",
-   "vol": 470,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "코닥슬리퍼",
-   "vol": 470,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "닥스메디치약",
-   "vol": 470,
-   "comp": "중간",
+   "kw": "몬테라몽뜨",
+   "vol": 480,
+   "comp": "낮음",
    "hint": false
   },
   {
-   "kw": "앙방",
+   "kw": "포티니",
    "vol": 470,
    "comp": "중간",
    "hint": true
   },
   {
-   "kw": "코닥트레이닝복",
+   "kw": "SOVO",
    "vol": 460,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "휴대용카메라",
+   "kw": "웬즈데이오프",
    "vol": 460,
-   "comp": "높음",
-   "hint": false
+   "comp": "낮음",
+   "hint": true
   },
   {
-   "kw": "맥심모카",
+   "kw": "벨리나",
    "vol": 460,
-   "comp": "높음",
-   "hint": false
+   "comp": "낮음",
+   "hint": true
   },
   {
-   "kw": "효소의효능",
+   "kw": "꼼지락매트",
    "vol": 460,
-   "comp": "높음",
+   "comp": "중간",
    "hint": false
   },
   {
-   "kw": "맑은365",
+   "kw": "장용성유산균",
    "vol": 450,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "코닥의류",
+   "kw": "어서",
    "vol": 450,
-   "comp": "높음",
+   "comp": "낮음",
    "hint": false
   },
   {
-   "kw": "블리츠스피커",
-   "vol": 450,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "자판기율무차",
-   "vol": 450,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "핸즈프리이어폰",
-   "vol": 450,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "뉴트리션트릿",
-   "vol": 450,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "강아지분유",
-   "vol": 450,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "오휘스킨",
+   "kw": "브슈",
    "vol": 440,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "오휘립밤",
-   "vol": 440,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "레트로블루투스스피커",
+   "kw": "크레모아울트라미니",
    "vol": 440,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "방수이어폰",
-   "vol": 440,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "맥심아이스커피믹스",
-   "vol": 440,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "스킨1004마다가스카르",
+   "kw": "크리어셈블",
    "vol": 430,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "오휘아이크림",
-   "vol": 430,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "이어폰종류",
-   "vol": 430,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "리브펫",
-   "vol": 430,
-   "comp": "중간",
-   "hint": true
-  },
-  {
-   "kw": "펫펫펫",
+   "kw": "몬테라IGT",
    "vol": 430,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "로우펫사료",
-   "vol": 430,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "리앤핏",
-   "vol": 430,
-   "comp": "중간",
-   "hint": true
-  },
-  {
-   "kw": "올바스",
-   "vol": 430,
-   "comp": "중간",
-   "hint": true
-  },
-  {
-   "kw": "오휘방판",
+   "kw": "조부자매운순대가",
    "vol": 420,
-   "comp": "중간",
+   "comp": "낮음",
    "hint": false
   },
   {
-   "kw": "BRITZ블루투스스피커",
+   "kw": "펜실베니아대학교",
    "vol": 420,
-   "comp": "높음",
+   "comp": "낮음",
    "hint": false
   },
   {
-   "kw": "코닥미니샷3ERA",
-   "vol": 420,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "코닥토이카메라",
-   "vol": 420,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "목편한세상",
-   "vol": 420,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "독일샴푸",
-   "vol": 420,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "미감수클렌징오일",
+   "kw": "위글위글장우산",
    "vol": 410,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "지포어가방",
-   "vol": 410,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "QCY블루투스이어폰",
-   "vol": 410,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "보야통",
+   "kw": "구울계",
    "vol": 410,
    "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "네이탈디자인",
+   "vol": 410,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "시크치노",
+   "vol": 390,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "조지아공대",
+   "vol": 390,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "광주출장뷔페",
+   "vol": 370,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "비타젠",
+   "vol": 360,
+   "comp": "낮음",
    "hint": true
   },
   {
-   "kw": "오휘클렌징폼",
-   "vol": 400,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "인화기",
-   "vol": 400,
+   "kw": "위글위글키즈로브",
+   "vol": 360,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "네임라벨기",
-   "vol": 400,
+   "kw": "키클레오",
+   "vol": 360,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "멍산균",
-   "vol": 400,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "강아지투약보조제",
-   "vol": 400,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "대용량선크림",
-   "vol": 390,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "꽃샘유자차",
-   "vol": 390,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "코닥프린터",
-   "vol": 390,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "광동메모리365",
-   "vol": 390,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "라디오스피커",
-   "vol": 390,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "동물병원사료",
-   "vol": 390,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "실크테라피본드앤리페어",
-   "vol": 390,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "코닥반집업",
-   "vol": 380,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "코닥C210R",
-   "vol": 380,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "샤오미블루투스이어폰",
-   "vol": 380,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "강아지심장사료",
-   "vol": 380,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "테리크",
-   "vol": 380,
+   "kw": "스카비올",
+   "vol": 350,
    "comp": "중간",
    "hint": true
   },
   {
-   "kw": "손연재의자",
-   "vol": 380,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "오휘마이스터포맨",
-   "vol": 370,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "휴대폰이어폰",
-   "vol": 370,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "코닥롱패딩",
-   "vol": 370,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "말본코리아",
-   "vol": 370,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "뉴트리킷",
-   "vol": 370,
-   "comp": "중간",
-   "hint": true
-  },
-  {
-   "kw": "오휘남성화장품",
-   "vol": 360,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "담터마차",
-   "vol": 360,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "코닥인화기",
-   "vol": 360,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "코닥일회용필름카메라",
-   "vol": 360,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "말본골프가방",
-   "vol": 360,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "골전도이어폰샥즈",
-   "vol": 360,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "ROOTON",
-   "vol": 360,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "오휘에이지리커버리크림",
+   "kw": "여성구두쇼핑몰순위",
    "vol": 350,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "바디필링젤",
+   "kw": "올인원파워뱅크",
    "vol": 350,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "인켈블루투스스피커",
-   "vol": 350,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "에어해머",
-   "vol": 350,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "담터한차",
-   "vol": 350,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "담터꿀생강차",
-   "vol": 350,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "스킨천사앰플",
-   "vol": 340,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "캐스키드슨파우치",
-   "vol": 340,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "오휘클렌징티슈",
-   "vol": 340,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "커블의자",
-   "vol": 340,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "오휘선파우더",
+   "kw": "싼타페루프박스",
    "vol": 330,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "광동제약몰",
-   "vol": 330,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "아라비카100",
+   "kw": "백패킹의자",
    "vol": 330,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "바이오펫츠",
+   "kw": "루프텐트",
    "vol": 330,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "오휘스킨로션",
-   "vol": 320,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "오미자에이드",
-   "vol": 320,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "무선이어셋",
+   "kw": "NATUREHIKE",
    "vol": 320,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "휴대용라벨프린터",
+   "kw": "쏘렌토루프박스",
    "vol": 320,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "PXG골프",
-   "vol": 320,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "볶은율무",
-   "vol": 320,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "효소역가수치",
-   "vol": 320,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "조인트맥스",
+   "kw": "3B",
    "vol": 320,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "오휘익스트림화이트",
-   "vol": 310,
+   "kw": "미국명문대순위",
+   "vol": 320,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "CLEANSER",
-   "vol": 310,
-   "comp": "낮음",
-   "hint": false
-  },
-  {
-   "kw": "코닥숏패딩",
+   "kw": "청년냉면",
    "vol": 310,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "제이린드버그아울렛",
+   "kw": "필모아워터저그",
    "vol": 310,
-   "comp": "높음",
+   "comp": "낮음",
    "hint": false
   },
   {
-   "kw": "빈폴골프웨어",
+   "kw": "카니발루프탑텐트",
    "vol": 310,
-   "comp": "높음",
+   "comp": "중간",
    "hint": false
   },
   {
-   "kw": "루톤헤어토닉",
+   "kw": "셀러라면",
    "vol": 310,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "오휘로션",
-   "vol": 300,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "오휘미라클",
-   "vol": 300,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "선파우더",
-   "vol": 300,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "오휘비비크림",
-   "vol": 300,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "풋필링",
-   "vol": 300,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "비엔스커피",
-   "vol": 300,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "왁아울렛",
-   "vol": 300,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "지포어니트",
-   "vol": 300,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "맥심믹스",
-   "vol": 300,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "더마프샴푸",
-   "vol": 300,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "퍼스트세럼",
-   "vol": 290,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "망고씨드버터",
-   "vol": 290,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "VIBRATOR",
-   "vol": 290,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "코닥P210R",
-   "vol": 290,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "라벨스티커프린터",
-   "vol": 290,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "휴대용라벨기",
-   "vol": 290,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "갤럭시블루투스이어폰",
-   "vol": 290,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "모니즈",
-   "vol": 290,
-   "comp": "높음",
-   "hint": true
-  },
-  {
-   "kw": "선퀴드",
-   "vol": 280,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "크린싱크림",
-   "vol": 280,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "시카로션",
-   "vol": 280,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "올리브영남자스킨",
-   "vol": 280,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "에센스토너",
-   "vol": 280,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "율무의효능",
-   "vol": 280,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "스티커출력기",
-   "vol": 280,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "골드카뮤트",
-   "vol": 280,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "강아지구강유산균",
-   "vol": 280,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "통곡물시리얼",
-   "vol": 280,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "오휘영양크림",
-   "vol": 270,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "담터차",
-   "vol": 270,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "3M대리점",
-   "vol": 270,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "말본골프웨어여성",
-   "vol": 270,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "레트로스피커",
-   "vol": 270,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "왁티",
-   "vol": 270,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "핸드셋",
-   "vol": 270,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "IRIVER이어폰",
-   "vol": 270,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "코닥플리스자켓",
-   "vol": 260,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "무선이어폰QCY",
-   "vol": 260,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "무선이어마이크",
-   "vol": 260,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "강아지처방사료",
-   "vol": 260,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "저칼로리",
-   "vol": 260,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "인바",
-   "vol": 260,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "THEFIRST",
-   "vol": 250,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "말본골프웨어남성",
-   "vol": 250,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "지포어골프모자",
-   "vol": 250,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "지포어파우치",
-   "vol": 250,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "진저레몬",
-   "vol": 250,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "강아지건강식",
-   "vol": 250,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "캐스키드슨선물세트",
-   "vol": 240,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "오휘프라임어드밴서앰플",
-   "vol": 240,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "코닥미니샷2ERA",
-   "vol": 240,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "코닥베스트",
-   "vol": 240,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "지포어골프",
-   "vol": 240,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "목기침",
-   "vol": 240,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "목걸이이어폰",
-   "vol": 240,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "캐스키드슨지갑",
-   "vol": 230,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "캐스키드슨북백",
-   "vol": 230,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "오휘더퍼스트크림",
-   "vol": 230,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "오휘수분크림",
-   "vol": 230,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "광동365",
-   "vol": 230,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "통화용이어폰",
-   "vol": 230,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "유선골전도이어폰",
-   "vol": 230,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "비어썸",
-   "vol": 230,
-   "comp": "낮음",
-   "hint": true
-  },
-  {
-   "kw": "오픈랩",
-   "vol": 230,
-   "comp": "낮음",
-   "hint": true
-  },
-  {
-   "kw": "오휘파운데이션",
-   "vol": 220,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "대용량썬크림",
-   "vol": 220,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "코닥아우터",
-   "vol": 220,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "코닥후드",
-   "vol": 220,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "담터미숫가루",
-   "vol": 220,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "미니샷",
-   "vol": 220,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "고향천마차",
-   "vol": 220,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "검은콩율무차",
-   "vol": 220,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "WAAC패딩",
-   "vol": 220,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "코코아추천",
-   "vol": 220,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "핫초코파우더",
-   "vol": 220,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "모넬",
-   "vol": 220,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "오휘프라임",
-   "vol": 210,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "스킨1004패드",
-   "vol": 210,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "오휘세럼",
-   "vol": 210,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "KODAK패딩",
-   "vol": 210,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "코닥미니2포토프린터",
-   "vol": 210,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "엘지블루투스이어폰",
-   "vol": 210,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "디오딧",
-   "vol": 210,
-   "comp": "중간",
-   "hint": true
-  },
-  {
-   "kw": "CURBLE",
-   "vol": 210,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "캐스키드슨매장",
-   "vol": 200,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "오휘얼티밋커버",
-   "vol": 200,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "코닥P300R",
-   "vol": 200,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "라디오블루투스스피커",
-   "vol": 200,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "PXG골프웨어여성",
-   "vol": 200,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "엔케이365",
-   "vol": 200,
-   "comp": "중간",
-   "hint": true
-  },
-  {
-   "kw": "효소곡물발효효소",
-   "vol": 200,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "베이비드래곤",
-   "vol": 200,
-   "comp": "높음",
-   "hint": true
-  },
-  {
-   "kw": "망고씨드클렌징티슈",
-   "vol": 195,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "오휘핸드크림",
-   "vol": 190,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "엘지화장품브랜드",
-   "vol": 190,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "에어노커",
-   "vol": 190,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "코닥미니2카트리지",
-   "vol": 190,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "면역보감",
-   "vol": 190,
    "comp": "낮음",
    "hint": false
   },
   {
-   "kw": "파리게이츠가방",
-   "vol": 190,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "컴퓨터유선이어폰",
-   "vol": 190,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "탄수화물효소",
-   "vol": 190,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "강아지웰케어",
-   "vol": 190,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "카리나운동화",
-   "vol": 190,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "코닥셋업",
-   "vol": 185,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "오휘미라클기초세트",
-   "vol": 180,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "3M반사테이프",
-   "vol": 180,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "타이니탄",
-   "vol": 180,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "코닥잠바",
-   "vol": 180,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "코닥코듀로이",
-   "vol": 180,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "말본세일",
-   "vol": 180,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "안동마차",
-   "vol": 180,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "효소식품",
-   "vol": 180,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "브랜바인",
-   "vol": 180,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "처방사료",
-   "vol": 180,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "커블체어그랜드",
-   "vol": 180,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "커브의자",
-   "vol": 180,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "요거로",
-   "vol": 180,
-   "comp": "중간",
+   "kw": "아이아로",
+   "vol": 300,
+   "comp": "낮음",
    "hint": true
   },
   {
-   "kw": "오휘마사지크림",
-   "vol": 170,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "오휘루즈리얼립스틱",
-   "vol": 170,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "퀵헤어퍼프",
-   "vol": 170,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "파워롱래스팅선크림",
-   "vol": 170,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "오휘리커버리크림",
-   "vol": 170,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "남자선크림추천",
-   "vol": 170,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "이어셋마이크",
-   "vol": 170,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "코닥집업",
-   "vol": 170,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "꽃샘천마차",
-   "vol": 170,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "스마트폰이어폰",
-   "vol": 170,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "맥스웰화인",
-   "vol": 170,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "처방사료몰",
-   "vol": 170,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "오휘쿠션리필",
-   "vol": 160,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "오휘세트",
-   "vol": 160,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "오휘더퍼스트앰플",
-   "vol": 160,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "오휘제네츄어",
-   "vol": 160,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "오휘리커버리",
-   "vol": 160,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "오휘마스크팩",
-   "vol": 160,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "마룰라오일",
-   "vol": 160,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "통화이어폰",
-   "vol": 160,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "코닥기모맨투맨",
-   "vol": 160,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "코닥라벨프린터",
-   "vol": 160,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "광동맑은365면역보감",
-   "vol": 160,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "마크앤로나골프화",
-   "vol": 160,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "블루투스핸즈프리",
-   "vol": 160,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "롯데네슬레",
-   "vol": 160,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "글림퍼",
-   "vol": 160,
-   "comp": "중간",
-   "hint": true
-  },
-  {
-   "kw": "코닥롱후리스",
-   "vol": 155,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "맑은365가격",
-   "vol": 155,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "설채현유산균",
-   "vol": 155,
+   "kw": "홀리샵",
+   "vol": 300,
    "comp": "낮음",
    "hint": false
   },
   {
-   "kw": "오휘화장품세트",
-   "vol": 150,
+   "kw": "보그스레인부츠",
+   "vol": 300,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "마약낙곱새",
+   "vol": 300,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "JEEP텐트",
+   "vol": 300,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "오휘네오필",
+   "kw": "자동차텐트",
+   "vol": 300,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "레디웰",
+   "vol": 290,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "와이플리",
+   "vol": 290,
+   "comp": "낮음",
+   "hint": true
+  },
+  {
+   "kw": "구둣방",
+   "vol": 270,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "마스코타",
+   "vol": 270,
+   "comp": "높음",
+   "hint": true
+  },
+  {
+   "kw": "네이쳐하이크에어매트",
+   "vol": 270,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "티오브",
+   "vol": 260,
+   "comp": "낮음",
+   "hint": true
+  },
+  {
+   "kw": "비아임",
+   "vol": 250,
+   "comp": "낮음",
+   "hint": true
+  },
+  {
+   "kw": "피비유",
+   "vol": 250,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "온다다시",
+   "vol": 240,
+   "comp": "중간",
+   "hint": true
+  },
+  {
+   "kw": "어린이도시락배달",
+   "vol": 240,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "가꾸기유산균",
+   "vol": 240,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "예민한장",
+   "vol": 230,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "써브웨이창업",
+   "vol": 230,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "크로엔젤",
+   "vol": 230,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "에코플로우델타프로",
+   "vol": 230,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "몬테라테이블",
+   "vol": 230,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "네이처하이크타프",
+   "vol": 230,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "네이쳐하이크침낭",
+   "vol": 230,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "싸이언티픽",
+   "vol": 230,
+   "comp": "높음",
+   "hint": true
+  },
+  {
+   "kw": "제로갭",
+   "vol": 220,
+   "comp": "중간",
+   "hint": true
+  },
+  {
+   "kw": "중고파라솔",
+   "vol": 220,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "위글위글지비츠",
+   "vol": 210,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "아이스터디",
+   "vol": 200,
+   "comp": "중간",
+   "hint": true
+  },
+  {
+   "kw": "동탄도시락배달",
+   "vol": 200,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "닥터퍼피365",
+   "vol": 200,
+   "comp": "중간",
+   "hint": true
+  },
+  {
+   "kw": "에코플로우델타1300",
+   "vol": 200,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "마치홈",
+   "vol": 200,
+   "comp": "중간",
+   "hint": true
+  },
+  {
+   "kw": "피부유산균추천",
+   "vol": 190,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "무쿠컷",
+   "vol": 190,
+   "comp": "중간",
+   "hint": true
+  },
+  {
+   "kw": "히든키",
+   "vol": 190,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "위글위글투명우산",
+   "vol": 180,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "빵빵이키링",
+   "vol": 180,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "루로브",
+   "vol": 170,
+   "comp": "낮음",
+   "hint": true
+  },
+  {
+   "kw": "애플콕",
+   "vol": 170,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "BIONEER",
+   "vol": 170,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "위글위글수면양말",
+   "vol": 170,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "써브웨이창업비용",
+   "vol": 170,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "별컵맥주",
+   "vol": 170,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "성인어학연수",
+   "vol": 170,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "네이처하이크매트",
+   "vol": 160,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "스토리지웍스루프탑텐트",
+   "vol": 160,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "노브랜드버거창업비용",
    "vol": 150,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "에이딕트보이드우드",
-   "vol": 150,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "KODAK옷",
-   "vol": 150,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "코닥폴라로이드카메라",
+   "kw": "렉스턴스포츠캠핑카",
    "vol": 150,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "네이밍스티커",
-   "vol": 150,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "골프웨어말본",
-   "vol": 150,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "말본여성골프웨어",
-   "vol": 150,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "광동맑은365스틱",
-   "vol": 150,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "레몬콤부차",
-   "vol": 150,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "무선라벨프린터",
-   "vol": 150,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "제주청귤청",
-   "vol": 150,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "락토벳",
-   "vol": 150,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "닥스바이옴오라필",
+   "kw": "존스홉킨스대학교",
    "vol": 150,
    "comp": "낮음",
    "hint": false
   },
   {
-   "kw": "귀리시리얼",
-   "vol": 150,
+   "kw": "왓더버거창업비용",
+   "vol": 140,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "ECOFLOW",
+   "vol": 140,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "차위에텐트",
+   "vol": 140,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "센텔라모어",
-   "vol": 150,
+   "kw": "몬테라CVT2L",
+   "vol": 140,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "블룸순",
+   "vol": 130,
    "comp": "중간",
    "hint": true
   },
   {
-   "kw": "보타닉샴푸",
-   "vol": 150,
+   "kw": "꼼꼼구두",
+   "vol": 130,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "오휘미라클크림",
-   "vol": 140,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "아이리무버추천",
-   "vol": 140,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "코닥페그",
-   "vol": 140,
+   "kw": "위글위글양우산",
+   "vol": 130,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "코닥C300R카트리지",
-   "vol": 140,
+   "kw": "버거피아",
+   "vol": 130,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "코닥미니샷4",
-   "vol": 140,
+   "kw": "더제이케이키친박스",
+   "vol": 130,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "네이쳐하이크자충매트",
+   "vol": 130,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "스테비아율무차",
-   "vol": 140,
+   "kw": "산타모니카컬리지",
+   "vol": 130,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "희창핫초코",
-   "vol": 140,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "PC블루투스이어폰",
-   "vol": 140,
+   "kw": "로에네",
+   "vol": 130,
    "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "리얼비피더스독",
-   "vol": 140,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "르버브",
-   "vol": 140,
-   "comp": "높음",
    "hint": true
   },
   {
-   "kw": "WELCARE",
-   "vol": 135,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "스킨1004클렌징오일",
-   "vol": 130,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "캐스키드슨우산",
-   "vol": 130,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "오휘핑크베리어",
-   "vol": 130,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "오휘포맨하이드라",
-   "vol": 130,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "투명파우더",
-   "vol": 130,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "코닥어패럴모자",
-   "vol": 130,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "코닥도크플러스",
-   "vol": 130,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "코닥미니3카트리지",
-   "vol": 130,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "코닥미니샷레트로",
-   "vol": 130,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "꽃샘레몬차",
-   "vol": 130,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "희창커피믹스",
-   "vol": 130,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "고음질유선이어폰",
-   "vol": 130,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "살빠지는효소",
-   "vol": 130,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "고양이토끼똥",
-   "vol": 130,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "무가당시리얼",
-   "vol": 130,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "당뇨사료",
-   "vol": 130,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "글림퍼운동화",
-   "vol": 130,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "캐스키드슨크리스마스",
-   "vol": 125,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "오휘더퍼스트에센스",
-   "vol": 125,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "오휘선퀴드",
+   "kw": "위글위글키즈우산",
    "vol": 120,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "스킨천사마다가스카르",
+   "kw": "피부면역력",
    "vol": 120,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "스킨천사패드",
-   "vol": 120,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "오휘선스틱",
-   "vol": 120,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "오휘썬파우더",
+   "kw": "네이처하이크에어펌프",
    "vol": 120,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "오휘미라클모이스처클렌징폼",
-   "vol": 120,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "오휘포맨올인원",
-   "vol": 120,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "발효에센스",
-   "vol": 120,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "앰플종류",
-   "vol": 120,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "코닥어패럴맨투맨",
-   "vol": 120,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "코닥츄리닝",
-   "vol": 120,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "꽃샘꿀대추차",
-   "vol": 120,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "자판기용율무차",
-   "vol": 120,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "핸드폰무선이어폰",
-   "vol": 120,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "뮤지컬마이크",
-   "vol": 120,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "지포어여성골프웨어",
-   "vol": 120,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "위타드코코아",
-   "vol": 120,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "만성기침약",
-   "vol": 120,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "리얼비피더스강아지",
-   "vol": 120,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "케어브이",
-   "vol": 120,
-   "comp": "높음",
-   "hint": true
-  },
-  {
-   "kw": "유기농시리얼",
-   "vol": 120,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "덴티스츄",
-   "vol": 120,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "HASTELLOY",
-   "vol": 120,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "캐스키드슨앞치마",
-   "vol": 115,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "미감수클렌징로션",
-   "vol": 115,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "오휘얼티밋커버쿠션모이스처",
-   "vol": 110,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "오휘미라클모이스처크림",
-   "vol": 110,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "오휘남성로션",
+   "kw": "어린이날선물추천",
    "vol": 110,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "에이딕트더퍼스트",
+   "kw": "광주단체도시락",
+   "vol": 110,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "폴인라떼",
    "vol": 110,
    "comp": "낮음",
    "hint": false
   },
   {
-   "kw": "미감수클렌징티슈",
+   "kw": "오름해장국",
+   "vol": 110,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "그리니데이",
    "vol": 110,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "페이스필링",
+   "kw": "아이그로우업",
    "vol": 110,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "선크림대용량",
-   "vol": 110,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "코닥반팔",
-   "vol": 110,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "코닥다운",
+   "kw": "네이처하이크빌리지",
    "vol": 110,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "코닥리버시블",
-   "vol": 110,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "코닥어패럴아울렛",
-   "vol": 110,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "호두잣율무차",
-   "vol": 110,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "미니샷3",
-   "vol": 110,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "코닥미니2ERA",
-   "vol": 110,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "꽃샘사양벌꿀",
+   "kw": "가이아루프탑텐트",
    "vol": 110,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "사우스케이프골프",
-   "vol": 110,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "지포어바람막이",
+   "kw": "힐랜더루프탑텐트",
    "vol": 110,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "곡물효소프로바이오틱스",
+   "kw": "휘게속옷",
    "vol": 110,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "건강한시리얼",
-   "vol": 110,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "시리얼다이어트",
-   "vol": 110,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "말티즈눈물사료",
-   "vol": 110,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "캐스키드슨크로스백",
-   "vol": 105,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "사우스케이프골프화",
-   "vol": 105,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "스킨천사센텔라",
+   "kw": "DH푸드",
    "vol": 100,
    "comp": "중간",
-   "hint": false
+   "hint": true
   },
   {
-   "kw": "스킨1004센텔라",
+   "kw": "신전떡볶이창업비용",
    "vol": 100,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "오휘기초",
-   "vol": 100,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "눈안따가운썬크림",
-   "vol": 100,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "코닥덕다운",
-   "vol": 100,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "코닥미니샷3필름",
+   "kw": "유산균피부",
    "vol": 100,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "코닥미니레트로",
+   "kw": "WORKONBODYOFF",
+   "vol": 100,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "네이처하이크체어",
    "vol": 100,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "PXG여성모자",
-   "vol": 100,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "제이린드버그가방",
-   "vol": 100,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "제이린드버그골프",
-   "vol": 100,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "지포어티셔츠",
-   "vol": 100,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "모노이어폰",
+   "kw": "휘게화장품",
    "vol": 100,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "통화용블루투스",
-   "vol": 100,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "LG넥밴드",
-   "vol": 100,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "네스카페클래식",
-   "vol": 100,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "화인커피",
-   "vol": 100,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "목걸이블루투스이어폰",
-   "vol": 100,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "고구마효소",
-   "vol": 100,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "오휘더퍼스트제너츄어앰플",
-   "vol": 95,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "오휘미라클세트",
-   "vol": 95,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "오휘미스트",
-   "vol": 95,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "파리게이츠방풍니트",
-   "vol": 95,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "웰케어강아지유산균",
-   "vol": 95,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "닥스메디가글",
-   "vol": 95,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "오휘공식몰",
+   "kw": "심퍼센트",
    "vol": 90,
-   "comp": "중간",
+   "comp": "낮음",
+   "hint": true
+  },
+  {
+   "kw": "슈바이릴리",
+   "vol": 90,
+   "comp": "낮음",
    "hint": false
   },
   {
-   "kw": "스킨1004크림",
+   "kw": "노브랜드버거창업",
    "vol": 90,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "오휘데이쉴드퍼펙트선블랙",
+   "kw": "비타민A레티놀",
    "vol": 90,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "오휘데이쉴드",
+   "kw": "하드탑텐트",
    "vol": 90,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "오휘남자화장품",
+   "kw": "차량루프탑텐트",
    "vol": 90,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "에이딕트잇더피치",
-   "vol": 90,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "소울시크릿블라썸",
-   "vol": 90,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "화장품세럼",
+   "kw": "네이처하이크캠핑의자",
    "vol": 90,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "3M공식대리점",
+   "kw": "몬테라캠핑의자",
    "vol": 90,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "코닥폴라로이드필름",
-   "vol": 90,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "코닥메신저백",
-   "vol": 90,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "코닥어패럴키즈",
-   "vol": 90,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "핸드폰블루투스이어폰",
-   "vol": 90,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "MALBONGOLF",
-   "vol": 90,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "다크핫초코",
-   "vol": 90,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "천마차추천",
-   "vol": 90,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "카무트브랜드밀효소골드",
-   "vol": 90,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "웰케어맥스",
-   "vol": 90,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "처방식사료",
-   "vol": 90,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "건강시리얼",
-   "vol": 90,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "INVAR",
-   "vol": 90,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "캐스키드슨에코백",
-   "vol": 85,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "캐스키드슨카드지갑",
-   "vol": 85,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "보이드우드",
-   "vol": 85,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "파리게이츠조끼",
-   "vol": 85,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "카블",
+   "kw": "미키라",
    "vol": 85,
    "comp": "낮음",
-   "hint": false
+   "hint": true
   },
   {
-   "kw": "오휘더퍼스트제너츄어크림인텐시브",
-   "vol": 80,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "오휘미라클토닝",
-   "vol": 80,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "오휘에이지리커버리2종",
-   "vol": 80,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "코닥도크",
-   "vol": 80,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "코닥미니프린터",
-   "vol": 80,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "광동직영",
-   "vol": 80,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "즉석인화기",
-   "vol": 80,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "말본골프매장",
-   "vol": 80,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "제이린드버그자켓",
-   "vol": 80,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "차량용핸즈프리",
-   "vol": 80,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "리얼비피더스유산균",
-   "vol": 80,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "벳플러스액티베이트캣",
-   "vol": 80,
+   "kw": "위글위글백팩",
+   "vol": 85,
    "comp": "중간",
    "hint": false
   },
@@ -4462,744 +1682,216 @@
    "kw": "힐러랩",
    "vol": 80,
    "comp": "중간",
-   "hint": true
+   "hint": false
   },
   {
-   "kw": "블랙셀",
+   "kw": "광주대관",
+   "vol": 80,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "위글위글키즈",
    "vol": 80,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "심마이크로에센스",
-   "vol": 75,
+   "kw": "하와이안포케1971",
+   "vol": 80,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "수입과자전문점",
+   "vol": 80,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "오휘더퍼스트제너츄어아이크림",
-   "vol": 75,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "오휘익스트림화이트크림",
-   "vol": 75,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "오휘필링젤",
-   "vol": 75,
+   "kw": "노스피크타프스크린",
+   "vol": 80,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "오휘톤업선크림",
+   "kw": "NORTHPEAK",
+   "vol": 80,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "노마세야매운갈비찜",
+   "vol": 75,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "피부에좋은유산균",
    "vol": 75,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "썬크림팩트",
-   "vol": 75,
+   "kw": "더슈",
+   "vol": 70,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "코닥브라우니숏다운",
-   "vol": 75,
+   "kw": "킹스텐",
+   "vol": 70,
+   "comp": "높음",
+   "hint": true
+  },
+  {
+   "kw": "영양도시락",
+   "vol": 70,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "코닥셔츠",
-   "vol": 75,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "코닥티",
-   "vol": 75,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "말본남성골프웨어",
-   "vol": 75,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "왁골프여성",
-   "vol": 75,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "지포어남성골프웨어",
-   "vol": 75,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "청우쪽파김치",
-   "vol": 75,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "답례품과일청",
-   "vol": 75,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "강아지리얼비피더스",
-   "vol": 75,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "웰케어강아지",
-   "vol": 75,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "닥스바이옴",
-   "vol": 75,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "오휘마이스터포맨올인원",
+   "kw": "써브웨이양도양수",
    "vol": 70,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "자전거이어폰",
-   "vol": 70,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "코닥반집업맨투맨",
+   "kw": "크리스피도넛창업",
    "vol": 70,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "코닥미니샷3레트로C300R",
+   "kw": "서브웨이양도양수",
    "vol": 70,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "코닥포토프린트",
+   "kw": "롯데리아가맹점",
    "vol": 70,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "택배이어폰",
+   "kw": "자동차루프탑텐트",
+   "vol": 70,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "네이처하이크경량체어",
+   "vol": 70,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "3BSCIENTIFIC",
    "vol": 70,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "말본여성",
+   "kw": "사이언티픽",
    "vol": 70,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "말본반팔티셔츠",
-   "vol": 70,
+   "kw": "위글위글고양이우산",
+   "vol": 65,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "지포어직구",
-   "vol": 70,
+   "kw": "광주백일상",
+   "vol": 65,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "PXG여성골프웨어",
-   "vol": 70,
-   "comp": "높음",
-   "hint": false
+   "kw": "베르왈",
+   "vol": 60,
+   "comp": "중간",
+   "hint": true
   },
   {
-   "kw": "마일드커피믹스",
-   "vol": 70,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "소화효소제추천",
-   "vol": 70,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "강아지처방식사료",
-   "vol": 70,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "전립선의자",
-   "vol": 70,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "모먼튼",
-   "vol": 70,
+   "kw": "오클레",
+   "vol": 60,
    "comp": "낮음",
    "hint": true
   },
   {
-   "kw": "오휘선쿠션",
-   "vol": 65,
+   "kw": "광주수제도시락",
+   "vol": 60,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "오휘커버쿠션",
-   "vol": 65,
+   "kw": "광주박스케이터링",
+   "vol": 60,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "위글위글네임택",
+   "vol": 60,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "오휘프라임앰플",
-   "vol": 65,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "오휘선물세트",
-   "vol": 65,
+   "kw": "부페메뉴",
+   "vol": 60,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "더퍼스트제너츄어",
-   "vol": 65,
-   "comp": "중간",
-   "hint": false
+   "kw": "로문드",
+   "vol": 60,
+   "comp": "낮음",
+   "hint": true
   },
   {
-   "kw": "오휘퍼스트",
-   "vol": 65,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "오휘미라클토닝글로우크림",
-   "vol": 65,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "오휘데이쉴드선블랙",
-   "vol": 65,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "오휘남성스킨",
-   "vol": 65,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "때필링젤",
-   "vol": 65,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "오휘리커버리스킨",
-   "vol": 65,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "오휘에이지리커버리아이크림",
-   "vol": 65,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "코닥리버시블플리스",
-   "vol": 65,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "코닥긴팔티",
-   "vol": 65,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "코닥패딩자켓",
-   "vol": 65,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "지포어여성",
-   "vol": 65,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "화이트핫초코",
-   "vol": 65,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "강아지유산균웰케어",
-   "vol": 65,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "당뇨견사료",
-   "vol": 65,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "GRIMPER",
-   "vol": 65,
+   "kw": "얌샘김밥창업비용",
+   "vol": 60,
    "comp": "낮음",
    "hint": false
   },
   {
-   "kw": "오휘777",
+   "kw": "무쏘체인",
    "vol": 60,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "오휘클렌징",
+   "kw": "MONTERRA",
    "vol": 60,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "오휘얼티밋커버메쉬쿠션",
-   "vol": 60,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "아르쌩뜨",
-   "vol": 60,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "백탁없는무기자차",
-   "vol": 60,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "망고씨드",
-   "vol": 60,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "논나노무기자차",
-   "vol": 60,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "코닥ERA",
-   "vol": 60,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "코닥미니3포토프린터",
-   "vol": 60,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "코닥미니샷2필름",
-   "vol": 60,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "코닥포토",
-   "vol": 60,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "코닥포토프린터필름",
-   "vol": 60,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "폴라로이드코닥",
-   "vol": 60,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "미니샷2",
-   "vol": 60,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "말본골프아울렛",
-   "vol": 60,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "말본공홈",
-   "vol": 60,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "PXG직구",
-   "vol": 60,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "말본직구",
-   "vol": 60,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "위타드럭셔리핫초코",
-   "vol": 60,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "효소분말",
-   "vol": 60,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "유산균강아지",
-   "vol": 60,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "알레르기사료",
-   "vol": 60,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "커블체어그랜드플러스",
-   "vol": 60,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "S32750",
-   "vol": 60,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "캐스키드슨스몰북백",
+   "kw": "위글위글참",
    "vol": 55,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "스킨1004클렌징폼",
+   "kw": "아이키즈업",
    "vol": 55,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "오휘777앰플",
+   "kw": "네이처우드",
    "vol": 55,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "오휘미라클에센스",
-   "vol": 55,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "오휘클렌징크림",
-   "vol": 55,
+   "kw": "삼기력",
+   "vol": 50,
    "comp": "낮음",
-   "hint": false
-  },
-  {
-   "kw": "오휘옴므",
-   "vol": 55,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "미감수클렌징워터",
-   "vol": 55,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "오휘리커버리2종",
-   "vol": 55,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "오휘에이지리커버리세트",
-   "vol": 55,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "말본골프복",
-   "vol": 55,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "꽃샘차",
-   "vol": 55,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "광동제약유산균",
-   "vol": 55,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "맑은365효능",
-   "vol": 55,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "PXG베스트",
-   "vol": 55,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "제이린드버그양말",
-   "vol": 55,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "블루투스통화용이어폰",
-   "vol": 55,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "말본골프티셔츠",
-   "vol": 55,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "프리모카페",
-   "vol": 55,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "고구마맛효소",
-   "vol": 55,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "닥터시리얼",
-   "vol": 55,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "제비꽃샴푸",
-   "vol": 55,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "스킨천사토너",
-   "vol": 50,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "오휘소프트필링",
-   "vol": 50,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "오휘올인원",
-   "vol": 50,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "오휘에이지리커버리스킨",
-   "vol": 50,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "미감수클렌징",
-   "vol": 50,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "코닥미니샷레트로3",
-   "vol": 50,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "메모리365",
-   "vol": 50,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "광동음료",
-   "vol": 50,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "코닥프린트",
-   "vol": 50,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "코닥미니3ERA",
-   "vol": 50,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "말본남성",
-   "vol": 50,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "맑음365",
-   "vol": 50,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "제이린드버그직구",
-   "vol": 50,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "카메라프린터",
-   "vol": 50,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "하이파이헤드폰",
-   "vol": 50,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "콤부차파인애플",
-   "vol": 50,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "귀걸이블루투스",
-   "vol": 50,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "효소제품",
-   "vol": 50,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "역가수치높은효소",
-   "vol": 50,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "강아지짜먹는유산균",
-   "vol": 50,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "반려동물유산균",
-   "vol": 50,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "닥스메디칫솔",
-   "vol": 50,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "고양이처방식",
-   "vol": 50,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "닥트러스트치약",
-   "vol": 50,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "CURBLEABLUE",
-   "vol": 50,
-   "comp": "높음",
    "hint": false
   },
   {
@@ -5209,266 +1901,80 @@
    "hint": false
   },
   {
-   "kw": "904L",
+   "kw": "광주도시락업체",
    "vol": 50,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "KOVAR",
+   "kw": "광주급식",
    "vol": 50,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "캐스키드슨안경케이스",
-   "vol": 45,
+   "kw": "강동구구내식당",
+   "vol": 50,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "GTSBURGER",
+   "vol": 50,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "오휘심마이크로에센스",
-   "vol": 45,
+   "kw": "굽네치킨창업",
+   "vol": 50,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "오휘프라임어드밴서앰플세럼",
-   "vol": 45,
+   "kw": "차량캠핑",
+   "vol": 50,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "오휘얼티밋커버리프팅쿠션",
-   "vol": 45,
+   "kw": "네이처하이크동계침낭",
+   "vol": 50,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "네이처하이크에어쉘터",
+   "vol": 50,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "네이처하이크에어침대",
+   "vol": 50,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "네이처하이크자충매트10CM",
+   "vol": 50,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "오휘프라임크림",
-   "vol": 45,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "오휘미라클아쿠아젤크림",
-   "vol": 45,
+   "kw": "차량용루프탑텐트",
+   "vol": 50,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "오휘셀소스",
-   "vol": 45,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "오휘콜라겐앰플",
-   "vol": 45,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "더퍼스트제네츄어",
-   "vol": 45,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "오휘더퍼스트제네츄어",
-   "vol": 45,
+   "kw": "몬테라CVT2M",
+   "vol": 50,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "오휘스킨패드",
-   "vol": 45,
-   "comp": "낮음",
-   "hint": false
-  },
-  {
-   "kw": "오휘미라클모이스처세트",
-   "vol": 45,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "오휘미라클스킨",
-   "vol": 45,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "오휘선크림세트",
-   "vol": 45,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "오휘썬스틱",
-   "vol": 45,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "오휘앰플세럼",
-   "vol": 45,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "오휘선블랙",
-   "vol": 45,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "오휘남성",
-   "vol": 45,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "오휘포맨스킨",
-   "vol": 45,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "미감수폼클렌징",
-   "vol": 45,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "코닥할인",
-   "vol": 45,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "코닥반팔티셔츠",
-   "vol": 45,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "코닥브리즈샌들",
-   "vol": 45,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "코닥샌들",
-   "vol": 45,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "코닥세트",
-   "vol": 45,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "고향생강차",
-   "vol": 45,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "코닥세일",
-   "vol": 45,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "코닥미니카트리지",
-   "vol": 45,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "코닥프린터기",
-   "vol": 45,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "공연용마이크",
-   "vol": 45,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "마크앤로나티셔츠",
-   "vol": 45,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "왁골프스커트",
-   "vol": 45,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "지포어길티",
-   "vol": 45,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "마크앤로나여성",
-   "vol": 45,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "맑은365프리미엄",
-   "vol": 45,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "말본골프티",
-   "vol": 45,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "카무트효소프리미엄",
-   "vol": 45,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "펫생각관절",
-   "vol": 45,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "강아지비피더스유산균",
-   "vol": 45,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "대형견유산균",
-   "vol": 45,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "피부알러지사료",
-   "vol": 45,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "고양이처방식사료",
-   "vol": 45,
+   "kw": "자동차캠핑",
+   "vol": 50,
    "comp": "높음",
    "hint": false
   },
@@ -5479,1750 +1985,646 @@
    "hint": false
   },
   {
-   "kw": "오휘퍼스트앰플",
-   "vol": 40,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "오휘비비",
-   "vol": 40,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "오휘포맨프레쉬",
-   "vol": 40,
+   "kw": "위글위글고데기",
+   "vol": 45,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "노세범쿠션",
-   "vol": 40,
+   "kw": "위글위글머플러",
+   "vol": 45,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "위글위글실리콘참",
+   "vol": 45,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "위글위글체리우산",
+   "vol": 45,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "위글위글무릎보호대",
+   "vol": 45,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "88국제시장",
+   "vol": 45,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "하입볼",
+   "vol": 45,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "이삭토스트매물",
+   "vol": 45,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "키성장약추천",
+   "vol": 45,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "동서미떼",
-   "vol": 40,
+   "kw": "NATUREHIKE에어매트",
+   "vol": 45,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "코닥3인치카트리지",
-   "vol": 40,
+   "kw": "루프탑텐트가격",
+   "vol": 45,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "코닥레트로카메라",
-   "vol": 40,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "코닥미니2레트로P210R",
-   "vol": 40,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "광동스펀몰",
+   "kw": "스윙비",
    "vol": 40,
    "comp": "낮음",
    "hint": false
   },
   {
-   "kw": "꽃샘꿀모과차",
-   "vol": 40,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "고성능이어폰",
+   "kw": "광주배달도시락",
    "vol": 40,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "꽃샘유자",
+   "kw": "광주북구도시락배달",
    "vol": 40,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "당뇨율무차",
-   "vol": 40,
-   "comp": "낮음",
-   "hint": false
-  },
-  {
-   "kw": "광동면역보감",
+   "kw": "광주위탁급식",
    "vol": 40,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "제이린드버그여성골프웨어",
-   "vol": 40,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "아이스믹스커피",
-   "vol": 40,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "웰찹",
-   "vol": 40,
-   "comp": "낮음",
-   "hint": false
-  },
-  {
-   "kw": "에스틴리얼비피더스",
-   "vol": 40,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "무당시리얼",
+   "kw": "광주학교급식",
    "vol": 40,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "강아지영양제간식",
+   "kw": "광주피로연",
+   "vol": 40,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "광교도시락배달",
    "vol": 40,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "커블그랜드플러스",
+   "kw": "필로지",
    "vol": 40,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "HAYNES",
-   "vol": 40,
-   "comp": "낮음",
-   "hint": false
-  },
-  {
-   "kw": "캐스키드슨동전지갑",
-   "vol": 35,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "캐스키드슨캐리어",
-   "vol": 35,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "캐스키드슨토트백",
-   "vol": 35,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "오휘팩",
-   "vol": 35,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "오휘진쿠션",
-   "vol": 35,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "오휘아쿠아",
-   "vol": 35,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "오휘필링",
-   "vol": 35,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "오휘BB크림",
-   "vol": 35,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "오휘루즈",
-   "vol": 35,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "오휘립",
-   "vol": 35,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "오휘남자기초세트",
-   "vol": 35,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "오휘남자스킨",
-   "vol": 35,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "오휘마이스터포맨프레쉬",
-   "vol": 35,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "망고씨드로션",
-   "vol": 35,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "콜라겐팩트",
-   "vol": 35,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "오휘리커버리아이크림",
-   "vol": 35,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "오휘에이지리커버리에멀전",
-   "vol": 35,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "탄력스킨",
-   "vol": 35,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "세럼화장품",
-   "vol": 35,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "참맑은음료",
-   "vol": 35,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "코닥레인보우",
-   "vol": 35,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "코닥어패럴브라우니",
-   "vol": 35,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "코닥어패럴셋업",
-   "vol": 35,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "코닥미니샷3C300R",
-   "vol": 35,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "코닥미니샷ERA",
-   "vol": 35,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "코닥레트로미니샷3",
-   "vol": 35,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "코닥2인치카트리지",
-   "vol": 35,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "코닥폴라로이드미니샷3",
-   "vol": 35,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "말본골프웨어매장",
-   "vol": 35,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "말본사이즈",
-   "vol": 35,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "광동365스틱",
-   "vol": 35,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "무설탕율무차",
-   "vol": 35,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "PXG여성바지",
-   "vol": 35,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "사우스케이프골프복",
-   "vol": 35,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "제이린드버그반바지",
-   "vol": 35,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "맥스웰자판기커피믹스",
-   "vol": 35,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "희창유자차",
-   "vol": 35,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "맥심오리지날500",
-   "vol": 35,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "카무트브랜드밀발효효소",
-   "vol": 35,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "웰케어락토샷",
-   "vol": 35,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "웰케어고양이유산균",
-   "vol": 35,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "벳엑티브8",
-   "vol": 35,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "동물병원쇼핑몰",
-   "vol": 35,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "닥스바이옴메타",
-   "vol": 35,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "닥스메디가글픽",
-   "vol": 35,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "눈물알러지사료",
-   "vol": 35,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "커블그랜드",
-   "vol": 35,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "오휘미라클2종",
-   "vol": 30,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "코닥공식몰",
-   "vol": 30,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "코닥미니3레트로포토프린터",
-   "vol": 30,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "코닥미니샷레트로2",
-   "vol": 30,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "즉석프린터",
-   "vol": 30,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "꽃샘꿀유자차1KG",
-   "vol": 30,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "담터꿀유자차2KG",
-   "vol": 30,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "강의용헤드셋마이크",
-   "vol": 30,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "한쪽블루투스이어폰",
-   "vol": 30,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "카메라사진인화",
-   "vol": 30,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "대호오곡율무차",
-   "vol": 30,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "맥심자판기커피믹스",
-   "vol": 30,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "면역보감프리미엄",
-   "vol": 30,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "뉴앤힐",
-   "vol": 30,
    "comp": "낮음",
    "hint": true
   },
   {
-   "kw": "커블체어종류",
+   "kw": "고샌드",
+   "vol": 40,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "엽기떡볶이매매",
+   "vol": 40,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "파파존스창업",
+   "vol": 40,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "키성장마사지기",
+   "vol": 40,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "NH20FCD08",
+   "vol": 40,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "트라이본",
+   "vol": 40,
+   "comp": "낮음",
+   "hint": true
+  },
+  {
+   "kw": "나나구두",
+   "vol": 35,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "위글위글벨리곰",
+   "vol": 35,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "광주하객도시락",
+   "vol": 35,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "위글위글3단우산",
+   "vol": 35,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "위글위글밴드",
+   "vol": 35,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "젠버거",
+   "vol": 35,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "피자마루창업비용",
+   "vol": 35,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "라이온PC",
+   "vol": 35,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "롯데리아인수",
+   "vol": 35,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "컵밥체인점",
+   "vol": 35,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "이삭토스트매매",
+   "vol": 35,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "식당양도양수",
+   "vol": 35,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "개를위한하루",
+   "vol": 35,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "델타1300",
+   "vol": 35,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "몬테라마름롤테이블L",
+   "vol": 35,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "몬테라CVT2그란데L",
+   "vol": 35,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "자동차루프텐트",
+   "vol": 35,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "차량용루프탑",
+   "vol": 35,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "세이프웰",
+   "vol": 35,
+   "comp": "중간",
+   "hint": true
+  },
+  {
+   "kw": "광주프리미엄도시락",
+   "vol": 30,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "수원집들이음식",
    "vol": 30,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "에필스킨",
+   "kw": "10인케이터링",
+   "vol": 30,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "서울급식",
+   "vol": 30,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "심리상담센터창업",
+   "vol": 30,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "레파젠",
    "vol": 30,
    "comp": "중간",
    "hint": true
   },
   {
-   "kw": "440C",
+   "kw": "네이처하이크지니쉘터",
    "vol": 30,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "7075",
+   "kw": "이노지오",
+   "vol": 30,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "네이처하이크CW300",
    "vol": 30,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "캐스키드슨양산",
-   "vol": 25,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "캐스키드슨우비",
-   "vol": 25,
+   "kw": "몬테라CVT2미니",
+   "vol": 30,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "캐스키드슨원피스",
+   "kw": "라이크에스",
    "vol": 25,
    "comp": "낮음",
    "hint": false
   },
   {
-   "kw": "캐스키드슨잠옷",
-   "vol": 25,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "캐스키드슨키즈",
+   "kw": "롱검",
    "vol": 25,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "캐스키드슨키즈백팩",
+   "kw": "벨리곰담요",
+   "vol": 25,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "벨리곰방향제",
+   "vol": 25,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "벨리곰컵",
+   "vol": 25,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "화순도시락",
+   "vol": 25,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "위글위글곰돌이우산",
+   "vol": 25,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "위글위글모자",
+   "vol": 25,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "위글위글블루밍장우산",
+   "vol": 25,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "위글위글손수건",
+   "vol": 25,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "위글위글안경닦이",
+   "vol": 25,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "위글위글우양산",
+   "vol": 25,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "위글위글장화",
+   "vol": 25,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "위글위글쿵쿠션",
+   "vol": 25,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "운정도시락배달",
+   "vol": 25,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "광주홈파티",
+   "vol": 25,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "청주위탁급식",
+   "vol": 25,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "군포도시락배달",
+   "vol": 25,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "노브랜드버거매출",
+   "vol": 25,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "샌드어스",
    "vol": 25,
    "comp": "낮음",
    "hint": false
   },
   {
-   "kw": "LG오휘",
-   "vol": 25,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "엘지오휘",
-   "vol": 25,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "더퍼스트제너츄어크림인텐시브",
+   "kw": "셰프의국수앤육개장",
    "vol": 25,
    "comp": "낮음",
    "hint": false
   },
   {
-   "kw": "오휘파우더팩트",
+   "kw": "먹는피부영양제",
    "vol": 25,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "오휘썬쿠션",
+   "kw": "빽다방매물",
    "vol": 25,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "오휘얼티밋핏롱웨어진쿠션",
+   "kw": "교촌창업",
    "vol": 25,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "오휘어드밴서",
-   "vol": 25,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "오휘프라임세럼",
-   "vol": 25,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "오휘프라임앰플세럼",
-   "vol": 25,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "스킨천사마다가스카르센텔라앰플",
-   "vol": 25,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "오휘토너패드",
-   "vol": 25,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "오휘더퍼스트제너츄어심마이크로에센스",
-   "vol": 25,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "오휘2종",
-   "vol": 25,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "오휘2종세트",
-   "vol": 25,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "오휘기초화장품",
-   "vol": 25,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "오휘기획",
-   "vol": 25,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "오휘화이트",
-   "vol": 25,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "더퍼스트아이크림",
-   "vol": 25,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "더퍼스트앰플",
+   "kw": "죠스떡볶이창업비용",
    "vol": 25,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "오휘퍼펙트선블랙",
-   "vol": 25,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "미라클토닝글로우크림",
-   "vol": 25,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "오휘미라클토닝젤리클렌저",
-   "vol": 25,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "오휘모이스처",
-   "vol": 25,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "오휘미라클모이스처2종세트",
-   "vol": 25,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "오휘아쿠아젤크림",
-   "vol": 25,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "오휘에멀젼",
-   "vol": 25,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "오휘젤클렌저",
-   "vol": 25,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "오휘클리어사이언스",
-   "vol": 25,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "오휘데이쉴드퍼펙트선레드",
-   "vol": 25,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "오휘선레드",
-   "vol": 25,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "오휘아이브로우",
-   "vol": 25,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "오휘남자",
-   "vol": 25,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "오휘마이스터포맨클렌징폼",
-   "vol": 25,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "오휘하이드라",
-   "vol": 25,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "오휘남자로션",
-   "vol": 25,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "오휘에이지리커버리스킨소프너",
-   "vol": 25,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "VOIDWOOD",
+   "kw": "탑플레이스PC",
    "vol": 25,
    "comp": "낮음",
    "hint": false
   },
   {
-   "kw": "더퍼스트향수",
-   "vol": 25,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "에이딕트오드퍼퓸보이드우드",
-   "vol": 25,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "탄력로션",
-   "vol": 25,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "SOUL향수",
-   "vol": 25,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "롱래스팅선크림",
-   "vol": 25,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "미감수쌀겨",
-   "vol": 25,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "미감수오일",
-   "vol": 25,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "오휘에이지리커버리3종세트",
-   "vol": 25,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "건성피부스킨로션",
-   "vol": 25,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "무기자차썬스틱",
-   "vol": 25,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "광채파우더",
-   "vol": 25,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "코닥여성",
-   "vol": 25,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "코닥브라우니덕다운",
-   "vol": 25,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "코닥치마",
+   "kw": "보드람치킨창업",
    "vol": 25,
    "comp": "낮음",
    "hint": false
   },
   {
-   "kw": "코닥미니샷4ERA",
-   "vol": 25,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "코닥폴라로이드카트리지",
-   "vol": 25,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "폴라로이드카메라코닥",
-   "vol": 25,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "광동제약건강기능식품",
-   "vol": 25,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "말본골프의류",
-   "vol": 25,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "말본골프옷",
-   "vol": 25,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "말본골프여성",
-   "vol": 25,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "PXG여성가디건",
+   "kw": "석봉토스트창업",
    "vol": 25,
    "comp": "낮음",
    "hint": false
   },
   {
-   "kw": "와이드앵글골프",
+   "kw": "롯데리아매물",
    "vol": 25,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "왁남성골프웨어",
+   "kw": "김밥천국창업",
    "vol": 25,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "카페음료수",
+   "kw": "마그데이",
    "vol": 25,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "인천수제청",
-   "vol": 25,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "비타민마을곡물효소프로바이오틱스",
-   "vol": 25,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "캐나다카무트",
-   "vol": 25,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "효소선물세트",
-   "vol": 25,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "로티르",
-   "vol": 25,
-   "comp": "높음",
-   "hint": true
-  },
-  {
-   "kw": "강아지가루영양제",
-   "vol": 25,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "포메라니안영양제",
-   "vol": 25,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "레날어드밴스독스",
-   "vol": 25,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "강아지영양사료",
-   "vol": 25,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "닥스메디쿨센스가글",
-   "vol": 25,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "눈물사료추천",
-   "vol": 25,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "알러지사료추천",
-   "vol": 25,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "중성화사료",
-   "vol": 25,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "병원처방사료",
-   "vol": 25,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "알러지간식",
-   "vol": 25,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "김연아의자",
-   "vol": 25,
-   "comp": "낮음",
-   "hint": false
-  },
-  {
-   "kw": "커블방석",
-   "vol": 25,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "아카셀",
-   "vol": 25,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "글림퍼프레즐",
-   "vol": 25,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "ALLOY20",
-   "vol": 25,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "오휘3종세트",
-   "vol": 20,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "오휘미라클모이스처스킨",
-   "vol": 20,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "코닥스토어",
-   "vol": 20,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "담터호두율무",
-   "vol": 20,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "꽃샘꿀자몽차",
-   "vol": 20,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "슈어이어마이크",
-   "vol": 20,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "모카골드마일드500G",
-   "vol": 20,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "음료파우더",
-   "vol": 20,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "드아티장",
-   "vol": 20,
    "comp": "중간",
    "hint": true
   },
   {
-   "kw": "손연재커블",
+   "kw": "하놀하놀",
+   "vol": 25,
+   "comp": "낮음",
+   "hint": true
+  },
+  {
+   "kw": "덴탈싹싹",
+   "vol": 25,
+   "comp": "중간",
+   "hint": true
+  },
+  {
+   "kw": "잠실캠핑",
+   "vol": 25,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "네이처하이크TPU",
+   "vol": 25,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "네이처하이크구스침낭",
+   "vol": 25,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "루프탑텐트추천",
+   "vol": 25,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "텐트전시장",
+   "vol": 25,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "휘게데일리",
+   "vol": 25,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "마스테인",
+   "vol": 20,
+   "comp": "낮음",
+   "hint": true
+  },
+  {
+   "kw": "광주광역시도시락",
    "vol": 20,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "캐스키드슨미니백팩",
-   "vol": 15,
+   "kw": "초등학생어린이날선물",
+   "vol": 20,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "광주광역시출장뷔페",
+   "vol": 20,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "광주고급도시락",
+   "vol": 20,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "광주북구도시락",
+   "vol": 20,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "광주행사도시락",
+   "vol": 20,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "광주소규모출장뷔페",
+   "vol": 20,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "신촌도시락배달",
+   "vol": 20,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "향남도시락배달",
+   "vol": 20,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "전남출장뷔페",
+   "vol": 20,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "부동산프랜차이즈",
+   "vol": 20,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "KGIC",
+   "vol": 20,
    "comp": "낮음",
    "hint": false
   },
   {
-   "kw": "캐스키드슨직구",
-   "vol": 15,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "더퍼스트제너츄어셀에센셜소스",
-   "vol": 15,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "미라클토닝",
-   "vol": 15,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "오휘디에이징",
-   "vol": 15,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "오휘멀티스틱",
-   "vol": 15,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "오휘퍼스트2종",
-   "vol": 15,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "오휘얼티밋핏진쿠션",
-   "vol": 15,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "오휘프라임어드밴서3종",
-   "vol": 15,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "오휘프라임어드밴서세럼",
-   "vol": 15,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "스킨천사앰플폼",
+   "kw": "멜라비스",
    "vol": 15,
    "comp": "낮음",
-   "hint": false
-  },
-  {
-   "kw": "스킨천사클렌징폼",
-   "vol": 15,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "오휘3종",
-   "vol": 15,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "오휘화이트닝",
-   "vol": 15,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "오휘익스트림화이트세럼",
-   "vol": 15,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "더퍼스트제너츄어크림",
-   "vol": 15,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "오휘워터패드",
-   "vol": 15,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "미라클모이스처세라마이드부스팅크림",
-   "vol": 15,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "오휘미라클3종",
-   "vol": 15,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "오휘미라클모이스처에멀전",
-   "vol": 15,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "오휘미라클모이스처에센스",
-   "vol": 15,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "오휘올인원워시",
-   "vol": 15,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "오휘퍼펙트선",
-   "vol": 15,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "오휘데이쉴드레드",
-   "vol": 15,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "오휘블랙선크림",
-   "vol": 15,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "썬크림파우더",
-   "vol": 15,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "얼티밋커버메쉬쿠션",
-   "vol": 15,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "오휘CC크림",
-   "vol": 15,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "오휘립팔레트",
-   "vol": 15,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "오휘마이스터",
-   "vol": 15,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "오휘맨",
-   "vol": 15,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "주름로션",
-   "vol": 15,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "더마리페어",
-   "vol": 15,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "망고씨드크림",
-   "vol": 15,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "시카라인",
-   "vol": 15,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "치아씨드수분크림",
-   "vol": 15,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "화이트씨드",
-   "vol": 15,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "대일음료",
-   "vol": 15,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "알로에차",
-   "vol": 15,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "광동마트",
-   "vol": 15,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "코닥쇼핑몰",
-   "vol": 15,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "코닥어패럴할인",
-   "vol": 15,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "코닥등산화",
-   "vol": 15,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "코닥면티",
-   "vol": 15,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "코닥브라우니덕다운자켓",
-   "vol": 15,
-   "comp": "낮음",
-   "hint": false
-  },
-  {
-   "kw": "코닥숄더백",
-   "vol": 15,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "코닥어패럴반팔",
-   "vol": 15,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "코닥어패럴아노락",
-   "vol": 15,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "코닥카고팬츠",
-   "vol": 15,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "코닥커플티",
-   "vol": 15,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "코닥래쉬가드",
-   "vol": 15,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "정해인코닥",
-   "vol": 15,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "코닥3",
-   "vol": 15,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "코닥도크플러스포토프린터",
-   "vol": 15,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "코닥미니4",
-   "vol": 15,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "HK이노엔음료",
-   "vol": 15,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "광동제약메모리365",
-   "vol": 15,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "코닥라벨기",
-   "vol": 15,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "코닥라벨지",
-   "vol": 15,
-   "comp": "낮음",
-   "hint": false
-  },
-  {
-   "kw": "꽃샘사양벌꿀2KG",
-   "vol": 15,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "레몬차2KG",
-   "vol": 15,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "말본남자골프웨어",
-   "vol": 15,
-   "comp": "낮음",
-   "hint": false
-  },
-  {
-   "kw": "말본여자골프웨어",
-   "vol": 15,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "꽃샘청",
-   "vol": 15,
-   "comp": "낮음",
-   "hint": false
-  },
-  {
-   "kw": "광동맑은",
-   "vol": 15,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "광동제약맑은365",
-   "vol": 15,
-   "comp": "낮음",
-   "hint": false
-  },
-  {
-   "kw": "피부에좋은즙",
-   "vol": 15,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "꽃샘액상차",
-   "vol": 15,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "면역365",
-   "vol": 15,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "광동제약365",
-   "vol": 15,
-   "comp": "낮음",
-   "hint": false
-  },
-  {
-   "kw": "광동건강식품",
-   "vol": 15,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "광동365면역보감",
-   "vol": 15,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "공연무선마이크",
-   "vol": 15,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "무선이어셋마이크",
-   "vol": 15,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "G포어",
-   "vol": 15,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "PXG남자",
-   "vol": 15,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "PXG선바이저",
-   "vol": 15,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "말본남성티셔츠",
-   "vol": 15,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "빈폴여성골프웨어",
-   "vol": 15,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "왁여성골프",
-   "vol": 15,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "제이린드버그남성골프웨어",
-   "vol": 15,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "지포어코리아",
-   "vol": 15,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "업무용블루투스",
-   "vol": 15,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "통화전용이어폰",
-   "vol": 15,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "카메라인쇄",
-   "vol": 15,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "면역보감더프리미엄",
-   "vol": 15,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "전주과일청",
-   "vol": 15,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "마일드모카",
-   "vol": 15,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "이레호두아몬드율무차",
-   "vol": 15,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "클래식마일드",
-   "vol": 15,
-   "comp": "낮음",
-   "hint": false
-  },
-  {
-   "kw": "애프터샥골전도",
-   "vol": 15,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "방수블루투스",
-   "vol": 15,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "광동프리미엄",
-   "vol": 15,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "자판기원두",
-   "vol": 15,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "광동맑은365면역보감더프리미엄",
-   "vol": 15,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "맥심도매",
-   "vol": 15,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "퍼플사운드",
-   "vol": 15,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "효소고구마맛",
-   "vol": 15,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "종합소화효소제",
-   "vol": 15,
-   "comp": "낮음",
-   "hint": false
-  },
-  {
-   "kw": "효소분해",
-   "vol": 15,
-   "comp": "낮음",
-   "hint": false
-  },
-  {
-   "kw": "유한양행강아지유산균",
-   "vol": 15,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "강아지유산균비피더스",
-   "vol": 15,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "웰케어투약보조제",
-   "vol": 15,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "애견관절",
-   "vol": 15,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "노묘변비",
-   "vol": 15,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "새끼강아지영양제",
-   "vol": 15,
-   "comp": "높음",
-   "hint": false
+   "hint": true
   },
   {
    "kw": "울트라본드",
@@ -7231,729 +2633,369 @@
    "hint": false
   },
   {
-   "kw": "손연재커블체어",
-   "vol": 15,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "CURBLE의자",
-   "vol": 15,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "손연재방석",
-   "vol": 15,
-   "comp": "낮음",
-   "hint": false
-  },
-  {
-   "kw": "커블커버",
-   "vol": 15,
-   "comp": "낮음",
-   "hint": false
-  },
-  {
-   "kw": "커블체어의자",
+   "kw": "포크슈즈",
    "vol": 15,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "손연재허리",
+   "kw": "바니슈",
    "vol": 15,
    "comp": "낮음",
    "hint": false
   },
   {
-   "kw": "DHFOODS",
-   "vol": 15,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "프레즐운동화",
+   "kw": "올슈",
    "vol": 15,
    "comp": "낮음",
    "hint": false
   },
   {
-   "kw": "PERMALLOY",
+   "kw": "광주점심배달",
    "vol": 15,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "A286",
+   "kw": "벨리곰위글위글",
+   "vol": 15,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "벨리곰지비츠",
+   "vol": 15,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "어린이집어린이날선물",
    "vol": 15,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "글림퍼프레즐스틱",
+   "kw": "벨리곰고데기",
+   "vol": 15,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "위글위글벨리곰담요",
    "vol": 15,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "캐스키드슨스커트",
-   "vol": 10,
+   "kw": "광주남구도시락배달",
+   "vol": 15,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "오휘손석구",
-   "vol": 10,
-   "comp": "낮음",
-   "hint": false
-  },
-  {
-   "kw": "손석구오휘",
-   "vol": 10,
-   "comp": "낮음",
-   "hint": false
-  },
-  {
-   "kw": "엘지화장품오휘",
-   "vol": 10,
-   "comp": "낮음",
-   "hint": false
-  },
-  {
-   "kw": "오휘미라클아쿠아4종",
-   "vol": 10,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "오휘얼티밋진쿠션",
-   "vol": 10,
-   "comp": "낮음",
-   "hint": false
-  },
-  {
-   "kw": "얼티밋커버쿠션",
-   "vol": 10,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "얼티밋핏롱웨어진쿠션",
-   "vol": 10,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "얼티밋핏톤업진쿠션",
-   "vol": 10,
-   "comp": "낮음",
-   "hint": false
-  },
-  {
-   "kw": "오휘리프팅쿠션",
-   "vol": 10,
-   "comp": "낮음",
-   "hint": false
-  },
-  {
-   "kw": "오휘톤업",
-   "vol": 10,
-   "comp": "낮음",
-   "hint": false
-  },
-  {
-   "kw": "진쿠션",
-   "vol": 10,
-   "comp": "낮음",
-   "hint": false
-  },
-  {
-   "kw": "미라클토닝데일리선",
-   "vol": 10,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "오휘미라클아쿠아2종",
-   "vol": 10,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "더퍼스트제너츄어심마이크로에센스",
-   "vol": 10,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "미라클토닝젤리클렌저",
-   "vol": 10,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "미라클모이스처멀티스틱",
-   "vol": 10,
-   "comp": "낮음",
-   "hint": false
-  },
-  {
-   "kw": "오휘미라클모이스처클렌징오일",
-   "vol": 10,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "오휘데이쉴드선스틱",
-   "vol": 10,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "오휘데이쉴드퍼펙트",
-   "vol": 10,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "오휘얼티밋리프팅쿠션",
-   "vol": 10,
-   "comp": "낮음",
-   "hint": false
-  },
-  {
-   "kw": "카트린썬파우더",
-   "vol": 10,
-   "comp": "낮음",
-   "hint": false
-  },
-  {
-   "kw": "에이딕트오드퍼퓸잇더피치",
-   "vol": 10,
+   "kw": "광주서구도시락배달",
+   "vol": 15,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "복합성스킨로션",
-   "vol": 10,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "복합성피부스킨로션",
-   "vol": 10,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "갈아만든마스크",
-   "vol": 10,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "내추럴선에코",
-   "vol": 10,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "더테라피항노화",
-   "vol": 10,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "시카파운데이션",
-   "vol": 10,
+   "kw": "광주집들이음식",
+   "vol": 15,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "시카펩타이드",
-   "vol": 10,
+   "kw": "광주급식업체",
+   "vol": 15,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "파워롱래스팅선스틱",
-   "vol": 10,
-   "comp": "높음",
+   "kw": "위글위글골프우산",
+   "vol": 15,
+   "comp": "낮음",
    "hint": false
   },
   {
-   "kw": "피지잡는수분선",
-   "vol": 10,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "에이지리커버리크림",
-   "vol": 10,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "펩타이트",
-   "vol": 10,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "비건선스틱",
-   "vol": 10,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "진성제지",
-   "vol": 10,
+   "kw": "위글위글양산",
+   "vol": 15,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "동서식품도매",
-   "vol": 10,
+   "kw": "위글위글토이키링",
+   "vol": 15,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "위글위글래쉬가드",
+   "vol": 15,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "위글위글레인부츠",
+   "vol": 15,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "위글위글키즈수영복",
+   "vol": 15,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "위글위글토트백",
+   "vol": 15,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "전남케이터링",
+   "vol": 15,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "춘천급식",
+   "vol": 15,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "농심도매",
-   "vol": 10,
+   "kw": "병점도시락배달",
+   "vol": 15,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "봉담도시락배달",
+   "vol": 15,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "3M고휘도반사지",
-   "vol": 10,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "코닥레인보우패딩",
-   "vol": 10,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "코닥반팔니트",
-   "vol": 10,
-   "comp": "낮음",
-   "hint": false
-  },
-  {
-   "kw": "코닥반팔아노락",
-   "vol": 10,
-   "comp": "낮음",
-   "hint": false
-  },
-  {
-   "kw": "코닥브리즈슬라이드",
-   "vol": 10,
-   "comp": "낮음",
-   "hint": false
-  },
-  {
-   "kw": "코닥수영복",
-   "vol": 10,
-   "comp": "낮음",
-   "hint": false
-  },
-  {
-   "kw": "코닥아노락반팔",
-   "vol": 10,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "코닥어패럴바람막이",
-   "vol": 10,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "코닥어패럴반팔티",
-   "vol": 10,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "코닥에어로쿨",
-   "vol": 10,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "코닥조리",
-   "vol": 10,
+   "kw": "영통도시락배달",
+   "vol": 15,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "코닥청반바지",
-   "vol": 10,
+   "kw": "처인구도시락배달",
+   "vol": 15,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "평촌도시락배달",
+   "vol": 15,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "가족파티",
+   "vol": 15,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "웨딩부페",
+   "vol": 15,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "강남밀키트",
+   "vol": 15,
    "comp": "낮음",
    "hint": false
   },
   {
-   "kw": "코닥카라티",
-   "vol": 10,
-   "comp": "높음",
-   "hint": false
+   "kw": "라코세차",
+   "vol": 15,
+   "comp": "중간",
+   "hint": true
   },
   {
-   "kw": "코닥컬러플러스볼캡",
-   "vol": 10,
+   "kw": "고맨드버거",
+   "vol": 15,
    "comp": "낮음",
    "hint": false
   },
   {
-   "kw": "코닥정해인",
-   "vol": 10,
+   "kw": "VIVACOOK",
+   "vol": 15,
    "comp": "낮음",
    "hint": false
   },
   {
-   "kw": "코닥콜라보",
-   "vol": 10,
+   "kw": "올드맨필리샌드위치",
+   "vol": 15,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "세계과자할인점창업",
+   "vol": 15,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "미니샷2ERA",
-   "vol": 10,
-   "comp": "높음",
+   "kw": "한신우동창업",
+   "vol": 15,
+   "comp": "낮음",
    "hint": false
   },
   {
-   "kw": "미니샷3레트로",
-   "vol": 10,
-   "comp": "높음",
+   "kw": "피부면역력유산균",
+   "vol": 15,
+   "comp": "낮음",
    "hint": false
   },
   {
-   "kw": "코닥미니샷2레트로폴라로이드카메라",
-   "vol": 10,
-   "comp": "높음",
+   "kw": "서브웨이양도",
+   "vol": 15,
+   "comp": "낮음",
    "hint": false
   },
   {
-   "kw": "코닥미니샷3레트로폴라로이드카메라",
-   "vol": 10,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "코닥미니샷3인화지",
-   "vol": 10,
+   "kw": "맘스터치매물",
+   "vol": 15,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "코닥미니샷레트로3필름",
-   "vol": 10,
+   "kw": "파스쿠찌가맹",
+   "vol": 15,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "코닥인스턴트프린터",
-   "vol": 10,
+   "kw": "프랭크버거양도양수",
+   "vol": 15,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "코닥포토프린터3",
-   "vol": 10,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "해태음료수",
-   "vol": 10,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "광동공식몰",
-   "vol": 10,
+   "kw": "삼송빵집창업",
+   "vol": 15,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "광동상회고객센터",
-   "vol": 10,
-   "comp": "낮음",
-   "hint": false
-  },
-  {
-   "kw": "광동제약공식몰",
-   "vol": 10,
+   "kw": "알레르기유산균",
+   "vol": 15,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "광동제약직영몰",
-   "vol": 10,
+   "kw": "하누와",
+   "vol": 15,
+   "comp": "낮음",
+   "hint": true
+  },
+  {
+   "kw": "필모아맥주컵",
+   "vol": 15,
    "comp": "낮음",
    "hint": false
   },
   {
-   "kw": "광클럽",
-   "vol": 10,
+   "kw": "인버터파워뱅크",
+   "vol": 15,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "몬테라우드테이블",
+   "vol": 15,
    "comp": "낮음",
    "hint": false
   },
   {
-   "kw": "스펀몰",
-   "vol": 10,
+   "kw": "루프탑텐트종류",
+   "vol": 15,
    "comp": "낮음",
    "hint": false
   },
   {
-   "kw": "즉석프린터기",
-   "vol": 10,
+   "kw": "하드탑루프탑텐트",
+   "vol": 15,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "담터대추차50T",
-   "vol": 10,
+   "kw": "내셔널지오그래픽의자",
+   "vol": 15,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "말본여자",
-   "vol": 10,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "AKFRDMS365",
-   "vol": 10,
-   "comp": "낮음",
-   "hint": false
-  },
-  {
-   "kw": "여성골프웨어PXG",
-   "vol": 10,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "맛있는콤부차",
-   "vol": 10,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "콤부차깔라망고",
-   "vol": 10,
-   "comp": "낮음",
-   "hint": false
-  },
-  {
-   "kw": "카메라출력",
-   "vol": 10,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "카메라포토프린터",
-   "vol": 10,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "삭즈이어폰",
-   "vol": 10,
-   "comp": "낮음",
-   "hint": false
-  },
-  {
-   "kw": "3M재귀반사",
-   "vol": 10,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "안드로이드무선이어폰",
-   "vol": 10,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "맑은365면역보감더프리미엄",
-   "vol": 10,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "대호레몬홍차",
-   "vol": 10,
+   "kw": "내추럴하이크",
+   "vol": 15,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "대호생강차",
-   "vol": 10,
+   "kw": "네이처매트",
+   "vol": 15,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "맥심모카골드마일드커피믹스250T",
-   "vol": 10,
+   "kw": "네이처하이크경량야전침대",
+   "vol": 15,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "유안매실차",
-   "vol": 10,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "커피믹스마일드자판기용",
-   "vol": 10,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "광동맑은365프리미엄",
-   "vol": 10,
+   "kw": "네이처하이크더블에어매트",
+   "vol": 15,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "광동면역보감프리미엄",
-   "vol": 10,
-   "comp": "낮음",
-   "hint": false
-  },
-  {
-   "kw": "커피믹스도매",
-   "vol": 10,
+   "kw": "네이처하이크에어매트리스",
+   "vol": 15,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "운동MP3",
-   "vol": 10,
+   "kw": "몬테라CVT2L체어",
+   "vol": 15,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "광동면역보감더프리미엄",
-   "vol": 10,
+   "kw": "몬테라CVT2그란데",
+   "vol": 15,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "광동맑은365면역보감프리미엄",
-   "vol": 10,
-   "comp": "낮음",
-   "hint": false
-  },
-  {
-   "kw": "퍼플메이트",
-   "vol": 10,
-   "comp": "낮음",
-   "hint": false
-  },
-  {
-   "kw": "효소스틱",
-   "vol": 10,
+   "kw": "몬테라매장",
+   "vol": 15,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "이효리카무트효소",
-   "vol": 10,
-   "comp": "낮음",
-   "hint": false
-  },
-  {
-   "kw": "펫파머시",
-   "vol": 10,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "펫생각데일리케어",
-   "vol": 10,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "웰찹오메가3",
-   "vol": 10,
+   "kw": "싼타페루프백",
+   "vol": 15,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "강아지프리바이오틱스",
-   "vol": 10,
+   "kw": "산타페루프탑텐트",
+   "vol": 15,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "강아지고양이영양제",
-   "vol": 10,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "닥스메디오랄바이옴",
-   "vol": 10,
-   "comp": "낮음",
-   "hint": false
-  },
-  {
-   "kw": "닥스메디닥트러스트",
-   "vol": 10,
+   "kw": "LSI어학원",
+   "vol": 15,
    "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "닥스메디아기치약",
-   "vol": 10,
-   "comp": "낮음",
-   "hint": false
-  },
-  {
-   "kw": "닥스메디쿨센스",
-   "vol": 10,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "기능성간식",
-   "vol": 10,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "커블사이즈",
-   "vol": 10,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "손연재등받이",
-   "vol": 10,
-   "comp": "낮음",
-   "hint": false
-  },
-  {
-   "kw": "커블1+1",
-   "vol": 10,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "커블체어브라운",
-   "vol": 10,
-   "comp": "낮음",
    "hint": false
   },
   {
@@ -7963,28 +3005,538 @@
    "hint": false
   },
   {
-   "kw": "솔금",
+   "kw": "슈즈앤아트",
    "vol": 10,
    "comp": "낮음",
    "hint": false
   },
   {
-   "kw": "마미띠에",
+   "kw": "래디웰센시티브",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "광주이동급식",
    "vol": 10,
    "comp": "낮음",
    "hint": false
   },
   {
-   "kw": "토빈즈",
+   "kw": "광산구도시락배달",
+   "vol": 10,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "벨리곰쿠션담요",
+   "vol": 10,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "광주광역시도시락배달",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "벨리곰그립톡",
+   "vol": 10,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "광주남구도시락",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "광주한식도시락",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "광주서구도시락",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "광주동구도시락배달",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "광주도시락케이터링",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "블루밍장우산",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "위글위글암막양우산",
+   "vol": 10,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "위글위글크록스",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "안산단체급식",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "광주밥차",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "보그스위글위글",
+   "vol": 10,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "진천위탁급식",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "경기급식",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "화성급식",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "용인급식업체",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "남양주급식",
+   "vol": 10,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "가산도시락배달",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "곤지암도시락배달",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "덕양구도시락배달",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "역삼도시락배달",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "인천위탁급식",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "광주다과케이터링",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "논산급식",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "구미급식",
+   "vol": 10,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "익산급식업체",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "롯데호텔케이터링",
+   "vol": 10,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "파주급식",
+   "vol": 10,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "용인급식",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "김해급식",
+   "vol": 10,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "영칼로리포케창업",
+   "vol": 10,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "피부케어유산균",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "샐러디아창업",
+   "vol": 10,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "킹덤버거",
+   "vol": 10,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "써브웨이가맹점",
+   "vol": 10,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "대구파리바게뜨창업",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "365플러스편의점",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "조슈아버거팩토리",
+   "vol": 10,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "피제리아나인로드",
+   "vol": 10,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "핵밥창업",
+   "vol": 10,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "브라운도트호텔창업",
+   "vol": 10,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "써브웨이양수",
+   "vol": 10,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "서브웨이체인",
+   "vol": 10,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "프랭크버거가맹점",
+   "vol": 10,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "써브웨이매매",
+   "vol": 10,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "돈까스쿨",
+   "vol": 10,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "미스터힐링창업",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "락볼링장창업",
+   "vol": 10,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "육수당창업",
+   "vol": 10,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "육회만새",
+   "vol": 10,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "피자알볼로창업",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "에그스탑",
+   "vol": 10,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "깐부치킨창업",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "제육제황",
+   "vol": 10,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "서브웨이매매",
+   "vol": 10,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "농부와강아지",
    "vol": 10,
    "comp": "낮음",
    "hint": true
   },
   {
-   "kw": "BUHLMANN",
+   "kw": "오미프로",
+   "vol": 10,
+   "comp": "중간",
+   "hint": true
+  },
+  {
+   "kw": "챙겨멍냥",
+   "vol": 10,
+   "comp": "낮음",
+   "hint": true
+  },
+  {
+   "kw": "펫루션",
+   "vol": 10,
+   "comp": "낮음",
+   "hint": true
+  },
+  {
+   "kw": "루프탑텐트렌탈",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "루프탑텐트대여",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "루프탑설치",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "하드루프탑텐트",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "NH타프",
    "vol": 10,
    "comp": "낮음",
    "hint": false
+  },
+  {
+   "kw": "네이처하이크렉타L",
+   "vol": 10,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "네이처하이크매트리스",
+   "vol": 10,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "네이처하이크자충매트펌프",
+   "vol": 10,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "네이처하이크직구",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "네이처하이크침낭M300",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "네이처하이크캠핑용품",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "차량용루프텐트",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "싼타페루프캐리어",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "스텔온",
+   "vol": 10,
+   "comp": "낮음",
+   "hint": true
+  },
+  {
+   "kw": "휘게매장",
+   "vol": 10,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "SHAFSTON",
+   "vol": 10,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "3B코리아",
+   "vol": 10,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "쓰리비사이언티픽",
+   "vol": 10,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "3B사이언티픽",
+   "vol": 10,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "독일3B",
+   "vol": 10,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "주식회사호코스",
+   "vol": 10,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "쓰리비싸이언티픽",
+   "vol": 10,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "SAFEWELL",
+   "vol": 10,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "에이메디코스",
+   "vol": 10,
+   "comp": "낮음",
+   "hint": true
   }
  ]
 }
