@@ -1,6 +1,6 @@
 {
- "at": "2026-12-24T08:42:09.230472",
- "name": "pyeongtaek-aneuk-ryokan",
+ "at": "2026-12-25T08:49:00.192870",
+ "name": "pohang-starscape-poolvilla",
  "font": "Jalnan",
  "fontInfo": {
   "error": [],
@@ -10,109 +10,127 @@
   "family": "Jalnan",
   "src": "https://cdn.jsdelivr.net/gh/projectnoonnu/noonfonts_four@1.2/JalnanOTF00.woff"
  },
- "gapCut": 3.04,
- "dur": 21.68,
- "cuts": 11,
+ "gapCut": 3.24,
+ "dur": 21.64,
+ "cuts": 13,
  "plan": [
   {
    "video": true,
    "tr": false,
-   "t": "평택 도심 한복판, 이 건물 안이 궁금하죠?",
+   "t": "해외 아니고 진짜 한국이에요.",
    "img": "ai:1",
    "start": 0.0,
-   "end": 3.14,
+   "end": 2.35,
    "cuts": 1
   },
   {
    "video": true,
    "tr": false,
-   "t": "문을 열면 일본 료칸 느낌이 나요.",
-   "img": "ai:1",
-   "start": 3.14,
-   "end": 4.86,
+   "t": "포항 바닷가에 하얀 집들이 모여 있는데요,",
+   "img": "ai:2",
+   "start": 2.35,
+   "end": 4.34,
    "cuts": 1
   },
   {
    "video": true,
    "tr": false,
-   "t": "로비엔 책 읽는 라운지가 있고,",
+   "t": "수영장도 집마다 따로 있고,",
+   "img": "ai:3",
+   "start": 4.34,
+   "end": 5.83,
+   "cuts": 1
+  },
+  {
+   "video": true,
+   "tr": false,
+   "t": "통창 앞이 바로 동해라",
    "img": "ai:4",
-   "start": 4.86,
-   "end": 6.34,
+   "start": 5.83,
+   "end": 7.05,
    "cuts": 1
   },
   {
    "video": true,
    "tr": false,
-   "t": "창호 너머 돌 욕조가 있는 객실도 있어요.",
+   "t": "밥 먹으면서도 바다가 보이고,",
    "img": "ai:5",
-   "start": 6.34,
-   "end": 8.22,
+   "start": 7.05,
+   "end": 8.46,
    "cuts": 1
   },
   {
    "video": true,
    "tr": false,
-   "t": "욕조 옆엔 차 테이블도 있고,",
+   "t": "침대에 누워도 파도가 보여요.",
    "img": "ai:6",
-   "start": 8.22,
-   "end": 9.5,
+   "start": 8.46,
+   "end": 9.89,
    "cuts": 1
   },
   {
    "video": true,
    "tr": false,
-   "t": "다다미 바닥에 낮은 의자라 더 포근해요.",
+   "t": "추운 날엔 따뜻한 물로 바꿀 수 있어서",
    "img": "ai:7",
-   "start": 9.5,
-   "end": 11.45,
+   "start": 9.89,
+   "end": 11.67,
    "cuts": 1
   },
   {
    "video": true,
    "tr": false,
-   "t": "후기에서 제일 많이 나오는 말이 깨끗하다래요.",
+   "t": "겨울 바다 보면서 물놀이해요.",
    "img": "ai:8",
-   "start": 11.45,
-   "end": 13.75,
+   "start": 11.67,
+   "end": 13.08,
    "cuts": 1
   },
   {
    "video": true,
    "tr": false,
-   "t": "대나무 옆 돌 욕조에",
+   "t": "후기에 제일 많은 말이",
    "img": "ai:9",
-   "start": 13.75,
-   "end": 15.07,
+   "start": 13.08,
+   "end": 14.21,
    "cuts": 1
   },
   {
    "video": true,
    "tr": false,
-   "t": "따뜻한 물 받아 몸 담그고,",
-   "img": "ai:10",
-   "start": 15.07,
-   "end": 16.58,
+   "t": "들어서자마자 바다가 확 트인대요.",
+   "img": "ai:4",
+   "start": 14.21,
+   "end": 15.96,
    "cuts": 1
   },
   {
    "video": true,
    "tr": false,
-   "t": "김 오르는 욕조 보며 푹 쉬어요.",
-   "img": "ai:9",
-   "start": 16.58,
-   "end": 18.24,
+   "t": "해가 지면 집집마다 불이 켜지고,",
+   "img": "ai:11",
+   "start": 15.96,
+   "end": 17.69,
    "cuts": 1
   },
   {
    "video": true,
    "tr": false,
-   "t": "일본 안 가도 료칸 감성으로 쉬기 좋은 곳이에요.",
-   "img": "ai:5",
-   "start": 18.24,
-   "end": 21.68,
+   "t": "밤엔 수영장 불빛만 남아요.",
+   "img": "ai:12",
+   "start": 17.69,
+   "end": 19.16,
+   "cuts": 1
+  },
+  {
+   "video": true,
+   "tr": false,
+   "t": "해외 안 가도 바다 앞에서 쉬기 좋아요.",
+   "img": "ai:12",
+   "start": 19.16,
+   "end": 21.64,
    "cuts": 1
   }
  ],
- "file": "reels/pyeongtaek-aneuk-ryokan/reel.mp4"
+ "file": "reels/pohang-starscape-poolvilla/reel.mp4"
 }
