@@ -1,5 +1,5 @@
 {
- "at": "2026-12-25 17:28",
+ "at": "2026-12-25 19:52",
  "checkIn": "2027-01-02",
  "stays": {
   "boeun-school-glamping": {
@@ -206,6 +206,40 @@
     }
    ],
    "hit": "청도 477풀빌라",
+   "hitKeys": [
+    "deepLink",
+    "imageUrl",
+    "itemId",
+    "itemName",
+    "originalPrice",
+    "productUrl",
+    "reviewCount",
+    "reviewScore",
+    "salePrice",
+    "starRating"
+   ]
+  },
+  "cheongdo-goodspa-kids-poolvilla": {
+   "name": "청도 굿스파키즈풀빌라",
+   "city": "청도",
+   "auto": [],
+   "pages": 0,
+   "tried": [
+    {
+     "kw": "청도",
+     "region": "청도",
+     "type": "CITY",
+     "pages": 1,
+     "n": 50,
+     "keys": [
+      "totalCount",
+      "page",
+      "size"
+     ],
+     "total": 193
+    }
+   ],
+   "hit": "청도 굿스파키즈풀빌라",
    "hitKeys": [
     "deepLink",
     "imageUrl",
