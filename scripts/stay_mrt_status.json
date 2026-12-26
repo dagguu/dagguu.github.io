@@ -1,5 +1,5 @@
 {
- "at": "2026-12-26 17:27",
+ "at": "2026-12-26 19:52",
  "checkIn": "2027-01-02",
  "stays": {
   "boeun-school-glamping": {
@@ -2018,6 +2018,40 @@
     }
    ],
    "hit": "여수 별하 키즈풀빌라펜션",
+   "hitKeys": [
+    "deepLink",
+    "imageUrl",
+    "itemId",
+    "itemName",
+    "originalPrice",
+    "productUrl",
+    "reviewCount",
+    "reviewScore",
+    "salePrice",
+    "starRating"
+   ]
+  },
+  "yeosu-jcs-hotel": {
+   "name": "호텔 JCS 여수",
+   "city": "여수",
+   "auto": [],
+   "pages": 0,
+   "tried": [
+    {
+     "kw": "여수",
+     "region": "여수",
+     "type": "CITY",
+     "pages": 1,
+     "n": 49,
+     "keys": [
+      "totalCount",
+      "page",
+      "size"
+     ],
+     "total": 924
+    }
+   ],
+   "hit": "호텔JCS여수",
    "hitKeys": [
     "deepLink",
     "imageUrl",
