@@ -1,40 +1,48 @@
 {
- "at": "2026-12-26 17:40",
+ "at": "2026-12-26 19:52",
  "model": "google/nano-banana-edit",
  "res": "2K",
  "images": [
   {
+   "n": 1,
+   "taskId": "1970fb0f8d0f5ec0237ee7754de14c00",
+   "state": "success",
+   "credits": 4.0,
+   "src_url_is_input": false,
+   "file": "img/2026-12-26/yeosu-jcs-hotel/1_edit.jpg"
+  },
+  {
    "n": 2,
-   "taskId": "9f2ea2bf6778c21d99cad81a2b676516",
+   "taskId": "6f1fedf4835bdeeda242cc7c868bc7d6",
    "state": "success",
    "credits": 4.0,
    "src_url_is_input": false,
-   "file": "img/2026-12-26/yeosu-byeolha-kids-poolvilla/2_edit.jpg"
+   "file": "img/2026-12-26/yeosu-jcs-hotel/2_edit.jpg"
   },
   {
-   "n": 8,
-   "taskId": "5e64ceace990f2377c1dcd0437fac6ab",
+   "n": 3,
+   "taskId": "6cac6de87622a95df64cf5e6063d020d",
    "state": "success",
    "credits": 4.0,
    "src_url_is_input": false,
-   "file": "img/2026-12-26/yeosu-byeolha-kids-poolvilla/8_edit.jpg"
+   "file": "img/2026-12-26/yeosu-jcs-hotel/3_edit.jpg"
   },
   {
-   "n": 9,
-   "taskId": "ce867ae17c40220cc81c7d84fc04b4b1",
+   "n": 4,
+   "taskId": "2ae7e298e87b5249a62b00984c50ff58",
    "state": "success",
    "credits": 4.0,
    "src_url_is_input": false,
-   "file": "img/2026-12-26/yeosu-byeolha-kids-poolvilla/9_edit.jpg"
+   "file": "img/2026-12-26/yeosu-jcs-hotel/4_edit.jpg"
   },
   {
-   "n": 10,
-   "taskId": "25f0ced8799a88798785395d0a5af2bc",
+   "n": 5,
+   "taskId": "8ff8a39425f58a400d4362d99c58dd69",
    "state": "success",
    "credits": 4.0,
    "src_url_is_input": false,
-   "file": "img/2026-12-26/yeosu-byeolha-kids-poolvilla/10_edit.jpg"
+   "file": "img/2026-12-26/yeosu-jcs-hotel/5_edit.jpg"
   }
  ],
- "slug": "yeosu-byeolha-kids-poolvilla"
+ "slug": "yeosu-jcs-hotel"
 }
