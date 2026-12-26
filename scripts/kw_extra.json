@@ -1,1492 +1,7209 @@
 {
- "updated": "2026-12-26 11:14",
+ "updated": "2026-12-26 16:16",
  "hints": [
-  "닥터델타",
-  "씨드보일",
-  "씨엘굿즈",
-  "에스테인",
-  "엘도르",
-  "때미고",
-  "정말싫다",
-  "휘게",
-  "오리비온",
-  "유기네",
-  "호랑이키친",
-  "시나몬이오",
-  "실버퍼피",
-  "감자연구소",
-  "피토",
-  "모하",
-  "아이로베",
-  "소소코",
-  "센텔라모어",
-  "닥터토비아",
-  "디오딧",
-  "아이스터디",
-  "프로라미",
-  "미키라",
-  "오픈노트",
-  "가꾸기",
-  "건강백세",
-  "LKB",
-  "래디웰",
-  "리얼타민",
-  "리앤핏",
-  "솔티브",
-  "드림하이트",
-  "셀미닉",
-  "파카이",
-  "웬즈데이오프",
-  "제로갭",
-  "만복당",
-  "킹스텐",
-  "포티니",
-  "해날",
-  "와이플리",
-  "마운틴스톤",
-  "푸치",
-  "하루온담",
-  "토빈즈",
-  "케어브이",
-  "카피어랜드"
+  "초등입학선물",
+  "초등책가방",
+  "설선물세트",
+  "캡슐커피머신",
+  "공기계폰"
  ],
  "rows": [
   {
-   "kw": "유산균",
-   "vol": 95700,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "나이아신아마이드",
-   "vol": 53170,
+   "kw": "크리스마스선물",
+   "vol": 234100,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "A4용지",
-   "vol": 36000,
+   "kw": "설날",
+   "vol": 98400,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "강아지사료",
-   "vol": 30530,
+   "kw": "커피머신",
+   "vol": 96500,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "프로바이오틱스",
-   "vol": 27190,
+   "kw": "가방",
+   "vol": 73300,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "프로바이오틱스유산균",
-   "vol": 23500,
+   "kw": "백팩",
+   "vol": 62400,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "한우",
+   "vol": 53110,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "크리스마스선물추천",
+   "vol": 48910,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "집들이선물",
+   "vol": 47500,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "컴퓨터책상",
+   "vol": 39500,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "초등학생책가방",
+   "vol": 38520,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "애니박스",
-   "vol": 22370,
-   "comp": "낮음",
+   "kw": "결혼식답례품",
+   "vol": 32650,
+   "comp": "높음",
    "hint": false
   },
   {
-   "kw": "위임장양식",
+   "kw": "집들이선물추천",
+   "vol": 31000,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "캡슐커피머신",
+   "vol": 30060,
+   "comp": "높음",
+   "hint": true
+  },
+  {
+   "kw": "연말선물",
+   "vol": 29240,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "휴대폰",
+   "vol": 25850,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "연말선물추천",
+   "vol": 25620,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "필립스커피머신",
+   "vol": 23570,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "일리커피머신",
+   "vol": 19690,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "한우선물세트",
+   "vol": 19470,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "스마트폰",
+   "vol": 18720,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "초등학생가방",
+   "vol": 16610,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "돌답례품",
+   "vol": 15960,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "생일선물",
+   "vol": 15810,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "추석",
+   "vol": 15680,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "벽선반",
+   "vol": 15410,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "초등학생책상",
    "vol": 14790,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "유산균추천",
-   "vol": 14510,
+   "kw": "중학생책가방",
+   "vol": 13230,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "에탄올",
-   "vol": 7790,
+   "kw": "높이조절책상",
+   "vol": 12420,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "유치원문방구",
-   "vol": 7060,
+   "kw": "커피메이커",
+   "vol": 11710,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "초등학교입학선물",
+   "vol": 10900,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "휘게",
-   "vol": 6190,
+   "kw": "에스프레소머신",
+   "vol": 10650,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "선물세트",
+   "vol": 10590,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "전자동커피머신",
+   "vol": 10460,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "어린이책상",
+   "vol": 9190,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "고등학생책상",
+   "vol": 9190,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "학생책상",
+   "vol": 9170,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "유아책상",
+   "vol": 8710,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "과일선물세트",
+   "vol": 8660,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "남자친구생일선물",
+   "vol": 8530,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "승진선물",
+   "vol": 7620,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "돌선물",
+   "vol": 7610,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "커피캡슐",
+   "vol": 7530,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "남자크리스마스선물",
+   "vol": 7380,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "가정용커피머신",
+   "vol": 6910,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "핸드폰싸게사는법",
+   "vol": 6870,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "커피머신기",
+   "vol": 6790,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "3만원대선물",
+   "vol": 6780,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "초등학교책가방",
+   "vol": 6600,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "초등책상",
+   "vol": 6570,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "2만원대선물",
+   "vol": 6570,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "초등책가방",
+   "vol": 6420,
    "comp": "높음",
    "hint": true
   },
   {
-   "kw": "비타민C세럼",
-   "vol": 5660,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "비타민C앰플",
-   "vol": 5150,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "크라프트지",
-   "vol": 4550,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "CD",
-   "vol": 4450,
+   "kw": "공기계",
+   "vol": 6360,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "강아지사료등급",
+   "kw": "결혼선물",
+   "vol": 6320,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "이사선물",
+   "vol": 6250,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "커피머신렌탈",
+   "vol": 6220,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "어린이집생일선물",
+   "vol": 6180,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "휴대폰공기계",
+   "vol": 6140,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "모바일",
+   "vol": 6130,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "자동커피머신",
+   "vol": 6110,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "초등고학년책가방",
+   "vol": 5850,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "선물박스",
+   "vol": 5790,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "원두커피머신",
+   "vol": 5760,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "고등학생책가방",
+   "vol": 5630,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "신발주머니",
+   "vol": 5600,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "초등가방",
+   "vol": 5540,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "24시무인카페",
+   "vol": 5540,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "남편생일선물",
+   "vol": 5510,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "돌잔치선물",
+   "vol": 5380,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "빈폴책가방",
+   "vol": 5290,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "선물포장박스",
+   "vol": 5270,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "만쥬",
+   "vol": 5190,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "서재책상",
+   "vol": 5180,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "송년회선물",
+   "vol": 5030,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "커피자판기",
+   "vol": 4990,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "반자동커피머신",
+   "vol": 4930,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "드립커피머신",
+   "vol": 4920,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "중학생가방",
+   "vol": 4910,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "새해선물",
+   "vol": 4840,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "초등학교입학가방",
+   "vol": 4810,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "명절",
+   "vol": 4810,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "중학생책상",
+   "vol": 4710,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "백화점상품권",
+   "vol": 4700,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "추석선물",
+   "vol": 4650,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "신학기책가방",
+   "vol": 4590,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "빈폴키즈책가방",
+   "vol": 4450,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "초등입학선물",
    "vol": 4410,
    "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "피부유산균",
-   "vol": 4150,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "카피어랜드",
-   "vol": 4140,
-   "comp": "중간",
    "hint": true
   },
   {
-   "kw": "개사료",
-   "vol": 3690,
+   "kw": "일리캡슐커피",
+   "vol": 4200,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "감자연구소",
-   "vol": 2840,
-   "comp": "높음",
-   "hint": true
-  },
-  {
-   "kw": "강아지눈물사료",
-   "vol": 2590,
+   "kw": "7세여아선물",
+   "vol": 4170,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "휘게언더웨어",
-   "vol": 2310,
+   "kw": "커스터마이징",
+   "vol": 4080,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "초등입학가방",
+   "vol": 4070,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "자판기",
+   "vol": 4010,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "책상세트",
+   "vol": 4010,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "남자생일선물",
+   "vol": 3940,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "초등학교가방",
+   "vol": 3870,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "피부영양제",
-   "vol": 2270,
+   "kw": "청정원파스타소스",
+   "vol": 3780,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "비염의원인",
+   "vol": 3760,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "추석선물세트",
+   "vol": 3730,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "높낮이조절책상",
+   "vol": 3710,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "저학년책가방",
+   "vol": 3680,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "공짜폰",
+   "vol": 3660,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "고학년책가방",
+   "vol": 3620,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "가방브랜드",
+   "vol": 3560,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "5만원선물",
+   "vol": 3490,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "대학생가방",
+   "vol": 3420,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "꽃떡국떡",
+   "vol": 3410,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "피부면역유산균",
+   "kw": "1만원대선물",
+   "vol": 3320,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "보조가방",
+   "vol": 3310,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "답례품간식",
+   "vol": 3150,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "카페창업",
+   "vol": 3150,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "7세남아선물",
+   "vol": 3120,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "싸바리박스",
+   "vol": 3030,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "3만원선물",
+   "vol": 3030,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "뽐뿌휴대폰",
+   "vol": 3000,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "20대남자선물",
+   "vol": 2990,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "스타벅스선물세트",
+   "vol": 2990,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "크리스마스선물세트",
+   "vol": 2970,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "유치원졸업선물",
+   "vol": 2960,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "초등여아책가방",
+   "vol": 2910,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "카레여왕",
+   "vol": 2900,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "견과류선물세트",
+   "vol": 2850,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "명절선물",
+   "vol": 2830,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "커피머신추천",
+   "vol": 2830,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "선물하기",
+   "vol": 2820,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "연양갱",
+   "vol": 2820,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "공부책상",
+   "vol": 2810,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "5만원대선물",
+   "vol": 2810,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "나이키책가방",
+   "vol": 2700,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "여아책가방",
+   "vol": 2660,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "겨울선물",
+   "vol": 2650,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "어린이선물",
+   "vol": 2640,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "설명절",
+   "vol": 2610,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "각도조절책상",
+   "vol": 2560,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "수동커피머신",
+   "vol": 2550,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "7살남아선물",
+   "vol": 2490,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "회사연말선물",
+   "vol": 2480,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "가정용에스프레소머신",
+   "vol": 2450,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "핸드폰공기계",
+   "vol": 2420,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "할머니선물",
+   "vol": 2420,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "아이책상",
+   "vol": 2380,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "실내화가방",
+   "vol": 2360,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "업소용커피머신",
+   "vol": 2350,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "커피선물세트",
+   "vol": 2350,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "명절선물세트",
+   "vol": 2290,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "초등학생입학선물",
+   "vol": 2280,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "김선물세트",
+   "vol": 2230,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "홍삼선물세트",
+   "vol": 2220,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "멀티자판기",
+   "vol": 2210,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "남자친구100일선물",
+   "vol": 2200,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "커피자판기렌탈",
+   "vol": 2190,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "어린이집준비물",
+   "vol": 2190,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "캡슐머신",
+   "vol": 2180,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "20대남자생일선물",
+   "vol": 2170,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "10만원대선물",
+   "vol": 2140,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "핸드폰추천",
+   "vol": 2120,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "백팩추천",
+   "vol": 2120,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "동구전자커피머신",
+   "vol": 2090,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "학원가방",
+   "vol": 2080,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "밸런타인데이",
+   "vol": 2070,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "키즈책상",
    "vol": 2060,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "가수분해사료",
-   "vol": 1630,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "화장품성분사전",
-   "vol": 1600,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "스텐다라이",
-   "vol": 1490,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "강아지가수분해사료",
-   "vol": 1490,
+   "kw": "친구선물",
+   "vol": 2060,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "만복당",
-   "vol": 1440,
-   "comp": "중간",
+   "kw": "80대할머니선물",
+   "vol": 2030,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "원두커피기계",
+   "vol": 2020,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "초등여아패딩",
+   "vol": 2010,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "남자초등학생선물",
+   "vol": 2000,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "휴대폰추천",
+   "vol": 1980,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "20만원대선물",
+   "vol": 1980,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "커플선물",
+   "vol": 1940,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "새해선물추천",
+   "vol": 1900,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "대학생백팩",
+   "vol": 1900,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "설선물세트",
+   "vol": 1880,
+   "comp": "높음",
    "hint": true
   },
   {
-   "kw": "피토",
+   "kw": "연말모임선물",
+   "vol": 1860,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "초등학교1학년가방",
+   "vol": 1860,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "초등고학년가방",
+   "vol": 1850,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "어르신선물",
+   "vol": 1850,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "초등선물",
+   "vol": 1850,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "초등저학년책가방",
+   "vol": 1840,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "스팸선물세트",
+   "vol": 1840,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "캡슐커피머신추천",
+   "vol": 1830,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "설날선물",
+   "vol": 1800,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "빈폴키즈가방",
+   "vol": 1800,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "정관장선물세트",
+   "vol": 1790,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "신학기가방",
+   "vol": 1770,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "초등학교입학준비",
+   "vol": 1760,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "가정용커피머신추천",
+   "vol": 1750,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "학교가방",
+   "vol": 1730,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "핸드폰보험",
+   "vol": 1730,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "아빠환갑선물",
+   "vol": 1730,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "사무실커피머신",
+   "vol": 1720,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "신년선물",
+   "vol": 1720,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "신발가방",
+   "vol": 1720,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "휴대용커피머신",
+   "vol": 1670,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "가정용커피머신기",
+   "vol": 1660,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "커피용품",
+   "vol": 1600,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "일리커피머신캡슐",
+   "vol": 1580,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "꿀선물",
+   "vol": 1560,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "어린이집졸업선물",
+   "vol": 1550,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "신혼집집들이선물",
+   "vol": 1550,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "무인카페창업비용",
+   "vol": 1530,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "초등학생고학년책가방",
+   "vol": 1530,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "꿀선물세트",
+   "vol": 1500,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "키즈백팩",
+   "vol": 1500,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "밀리타커피머신",
+   "vol": 1500,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "30대크리스마스선물",
+   "vol": 1500,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "연말선물세트",
+   "vol": 1500,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "남자친구부모님선물",
+   "vol": 1450,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "스타벅스커피머신",
+   "vol": 1420,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "초등학교입학준비물",
+   "vol": 1410,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "여아선물",
+   "vol": 1410,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "가정용원두커피머신",
+   "vol": 1390,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "키즈가방",
+   "vol": 1370,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "교수님선물",
+   "vol": 1350,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "미니커피머신",
+   "vol": 1320,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "설선물",
+   "vol": 1310,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "코에서냄새",
+   "vol": 1310,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "이직선물",
+   "vol": 1300,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "커피기계",
+   "vol": 1290,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "업소용커피머신렌탈",
+   "vol": 1290,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "200일선물",
+   "vol": 1290,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "캡슐커피보관함",
+   "vol": 1290,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "유치원생일선물",
+   "vol": 1290,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "초등학생입학책가방",
    "vol": 1270,
    "comp": "높음",
-   "hint": true
+   "hint": false
   },
   {
-   "kw": "만안문구",
+   "kw": "커피머신브랜드",
+   "vol": 1270,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "유치원입학선물",
+   "vol": 1230,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "일리캡슐머신",
+   "vol": 1220,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "어린이가방",
+   "vol": 1220,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "초등학교입학",
+   "vol": 1210,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "중학생백팩",
+   "vol": 1210,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "연말단체선물",
+   "vol": 1210,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "유아가방",
+   "vol": 1200,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "수동에스프레소머신",
+   "vol": 1200,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "회사단체선물",
+   "vol": 1200,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "고급답례품",
    "vol": 1190,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "출산축하선물",
+   "vol": 1160,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "초등입학책가방",
+   "vol": 1150,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "초등학교입학책가방",
+   "vol": 1140,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "답례품선물",
+   "vol": 1140,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "남아책가방",
+   "vol": 1140,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "METABOLIC",
-   "vol": 1050,
-   "comp": "중간",
+   "kw": "가벼운선물",
+   "vol": 1130,
+   "comp": "높음",
    "hint": false
   },
   {
-   "kw": "소듐벤조에이트",
-   "vol": 980,
-   "comp": "중간",
+   "kw": "설날선물세트",
+   "vol": 1130,
+   "comp": "높음",
    "hint": false
   },
   {
-   "kw": "모하",
-   "vol": 950,
-   "comp": "낮음",
-   "hint": true
+   "kw": "여아크로스백",
+   "vol": 1130,
+   "comp": "높음",
+   "hint": false
   },
   {
-   "kw": "에스테인",
-   "vol": 900,
-   "comp": "중간",
-   "hint": true
+   "kw": "센스있는집들이선물",
+   "vol": 1120,
+   "comp": "높음",
+   "hint": false
   },
   {
-   "kw": "파카이",
+   "kw": "중고커피머신",
+   "vol": 1110,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "초등학교3학년선물",
+   "vol": 1100,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "초등학생입학가방",
+   "vol": 1090,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "키즈크로스백",
+   "vol": 1090,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "선물포장상자",
+   "vol": 1080,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "초등입학준비물",
+   "vol": 1080,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "휴대용에스프레소머신",
+   "vol": 1070,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "초등여아가방",
+   "vol": 1060,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "고급선물세트",
+   "vol": 1030,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "단체선물추천",
+   "vol": 1030,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "고기선물세트",
+   "vol": 1030,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "블렌텍",
+   "vol": 1020,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "유아백팩",
+   "vol": 1020,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "커피캡슐머신",
+   "vol": 1010,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "키즈책가방",
+   "vol": 940,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "4만원대선물",
+   "vol": 930,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "50대남성선물",
+   "vol": 930,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "초등백팩",
+   "vol": 910,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "무인자판기",
+   "vol": 910,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "20만원선물",
+   "vol": 910,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "유치원선생님선물",
+   "vol": 910,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "신혼집들이선물",
    "vol": 880,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "카페커피머신",
+   "vol": 870,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "여아백팩",
+   "vol": 870,
    "comp": "중간",
-   "hint": true
+   "hint": false
   },
   {
-   "kw": "유기네",
-   "vol": 770,
+   "kw": "나이키초등학생가방",
+   "vol": 860,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "공짜휴대폰",
+   "vol": 850,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "초등남아책가방",
+   "vol": 850,
    "comp": "중간",
-   "hint": true
+   "hint": false
   },
   {
-   "kw": "가꾸기",
+   "kw": "할아버지선물",
+   "vol": 840,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "청정원스파게티소스",
+   "vol": 840,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "커피얼음정수기",
+   "vol": 830,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "초등보조가방",
+   "vol": 830,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "캡슐커피머신호환",
+   "vol": 820,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "참치선물세트",
+   "vol": 810,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "초등학생가방브랜드",
+   "vol": 800,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "초등학생크로스백",
+   "vol": 800,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "홈카페꾸미기",
+   "vol": 800,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "입학선물",
+   "vol": 790,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "단체선물세트",
+   "vol": 790,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "어린이책가방",
+   "vol": 780,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "나이키키즈가방",
    "vol": 770,
-   "comp": "낮음",
-   "hint": true
+   "comp": "높음",
+   "hint": false
   },
   {
-   "kw": "다꾸스탬프",
+   "kw": "동원선물세트",
+   "vol": 770,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "40대엄마생일선물",
+   "vol": 770,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "1000일선물",
+   "vol": 750,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "꽃떡국",
+   "vol": 750,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "무인커피머신",
+   "vol": 740,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "사무실커피머신렌탈",
+   "vol": 740,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "소형커피머신",
+   "vol": 740,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "커피추출기",
+   "vol": 740,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "사돈선물",
+   "vol": 740,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "네스프레소캡슐커피머신",
+   "vol": 740,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "새학기책가방",
+   "vol": 740,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "전자동커피머신추천",
+   "vol": 730,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "초등학생백팩",
+   "vol": 720,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "에소프레소머신",
+   "vol": 700,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "초등실내화가방",
+   "vol": 700,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "여아가방",
    "vol": 690,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "스텐대야",
-   "vol": 660,
-   "comp": "중간",
+   "kw": "무인까페",
+   "vol": 690,
+   "comp": "높음",
    "hint": false
   },
   {
-   "kw": "OKI",
+   "kw": "스승의날선물",
+   "vol": 680,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "업소용자동커피머신",
+   "vol": 680,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "어린이책상세트",
+   "vol": 680,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "업소용전자동커피머신",
+   "vol": 670,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "예비초등준비",
    "vol": 660,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "처방식",
+   "kw": "가정용자동커피머신",
+   "vol": 660,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "커피머신캡슐",
+   "vol": 660,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "에스프레소커피머신",
    "vol": 650,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "여드름유산균",
+   "kw": "홈카페머신",
+   "vol": 650,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "7살선물",
+   "vol": 640,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "1만원대선물세트",
+   "vol": 640,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "아동책가방",
+   "vol": 640,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "초등학교저학년가방",
+   "vol": 630,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "무인매장",
+   "vol": 630,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "책가방브랜드",
+   "vol": 620,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "참치세트",
+   "vol": 620,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "커피내리는기계",
+   "vol": 620,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "일리캡슐커피머신",
+   "vol": 620,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "답례품견과류",
+   "vol": 620,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "집들이선물세트",
+   "vol": 620,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "일리호환캡슐",
+   "vol": 620,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "초등학교고학년책가방",
    "vol": 610,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "닥터토비아",
-   "vol": 600,
-   "comp": "중간",
-   "hint": true
-  },
-  {
-   "kw": "LKB",
-   "vol": 600,
-   "comp": "중간",
-   "hint": true
-  },
-  {
-   "kw": "푸치",
-   "vol": 600,
+   "kw": "7세선물",
+   "vol": 610,
    "comp": "높음",
-   "hint": true
+   "hint": false
   },
   {
-   "kw": "강아지처방식",
+   "kw": "입사선물",
+   "vol": 590,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "자판기사업",
+   "vol": 580,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "스타벅스무인카페",
+   "vol": 580,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "음료자판기",
+   "vol": 580,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "가정용반자동커피머신",
+   "vol": 580,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "고급선물",
+   "vol": 580,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "전복선물세트",
+   "vol": 580,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "보정동이비인후과",
+   "vol": 580,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "청정원선물세트",
+   "vol": 570,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "고학년가방",
+   "vol": 570,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "COFFEEMACHINE",
+   "vol": 570,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "5만원대선물세트",
+   "vol": 570,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "회사선물세트",
+   "vol": 570,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "나이키키즈백팩",
    "vol": 560,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "래디웰",
-   "vol": 550,
+   "kw": "커피자동머신",
+   "vol": 560,
    "comp": "중간",
-   "hint": true
+   "hint": false
   },
   {
-   "kw": "강아지당뇨사료",
+   "kw": "시부모님명절선물",
+   "vol": 555,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "소풍가방",
+   "vol": 550,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "오피스커피머신",
+   "vol": 550,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "70대할머니선물",
+   "vol": 550,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "커피자판기무상임대",
    "vol": 540,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "웬즈데이오프",
-   "vol": 470,
-   "comp": "낮음",
-   "hint": true
+   "kw": "어린이책상의자세트",
+   "vol": 540,
+   "comp": "높음",
+   "hint": false
   },
   {
-   "kw": "포티니",
-   "vol": 470,
+   "kw": "전자동커피머신렌탈",
+   "vol": 540,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "업소용에스프레소머신",
+   "vol": 540,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "300일선물",
+   "vol": 540,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "콧속건조",
+   "vol": 540,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "김세트",
+   "vol": 530,
    "comp": "중간",
-   "hint": true
+   "hint": false
   },
   {
-   "kw": "비타민씨세럼",
+   "kw": "초등학생저학년책가방",
+   "vol": 520,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "무인커피",
+   "vol": 520,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "연말파티선물",
+   "vol": 520,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "원두커피머신렌탈",
+   "vol": 510,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "부모님명절선물",
+   "vol": 510,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "어린이높이조절책상",
+   "vol": 500,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "초등학생책가방브랜드",
+   "vol": 490,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "학원판촉물",
+   "vol": 490,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "무인점포",
+   "vol": 490,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "파드커피머신",
+   "vol": 480,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "동구커피머신",
+   "vol": 480,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "고급돌답례품",
+   "vol": 470,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "스타터팩",
    "vol": 460,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "쿠레타케붓펜22호",
-   "vol": 460,
+   "kw": "초등학생보조가방",
+   "vol": 450,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "장용성유산균",
+   "kw": "예비초등",
+   "vol": 440,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "초등학생책가방추천",
+   "vol": 440,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "초등소풍가방",
+   "vol": 440,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "무료폰",
+   "vol": 440,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "가정용전자동커피머신",
+   "vol": 440,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "ILLY커피머신",
    "vol": 440,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "로우펫사료",
-   "vol": 430,
-   "comp": "중간",
+   "kw": "초등생가방",
+   "vol": 440,
+   "comp": "높음",
    "hint": false
   },
   {
-   "kw": "모나미스테이션",
+   "kw": "종합선물세트",
    "vol": 430,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "리앤핏",
+   "kw": "티타임자판기",
+   "vol": 420,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "아동책상",
+   "vol": 410,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "무인카페창업",
+   "vol": 410,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "원두머신",
+   "vol": 410,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "카피탈리캡슐",
    "vol": 410,
    "comp": "중간",
-   "hint": true
+   "hint": false
   },
   {
-   "kw": "아스코빅애씨드",
-   "vol": 390,
+   "kw": "초등학생책상추천",
+   "vol": 400,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "동물병원사료",
-   "vol": 390,
+   "kw": "중고자판기",
+   "vol": 400,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "강아지심장사료",
+   "kw": "송년회경품",
+   "vol": 400,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "7만원대선물",
+   "vol": 400,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "보나파르트",
+   "vol": 400,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "저학년가방",
+   "vol": 400,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "여자아기선물",
+   "vol": 400,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "초등신발주머니",
+   "vol": 380,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "70대선물",
    "vol": 370,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "포도씨추출물",
+   "kw": "연말감사선물",
+   "vol": 370,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "저학년책상",
    "vol": 360,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "OKI프린터",
+   "kw": "에스프레소추출기",
    "vol": 360,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "해날",
+   "kw": "새학기가방",
+   "vol": 360,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "초등학교저학년책가방",
+   "vol": 360,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "책가방세트",
+   "vol": 360,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "티타임A1",
    "vol": 350,
-   "comp": "중간",
-   "hint": true
+   "comp": "높음",
+   "hint": false
   },
   {
-   "kw": "레디웰",
+   "kw": "카페커피머신기",
+   "vol": 350,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "24시간무인카페",
+   "vol": 350,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "여자초등학생가방",
+   "vol": 350,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "사내카페",
+   "vol": 350,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "김선물",
+   "vol": 350,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "인사이동선물",
+   "vol": 350,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "초등생선물",
+   "vol": 350,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "설선물추천",
+   "vol": 340,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "캡슐커피머신기",
+   "vol": 340,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "U플러스모바일",
+   "vol": 330,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "선물셋트",
+   "vol": 330,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "조카초등학교입학선물",
+   "vol": 330,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "7세책상",
+   "vol": 330,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "임대폰",
+   "vol": 330,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "전자동에스프레소머신",
+   "vol": 330,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "커피머신종류",
+   "vol": 330,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "예쁜백팩",
+   "vol": 330,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "커피머신업소용",
+   "vol": 330,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "여성선물",
+   "vol": 320,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "커피머신기렌탈",
+   "vol": 320,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "7세한글공부",
+   "vol": 320,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "커피머신정수기",
+   "vol": 320,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "캠핑커피머신",
+   "vol": 320,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "내려먹는커피",
+   "vol": 320,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "6만원대선물",
+   "vol": 320,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "SAECO커피머신",
+   "vol": 320,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "시댁선물",
+   "vol": 320,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "라떼머신",
+   "vol": 310,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "커피머신가정용",
+   "vol": 310,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "홈커피머신",
+   "vol": 310,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "라피콜라",
+   "vol": 310,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "커피드립머신",
+   "vol": 310,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "초등학생가방추천",
+   "vol": 300,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "초등학생여아책가방",
+   "vol": 300,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "반자동에스프레소머신",
+   "vol": 300,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "원두기계",
+   "vol": 300,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "어린이집설날선물",
+   "vol": 300,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "영전선물",
+   "vol": 300,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "세코커피머신",
+   "vol": 300,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "기념선물",
    "vol": 290,
-   "comp": "중간",
+   "comp": "높음",
    "hint": false
   },
   {
-   "kw": "와이플리",
-   "vol": 290,
-   "comp": "낮음",
-   "hint": true
+   "kw": "초등학생책상세트",
+   "vol": 280,
+   "comp": "높음",
+   "hint": false
   },
   {
-   "kw": "비타민C세럼추천",
+   "kw": "빈폴초등가방",
    "vol": 280,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "하루온담",
+   "kw": "커피전자동머신",
    "vol": 280,
-   "comp": "중간",
-   "hint": true
+   "comp": "높음",
+   "hint": false
   },
   {
-   "kw": "오키프린터",
+   "kw": "커피머신기추천",
+   "vol": 280,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "홈바리스타",
+   "vol": 280,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "30대친구생일선물",
+   "vol": 280,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "꽃모양떡국",
    "vol": 280,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "문구몰",
+   "kw": "초등저학년가방",
+   "vol": 280,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "초등학생가벼운책가방",
+   "vol": 280,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "무인카페머신",
    "vol": 270,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "산자나무",
+   "kw": "선물세트추천",
+   "vol": 270,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "휴대용에스프레소",
+   "vol": 270,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "라떼커피머신",
+   "vol": 270,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "초등학교고학년가방",
+   "vol": 270,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "캡슐커피머신사용법",
+   "vol": 270,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "더치커피선물세트",
+   "vol": 270,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "명절한우",
+   "vol": 270,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "에스프레소기계",
    "vol": 260,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "캐릭터샵",
+   "kw": "초등학생남아책가방",
    "vol": 260,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "강아지처방사료",
+   "kw": "아이비염",
+   "vol": 260,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "유아비염",
+   "vol": 260,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "신학기선물",
+   "vol": 250,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "커피머신대여",
    "vol": 250,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "강아지건강식",
+   "kw": "업소용커피머신기",
    "vol": 250,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "피비유",
+   "kw": "커피머신가격",
+   "vol": 250,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "새해선물세트",
+   "vol": 250,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "커피렌탈",
    "vol": 240,
-   "comp": "낮음",
+   "comp": "높음",
    "hint": false
   },
   {
-   "kw": "샤넬스티커",
+   "kw": "무인샵",
+   "vol": 240,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "카피탈리",
    "vol": 240,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "다꾸스티커팩",
+   "kw": "거래처선물",
    "vol": 240,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "가꾸기유산균",
+   "kw": "명절선물추천",
+   "vol": 230,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "7세한글",
+   "vol": 230,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "꽁짜폰",
+   "vol": 230,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "반자동커피머신추천",
+   "vol": 230,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "연말직원선물",
    "vol": 230,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "예민한장",
+   "kw": "캡슐커피머신청소",
+   "vol": 230,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "기업복지",
+   "vol": 230,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "초등학생고학년가방",
+   "vol": 230,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "초등3학년책가방",
+   "vol": 220,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "커피머신반자동",
    "vol": 220,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "포용계",
+   "kw": "가성비커피머신",
+   "vol": 220,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "커피머신기계",
    "vol": 220,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "디오딧",
+   "kw": "휴대용캡슐머신",
+   "vol": 220,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "파드머신",
+   "vol": 220,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "입학책가방",
+   "vol": 220,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "나이키초등가방",
+   "vol": 215,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "기업선물",
+   "vol": 210,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "설명절선물세트",
+   "vol": 210,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "무인커피머신렌탈",
+   "vol": 210,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "커피머신전자동",
    "vol": 210,
    "comp": "중간",
-   "hint": true
+   "hint": false
   },
   {
-   "kw": "제로갭",
+   "kw": "홈카페용품",
    "vol": 210,
-   "comp": "중간",
-   "hint": true
+   "comp": "높음",
+   "hint": false
   },
   {
-   "kw": "아이로베",
+   "kw": "2만원대선물세트",
+   "vol": 210,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "효도선물",
+   "vol": 210,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "부모님새해선물",
+   "vol": 210,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "조카생일선물",
+   "vol": 210,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "설명절선물",
+   "vol": 200,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "무인커피자판기",
+   "vol": 200,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "구정선물",
    "vol": 200,
    "comp": "중간",
-   "hint": true
+   "hint": false
   },
   {
-   "kw": "전산용품",
+   "kw": "홈카페커피머신",
    "vol": 200,
-   "comp": "중간",
+   "comp": "높음",
    "hint": false
   },
   {
-   "kw": "피토스테롤",
-   "vol": 190,
-   "comp": "중간",
+   "kw": "자동에스프레소머신",
+   "vol": 200,
+   "comp": "높음",
    "hint": false
   },
   {
-   "kw": "아이스터디",
-   "vol": 190,
-   "comp": "중간",
-   "hint": true
+   "kw": "가정용원두커피기계",
+   "vol": 200,
+   "comp": "높음",
+   "hint": false
   },
   {
-   "kw": "피부유산균추천",
+   "kw": "대천김선물세트",
+   "vol": 200,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "이사집들이선물",
+   "vol": 200,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "어린이집입학선물",
    "vol": 190,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "처방사료",
+   "kw": "무인카페기계",
    "vol": 190,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "닥터델타",
+   "kw": "답례품선물세트",
+   "vol": 190,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "초등학생소풍가방",
+   "vol": 190,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "캡슐커피머신비교",
+   "vol": 190,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "커피머신라떼",
+   "vol": 190,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "입사축하선물",
+   "vol": 190,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "표고버섯선물세트",
+   "vol": 190,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "선물용커피",
+   "vol": 190,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "7세학습지",
+   "vol": 180,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "초등생책가방",
+   "vol": 180,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "커피메이커추천",
    "vol": 180,
    "comp": "중간",
-   "hint": true
+   "hint": false
   },
   {
-   "kw": "커팅매트A2",
+   "kw": "전자동머신",
+   "vol": 180,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "자동커피머신기",
    "vol": 180,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "쿠루토가샤프심",
+   "kw": "사무실용커피머신",
    "vol": 180,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "씨드보일",
-   "vol": 170,
-   "comp": "낮음",
-   "hint": true
+   "kw": "마켓더치",
+   "vol": 180,
+   "comp": "중간",
+   "hint": false
   },
   {
-   "kw": "건강백세운동교실",
+   "kw": "고희답례품",
+   "vol": 180,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "참기름들기름선물세트",
+   "vol": 180,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "여자아이책가방",
+   "vol": 180,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "주니어백팩",
+   "vol": 175,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "캡슐커피머신렌탈",
+   "vol": 170,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "어묵선물세트",
+   "vol": 170,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "커피드롱기",
+   "vol": 170,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "캡슐머신추천",
    "vol": 170,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "BIONEER",
+   "kw": "가정용캡슐커피머신",
    "vol": 170,
-   "comp": "중간",
+   "comp": "높음",
    "hint": false
   },
   {
-   "kw": "캐시퐁",
+   "kw": "캡슐커피기계",
    "vol": 170,
-   "comp": "중간",
+   "comp": "높음",
    "hint": false
   },
   {
-   "kw": "코팅종이",
+   "kw": "까사카페",
    "vol": 170,
-   "comp": "중간",
+   "comp": "높음",
    "hint": false
   },
   {
-   "kw": "처방사료몰",
+   "kw": "초등신학기가방",
+   "vol": 170,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "결혼답례품견과류",
+   "vol": 170,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "초등학생책가방세트",
+   "vol": 170,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "초등학교책가방추천",
+   "vol": 170,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "카페비스포크",
    "vol": 160,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "한국오키시스템즈",
+   "kw": "가정커피머신",
    "vol": 160,
-   "comp": "중간",
+   "comp": "높음",
    "hint": false
   },
   {
-   "kw": "센텔라모어",
+   "kw": "1구커피머신",
+   "vol": 160,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "공기계폰",
+   "vol": 150,
+   "comp": "높음",
+   "hint": true
+  },
+  {
+   "kw": "동구커피",
+   "vol": 150,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "커피자판기임대",
+   "vol": 150,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "7세책",
+   "vol": 150,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "커피머신자동",
+   "vol": 150,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "카페머신",
+   "vol": 150,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "받고싶은선물",
    "vol": 150,
    "comp": "중간",
-   "hint": true
+   "hint": false
   },
   {
-   "kw": "건강백세",
+   "kw": "네스프레소커피머신기",
+   "vol": 150,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "잣선물세트",
+   "vol": 150,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "회사커피머신",
    "vol": 140,
    "comp": "높음",
-   "hint": true
+   "hint": false
   },
   {
-   "kw": "락토바실러스발효물",
+   "kw": "미니에스프레소머신",
+   "vol": 140,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "에스프레소캡슐머신",
+   "vol": 140,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "원두커피메이커",
+   "vol": 140,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "보자기선물세트",
+   "vol": 140,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "부모님선물세트",
+   "vol": 140,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "새해단체선물",
+   "vol": 140,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "스벅선물세트",
+   "vol": 140,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "롯데백화점화과자",
+   "vol": 140,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "설한우세트",
+   "vol": 135,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "주니어가방",
+   "vol": 135,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "초등4학년가방",
+   "vol": 135,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "무인카페커피머신",
    "vol": 130,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "피부면역력",
+   "kw": "핸드폰구매사이트",
    "vol": 130,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "당뇨사료",
+   "kw": "자동커피머신추천",
    "vol": 130,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "오픈노트",
-   "vol": 120,
-   "comp": "높음",
-   "hint": true
+   "kw": "5만원선물세트",
+   "vol": 130,
+   "comp": "중간",
+   "hint": false
   },
   {
-   "kw": "케어브이",
-   "vol": 120,
+   "kw": "추석명절",
+   "vol": 130,
    "comp": "높음",
-   "hint": true
+   "hint": false
   },
   {
-   "kw": "프레스온",
+   "kw": "카페창업패키지",
+   "vol": 130,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "3만원선물세트",
+   "vol": 130,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "선물패키지",
+   "vol": 130,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "건강식품선물세트",
+   "vol": 130,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "가벼운초등가방",
+   "vol": 130,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "초등4학년책가방",
+   "vol": 125,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "광주커피머신",
+   "vol": 120,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "가정용커피머신기추천",
+   "vol": 120,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "에스프레소머신추천",
+   "vol": 120,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "집들이선물가전",
+   "vol": 120,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "신정선물",
    "vol": 120,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "덴티스츄",
+   "kw": "전자동커피머신업소용",
    "vol": 120,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "정말싫다",
-   "vol": 110,
-   "comp": "중간",
-   "hint": true
-  },
-  {
-   "kw": "휘게속옷",
-   "vol": 110,
+   "kw": "서구커피",
+   "vol": 120,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "유산균피부",
-   "vol": 110,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "말티즈눈물사료",
+   "kw": "어린이날선물추천",
    "vol": 110,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "순수비타민C세럼",
+   "kw": "사무실원두커피머신렌탈",
+   "vol": 110,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "캡슐자판기",
+   "vol": 110,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "다이렉트몰",
+   "vol": 110,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "국산커피머신",
+   "vol": 110,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "천연꿀선물세트",
+   "vol": 110,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "카페용커피머신",
+   "vol": 110,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "제조업체",
+   "vol": 110,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "스타벅스자판기",
    "vol": 100,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "알지닌",
+   "kw": "업소커피머신",
    "vol": 100,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "재팬나인",
+   "kw": "설날선물추천",
    "vol": 100,
-   "comp": "중간",
+   "comp": "높음",
    "hint": false
   },
   {
-   "kw": "RISO",
+   "kw": "답례선물세트",
    "vol": 100,
-   "comp": "중간",
+   "comp": "높음",
    "hint": false
   },
   {
-   "kw": "폴리아크릴아마이드",
+   "kw": "가정용커피메이커",
+   "vol": 100,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "원두커피머신기",
+   "vol": 100,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "캡슐머신기",
+   "vol": 100,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "커피캡슐기계",
+   "vol": 100,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "스팸참치선물세트",
+   "vol": 100,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "대전커피머신렌탈",
+   "vol": 100,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "회사선물",
+   "vol": 100,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "가평잣선물세트",
+   "vol": 100,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "선물세트상자",
    "vol": 90,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "휘게화장품",
-   "vol": 90,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "비타민A레티놀",
+   "kw": "무인카페자판기",
    "vol": 90,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "처방식사료",
+   "kw": "광주커피머신렌탈",
+   "vol": 90,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "신학기백팩",
    "vol": 90,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "마이스크린",
+   "kw": "가정용캡슐커피머신추천",
    "vol": 90,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "쿠루토",
+   "kw": "바리스타커피머신",
    "vol": 90,
-   "comp": "중간",
+   "comp": "높음",
    "hint": false
   },
   {
-   "kw": "미키라",
+   "kw": "커피머신비교",
+   "vol": 90,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "사조선물세트",
+   "vol": 90,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "사무실커피머신추천",
+   "vol": 90,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "커피머신사무실",
+   "vol": 90,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "대전커피머신",
+   "vol": 90,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "이만원대선물",
+   "vol": 90,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "콜드브루선물세트",
+   "vol": 90,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "사돈명절선물",
    "vol": 85,
-   "comp": "낮음",
-   "hint": true
+   "comp": "중간",
+   "hint": false
   },
   {
-   "kw": "암모늄라우릴설페이트",
+   "kw": "설한우",
+   "vol": 85,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "캡슐커피자판기",
    "vol": 80,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "바르는비타민",
+   "kw": "7살학습지",
+   "vol": 80,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "간장선물세트",
+   "vol": 80,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "무인커피기계",
+   "vol": 80,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "폰공기계",
+   "vol": 80,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "명절선물세트추천",
+   "vol": 80,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "수산물선물세트",
+   "vol": 80,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "전자동커피머신기",
+   "vol": 80,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "원두커피머신추천",
+   "vol": 80,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "자동원두커피머신",
+   "vol": 80,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "휴대용캡슐커피머신",
    "vol": 80,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "가계부스티커",
+   "kw": "아메리카노커피머신",
    "vol": 80,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "피부에좋은유산균",
+   "kw": "청정원김",
+   "vol": 80,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "청정원종합16호",
+   "vol": 80,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "사조참치선물세트",
+   "vol": 80,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "스팸참치세트",
+   "vol": 80,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "보자기포장선물",
+   "vol": 80,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "견과선물",
+   "vol": 80,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "20대친구생일선물",
+   "vol": 80,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "커피선물추천",
+   "vol": 80,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "커피원두선물세트",
+   "vol": 80,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "식용유세트",
+   "vol": 80,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "한과박스",
+   "vol": 80,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "청주커피머신수리",
    "vol": 75,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "엘도르",
+   "kw": "명절소고기",
+   "vol": 75,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "저학년백팩",
+   "vol": 75,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "초등학생가방세트",
+   "vol": 75,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "정육선물세트",
+   "vol": 70,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "구정선물세트",
+   "vol": 70,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "어린이날단체선물",
+   "vol": 70,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "예비초등학습지",
+   "vol": 70,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "아보카도오일선물세트",
    "vol": 70,
    "comp": "중간",
-   "hint": true
+   "hint": false
   },
   {
-   "kw": "아스코빌글루코사이드",
+   "kw": "술박스",
    "vol": 70,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "킹스텐",
-   "vol": 70,
-   "comp": "높음",
-   "hint": true
-  },
-  {
-   "kw": "문구류사이트",
+   "kw": "커피캡슐머신추천",
    "vol": 70,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "강아지처방식사료",
+   "kw": "커피머신호환",
+   "vol": 70,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "스팀커피머신",
    "vol": 70,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "당뇨견사료",
+   "kw": "캡슐커피머신종류",
+   "vol": 70,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "홈커피머신추천",
+   "vol": 70,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "고급커피머신",
+   "vol": 70,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "만원대선물세트",
+   "vol": 70,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "더치커피머신",
+   "vol": 70,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "만원선물세트",
+   "vol": 70,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "카페장비",
+   "vol": 70,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "가정용에스프레소머신추천",
+   "vol": 70,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "홈카페머신추천",
+   "vol": 70,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "초등학생신학기가방",
+   "vol": 70,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "설날이벤트",
+   "vol": 70,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "회사커피",
+   "vol": 70,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "학원책가방",
+   "vol": 70,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "네스프레소캡슐카페인",
+   "vol": 70,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "상업용커피머신",
+   "vol": 70,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "카페커피기계",
+   "vol": 70,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "유아용가방",
+   "vol": 70,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "초등생입학선물",
    "vol": 65,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "피토스핑고신",
+   "kw": "카페머신기",
+   "vol": 65,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "7세학습지추천",
    "vol": 60,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "온라인휴대폰",
+   "vol": 60,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "1인용커피머신",
+   "vol": 60,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "가정용머신기",
+   "vol": 60,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "아메리카노머신",
+   "vol": 60,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "캡슐커피머신라떼",
+   "vol": 60,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "청정원감사12호",
+   "vol": 60,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "아메리카노기계",
+   "vol": 60,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "시댁명절선물",
+   "vol": 60,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "기업선물세트",
+   "vol": 60,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "어린이집설선물",
+   "vol": 60,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "결혼식답례선물",
+   "vol": 60,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "초등학교신학기가방",
+   "vol": 60,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "리챔선물세트",
+   "vol": 60,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "병원커피머신",
+   "vol": 60,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "커피머신카페",
+   "vol": 60,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "비염영양제추천",
+   "vol": 60,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "에스프레소머신렌탈",
+   "vol": 60,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "키즈소풍가방",
+   "vol": 55,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "남자아이가방",
+   "vol": 55,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "무인커피머신가격",
+   "vol": 50,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "원두커피렌탈",
+   "vol": 50,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "원두커피기계렌탈",
+   "vol": 50,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "동구전자티타임A1",
+   "vol": 50,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "저렴한휴대폰",
+   "vol": 50,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "가정용반자동커피머신추천",
+   "vol": 50,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "홈카페만들기",
+   "vol": 50,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "캡슐형커피머신",
+   "vol": 50,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "탕비실커피머신",
+   "vol": 50,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "사무실원두커피머신",
+   "vol": 50,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "원두머신기",
+   "vol": 50,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "참치캔선물세트",
+   "vol": 50,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "신년선물세트",
+   "vol": 50,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "SHOTT시럽",
+   "vol": 50,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "가정용전자동커피머신추천",
+   "vol": 50,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "어린이집명절선물",
+   "vol": 50,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "미니캡슐커피머신",
+   "vol": 50,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "저렴한선물세트",
+   "vol": 50,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "식품선물세트",
+   "vol": 50,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "전자동커피머신비교",
+   "vol": 50,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "벌꿀선물",
+   "vol": 50,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "매장커피머신",
+   "vol": 50,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "업소용커피머신추천",
+   "vol": 50,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "자동커피머신업소용",
+   "vol": 50,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "카페에스프레소머신",
+   "vol": 50,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "신세계백화점화과자",
+   "vol": 50,
    "comp": "낮음",
    "hint": false
   },
   {
-   "kw": "시나몬이오",
-   "vol": 60,
-   "comp": "중간",
-   "hint": true
-  },
-  {
-   "kw": "호랑이키친",
-   "vol": 60,
-   "comp": "낮음",
-   "hint": true
-  },
-  {
-   "kw": "크라프트보드",
-   "vol": 60,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "리소인쇄기",
-   "vol": 60,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "펜라이",
-   "vol": 60,
-   "comp": "낮음",
-   "hint": false
-  },
-  {
-   "kw": "명함프린터",
-   "vol": 60,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "적색산화철",
-   "vol": 50,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "하이드로제네이티드레시틴",
-   "vol": 50,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "폴리쿼터늄-10",
-   "vol": 50,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "엽서프린터",
-   "vol": 50,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "고양이처방식",
-   "vol": 50,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "에스테인마스크팩",
-   "vol": 45,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "피부알러지사료",
+   "kw": "7세공부",
    "vol": 45,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "알레르기사료",
+   "kw": "소형커피메이커",
    "vol": 45,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "고양이처방식사료",
+   "kw": "커피기계종류",
    "vol": 45,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "글리세릴카프릴레이트",
+   "kw": "답례커피",
+   "vol": 45,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "추석선물추천",
    "vol": 40,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "폴리글루타믹애씨드",
+   "kw": "커피캡슐자판기",
    "vol": 40,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "리소프린터",
+   "kw": "무인카페프랜차이즈",
    "vol": 40,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "강아지영양제간식",
+   "kw": "명절한우선물세트",
+   "vol": 40,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "사무실커피머신기",
+   "vol": 40,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "아이스커피머신",
+   "vol": 40,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "대용량커피머신",
+   "vol": 40,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "얼음커피정수기",
+   "vol": 40,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "가정용커피기계",
+   "vol": 40,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "캡슐커피메이커",
+   "vol": 40,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "커피머신세트",
+   "vol": 40,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "행사경품",
    "vol": 40,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "알루미늄하이드록사이드",
-   "vol": 35,
+   "kw": "전자동원두커피머신",
+   "vol": 40,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "참치스팸선물세트",
+   "vol": 40,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "호두선물",
+   "vol": 40,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "청주커피머신렌탈",
+   "vol": 40,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "카페기기",
+   "vol": 40,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "어르신명절선물",
+   "vol": 40,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "마켓컴퍼니",
+   "vol": 40,
    "comp": "낮음",
    "hint": false
   },
   {
-   "kw": "소소코",
-   "vol": 35,
+   "kw": "사무실용",
+   "vol": 40,
    "comp": "높음",
-   "hint": true
+   "hint": false
   },
   {
-   "kw": "롱검",
+   "kw": "양념갈비선물세트",
+   "vol": 40,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "2구커피머신",
+   "vol": 40,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "명절과일선물세트",
+   "vol": 40,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "명절과일세트",
+   "vol": 40,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "매장용커피머신",
+   "vol": 40,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "캡슐에스프레소머신",
    "vol": 35,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "셀미닉",
+   "kw": "CASACAFFE",
    "vol": 35,
-   "comp": "낮음",
-   "hint": true
+   "comp": "중간",
+   "hint": false
   },
   {
-   "kw": "동물병원쇼핑몰",
+   "kw": "스텐커피머신",
    "vol": 35,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "다꾸스티커쇼핑몰",
+   "kw": "유아용백팩",
    "vol": 35,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "도무송도안",
+   "kw": "구순잔치답례품",
    "vol": 35,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "눈물알러지사료",
+   "kw": "남자친구500일선물",
+   "vol": 35,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "답례품견과",
    "vol": 35,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "달팽이점액여과물",
+   "kw": "아카시아꿀선물세트",
+   "vol": 35,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "답례품더치커피",
+   "vol": 35,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "커피머신선물",
+   "vol": 30,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "선물세트제작",
+   "vol": 30,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "무인창업박람회",
+   "vol": 30,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "부모님설선물",
+   "vol": 30,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "스마트밴딩머신",
    "vol": 30,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "소듐PCA",
+   "kw": "미니원두커피머신",
+   "vol": 30,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "소형에스프레소머신",
    "vol": 30,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "세트리모늄클로라이드",
+   "kw": "저렴한커피머신",
+   "vol": 30,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "전자동에스프레소커피머신",
+   "vol": 30,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "사무실전자동커피머신",
    "vol": 30,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "때미고",
+   "kw": "사무용커피머신",
    "vol": 30,
-   "comp": "낮음",
-   "hint": true
+   "comp": "높음",
+   "hint": false
   },
   {
-   "kw": "소듐코코일글루타메이트",
+   "kw": "청정원행복7호",
+   "vol": 30,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "설날명절선물",
+   "vol": 30,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "설이벤트",
+   "vol": 30,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "홈카페재료",
+   "vol": 30,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "천안커피머신렌탈",
+   "vol": 30,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "설날어린이집선물",
+   "vol": 30,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "커피머신구매",
+   "vol": 30,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "키즈가방브랜드",
+   "vol": 30,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "네스프레소커피머신렌탈",
+   "vol": 30,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "업소용원두커피머신",
+   "vol": 30,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "호텔커피머신",
+   "vol": 30,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "네스프레소머신렌탈",
+   "vol": 30,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "업소용캡슐커피머신",
+   "vol": 25,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "동구티타임",
+   "vol": 25,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "7세교육",
+   "vol": 25,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "자취생커피머신",
+   "vol": 25,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "캡슐커피머신기추천",
+   "vol": 25,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "집들이커피머신",
+   "vol": 25,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "에스프레소커피머신기",
+   "vol": 25,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "자취커피머신",
+   "vol": 25,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "작은커피머신",
+   "vol": 25,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "집에서커피",
+   "vol": 25,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "캡슐커피머신가격",
+   "vol": 25,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "캡슐커피머신브랜드",
+   "vol": 25,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "호환캡슐머신",
+   "vol": 25,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "일리미타카",
+   "vol": 25,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "청정원세트",
+   "vol": 25,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "청정원스페셜7호",
+   "vol": 25,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "청정원행복고급2호",
+   "vol": 25,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "구정선물추천",
+   "vol": 25,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "참치셋트",
+   "vol": 25,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "기업명절선물",
+   "vol": 25,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "선물세트도매",
+   "vol": 25,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "토로커피머신",
+   "vol": 25,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "한과포장",
+   "vol": 25,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "커피세트선물",
+   "vol": 25,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "커피캡슐머신기",
+   "vol": 25,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "선물용더치커피",
+   "vol": 25,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "기업용캡슐커피",
+   "vol": 25,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "고추장선물세트",
+   "vol": 25,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "명절과일",
+   "vol": 25,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "투뿔안창살",
    "vol": 25,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "휘게데일리",
+   "kw": "업소용드립커피머신",
    "vol": 25,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "실버퍼피",
-   "vol": 25,
-   "comp": "낮음",
-   "hint": true
-  },
-  {
-   "kw": "먹는피부영양제",
+   "kw": "카페커피머신추천",
    "vol": 25,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "캘리재료",
+   "kw": "설과일세트",
    "vol": 25,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "엽서인쇄기",
-   "vol": 25,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "기업전용쇼핑몰",
-   "vol": 25,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "유화쇼핑몰",
-   "vol": 25,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "눈물사료추천",
-   "vol": 25,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "알러지사료추천",
-   "vol": 25,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "중성화사료",
-   "vol": 25,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "병원처방사료",
-   "vol": 25,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "알러지간식",
-   "vol": 25,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "리놀레익애씨드",
+   "kw": "신혼부부커피머신",
    "vol": 20,
-   "comp": "낮음",
+   "comp": "높음",
    "hint": false
   },
   {
-   "kw": "ES9411DN",
+   "kw": "신혼집커피머신",
    "vol": 20,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "인터넷문방구",
+   "kw": "웨딩프로모션",
+   "vol": 20,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "대상선물세트",
    "vol": 20,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "씨엘굿즈",
-   "vol": 15,
-   "comp": "낮음",
-   "hint": true
+   "kw": "명절세트",
+   "vol": 20,
+   "comp": "높음",
+   "hint": false
   },
   {
-   "kw": "KAKADUPLUM",
+   "kw": "햄참치선물세트",
+   "vol": 20,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "4만원대선물세트",
+   "vol": 20,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "회사명절선물",
+   "vol": 20,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "기업용커피머신",
+   "vol": 20,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "직원선물세트",
+   "vol": 20,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "새싹인삼차",
+   "vol": 20,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "맥주제작",
+   "vol": 20,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "명절고기선물",
+   "vol": 20,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "전자동커피머신브랜드",
+   "vol": 20,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "설선물떡",
+   "vol": 20,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "캡슐커피렌탈",
+   "vol": 20,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "설날떡선물",
+   "vol": 20,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "캡슐머신렌탈",
+   "vol": 20,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "무인커피머신임대",
    "vol": 15,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "감국추출물",
+   "kw": "명함전문",
+   "vol": 15,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "설선물세트추천",
+   "vol": 15,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "엘리하이예비초",
    "vol": 15,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "세테아릴올리베이트",
-   "vol": 15,
-   "comp": "낮음",
-   "hint": false
-  },
-  {
-   "kw": "바이오사카라이드검-1",
-   "vol": 15,
-   "comp": "낮음",
-   "hint": false
-  },
-  {
-   "kw": "산자나무오일",
-   "vol": 15,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "블루베리추출물",
+   "kw": "설날단체선물",
    "vol": 15,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "분열조직",
-   "vol": 15,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "화장품원료검색",
+   "kw": "센스있는명절선물",
    "vol": 15,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "에델바이스추출물",
+   "kw": "수산물박스",
    "vol": 15,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "에스쿨린",
-   "vol": 15,
-   "comp": "낮음",
-   "hint": false
-  },
-  {
-   "kw": "홍삼추출물",
+   "kw": "7세홈스쿨",
    "vol": 15,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "피부면역력유산균",
+   "kw": "예비초등교재",
    "vol": 15,
-   "comp": "낮음",
+   "comp": "높음",
    "hint": false
   },
   {
-   "kw": "알레르기유산균",
+   "kw": "커피머신기종류",
+   "vol": 15,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "커피머신할인",
    "vol": 15,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "드림하이트",
-   "vol": 15,
-   "comp": "낮음",
-   "hint": true
-  },
-  {
-   "kw": "솔티브",
-   "vol": 15,
-   "comp": "낮음",
-   "hint": true
-  },
-  {
-   "kw": "캐논디지털인쇄기",
+   "kw": "가정용에스프레소커피머신",
    "vol": 15,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "강아지영양사료",
+   "kw": "에스프레소캡슐커피머신",
    "vol": 15,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "쿠루토가0.5",
+   "kw": "캡슐머신비교",
    "vol": 15,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "마스터인쇄기",
+   "kw": "호환캡슐커피머신",
    "vol": 15,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "오키프린트",
+   "kw": "홈카페커피머신추천",
    "vol": 15,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "칼라크라프트지",
+   "kw": "커피머신패키지",
    "vol": 15,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "무화과추출물",
-   "vol": 10,
+   "kw": "사무실용커피머신추천",
+   "vol": 15,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "사무실자동커피머신",
+   "vol": 15,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "사무실커피메이커",
+   "vol": 15,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "아이슬란드이끼추출물",
-   "vol": 10,
-   "comp": "낮음",
+   "kw": "사무실캡슐커피머신",
+   "vol": 15,
+   "comp": "높음",
    "hint": false
   },
   {
-   "kw": "라다넘오일",
-   "vol": 10,
-   "comp": "낮음",
+   "kw": "청정원10호",
+   "vol": 15,
+   "comp": "높음",
    "hint": false
   },
   {
-   "kw": "디카프릴릴카보네이트",
-   "vol": 10,
-   "comp": "낮음",
+   "kw": "청정원11호",
+   "vol": 15,
+   "comp": "높음",
    "hint": false
   },
   {
-   "kw": "디글리세린",
-   "vol": 10,
-   "comp": "낮음",
+   "kw": "청정원1호",
+   "vol": 15,
+   "comp": "높음",
    "hint": false
   },
   {
-   "kw": "감나무잎추출물",
-   "vol": 10,
+   "kw": "청정원8호",
+   "vol": 15,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "청정원9호",
+   "vol": 15,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "청정원NH2호",
+   "vol": 15,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "청정원들기름파래김9호",
+   "vol": 15,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "바오밥나무씨오일",
-   "vol": 10,
+   "kw": "청정원선물세트16호",
+   "vol": 15,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "청정원선물세트1호",
+   "vol": 15,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "청정원스페셜2호",
+   "vol": 15,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "청정원스페셜5호",
+   "vol": 15,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "청정원추석선물세트",
+   "vol": 15,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "설날명절선물세트",
+   "vol": 15,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "농협설선물",
+   "vol": 15,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "설날부모님선물",
+   "vol": 15,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "명절선물박스",
+   "vol": 15,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "명절선물셋트",
+   "vol": 15,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "참치선물셋트",
+   "vol": 15,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "참치햄세트",
+   "vol": 15,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "부모님설날선물",
+   "vol": 15,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "3만원대명절선물",
+   "vol": 15,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "직원설선물",
+   "vol": 15,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "명절선물세트포장",
+   "vol": 15,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "거래처명절선물",
+   "vol": 15,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "거래처선물세트",
+   "vol": 15,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "어린이집선생님설선물",
+   "vol": 15,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "추석명절선물",
+   "vol": 15,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "나무사이로캡슐",
+   "vol": 15,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "소나무잎추출물",
-   "vol": 10,
+   "kw": "세코커피",
+   "vol": 15,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "부모님추석선물",
+   "vol": 15,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "고급명절선물",
+   "vol": 15,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "시댁설선물",
+   "vol": 15,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "기업설선물",
+   "vol": 15,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "명절선물업체",
+   "vol": 15,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "직원명절선물",
+   "vol": 15,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "캡슐커피선물",
+   "vol": 15,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "콜드브루앰플",
+   "vol": 15,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "백화점명절선물",
+   "vol": 15,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "어른명절선물",
+   "vol": 15,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "어린이집선생님명절선물",
+   "vol": 15,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "예비시댁선물",
+   "vol": 15,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "개인카페창업컨설팅",
+   "vol": 15,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "카페창업커피머신",
+   "vol": 15,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "어르신설선물",
+   "vol": 15,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "명절소고기선물",
+   "vol": 15,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "설단체선물",
+   "vol": 15,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "가정용자동커피머신기",
+   "vol": 15,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "가정용커피머신브랜드",
+   "vol": 15,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "답례품콜드브루",
+   "vol": 15,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "명절단체선물",
+   "vol": 15,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "경조사선물",
+   "vol": 15,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "설날한우",
+   "vol": 15,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "커피머신무료",
+   "vol": 15,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "회사명절선물추천",
+   "vol": 15,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "오피스커피머신렌탈",
+   "vol": 15,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "전자동에스프레소머신추천",
+   "vol": 15,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "YCC50A",
+   "vol": 15,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "세테아릴글루코사이드",
+   "kw": "세보커피",
+   "vol": 15,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "세코머신",
+   "vol": 15,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "사무실캡슐커피",
+   "vol": 15,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "자동커피기계",
+   "vol": 15,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "업소용캡슐머신",
+   "vol": 15,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "카페머신렌탈",
+   "vol": 15,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "환절기콧물",
+   "vol": 15,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "키즈보틀백",
+   "vol": 15,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "티각태각선물세트",
+   "vol": 15,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "새학기이벤트",
    "vol": 10,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "복령추출물",
+   "kw": "설선물한우",
    "vol": 10,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "4-터피네올",
+   "kw": "선물세트상자제작",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "키즈교육",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "설날회사선물",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "회사설선물",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "추석선물세트추천",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "선물세트주문제작",
+   "vol": 10,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "판촉물선물세트",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "식초선물세트",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "7세학습",
+   "vol": 10,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "가정의달이벤트",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "업소용캡슐커피",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "설한우선물세트",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "학원어린이날선물",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "어린이날판촉물",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "유아인강",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "어린이날학원선물",
+   "vol": 10,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "한우설선물",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "식품판촉물",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "명절영양제",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "커피숍머신",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "기업커피머신",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "사무실용원두커피머신",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "사무실용캡슐커피머신",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "사무실용커피머신기",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "사무실원두커피기계",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "커피머신견적",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "커피머신사무실용",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "커피머신회사",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "회사커피머신기",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "회사커피머신추천",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "일리커피머신세트",
    "vol": 10,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "호스테일켈프추출물",
+   "kw": "10만원대설선물",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "대상청정원선물세트",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "제주추석선물",
    "vol": 10,
    "comp": "낮음",
    "hint": false
   },
   {
-   "kw": "호두추출물",
+   "kw": "청정원12호",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "청정원16호",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "청정원2호",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "청정원3호",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "청정원4호",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "청정원5호",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "청정원6호",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "청정원7호",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "청정원H2호",
+   "vol": 10,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "청정원고급2호",
+   "vol": 10,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "청정원나눔특선1호",
+   "vol": 10,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "청정원명절선물세트",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "청정원선물세트10호",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "청정원선물세트3호",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "청정원선물세트7호",
+   "vol": 10,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "청정원설선물세트",
+   "vol": 10,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "청정원스페셜",
+   "vol": 10,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "청정원스페셜1호",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "청정원행복10호",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "청정원행복11호",
+   "vol": 10,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "청정원행복2호",
+   "vol": 10,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "청정원행복4호",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "청정원행복5호",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "행복고급2호",
+   "vol": 10,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "상사명절선물",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "상사추석선물",
+   "vol": 10,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "직장동료추석선물",
+   "vol": 10,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "직장상사명절선물",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "1만원대설선물세트",
+   "vol": 10,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "2만원대명절선물",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "2만원대설선물",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "3만원대추석선물세트",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "구정선물셋트",
+   "vol": 10,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "동원선물",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "만원대명절선물",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "백화점설선물",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "설날선물셋트",
+   "vol": 10,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "설날세트",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "설명절세트",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "설선물셋트",
+   "vol": 10,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "저렴한설선물",
+   "vol": 10,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "추석선물세트예약",
+   "vol": 10,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "추석선물예약",
+   "vol": 10,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "회사설선물추천",
+   "vol": 10,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "1만원대설선물",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "추석선물셋트",
+   "vol": 10,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "거래처추석선물",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "1만원대추석선물",
+   "vol": 10,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "기업명절선물세트",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "단체명절선물",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "단체설선물",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "설날과일선물",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "설날직원선물",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "설직원선물",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "임직원설선물",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "1만원대명절선물",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "사내커피머신",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "설날거래처선물",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "3만원대설선물",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "추석선물세트도매",
+   "vol": 10,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "추석세트",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "남자친구부모님명절선물",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "거래처설선물세트",
+   "vol": 10,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "기업용캡슐커피머신",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "설선물세트순위",
+   "vol": 10,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "2만원대추석선물",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "10만원대추석선물",
+   "vol": 10,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "부산설선물",
+   "vol": 10,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "거래처명절선물세트",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "고급설선물",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "고급설선물세트",
+   "vol": 10,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "명절회사선물",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "부모님명절선물추천",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "설날고기선물세트",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "설날시댁선물",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "설선물리스트",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "설선물베스트",
+   "vol": 10,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "설선물택배",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "임직원명절선물",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "회사설선물세트",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "거래처설선물",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "5만원대추석선물",
+   "vol": 10,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "추석명절선물세트",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "한가위선물",
+   "vol": 10,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "사돈설선물",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "설날선물세트추천",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "5만원대명절선물",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "3만원대추석선물",
+   "vol": 10,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "5만원대설선물",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "어린이집선생님설날선물",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "거래처추석선물세트",
+   "vol": 10,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "부모님추석선물세트",
+   "vol": 10,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "사무실추석선물",
+   "vol": 10,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "색다른추석선물",
+   "vol": 10,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "추석선물도매",
+   "vol": 10,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "추석세일",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "커피추석선물",
+   "vol": 10,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "특이한추석선물",
+   "vol": 10,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "설연휴선물",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "처가추석선물",
+   "vol": 10,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "추석할인",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "설선물꿀",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "고급명절선물세트",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "명절차선물세트",
+   "vol": 10,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "명절차세트",
+   "vol": 10,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "할머니명절선물",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "캔맥주제작",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "만원대설선물",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "센스있는추석선물",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "어린이집추석선물",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "추석선물세트대량",
+   "vol": 10,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "남자친구부모님추석선물",
+   "vol": 10,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "설명절선물추천",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "추석특가",
+   "vol": 10,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "시댁추석선물",
+   "vol": 10,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "추석차선물세트",
+   "vol": 10,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "직원추석선물",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "특별한추석선물",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "예비시댁설선물",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "직장상사추석선물",
+   "vol": 10,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "가성비추석선물",
+   "vol": 10,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "할머니설선물",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "예비시댁명절선물",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "추석이벤트",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "여자친구부모님추석선물",
+   "vol": 10,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "예비시댁추석선물",
+   "vol": 10,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "설세트",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "남자친구부모님설선물",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "카페창업장비",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "추석견과류선물",
+   "vol": 10,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "4만원대추석선물",
+   "vol": 10,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "직원추석선물세트",
+   "vol": 10,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "추석부모님선물",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "기업추석선물",
+   "vol": 10,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "간단한설선물",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "회사추석선물세트",
+   "vol": 10,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "어른추석선물",
+   "vol": 10,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "2024추석선물세트",
+   "vol": 10,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "어린이집선생님추석선물",
+   "vol": 10,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "스페셜티캡슐커피",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "가정용전자동커피머신기",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "전자동커피머신기추천",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "가정용전자동에스프레소머신",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "자동커피머신기추천",
+   "vol": 10,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "복지관어버이날선물",
+   "vol": 10,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "회사추석선물",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "단체추석선물",
+   "vol": 10,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "저렴한추석선물",
+   "vol": 10,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "설고기세트",
+   "vol": 10,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "다사랑화과자",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "명절선물세트한우",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "커피머신기임대",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "만원대추석선물",
+   "vol": 10,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "설선물세트한우",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "특별한선물세트",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "단체추석선물세트",
+   "vol": 10,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "명절거래처선물",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "명절선물세트도매",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "명절직원선물",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "선물세트대량",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "선물세트대량구매",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "임직원선물세트",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "임직원추석선물세트",
+   "vol": 10,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "직원명절선물세트",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "추석거래처선물",
+   "vol": 10,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "추석단체선물",
+   "vol": 10,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "추석단체선물세트",
+   "vol": 10,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "추석직원선물",
+   "vol": 10,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "회사명절선물세트",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "회사설날선물",
+   "vol": 10,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "특별한명절선물",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "담례품",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "고급추석선물",
+   "vol": 10,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "설김선물세트",
+   "vol": 10,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "설선물한우세트",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "추석선물포장",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "추석기획전",
+   "vol": 10,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "설한우선물",
+   "vol": 10,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "설선물박스",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "스승의날커피선물",
+   "vol": 10,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "직원설선물세트",
+   "vol": 10,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "캡슐커피선물세트",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "소고기설선물",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "명절고기세트",
    "vol": 10,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "알루미늄스테아레이트",
+   "kw": "맥주OEM",
    "vol": 10,
    "comp": "낮음",
    "hint": false
   },
   {
-   "kw": "알테로모나스발효추출물",
+   "kw": "맥주제조사",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "기업추석선물세트",
    "vol": 10,
    "comp": "낮음",
    "hint": false
   },
   {
-   "kw": "애플민트잎추출물",
+   "kw": "임직원추석선물",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "추석고급선물",
+   "vol": 10,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "명절과일선물",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "설선물김",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "시댁추석선물세트",
+   "vol": 10,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "센스있는설선물",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "명절부모님선물",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "수제어묵선물세트",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "액상커피머신",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "동원선물셋트",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "설선물세트고기",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "추석선물사전예약",
+   "vol": 10,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "할머니추석선물",
+   "vol": 10,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "유치원추석선물",
+   "vol": 10,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "한우설선물세트",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "시어머니명절선물",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "마장동설선물세트",
+   "vol": 10,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "커피머신렌탈추천",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "설날소고기선물세트",
+   "vol": 10,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "특이한설선물",
+   "vol": 10,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "설날소고기선물",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "설소고기",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "설날한우세트",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "추석선물3만원대",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "어르신추석선물",
+   "vol": 10,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "설선물소고기",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "천연꿀선물",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "가정의달선물",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "기업용커피캡슐",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "사무실에스프레소머신",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "롯데백화점추석선물",
    "vol": 10,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "바바수씨오일",
-   "vol": 10,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "톳추출물",
+   "kw": "추석선물1만원대",
    "vol": 10,
    "comp": "낮음",
    "hint": false
   },
   {
-   "kw": "캐모마일꽃수",
+   "kw": "설명절한우",
    "vol": 10,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "유차나무씨오일",
+   "kw": "설고기선물",
    "vol": 10,
    "comp": "낮음",
    "hint": false
   },
   {
-   "kw": "올리고펩타이드-1",
-   "vol": 10,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "오디추출물",
-   "vol": 10,
-   "comp": "낮음",
-   "hint": false
-  },
-  {
-   "kw": "할미꽃추출물",
+   "kw": "설날한우선물세트",
    "vol": 10,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "오리비온",
-   "vol": 10,
-   "comp": "낮음",
-   "hint": true
-  },
-  {
-   "kw": "휘게매장",
-   "vol": 10,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "주식회사호코스",
+   "kw": "추석견과류",
    "vol": 10,
    "comp": "낮음",
    "hint": false
   },
   {
-   "kw": "프로라미",
+   "kw": "네스프레소커피머신대여",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "설날고기세트",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "기업커피머신렌탈",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "소고기명절선물",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "명절소고기세트",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "소고기명절선물세트",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "설날소고기",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "10만원대명절선물",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "설소고기선물세트",
    "vol": 10,
    "comp": "낮음",
-   "hint": true
+   "hint": false
   },
   {
-   "kw": "리얼타민",
+   "kw": "명절선물한우",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "설떡선물",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "대기업납품",
    "vol": 10,
    "comp": "낮음",
-   "hint": true
+   "hint": false
   },
   {
-   "kw": "백세건강기능식품",
+   "kw": "업소용드립커피",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "업소용커피머신임대",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "업소용커피자동머신",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "원장님추석선물",
    "vol": 10,
    "comp": "낮음",
    "hint": false
   },
   {
-   "kw": "래디웰센시티브",
-   "vol": 10,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "피부케어유산균",
-   "vol": 10,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "마운틴스톤",
-   "vol": 10,
-   "comp": "중간",
-   "hint": true
-  },
-  {
-   "kw": "토빈즈",
+   "kw": "거래처추석선물추천",
    "vol": 10,
    "comp": "낮음",
-   "hint": true
+   "hint": false
   },
   {
-   "kw": "캘리그라피쇼핑몰",
+   "kw": "추석고급선물세트",
+   "vol": 10,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "추석선물3만원",
+   "vol": 10,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "추석선물5만원",
+   "vol": 10,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "추석선물만원",
+   "vol": 10,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "추석선물세트순위",
+   "vol": 10,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "추석어린이집선물",
+   "vol": 10,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "추석인사선물",
+   "vol": 10,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "친구추석선물",
+   "vol": 10,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "사돈댁추석선물",
+   "vol": 10,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "사돈추석선물",
+   "vol": 10,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "정관장추석선물",
    "vol": 10,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "주보인쇄기",
+   "kw": "추석선물배송",
+   "vol": 10,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "추석선물할인",
+   "vol": 10,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "추석홍삼선물",
+   "vol": 10,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "명절고기선물세트",
    "vol": 10,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "오키프린터토너",
+   "kw": "스팸선물세트대량구매",
    "vol": 10,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "인스만들기",
+   "kw": "추석스팸선물세트",
+   "vol": 10,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "2024추석선물",
+   "vol": 10,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "설날소고기세트",
+   "vol": 10,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "꽃차블랜딩",
    "vol": 10,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "기능성간식",
+   "kw": "이색추석선물",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "추석과자선물세트",
+   "vol": 10,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "설떡선물세트",
    "vol": 10,
    "comp": "높음",
    "hint": false
