@@ -1,981 +1,637 @@
 {
- "updated": "2026-12-26 18:57",
+ "updated": "2026-12-26 19:06",
  "hints": [
-  "뱅땅",
-  "맥시무스",
-  "모니즈",
-  "블룸순",
-  "루체메디",
-  "마르비니",
-  "스튜디오뉴",
-  "티오브",
-  "심퍼센트",
-  "고샤인",
-  "마치홈",
-  "만복당",
-  "마운틴스톤",
-  "MPG",
-  "넥서스랩"
+  "앙방",
+  "글림퍼",
+  "쎄라",
+  "디그램",
+  "르꽁뚜아르뒤뱅",
+  "펠체아주라",
+  "리놀라",
+  "아포테",
+  "요거로",
+  "힐러랩",
+  "온다다시",
+  "올바스",
+  "베르왈",
+  "비아임",
+  "멜라비스",
+  "에필스킨",
+  "수피오다",
+  "여티여티",
+  "워크온바디오프"
  ],
  "rows": [
   {
-   "kw": "오까네",
-   "vol": 43400,
+   "kw": "착한구두",
+   "vol": 76170,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "고피플",
-   "vol": 27630,
+   "kw": "러브패리스",
+   "vol": 47100,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "바이모노",
-   "vol": 16620,
+   "kw": "분홍코끼리",
+   "vol": 37630,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "룩플",
-   "vol": 16450,
+   "kw": "라보에이치샴푸",
+   "vol": 28040,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "바이도",
-   "vol": 11500,
+   "kw": "구두",
+   "vol": 21930,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "마일드마켓",
-   "vol": 10500,
+   "kw": "지젤슈즈",
+   "vol": 18410,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "하이박스",
-   "vol": 7100,
+   "kw": "아베다",
+   "vol": 17520,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "분전함",
-   "vol": 6230,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "타란토",
-   "vol": 4560,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "열수축튜브",
-   "vol": 4250,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "애즈클로",
-   "vol": 4170,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "파탈앤트",
-   "vol": 4060,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "모루유리",
-   "vol": 3850,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "가이룩",
-   "vol": 3730,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "로아인",
-   "vol": 3050,
+   "kw": "아윤채샴푸",
+   "vol": 16930,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "레듀샤",
-   "vol": 3030,
+   "kw": "실크테라피",
+   "vol": 15010,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "공사",
-   "vol": 2910,
+   "kw": "아베다샴푸",
+   "vol": 13060,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "강화유리",
-   "vol": 2570,
+   "kw": "케라시스샴푸",
+   "vol": 11690,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "멘토리",
-   "vol": 2360,
-   "comp": "낮음",
+   "kw": "아모스녹차실감샴푸",
+   "vol": 11560,
+   "comp": "높음",
    "hint": false
   },
   {
-   "kw": "배전함",
-   "vol": 2360,
+   "kw": "바닐라슈",
+   "vol": 9920,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "려샴푸",
+   "vol": 9890,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "쿤달샴푸",
+   "vol": 9610,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "여자구두",
+   "vol": 9520,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "아로마티카샴푸",
+   "vol": 9470,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "여성구두",
+   "vol": 8900,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "라보에이치",
+   "vol": 8500,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "마이녹셀샴푸",
+   "vol": 8130,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "고무링",
-   "vol": 2330,
+   "kw": "실크테라피헤어에센스",
+   "vol": 6300,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "맨스스토어",
-   "vol": 2240,
+   "kw": "제이슈",
+   "vol": 5880,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "케이블그랜드",
-   "vol": 1730,
+   "kw": "카페인샴푸",
+   "vol": 4200,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "닥터방기원샴푸",
+   "vol": 3810,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "르네휘테르샴푸",
+   "vol": 3760,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "비바슈",
+   "vol": 2880,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "게리오",
-   "vol": 1580,
+   "kw": "아베다트리트먼트",
+   "vol": 2650,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "실리콘오링",
-   "vol": 1560,
+   "kw": "어성초샴푸",
+   "vol": 2230,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "히스테모샴푸",
+   "vol": 2120,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "고무오링",
-   "vol": 1470,
+   "kw": "루톤",
+   "vol": 2120,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "만복당",
-   "vol": 1440,
+   "kw": "시세이도프로페셔널",
+   "vol": 1550,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "쥬드",
+   "vol": 1510,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "펠체아주라",
+   "vol": 1340,
    "comp": "중간",
    "hint": true
   },
   {
-   "kw": "대형거울",
-   "vol": 1440,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "오링규격",
-   "vol": 1420,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "TPG",
-   "vol": 1270,
+   "kw": "려루트젠",
+   "vol": 1300,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "남자옷장",
-   "vol": 1210,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "유한메디카",
-   "vol": 1170,
+   "kw": "다주미샵",
+   "vol": 1260,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "룩파인",
-   "vol": 1090,
+   "kw": "메르헨트샴푸",
+   "vol": 1180,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "O링",
+   "kw": "워크온바디오프",
    "vol": 1040,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "마르비니",
-   "vol": 1000,
    "comp": "낮음",
    "hint": true
   },
   {
-   "kw": "맨인스토어",
-   "vol": 950,
+   "kw": "슈마루",
+   "vol": 1020,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "망입유리",
-   "vol": 840,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "매직미러",
-   "vol": 820,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "방수커넥터",
+   "kw": "모노어딕트",
    "vol": 770,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "단골언니",
+   "vol": 670,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "흑곡샴푸",
+   "vol": 610,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "모노바비",
+   "vol": 610,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "화인박스",
-   "vol": 720,
+   "kw": "슈즈오프닝",
+   "vol": 600,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "정직한실험실",
+   "vol": 590,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "언니구두",
+   "vol": 530,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "바이톤오링",
-   "vol": 630,
-   "comp": "높음",
+   "kw": "쎄라",
+   "vol": 520,
+   "comp": "낮음",
+   "hint": true
+  },
+  {
+   "kw": "바이오틴탈모샴푸",
+   "vol": 520,
+   "comp": "중간",
    "hint": false
   },
   {
-   "kw": "루체메디",
-   "vol": 580,
+   "kw": "아포테",
+   "vol": 500,
    "comp": "중간",
    "hint": true
   },
   {
-   "kw": "MPG",
-   "vol": 470,
-   "comp": "높음",
+   "kw": "앙방",
+   "vol": 460,
+   "comp": "중간",
    "hint": true
   },
   {
-   "kw": "접합유리",
-   "vol": 470,
+   "kw": "SOVO",
+   "vol": 450,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "브슈",
+   "vol": 440,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "케이블글랜드",
-   "vol": 420,
-   "comp": "높음",
-   "hint": false
+   "kw": "올바스",
+   "vol": 430,
+   "comp": "중간",
+   "hint": true
   },
   {
-   "kw": "화신박스",
+   "kw": "독일샴푸",
    "vol": 410,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "강화유리제작",
+   "kw": "시크치노",
+   "vol": 390,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "실크테라피본드앤리페어",
+   "vol": 380,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "르꽁뚜아르뒤뱅",
    "vol": 360,
    "comp": "중간",
-   "hint": false
+   "hint": true
   },
   {
-   "kw": "유리관",
-   "vol": 320,
+   "kw": "ROOTON",
+   "vol": 360,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "캐노피공사",
-   "vol": 290,
+   "kw": "여성구두쇼핑몰순위",
+   "vol": 350,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "줄오링",
-   "vol": 290,
+   "kw": "루톤헤어토닉",
+   "vol": 310,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "모니즈",
+   "kw": "더마프샴푸",
+   "vol": 300,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "홀리샵",
    "vol": 280,
-   "comp": "높음",
-   "hint": true
-  },
-  {
-   "kw": "유리시공",
-   "vol": 270,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "이중접합유리",
-   "vol": 270,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "티오브",
-   "vol": 260,
    "comp": "낮음",
-   "hint": true
-  },
-  {
-   "kw": "케이블그랜드규격",
-   "vol": 260,
-   "comp": "높음",
    "hint": false
   },
   {
-   "kw": "유리실리콘",
-   "vol": 250,
-   "comp": "높음",
+   "kw": "구둣방",
+   "vol": 280,
+   "comp": "중간",
    "hint": false
   },
   {
-   "kw": "마치홈",
-   "vol": 210,
+   "kw": "온다다시",
+   "vol": 240,
    "comp": "중간",
    "hint": true
   },
   {
-   "kw": "유리캐노피",
-   "vol": 210,
-   "comp": "높음",
-   "hint": false
+   "kw": "비아임",
+   "vol": 220,
+   "comp": "낮음",
+   "hint": true
   },
   {
-   "kw": "교량난간",
+   "kw": "카리나운동화",
    "vol": 190,
-   "comp": "높음",
+   "comp": "중간",
    "hint": false
   },
   {
-   "kw": "스튜디오뉴",
+   "kw": "애플콕",
    "vol": 180,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "요거로",
+   "vol": 170,
    "comp": "중간",
    "hint": true
   },
   {
-   "kw": "유리타공",
-   "vol": 180,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "O-RING",
-   "vol": 170,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "ORING",
-   "vol": 170,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "미라클스크린",
-   "vol": 170,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "CABLEGLAND",
+   "kw": "글림퍼",
    "vol": 160,
    "comp": "중간",
-   "hint": false
+   "hint": true
   },
   {
-   "kw": "컬러유리",
-   "vol": 160,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "파인박스",
+   "kw": "보타닉샴푸",
    "vol": 150,
-   "comp": "높음",
+   "comp": "중간",
    "hint": false
   },
   {
-   "kw": "강화유리규격",
-   "vol": 150,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "대형아크릴거울",
-   "vol": 140,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "유리시공업체",
+   "kw": "글림퍼운동화",
    "vol": 130,
-   "comp": "높음",
+   "comp": "중간",
    "hint": false
   },
   {
-   "kw": "넥서스랩",
+   "kw": "꼼꼼구두",
    "vol": 120,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "여티여티",
+   "vol": 110,
    "comp": "낮음",
    "hint": true
   },
   {
-   "kw": "블룸순",
-   "vol": 110,
-   "comp": "중간",
-   "hint": true
-  },
-  {
-   "kw": "유리부스",
-   "vol": 110,
-   "comp": "높음",
+   "kw": "슈바이릴리",
+   "vol": 100,
+   "comp": "낮음",
    "hint": false
   },
   {
-   "kw": "뱅땅",
-   "vol": 100,
-   "comp": "중간",
-   "hint": true
-  },
-  {
-   "kw": "심퍼센트",
+   "kw": "리놀라",
    "vol": 90,
    "comp": "낮음",
    "hint": true
   },
   {
-   "kw": "특수유리",
-   "vol": 80,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "유리난간시공",
-   "vol": 80,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "누드엘리베이터",
-   "vol": 80,
+   "kw": "WORKONBODYOFF",
+   "vol": 90,
    "comp": "낮음",
    "hint": false
   },
   {
-   "kw": "맥시무스",
-   "vol": 75,
+   "kw": "디그램",
+   "vol": 80,
    "comp": "중간",
    "hint": true
   },
   {
-   "kw": "유리공사",
+   "kw": "블랙셀",
+   "vol": 80,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "힐러랩",
+   "vol": 70,
+   "comp": "중간",
+   "hint": true
+  },
+  {
+   "kw": "더슈",
    "vol": 70,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "그랜드케이블",
-   "vol": 70,
-   "comp": "높음",
+   "kw": "GRIMPER",
+   "vol": 65,
+   "comp": "낮음",
    "hint": false
   },
   {
-   "kw": "ABS박스",
-   "vol": 60,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "유리휀스",
-   "vol": 60,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "유리보수",
+   "kw": "베르왈",
    "vol": 60,
    "comp": "중간",
-   "hint": false
+   "hint": true
   },
   {
-   "kw": "DM디스플레이",
-   "vol": 60,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "스리유리",
-   "vol": 60,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "유리샤시",
-   "vol": 60,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "비규격오링",
-   "vol": 50,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "유리스파이더",
+   "kw": "온다다시샴푸",
    "vol": 50,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "디아망유리",
-   "vol": 50,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "안개유리",
-   "vol": 50,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "알루미늄캐노피",
-   "vol": 50,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "그레이경",
-   "vol": 50,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "유리제경",
+   "kw": "제비꽃샴푸",
    "vol": 45,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "메탈케이블그랜드",
-   "vol": 40,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "유리펜스",
-   "vol": 40,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "반투명거울",
-   "vol": 40,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "제경소",
+   "kw": "스윙비",
    "vol": 40,
    "comp": "낮음",
    "hint": false
   },
   {
-   "kw": "강화유리주문",
-   "vol": 40,
-   "comp": "높음",
+   "kw": "온다다시바디워시",
+   "vol": 35,
+   "comp": "중간",
    "hint": false
   },
   {
-   "kw": "매직거울",
+   "kw": "나나구두",
    "vol": 35,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "투명엘리베이터",
+   "kw": "수피오다",
    "vol": 30,
    "comp": "중간",
-   "hint": false
+   "hint": true
   },
   {
-   "kw": "엣칭유리",
-   "vol": 30,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "강화유리종류",
+   "kw": "에필스킨",
    "vol": 30,
    "comp": "중간",
-   "hint": false
+   "hint": true
   },
   {
-   "kw": "샤시유리",
-   "vol": 30,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "알루미나판",
+   "kw": "글림퍼프레즐",
    "vol": 25,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "칼라그라스",
+   "kw": "아카셀",
    "vol": 25,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "리브유리",
-   "vol": 20,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "하이박스제작",
-   "vol": 20,
-   "comp": "높음",
+   "kw": "라이크에스",
+   "vol": 25,
+   "comp": "낮음",
    "hint": false
   },
   {
-   "kw": "썬텍글라스",
-   "vol": 20,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "책상유리교체",
-   "vol": 20,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "화학강화유리",
-   "vol": 20,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "강화유리공장",
-   "vol": 20,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "강화유리가공",
-   "vol": 20,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "서리유리",
-   "vol": 20,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "스파이더유리",
+   "kw": "프레즐운동화",
    "vol": 15,
-   "comp": "높음",
+   "comp": "낮음",
    "hint": false
   },
   {
-   "kw": "유리난간설치",
-   "vol": 15,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "세라믹관",
+   "kw": "글림퍼프레즐스틱",
    "vol": 15,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "유리배송",
-   "vol": 15,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "이중유리가격",
+   "kw": "울트라본드",
    "vol": 15,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "유리계단",
+   "kw": "멜라비스",
    "vol": 15,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "고샤인",
-   "vol": 10,
-   "comp": "중간",
+   "comp": "낮음",
    "hint": true
   },
   {
-   "kw": "마운틴스톤",
-   "vol": 10,
-   "comp": "중간",
-   "hint": true
-  },
-  {
-   "kw": "포터블MPG",
-   "vol": 10,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "무선MPG",
-   "vol": 10,
+   "kw": "포크슈즈",
+   "vol": 15,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "PORTABLEMPG",
-   "vol": 10,
-   "comp": "높음",
+   "kw": "바니슈",
+   "vol": 15,
+   "comp": "낮음",
    "hint": false
   },
   {
-   "kw": "아연전선관",
-   "vol": 10,
-   "comp": "중간",
+   "kw": "올슈",
+   "vol": 15,
+   "comp": "낮음",
    "hint": false
   },
   {
-   "kw": "캐노피유리",
-   "vol": 10,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "접합유리시공",
-   "vol": 10,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "고장력전선관",
-   "vol": 10,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "캐논플러그",
-   "vol": 10,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "편조전선관",
-   "vol": 10,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "유리방풍실",
-   "vol": 10,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "에스와이피코리아",
+   "kw": "마미띠에",
    "vol": 10,
    "comp": "낮음",
    "hint": false
   },
   {
-   "kw": "가변유리",
-   "vol": 10,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "6인용식탁유리",
-   "vol": 10,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "BORO33",
+   "kw": "솔금",
    "vol": 10,
    "comp": "낮음",
    "hint": false
   },
   {
-   "kw": "방음벽유리",
-   "vol": 10,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "부식유리",
+   "kw": "온다다시트리트먼트",
    "vol": 10,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "사파이어가공",
-   "vol": 10,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "유리생산",
+   "kw": "슈즈앤아트",
    "vol": 10,
    "comp": "낮음",
-   "hint": false
-  },
-  {
-   "kw": "유리자재",
-   "vol": 10,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "전면거울설치",
-   "vol": 10,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "조광유리",
-   "vol": 10,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "칼라접합유리",
-   "vol": 10,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "파이렉스관",
-   "vol": 10,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "페아유리",
-   "vol": 10,
-   "comp": "낮음",
-   "hint": false
-  },
-  {
-   "kw": "유리관제작",
-   "vol": 10,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "상가유리시공",
-   "vol": 10,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "난간대유리",
-   "vol": 10,
-   "comp": "낮음",
-   "hint": false
-  },
-  {
-   "kw": "칼라거울",
-   "vol": 10,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "칼라복층유리",
-   "vol": 10,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "투명컬러유리",
-   "vol": 10,
-   "comp": "낮음",
-   "hint": false
-  },
-  {
-   "kw": "특수강화유리",
-   "vol": 10,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "강화유리설치",
-   "vol": 10,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "공사의뢰",
-   "vol": 10,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "건축유리",
-   "vol": 10,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "비산유리",
-   "vol": 10,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "청호유리",
-   "vol": 10,
-   "comp": "낮음",
-   "hint": false
-  },
-  {
-   "kw": "백페인팅글라스",
-   "vol": 10,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "이중유리교체",
-   "vol": 10,
-   "comp": "높음",
    "hint": false
   }
  ]
