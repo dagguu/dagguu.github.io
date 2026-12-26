@@ -1,5 +1,5 @@
 {
- "at": "2026-12-26 10:51",
+ "at": "2026-12-26 17:27",
  "checkIn": "2027-01-02",
  "stays": {
   "boeun-school-glamping": {
@@ -1984,6 +1984,40 @@
     }
    ],
    "hit": "영덕 풀문 영덕 풀빌라",
+   "hitKeys": [
+    "deepLink",
+    "imageUrl",
+    "itemId",
+    "itemName",
+    "originalPrice",
+    "productUrl",
+    "reviewCount",
+    "reviewScore",
+    "salePrice",
+    "starRating"
+   ]
+  },
+  "yeosu-byeolha-kids-poolvilla": {
+   "name": "여수 별하 키즈풀빌라펜션",
+   "city": "여수",
+   "auto": [],
+   "pages": 0,
+   "tried": [
+    {
+     "kw": "여수",
+     "region": "여수",
+     "type": "CITY",
+     "pages": 17,
+     "n": 824,
+     "keys": [
+      "totalCount",
+      "page",
+      "size"
+     ],
+     "total": 924
+    }
+   ],
+   "hit": "여수 별하 키즈풀빌라펜션",
    "hitKeys": [
     "deepLink",
     "imageUrl",
