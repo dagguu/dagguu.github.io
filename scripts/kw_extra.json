@@ -1,1998 +1,4037 @@
 {
- "updated": "2026-12-27 11:14",
+ "updated": "2026-12-27 16:20",
  "hints": [
-  "공일공칠",
-  "루체메디",
-  "크런키",
-  "마인드메도우",
-  "LKB",
-  "포미",
-  "셀미닉",
-  "베티에스",
-  "나노클린",
-  "데이루틴",
-  "글로우뮤즈",
-  "일진헬스케어",
-  "닥터델타",
-  "원웨이",
-  "닥터두두두",
-  "시나몬이오",
-  "정말싫다",
-  "실버퍼피",
-  "제너럴패브릭",
-  "룸다",
-  "씨드보일",
-  "오리비온",
-  "유기네",
-  "아키타입",
-  "마스코타",
-  "덴탈싹싹",
-  "일비아",
-  "에끌무아",
-  "파인컴퍼니",
-  "PERR"
+  "침구청소기",
+  "이불청소기",
+  "진드기청소기",
+  "침구청소기추천",
+  "유아변기"
  ],
  "rows": [
   {
-   "kw": "나이아신아마이드",
-   "vol": 52920,
+   "kw": "무선청소기",
+   "vol": 126300,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "청소기",
+   "vol": 80300,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "슈퍼싱글매트리스",
+   "vol": 29510,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "과자",
-   "vol": 46300,
+   "kw": "침구청소기",
+   "vol": 19620,
+   "comp": "높음",
+   "hint": true
+  },
+  {
+   "kw": "욕실선반",
+   "vol": 17310,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "말티푸",
-   "vol": 39000,
+   "kw": "유선청소기",
+   "vol": 16380,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "포메라니안",
-   "vol": 35450,
+   "kw": "화장실리모델링",
+   "vol": 15530,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "바이오크린콜",
-   "vol": 18900,
+   "kw": "양변기",
+   "vol": 12890,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "일본과자",
-   "vol": 18190,
+   "kw": "욕실장",
+   "vol": 10020,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "G7블랙커피",
-   "vol": 13520,
+   "kw": "습식청소기",
+   "vol": 9800,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "박하사탕",
-   "vol": 11350,
+   "kw": "아기변기",
+   "vol": 8860,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "욕실수전교체",
+   "vol": 7830,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "화장실선반",
+   "vol": 7180,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "헌트",
-   "vol": 11120,
+   "kw": "빈대",
+   "vol": 7180,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "해바라기샤워기",
+   "vol": 6750,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "쌀과자",
-   "vol": 10860,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "신상과자",
-   "vol": 10050,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "자일리톨",
-   "vol": 9910,
+   "kw": "욕실코너선반",
+   "vol": 6550,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "누텔라",
-   "vol": 9490,
+   "kw": "곱등이",
+   "vol": 6010,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "진드기",
+   "vol": 6000,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "퀸매트리스",
+   "vol": 5890,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "코스트코과자",
-   "vol": 7950,
+   "kw": "진드기물린자국",
+   "vol": 5180,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "에탄올",
-   "vol": 7690,
+   "kw": "원룸물걸레청소기",
+   "vol": 4390,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "캔디",
-   "vol": 7340,
+   "kw": "침대매트리스추천",
+   "vol": 4300,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "초코과자",
-   "vol": 6070,
+   "kw": "해바라기수전",
+   "vol": 4150,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "코스트코간식",
-   "vol": 5980,
+   "kw": "무타공욕실선반",
+   "vol": 4070,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "쌀벌레",
-   "vol": 5940,
+   "kw": "화장실타일",
+   "vol": 3850,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "사무실간식",
-   "vol": 5830,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "차카니",
-   "vol": 5680,
+   "kw": "좌변기양변기",
+   "vol": 3780,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "대용량과자",
-   "vol": 5420,
+   "kw": "카페트세탁",
+   "vol": 3760,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "비타민C세럼",
-   "vol": 5420,
+   "kw": "청소기가격",
+   "vol": 3740,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "목욕용품",
+   "vol": 3700,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "집먼지진드기",
+   "vol": 3690,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "비쎌습식청소기",
+   "vol": 3620,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "집게벌레",
+   "vol": 3480,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "매트리스청소",
+   "vol": 3280,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "세면대설치",
+   "vol": 3200,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "습식청소기대여",
+   "vol": 3120,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "욕실",
+   "vol": 3100,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "크린콜",
-   "vol": 5170,
+   "kw": "패브릭소파청소",
+   "vol": 3070,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "유통기한임박",
-   "vol": 5150,
+   "kw": "욕조수전",
+   "vol": 3060,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "비타민C앰플",
-   "vol": 5100,
+   "kw": "두리변기",
+   "vol": 3000,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "진라면순한맛",
-   "vol": 4670,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "트롤리젤리",
-   "vol": 4650,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "해썹",
-   "vol": 4610,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "비스코프",
-   "vol": 4490,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "LOTUS",
-   "vol": 4250,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "핸드드라이어",
-   "vol": 4140,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "마쉬멜로우",
-   "vol": 3340,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "킨더",
-   "vol": 3240,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "스위스미스",
+   "kw": "아기변기커버",
    "vol": 2980,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "마이구미",
-   "vol": 2960,
+   "kw": "화장실세면대교체",
+   "vol": 2980,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "롯데샌드",
-   "vol": 2900,
+   "kw": "러브버그",
+   "vol": 2840,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "세면대하부장",
+   "vol": 2820,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "나방파리",
+   "vol": 2610,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "말벌",
+   "vol": 2590,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "무선침구청소기",
+   "vol": 2490,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "탕비실간식",
-   "vol": 2710,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "본오본초콜릿",
-   "vol": 2700,
+   "kw": "컬비청소기",
+   "vol": 2440,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "크런키",
-   "vol": 2550,
-   "comp": "높음",
-   "hint": true
-  },
-  {
-   "kw": "포메",
-   "vol": 2450,
-   "comp": "높음",
+   "kw": "욕실용품",
+   "vol": 2380,
+   "comp": "중간",
    "hint": false
   },
   {
-   "kw": "록키마운틴",
+   "kw": "화장실세면대",
    "vol": 2360,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "침대청소기",
+   "vol": 2350,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "수입과자",
-   "vol": 2260,
+   "kw": "슈퍼싱글메트리스",
+   "vol": 2320,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "카처청소기",
+   "vol": 2300,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "먹태깡",
+   "kw": "클렌하임",
+   "vol": 2250,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "세면대교체",
    "vol": 2220,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "포미",
-   "vol": 2100,
+   "kw": "진드기퇴치제",
+   "vol": 2210,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "대림샤워수전",
+   "vol": 2190,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "세면기수전",
+   "vol": 2180,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "유아변기",
+   "vol": 2160,
    "comp": "높음",
    "hint": true
   },
   {
-   "kw": "손건조기",
-   "vol": 2060,
+   "kw": "유아변기커버",
+   "vol": 2160,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "소금사탕",
-   "vol": 1940,
+   "kw": "패밀리침대프레임",
+   "vol": 2160,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "에끌무아",
-   "vol": 1890,
-   "comp": "중간",
-   "hint": true
-  },
-  {
-   "kw": "핫브레이크",
-   "vol": 1850,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "보리과자",
-   "vol": 1840,
+   "kw": "화장실변기교체",
+   "vol": 2120,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "푸쵸",
-   "vol": 1810,
+   "kw": "반다리세면대",
+   "vol": 2090,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "초파리",
+   "vol": 2090,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "키드오",
-   "vol": 1770,
+   "kw": "욕실세면대",
+   "vol": 2000,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "마이쭈",
-   "vol": 1650,
+   "kw": "흰개미",
+   "vol": 1880,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "진드기시트",
+   "vol": 1730,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "고양이털제거기",
+   "vol": 1720,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "홈앤아트스팀청소기",
+   "vol": 1670,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "프루팁스",
+   "kw": "이누스양변기",
+   "vol": 1660,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "물청소기",
+   "vol": 1660,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "킹사이즈매트리스",
    "vol": 1640,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "옥수수과자",
-   "vol": 1630,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "포메푸",
-   "vol": 1540,
-   "comp": "낮음",
-   "hint": false
-  },
-  {
-   "kw": "화장품성분사전",
-   "vol": 1540,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "호주팀탐",
+   "kw": "인덕션청소",
+   "vol": 1600,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "쇼파청소기",
+   "vol": 1560,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "화장실변기",
+   "vol": 1560,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "유선청소기추천",
+   "vol": 1540,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "두리변기커버",
+   "vol": 1500,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "집먼지진드기퇴치",
+   "vol": 1490,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "매트리스청소기",
+   "vol": 1480,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "러그세탁",
+   "vol": 1450,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "욕실상부장",
+   "vol": 1430,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "패브릭쇼파청소",
+   "vol": 1430,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "단단한매트리스",
    "vol": 1420,
-   "comp": "중간",
+   "comp": "높음",
    "hint": false
   },
   {
-   "kw": "유치원생일답례품",
+   "kw": "개미퇴치",
+   "vol": 1420,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "건습식청소기",
    "vol": 1410,
-   "comp": "중간",
+   "comp": "높음",
    "hint": false
   },
   {
-   "kw": "커피맛사탕",
+   "kw": "개미약",
    "vol": 1400,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "트윅스미니",
-   "vol": 1200,
+   "kw": "침구청소기추천",
+   "vol": 1370,
+   "comp": "높음",
+   "hint": true
+  },
+  {
+   "kw": "오염",
+   "vol": 1350,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "원웨이",
-   "vol": 1200,
-   "comp": "낮음",
-   "hint": true
+   "kw": "가정용청소기",
+   "vol": 1340,
+   "comp": "높음",
+   "hint": false
   },
   {
-   "kw": "비달젤리",
+   "kw": "패브릭청소기",
+   "vol": 1340,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "무소음변기커버",
+   "vol": 1340,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "쇼파청소",
+   "vol": 1280,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "UBR욕실",
+   "vol": 1280,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "카페트청소기",
+   "vol": 1270,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "집먼지알레르기",
+   "vol": 1260,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "화장실코너선반",
+   "vol": 1230,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "비셀습식청소기",
    "vol": 1170,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "유한메디카",
+   "kw": "욕실공사",
    "vol": 1160,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "하리보젤리종류",
-   "vol": 1160,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "하리보젤리직구",
-   "vol": 1120,
-   "comp": "낮음",
-   "hint": false
-  },
-  {
-   "kw": "모차르트초콜릿",
-   "vol": 1110,
-   "comp": "낮음",
-   "hint": false
-  },
-  {
-   "kw": "소듐벤조에이트",
-   "vol": 980,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "크런키초코바",
-   "vol": 900,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "해피무",
-   "vol": 890,
+   "kw": "날파리",
+   "vol": 1110,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "양변기설치",
+   "vol": 1100,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "소파청소",
+   "vol": 1090,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "집진드기",
+   "vol": 1070,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "카페트청소",
+   "vol": 1070,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "렌지",
+   "vol": 1040,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "신일물걸레청소기",
+   "vol": 1030,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "이불청소기",
+   "vol": 1020,
+   "comp": "높음",
+   "hint": true
+  },
+  {
+   "kw": "욕실하부장",
+   "vol": 1010,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "유선진공청소기",
+   "vol": 1010,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "계피사탕",
+   "kw": "가루응애",
+   "vol": 1010,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "남아소변기",
+   "vol": 1000,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "비쎌스팟클린",
+   "vol": 990,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "화장실타일교체",
+   "vol": 940,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "나방파리퇴치",
+   "vol": 880,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "카펫청소기",
+   "vol": 870,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "집먼지진드기알레르기",
    "vol": 870,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "초코무초",
+   "kw": "머리카락청소기",
    "vol": 840,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "금속검출기",
-   "vol": 840,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "블랙탄포메라니안",
-   "vol": 830,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "누텔라앤고",
+   "kw": "매트리스청소업체",
    "vol": 810,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "몰티저스",
-   "vol": 800,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "투시롤",
-   "vol": 800,
-   "comp": "중간",
+   "kw": "쇼파청소업체",
+   "vol": 810,
+   "comp": "높음",
    "hint": false
   },
   {
-   "kw": "편의점간식추천",
-   "vol": 790,
-   "comp": "중간",
+   "kw": "쌀벌레퇴치제",
+   "vol": 780,
+   "comp": "높음",
    "hint": false
   },
   {
-   "kw": "일비아",
+   "kw": "집먼지진드기증상",
+   "vol": 770,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "일체형세면대",
+   "vol": 770,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "양변기교체",
    "vol": 760,
    "comp": "높음",
-   "hint": true
+   "hint": false
   },
   {
-   "kw": "가나초코바",
+   "kw": "아기변기추천",
+   "vol": 750,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "흡입력좋은청소기",
    "vol": 740,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "유기네",
+   "kw": "샤워수전교체",
    "vol": 740,
-   "comp": "중간",
-   "hint": true
+   "comp": "높음",
+   "hint": false
   },
   {
-   "kw": "코스트코하리보",
-   "vol": 690,
+   "kw": "하부장세면대",
+   "vol": 740,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "고양이털",
+   "vol": 740,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "유선물걸레청소기",
+   "vol": 730,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "메모리폼매트",
+   "vol": 730,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "에코백스T30",
+   "vol": 730,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "포매라니안",
+   "kw": "러그카페트세탁",
+   "vol": 710,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "고양이털청소기",
    "vol": 690,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "포핀쿠킨",
+   "kw": "매트리스케어",
+   "vol": 690,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "라텍스침대",
+   "vol": 690,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "양변기교체비용",
+   "vol": 680,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "침대청소",
    "vol": 660,
-   "comp": "중간",
+   "comp": "높음",
    "hint": false
   },
   {
-   "kw": "리얼포테이토스틱",
+   "kw": "화장실덧방",
+   "vol": 660,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "욕실슬라이딩장",
    "vol": 650,
-   "comp": "중간",
+   "comp": "높음",
    "hint": false
   },
   {
-   "kw": "스카치사탕",
+   "kw": "대형러그세탁",
    "vol": 640,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "츄잉캔디",
-   "vol": 640,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "과자도매",
+   "kw": "에싸소파클리닝",
    "vol": 630,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "청소창업",
+   "vol": 610,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "루체메디",
-   "vol": 620,
-   "comp": "높음",
-   "hint": true
+   "kw": "패브릭소파청소기",
+   "vol": 610,
+   "comp": "중간",
+   "hint": false
   },
   {
-   "kw": "안데스초콜릿",
-   "vol": 620,
+   "kw": "강아지셀프미용",
+   "vol": 600,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "LKB",
+   "kw": "바닥청소기",
    "vol": 590,
-   "comp": "중간",
-   "hint": true
-  },
-  {
-   "kw": "로투스와플",
-   "vol": 580,
-   "comp": "중간",
+   "comp": "높음",
    "hint": false
   },
   {
-   "kw": "페레로",
+   "kw": "청소업체창업",
    "vol": 580,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "젤리종류",
+   "kw": "화장실공사비용",
+   "vol": 580,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "유선스틱청소기",
    "vol": 560,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "흑사탕",
+   "kw": "아기소변기",
    "vol": 550,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "젤리스틱",
+   "kw": "카처SC4",
    "vol": 550,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "스넥",
+   "kw": "세면대설치비용",
+   "vol": 550,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "패브릭소파세탁",
    "vol": 540,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "태국간식",
+   "kw": "가죽쇼파청소",
    "vol": 540,
-   "comp": "중간",
+   "comp": "높음",
    "hint": false
   },
   {
-   "kw": "쥐포수",
+   "kw": "소파청소기",
    "vol": 530,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "로투스잼",
-   "vol": 510,
+   "kw": "유아용변기",
+   "vol": 520,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "땅콩캬라멜",
-   "vol": 500,
+   "kw": "위생도기",
+   "vol": 520,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "로아커초콜릿",
-   "vol": 500,
+   "kw": "침대진드기",
+   "vol": 520,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "이클립스사탕",
-   "vol": 470,
+   "kw": "업소용스팀청소기",
+   "vol": 520,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "부산매트리스청소",
+   "vol": 510,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "휴대용변기커버",
+   "vol": 510,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "강아지털청소기",
+   "vol": 490,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "무선습식청소기",
+   "vol": 490,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "비타민씨세럼",
+   "kw": "변기세면대교체",
+   "vol": 480,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "가정용무선청소기",
+   "vol": 480,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "침대벌레",
+   "vol": 470,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "침대매트리스청소",
+   "vol": 470,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "살인진드기",
+   "vol": 470,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "벼룩파리퇴치",
+   "vol": 470,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "화장실셀프인테리어",
    "vol": 460,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "알토이즈",
+   "kw": "패브릭소파클리너",
+   "vol": 450,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "화장실도기",
+   "vol": 450,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "고양이소변실수",
+   "vol": 450,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "인덕션전기세",
+   "vol": 450,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "청소기헤드",
+   "vol": 450,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "욕실자재",
    "vol": 440,
-   "comp": "중간",
+   "comp": "높음",
    "hint": false
   },
   {
-   "kw": "POTATOCRISP",
-   "vol": 430,
-   "comp": "중간",
+   "kw": "욕실벽타일",
+   "vol": 440,
+   "comp": "높음",
    "hint": false
   },
   {
-   "kw": "파티포메라니안",
+   "kw": "카페트세탁업체",
+   "vol": 440,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "침구류청소기",
    "vol": 430,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "포메라니안분양가",
+   "kw": "세면기교체",
+   "vol": 430,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "고양이진드기",
+   "vol": 420,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "미니진공청소기",
+   "vol": 420,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "컴배트진드기싹",
+   "vol": 420,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "습건식청소기",
+   "vol": 420,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "양변기부품",
    "vol": 410,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "손소독기",
+   "kw": "물흡입청소기",
    "vol": 410,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "TIMTAM",
+   "kw": "쇼파스팀청소기",
+   "vol": 410,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "패브릭쇼파청소기",
    "vol": 390,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "세이블포메라니안",
+   "kw": "홈쇼핑청소기",
    "vol": 390,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "업소용사탕",
-   "vol": 380,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "다이슨에어블레이드",
+   "kw": "스팀진공청소기",
    "vol": 380,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "아스코빅애씨드",
+   "kw": "진드기스프레이",
+   "vol": 380,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "습식청소기세제",
    "vol": 380,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "비타C",
-   "vol": 360,
+   "kw": "흡입력좋은무선청소기",
+   "vol": 370,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "포테이토크리스피",
-   "vol": 360,
+   "kw": "패브릭쇼파세탁",
+   "vol": 370,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "참진드기",
+   "vol": 370,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "포메라니안가격",
+   "kw": "먼지청소기",
+   "vol": 370,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "침구청소",
    "vol": 360,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "땅콩사탕",
+   "kw": "이불진드기",
+   "vol": 360,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "어린이변기",
+   "vol": 360,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "광주매트리스청소",
+   "vol": 360,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "카처SC3",
+   "vol": 360,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "빈대퇴치",
    "vol": 350,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "록키마운틴마시멜로우",
+   "kw": "유아소변기",
    "vol": 350,
-   "comp": "중간",
+   "comp": "높음",
    "hint": false
   },
   {
-   "kw": "포도씨추출물",
+   "kw": "소파청소업체",
+   "vol": 350,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "벽붙이수전",
+   "vol": 350,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "패브릭쇼파클리너",
    "vol": 340,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "사탕종류",
+   "kw": "대구매트리스청소",
+   "vol": 340,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "창틀청소기",
+   "vol": 340,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "가죽소파청소",
+   "vol": 340,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "욕조철거",
+   "vol": 340,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "바퀴벌레살충제",
+   "vol": 340,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "패브릭의자청소",
    "vol": 330,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "포메분양",
+   "kw": "쇼파클리닝",
+   "vol": 330,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "쇼파세척",
+   "vol": 330,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "바쎌",
+   "vol": 330,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "욕실덧방",
+   "vol": 330,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "페브릭청소기",
+   "vol": 320,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "비쎌스팀",
    "vol": 320,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "파티포메",
+   "kw": "침구스팀청소기",
+   "vol": 320,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "어린이변기커버",
+   "vol": 320,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "가정용청소기추천",
+   "vol": 320,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "원룸청소기추천",
+   "vol": 320,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "러그청소기",
    "vol": 310,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "참스캔디",
-   "vol": 300,
+   "kw": "다이슨미니청소기",
+   "vol": 310,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "매트리스오줌청소",
+   "vol": 310,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "메트리스청소",
+   "vol": 310,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "인천매트리스청소",
+   "vol": 310,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "고양이털공기청정기",
+   "vol": 310,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "페퍼리지팜",
-   "vol": 300,
-   "comp": "중간",
+   "kw": "전기청소기",
+   "vol": 310,
+   "comp": "높음",
    "hint": false
   },
   {
-   "kw": "목사탕",
-   "vol": 300,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "나노클린",
-   "vol": 300,
-   "comp": "중간",
-   "hint": true
-  },
-  {
-   "kw": "해썹컨설팅",
+   "kw": "유아용변기커버",
    "vol": 300,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "외국젤리",
+   "kw": "화장실스팀청소기",
    "vol": 290,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "포메라니안분양가격",
+   "kw": "쇼파세탁",
+   "vol": 290,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "소파클리닝",
+   "vol": 290,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "유아겸용변기커버",
+   "vol": 290,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "진드기알레르기",
+   "vol": 290,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "집먼지진드기이불",
+   "vol": 290,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "수전밸브",
+   "vol": 290,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "집먼지진드기청소기",
    "vol": 280,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "아키타입",
-   "vol": 280,
-   "comp": "높음",
-   "hint": true
-  },
-  {
-   "kw": "비타민C세럼추천",
+   "kw": "침대청소업체",
    "vol": 280,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "커피크림웨이퍼",
+   "kw": "무선청소기흡입력",
+   "vol": 280,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "바퀴벌레퇴치약",
+   "vol": 280,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "무선청소기배터리",
+   "vol": 280,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "바퀴벌레스프레이",
+   "vol": 280,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "이누스타일",
    "vol": 270,
-   "comp": "중간",
+   "comp": "높음",
    "hint": false
   },
   {
-   "kw": "폴트타르트",
-   "vol": 260,
-   "comp": "중간",
+   "kw": "톱가슴머리대장",
+   "vol": 270,
+   "comp": "높음",
    "hint": false
   },
   {
-   "kw": "수입사탕",
+   "kw": "소파세탁",
    "vol": 260,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "마스코타",
-   "vol": 260,
-   "comp": "높음",
-   "hint": true
-  },
-  {
-   "kw": "산자나무",
+   "kw": "가정용습식청소기",
    "vol": 260,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "PERR",
+   "kw": "청소기브랜드",
    "vol": 260,
-   "comp": "중간",
-   "hint": true
+   "comp": "높음",
+   "hint": false
   },
   {
-   "kw": "해외간식",
+   "kw": "집진드기퇴치",
+   "vol": 250,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "무점포소자본창업",
+   "vol": 250,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "침구살균청소기",
+   "vol": 250,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "청소기배터리",
+   "vol": 250,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "진공청소기가격비교",
+   "vol": 250,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "무선청소기가성비",
+   "vol": 250,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "올인원청소기",
+   "vol": 250,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "청소기흡입력",
    "vol": 240,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "블랙포메라니안",
+   "kw": "주방스팀청소기",
    "vol": 240,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "마요라",
+   "kw": "러그청소",
+   "vol": 240,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "타일도매",
+   "vol": 240,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "침구스프레이",
+   "vol": 240,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "개미퇴치제",
+   "vol": 240,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "패브릭청소",
+   "vol": 230,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "비쎌스팟클린프로히트",
+   "vol": 230,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "매트리스오줌",
    "vol": 230,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "울트라7",
+   "kw": "매트리스세척",
    "vol": 230,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "포메라니안종류",
-   "vol": 220,
+   "kw": "오피스텔청소",
+   "vol": 230,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "집개미퇴치",
+   "vol": 230,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "화장실리모델링가격",
+   "vol": 230,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "고압청소기",
+   "vol": 230,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "소독발판",
+   "kw": "진드기청소기",
    "vol": 220,
+   "comp": "높음",
+   "hint": true
+  },
+  {
+   "kw": "고양이털제거",
+   "vol": 220,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "털포집기",
+   "vol": 220,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "손청소기",
+   "vol": 220,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "개털청소기",
+   "vol": 210,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "패브릭습식청소기",
+   "vol": 210,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "땅콩초콜릿",
+   "kw": "쇼파습식청소기",
+   "vol": 210,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "매트리스소독",
+   "vol": 210,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "흡입청소기",
+   "vol": 210,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "권연벌레퇴치",
+   "vol": 210,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "진드기퇴치",
    "vol": 200,
-   "comp": "중간",
+   "comp": "높음",
    "hint": false
   },
   {
-   "kw": "젤리모음",
+   "kw": "고양이청소기",
+   "vol": 200,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "침대매트리스세탁",
+   "vol": 200,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "습식바닥청소기",
+   "vol": 200,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "창원매트리스청소",
+   "vol": 200,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "집게벌레퇴치",
+   "vol": 200,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "카페트청소방법",
    "vol": 190,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "카수가이사탕",
+   "kw": "소파세척",
    "vol": 190,
-   "comp": "중간",
+   "comp": "높음",
    "hint": false
   },
   {
-   "kw": "해썹나라",
+   "kw": "유아변기시트",
    "vol": 190,
-   "comp": "중간",
+   "comp": "높음",
    "hint": false
   },
   {
-   "kw": "TROLLI",
+   "kw": "매트리스곰팡이제거",
+   "vol": 190,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "전동청소기",
+   "vol": 190,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "가정용진공청소기",
+   "vol": 190,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "소형유선청소기",
+   "vol": 190,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "비데아기변기커버",
+   "vol": 190,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "카페트청소업체",
+   "vol": 190,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "강아지진드기퇴치제",
+   "vol": 190,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "무소음청소기",
+   "vol": 190,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "디자인냉장고",
+   "vol": 190,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "침대매트리스청소기",
    "vol": 180,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "포메라니안블랙탄",
+   "kw": "침대진드기청소",
    "vol": 180,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "청소매니아후기",
+   "kw": "청소일자리",
+   "vol": 180,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "매트리스진드기",
+   "vol": 180,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "물청소",
    "vol": 180,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "피토스테롤",
+   "kw": "수입주방용품",
+   "vol": 180,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "거미퇴치제",
    "vol": 180,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "노가리칩",
-   "vol": 170,
+   "kw": "벅스델타",
+   "vol": 180,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "군인쇼핑몰",
+   "kw": "초강력무선청소기",
    "vol": 170,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "발판소독조",
+   "kw": "이불진드기제거",
+   "vol": 170,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "아기변기시트",
+   "vol": 170,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "침구탈취제",
+   "vol": 170,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "패스트세븐",
    "vol": 170,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "닥터델타",
-   "vol": 170,
-   "comp": "중간",
-   "hint": true
+   "kw": "습식청소장비",
+   "vol": 160,
+   "comp": "높음",
+   "hint": false
   },
   {
-   "kw": "씨드보일",
-   "vol": 170,
-   "comp": "낮음",
-   "hint": true
+   "kw": "패브릭소파청소비용",
+   "vol": 160,
+   "comp": "높음",
+   "hint": false
   },
   {
-   "kw": "젤리사탕",
+   "kw": "컬비청소기렌탈",
    "vol": 160,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "해씨초코볼",
+   "kw": "인조대리석선반",
    "vol": 160,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "글로우뮤즈",
+   "kw": "매트리스얼룩제거",
+   "vol": 160,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "쇼파얼룩제거",
+   "vol": 160,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "집먼지진드기퇴치제",
+   "vol": 160,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "부천매트리스청소",
+   "vol": 160,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "홈쇼핑물걸레청소기",
+   "vol": 160,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "싸이클론청소기",
    "vol": 150,
    "comp": "중간",
-   "hint": true
-  },
-  {
-   "kw": "렉서스과자",
-   "vol": 140,
-   "comp": "낮음",
    "hint": false
   },
   {
-   "kw": "락토바실러스발효물",
+   "kw": "패브릭의자세탁",
+   "vol": 150,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "동서이누스",
+   "vol": 150,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "피톤케어",
+   "vol": 150,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "다팬다침구청소기",
+   "vol": 140,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "침대매트리스청소업체",
    "vol": 140,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "블루멀포메라니안",
+   "kw": "소형청소기추천",
+   "vol": 140,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "진공스팀청소기",
+   "vol": 140,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "패브릭소파청소업체",
+   "vol": 140,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "울산매트리스청소",
+   "vol": 140,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "진드기기피제",
+   "vol": 140,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "말벌퇴치",
+   "vol": 140,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "무무스가드",
+   "vol": 140,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "충전식청소기",
+   "vol": 140,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "먼지비움무선청소기",
+   "vol": 140,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "전문가용매트리스청소기",
+   "vol": 135,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "빈대퇴치법",
+   "vol": 135,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "침구용청소기",
    "vol": 130,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "젤리파는곳",
-   "vol": 125,
+   "kw": "침구소독",
+   "vol": 130,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "수입캔디",
+   "kw": "카페트습식청소기",
+   "vol": 130,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "청소업",
+   "vol": 130,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "강력청소기",
+   "vol": 130,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "세스코매트리스케어",
+   "vol": 130,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "고양이털청소",
+   "vol": 130,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "가벼운유선청소기",
+   "vol": 130,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "아이변기커버",
+   "vol": 130,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "진드기약",
+   "vol": 130,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "독일스팀청소기",
+   "vol": 130,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "무점포1인창업",
+   "vol": 130,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "침대소독",
    "vol": 120,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "G7블랙",
-   "vol": 110,
+   "kw": "진드기제거",
+   "vol": 120,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "포메라니안전문견사",
-   "vol": 110,
+   "kw": "층간소음매트청소",
+   "vol": 120,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "고양이털관리",
+   "vol": 120,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "정말싫다",
+   "kw": "쇼파청소비용",
+   "vol": 120,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "패브릭쇼파청소업체",
+   "vol": 120,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "괴물청소기",
+   "vol": 120,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "돈벌레퇴치",
+   "vol": 120,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "욕실셀프리모델링",
+   "vol": 120,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "무선청소기흡입력비교",
+   "vol": 120,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "자취생청소기",
+   "vol": 120,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "침구진드기",
+   "vol": 115,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "무무스가드플러스",
    "vol": 110,
    "comp": "중간",
-   "hint": true
+   "hint": false
   },
   {
-   "kw": "스톡웨더스캔디",
+   "kw": "슬림무선청소기",
+   "vol": 110,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "침대세탁",
    "vol": 105,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "토블론화이트",
+   "kw": "가죽소파냄새제거",
+   "vol": 105,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "CUCKOO청소기",
+   "vol": 105,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "침구살균기",
+   "vol": 100,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "카펫트청소기",
+   "vol": 100,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "습식청소기추천",
    "vol": 100,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "블랙포메",
+   "kw": "타일청소기",
    "vol": 100,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "순수비타민C세럼",
+   "kw": "러그세탁업체",
    "vol": 100,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "알지닌",
+   "kw": "매트리스청소창업",
    "vol": 100,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "마인드메도우",
-   "vol": 90,
-   "comp": "낮음",
-   "hint": true
-  },
-  {
-   "kw": "프레첼체다치즈",
-   "vol": 90,
+   "kw": "매트리스청소비용",
+   "vol": 100,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "포메라니안브리더",
-   "vol": 90,
+   "kw": "매트리스클리닝",
+   "vol": 100,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "폴리아크릴아마이드",
+   "kw": "강아지청소기",
+   "vol": 100,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "반려동물청소기",
+   "vol": 100,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "사무실청소기추천",
+   "vol": 100,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "유무선청소기",
+   "vol": 100,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "일반청소기",
+   "vol": 100,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "집먼지진드기스프레이",
+   "vol": 100,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "패브릭미스트",
+   "vol": 100,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "쌀벌레퇴치",
+   "vol": 100,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "화장실벌레퇴치",
+   "vol": 100,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "디스크환자매트리스",
+   "vol": 100,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "지네퇴치",
+   "vol": 100,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "사무실진공청소기",
+   "vol": 100,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "진공무선청소기",
+   "vol": 100,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "천소파세탁",
+   "vol": 95,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "매트리스소변",
+   "vol": 95,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "카페트얼룩제거",
    "vol": 90,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "포메리안가격",
+   "kw": "메트리스케어",
+   "vol": 90,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "청소사업",
+   "vol": 90,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "세면대하부장제작",
+   "vol": 90,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "강아지로봇청소기",
+   "vol": 90,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "펫홈클리닝",
+   "vol": 90,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "강아지오줌청소기",
+   "vol": 90,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "매트리스케어비용",
+   "vol": 90,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "빈대방역",
+   "vol": 90,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "패브릭소파클리닝",
+   "vol": 90,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "사무용청소기",
+   "vol": 90,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "좀벌레박멸",
+   "vol": 90,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "쌀벌레약",
+   "vol": 90,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "메트리스청소비용",
    "vol": 85,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "벼룩퇴치",
+   "vol": 85,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "대형카페트세탁",
+   "vol": 80,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "카펫청소기대여",
+   "vol": 80,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "매트리스살균",
+   "vol": 80,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "청소업체청소기",
+   "vol": 80,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "펫청소기",
+   "vol": 80,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "펫가전",
+   "vol": 80,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "매트리스습식청소",
+   "vol": 80,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "쇼파스팀청소",
+   "vol": 80,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "진드기제거제",
+   "vol": 80,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "식물진드기퇴치제",
+   "vol": 80,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "진드기살충제",
+   "vol": 80,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "네오플램스팀청소기",
+   "vol": 80,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "일진헬스케어",
-   "vol": 80,
-   "comp": "높음",
-   "hint": true
-  },
-  {
-   "kw": "암모늄라우릴설페이트",
-   "vol": 80,
+   "kw": "개털제거",
+   "vol": 75,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "밀키타",
+   "kw": "강아지털청소",
+   "vol": 75,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "소파얼룩제거",
+   "vol": 75,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "개진드기",
+   "vol": 75,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "거미약",
+   "vol": 75,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "사이잘룩러그세탁",
    "vol": 70,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "베티에스",
-   "vol": 70,
-   "comp": "낮음",
-   "hint": true
-  },
-  {
-   "kw": "해썹용품",
+   "kw": "카펫습식청소기",
    "vol": 70,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "쥐박멸",
+   "kw": "침대진드기제거",
    "vol": 70,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "제주청소",
+   "kw": "스팀살균청소기",
    "vol": 70,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "아스코빌글루코사이드",
+   "kw": "천의자세탁",
    "vol": 70,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "바르는비타민",
+   "kw": "페브릭쇼파청소",
+   "vol": 70,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "강아지털공기청정기",
+   "vol": 70,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "가죽쇼파청소업체",
+   "vol": 70,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "전주매트리스청소",
+   "vol": 70,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "개미살충제",
+   "vol": 70,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "벼룩퇴치제",
+   "vol": 70,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "10만원대청소기",
+   "vol": 70,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "물걸레청소기비교",
+   "vol": 70,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "천쇼파청소",
+   "vol": 65,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "매트리스진드기제거",
    "vol": 65,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "블랙탄포메라니안분양",
-   "vol": 60,
+   "kw": "거미퇴치",
+   "vol": 65,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "삼차원측정기",
-   "vol": 60,
+   "kw": "개미박멸",
+   "vol": 65,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "시나몬이오",
+   "kw": "흡입력좋은무선청소기추천",
    "vol": 60,
    "comp": "중간",
-   "hint": true
+   "hint": false
   },
   {
-   "kw": "HACCP용품",
+   "kw": "타일바닥청소기",
+   "vol": 60,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "습식청소",
+   "vol": 60,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "무선청소기흡입력순위",
+   "vol": 60,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "진공청소기흡입력",
+   "vol": 60,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "아쿠아텍스쇼파청소",
+   "vol": 60,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "유아변기추천",
+   "vol": 60,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "강아지털제거",
+   "vol": 60,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "강아지소변청소기",
+   "vol": 60,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "컬비렌탈",
+   "vol": 60,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "소파스팀청소",
+   "vol": 60,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "해충박멸",
+   "vol": 60,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "흰개미퇴치",
+   "vol": 60,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "카페트세탁방법",
    "vol": 55,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "알토이즈캔디",
+   "kw": "카페트청소기렌탈",
+   "vol": 55,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "1인청소창업",
+   "vol": 55,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "매트리스청소가격",
+   "vol": 55,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "고양이털세탁",
+   "vol": 55,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "강아지미용기기",
+   "vol": 55,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "대형견바리깡",
+   "vol": 55,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "비쎌스팟클린하이드로",
+   "vol": 55,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "진드기에물린자국",
+   "vol": 55,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "침구진드기스프레이",
+   "vol": 55,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "카페트청소기대여",
+   "vol": 50,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "홈클리닝",
+   "vol": 50,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "고시원청소",
+   "vol": 50,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "의자시트청소",
    "vol": 50,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "저렴한과자",
+   "kw": "핸디진공청소기",
    "vol": 50,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "유피젤리",
+   "kw": "조용한청소기",
    "vol": 50,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "소규모HACCP",
+   "kw": "빈대방역업체",
    "vol": 50,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "적색산화철",
+   "kw": "진드기탈취제",
    "vol": 50,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "폴리쿼터늄-10",
+   "kw": "홈쇼핑무선물걸레청소기",
    "vol": 50,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "피토스핑고신",
+   "kw": "바퀴살충제",
    "vol": 50,
-   "comp": "낮음",
-   "hint": false
-  },
-  {
-   "kw": "레돈도웨이퍼",
-   "vol": 45,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "포메라니안견사",
-   "vol": 45,
+   "kw": "그리마퇴치",
+   "vol": 50,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "순종포메라니안",
-   "vol": 45,
-   "comp": "낮음",
-   "hint": false
-  },
-  {
-   "kw": "블루포메라니안",
-   "vol": 45,
-   "comp": "낮음",
-   "hint": false
-  },
-  {
-   "kw": "초코포메",
+   "kw": "마루스팀청소",
    "vol": 45,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "축산물HACCP",
+   "kw": "거실카페트청소",
    "vol": 45,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "초콜릿도매",
-   "vol": 40,
+   "kw": "침구청소업체",
+   "vol": 45,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "대형사탕",
-   "vol": 40,
+   "kw": "강력한청소기",
+   "vol": 45,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "스트립도어",
-   "vol": 40,
+   "kw": "식탁의자세탁",
+   "vol": 45,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "천쇼파얼룩제거",
+   "vol": 45,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "패브릭소파청소방법",
+   "vol": 45,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "패브릭소파얼룩",
+   "vol": 45,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "미세먼지진공청소기",
+   "vol": 45,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "세스코매트리스",
+   "vol": 45,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "해썹공사",
-   "vol": 40,
+   "kw": "매트리스강아지오줌",
+   "vol": 45,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "폴리글루타믹애씨드",
-   "vol": 40,
+   "kw": "침대매트청소",
+   "vol": 45,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "하이드로제네이티드레시틴",
-   "vol": 40,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "파인컴퍼니",
-   "vol": 40,
-   "comp": "중간",
-   "hint": true
-  },
-  {
-   "kw": "젤리도매",
-   "vol": 35,
+   "kw": "쇼파케어",
+   "vol": 45,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "수입초코렛",
-   "vol": 35,
+   "kw": "학원청소기",
+   "vol": 45,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "통가든",
-   "vol": 35,
-   "comp": "중간",
+   "kw": "미니습식청소기",
+   "vol": 45,
+   "comp": "높음",
    "hint": false
   },
   {
-   "kw": "셀미닉",
-   "vol": 35,
+   "kw": "화장실스팀청소",
+   "vol": 45,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "시코2000",
+   "vol": 40,
    "comp": "낮음",
-   "hint": true
+   "hint": false
   },
   {
-   "kw": "포메리안분양",
+   "kw": "청소부업",
+   "vol": 40,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "페브릭청소",
+   "vol": 40,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "이누스프렌즈",
+   "vol": 40,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "매트리스케어서비스",
+   "vol": 40,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "강아지매트청소",
+   "vol": 40,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "소형습식청소기",
+   "vol": 40,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "무선청소기브랜드",
+   "vol": 40,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "날파리제거",
+   "vol": 40,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "비쎌무선청소기",
+   "vol": 40,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "해충퇴치",
+   "vol": 40,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "말벌스프레이",
+   "vol": 40,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "러그청소업체",
    "vol": 35,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "닥터두두두",
+   "kw": "비쎌습식",
    "vol": 35,
-   "comp": "낮음",
-   "hint": true
-  },
-  {
-   "kw": "알루미늄하이드록사이드",
-   "vol": 35,
-   "comp": "낮음",
+   "comp": "중간",
    "hint": false
   },
   {
-   "kw": "달팽이점액여과물",
+   "kw": "전문가용스팀청소기",
+   "vol": 35,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "반려견청소기",
+   "vol": 35,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "패브릭세탁",
+   "vol": 35,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "패브릭소파청소법",
+   "vol": 35,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "패브릭쇼파세척",
+   "vol": 35,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "천소파청소",
+   "vol": 35,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "동물털청소기",
+   "vol": 35,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "매트리스스팀청소",
+   "vol": 35,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "매트리스오염제거",
+   "vol": 35,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "쇼파물청소기",
+   "vol": 35,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "아동변기커버",
+   "vol": 35,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "빈대잡는법",
+   "vol": 35,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "쇼파강아지오줌",
+   "vol": 35,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "쇼파습식청소",
+   "vol": 35,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "가정용물걸레청소기",
+   "vol": 35,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "애견진드기약",
+   "vol": 35,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "권연벌레퇴치법",
+   "vol": 35,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "무무키토",
+   "vol": 35,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "깔따구퇴치",
+   "vol": 35,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "침구브러쉬",
+   "vol": 35,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "카페트용청소기",
+   "vol": 30,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "카펫세척기",
+   "vol": 30,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "흡입력강한청소기",
+   "vol": 30,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "욕실무지주선반",
+   "vol": 30,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "애견청소기",
+   "vol": 30,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "컬비어벨리어2",
    "vol": 30,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "글리세릴카프릴레이트",
+   "kw": "싸이클론유선청소기",
    "vol": 30,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "YUPI젤리",
-   "vol": 25,
-   "comp": "중간",
+   "kw": "충전용청소기",
+   "vol": 30,
+   "comp": "높음",
    "hint": false
   },
   {
-   "kw": "젤리전문점",
-   "vol": 25,
-   "comp": "중간",
+   "kw": "욕실자재도매",
+   "vol": 30,
+   "comp": "높음",
    "hint": false
   },
   {
-   "kw": "페퍼리지팜체스맨",
-   "vol": 25,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "포테이토샤워크림",
-   "vol": 25,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "파티포메라니안분양",
+   "kw": "바닥매트청소",
    "vol": 25,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "초코포메라니안",
-   "vol": 25,
-   "comp": "낮음",
-   "hint": false
-  },
-  {
-   "kw": "나노크린",
+   "kw": "러그습식청소기",
    "vol": 25,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "SNED",
-   "vol": 25,
-   "comp": "낮음",
-   "hint": false
-  },
-  {
-   "kw": "HACCP시공",
+   "kw": "카펫트세탁",
    "vol": 25,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "실버퍼피",
+   "kw": "이불청소",
    "vol": 25,
-   "comp": "낮음",
-   "hint": true
+   "comp": "높음",
+   "hint": false
   },
   {
-   "kw": "소듐코코일글루타메이트",
+   "kw": "침대스팀청소",
    "vol": 25,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "덴탈싹싹",
+   "kw": "집먼지진드기청소",
    "vol": 25,
-   "comp": "중간",
-   "hint": true
+   "comp": "높음",
+   "hint": false
   },
   {
-   "kw": "사탕도매",
+   "kw": "빈대제거",
+   "vol": 25,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "진드기케어",
+   "vol": 25,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "소파물청소",
+   "vol": 25,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "천쇼파청소기",
+   "vol": 25,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "카페트스팀청소",
+   "vol": 25,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "패브릭쇼파얼룩",
+   "vol": 25,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "강아지오줌청소",
+   "vol": 25,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "대형스팀청소기",
+   "vol": 25,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "백앤스팀",
+   "vol": 25,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "창문틀청소기",
+   "vol": 25,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "유아변기커버비데",
+   "vol": 25,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "유아변기커버추천",
+   "vol": 25,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "매트리스케어가격",
+   "vol": 25,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "빈대박멸",
+   "vol": 25,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "진드기청소",
+   "vol": 25,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "집먼지진드기제거",
+   "vol": 25,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "집진드기제거",
+   "vol": 25,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "진드기제거스프레이",
+   "vol": 25,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "소파습식청소",
+   "vol": 25,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "강릉매트리스청소",
+   "vol": 25,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "침구류진드기",
+   "vol": 25,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "매트리스청소기렌탈",
+   "vol": 25,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "JONR무선물걸레청소기",
+   "vol": 25,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "집진드기약",
+   "vol": 25,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "휴대용습식청소기",
+   "vol": 25,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "날개미퇴치",
+   "vol": 25,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "천연벌레퇴치제",
+   "vol": 25,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "차이슨스팀청소기",
+   "vol": 25,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "카처고압스팀청소기",
+   "vol": 25,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "개미퇴치방법",
+   "vol": 25,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "광명매트리스청소",
    "vol": 20,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "초등코딩교육",
+   "kw": "고양이털로봇청소기",
    "vol": 20,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "방충등",
+   "kw": "영업아이템",
    "vol": 20,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "햇썹",
+   "kw": "파워클론",
    "vol": 20,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "리놀레익애씨드",
-   "vol": 20,
-   "comp": "낮음",
-   "hint": false
-  },
-  {
-   "kw": "소듐PCA",
-   "vol": 20,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "세트리모늄클로라이드",
+   "kw": "최신청소기",
    "vol": 20,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "농심먹태깡",
+   "kw": "고성능청소기",
    "vol": 15,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "초콜릿대량구매",
+   "kw": "욕실스팀청소",
    "vol": 15,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "베르니과자",
-   "vol": 15,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "저렴한초콜릿",
+   "kw": "대형카페트청소",
    "vol": 15,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "젤리쇼핑몰",
+   "kw": "침구스팀청소",
    "vol": 15,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "젤리몰",
+   "kw": "침대클리닝",
    "vol": 15,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "데이루틴",
-   "vol": 15,
-   "comp": "높음",
-   "hint": true
-  },
-  {
-   "kw": "어린이코딩교육",
+   "kw": "바닥타일청소기",
    "vol": 15,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "포메라니안순종",
+   "kw": "카펫전용청소기",
+   "vol": 15,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "가정용카페트청소기",
+   "vol": 15,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "홈케어업체",
+   "vol": 15,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "집먼지진드기케어",
+   "vol": 15,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "매트리스청소사업",
    "vol": 15,
    "comp": "낮음",
    "hint": false
   },
   {
-   "kw": "먼지줍는털보",
-   "vol": 15,
-   "comp": "낮음",
-   "hint": false
-  },
-  {
-   "kw": "벌레유인등",
+   "kw": "습식쇼파청소기",
    "vol": 15,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "HTM620",
-   "vol": 15,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "HACCP설비",
-   "vol": 15,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "햇섭",
-   "vol": 15,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "모기기피등",
-   "vol": 15,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "벌레퇴치등",
-   "vol": 15,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "룸다",
-   "vol": 15,
-   "comp": "낮음",
-   "hint": true
-  },
-  {
-   "kw": "KAKADUPLUM",
-   "vol": 15,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "감국추출물",
+   "kw": "청소업무",
    "vol": 15,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "세테아릴올리베이트",
-   "vol": 15,
-   "comp": "낮음",
-   "hint": false
-  },
-  {
-   "kw": "바이오사카라이드검-1",
-   "vol": 15,
-   "comp": "낮음",
-   "hint": false
-  },
-  {
-   "kw": "산자나무오일",
-   "vol": 15,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "블루베리추출물",
+   "kw": "청소창업비용",
    "vol": 15,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "분열조직",
+   "kw": "코웨이닥터",
    "vol": 15,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "화장품원료검색",
+   "kw": "아쿠아쇼파청소",
    "vol": 15,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "에델바이스추출물",
+   "kw": "천의자청소",
    "vol": 15,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "에스쿨린",
-   "vol": 15,
-   "comp": "낮음",
-   "hint": false
-  },
-  {
-   "kw": "홍삼추출물",
+   "kw": "패브릭세척",
    "vol": 15,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "공일공칠",
-   "vol": 10,
+   "kw": "패브릭의자세척",
+   "vol": 15,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "무선카페트청소기",
+   "vol": 15,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "자동차매트청소기",
+   "vol": 15,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "카시트청소기",
+   "vol": 15,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "앱스터",
+   "vol": 15,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "개털로봇청소기",
+   "vol": 15,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "매트리스크리닝",
+   "vol": 15,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "템퍼매트리스청소",
+   "vol": 15,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "반려묘청소기",
+   "vol": 15,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "소변청소기",
+   "vol": 15,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "고양이청소",
+   "vol": 15,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "워터청소기",
+   "vol": 15,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "충전식무선청소기",
+   "vol": 15,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "흡입력강한유선청소기",
+   "vol": 15,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "유아변기겸용",
+   "vol": 15,
    "comp": "낮음",
-   "hint": true
+   "hint": false
   },
   {
-   "kw": "망고젤리도매",
-   "vol": 10,
+   "kw": "세스코진드기",
+   "vol": 15,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "진드기박멸",
+   "vol": 15,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "캔디도매",
-   "vol": 10,
+   "kw": "진드기방역",
+   "vol": 15,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "누누캔디",
-   "vol": 10,
+   "kw": "집먼지진드기소독",
+   "vol": 15,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "진드기소독",
+   "vol": 15,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "집진드기스프레이",
+   "vol": 15,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "스웨이드쇼파청소",
+   "vol": 15,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "카페트습식청소",
+   "vol": 15,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "카페트클리닝",
+   "vol": 15,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "진드기예방약",
+   "vol": 15,
    "comp": "낮음",
    "hint": false
   },
   {
-   "kw": "메가촉",
-   "vol": 10,
+   "kw": "집먼지진드기제거제",
+   "vol": 15,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "얼룩제거기",
+   "vol": 15,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "비쎌패브릭청소기",
+   "vol": 15,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "비쎌소파청소기",
+   "vol": 15,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "구더기퇴치",
+   "vol": 15,
    "comp": "낮음",
    "hint": false
   },
   {
-   "kw": "투시팝미니어쳐",
-   "vol": 10,
+   "kw": "국화꽃살충제",
+   "vol": 15,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "노래기퇴치",
+   "vol": 15,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "섶벌레퇴치",
+   "vol": 15,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "무무스가드플러스액",
+   "vol": 15,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "로아스스팀청소기",
+   "vol": 15,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "홈마블스팀청소기",
+   "vol": 15,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "BIOMIST",
+   "vol": 15,
    "comp": "낮음",
    "hint": false
   },
   {
-   "kw": "라즈베리파이교육",
+   "kw": "모기약스프레이",
+   "vol": 15,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "수입청소기",
+   "vol": 15,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "개미기피제",
+   "vol": 15,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "거미제거",
+   "vol": 15,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "투룸청소기",
+   "vol": 15,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "미세먼지청소기",
+   "vol": 15,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "카페트물세탁",
    "vol": 10,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "슈즈플러스",
+   "kw": "빈대방제",
    "vol": 10,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "HACCP포충등",
+   "kw": "오줌제거",
    "vol": 10,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "HACCP위생용품",
-   "vol": 10,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "블루버드포충기",
-   "vol": 10,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "울트라트랩램프",
-   "vol": 10,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "나노클린코팅",
-   "vol": 10,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "나노클린홈케어",
-   "vol": 10,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "나노클린입주청소",
-   "vol": 10,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "SKY-F",
-   "vol": 10,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "철수세미대체",
+   "kw": "전문가용습식청소기",
    "vol": 10,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "HACCP업체",
-   "vol": 10,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "HACCP제품",
-   "vol": 10,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "해썹설비",
-   "vol": 10,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "청소하는호랑이",
+   "kw": "대구청소창업",
    "vol": 10,
    "comp": "낮음",
    "hint": false
   },
   {
-   "kw": "HACCP장비",
+   "kw": "매트리스청소장비",
    "vol": 10,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "EN-N-CV",
+   "kw": "부산청소창업",
    "vol": 10,
-   "comp": "낮음",
+   "comp": "높음",
    "hint": false
   },
   {
-   "kw": "WINGZIP",
+   "kw": "소파청소창업",
    "vol": 10,
-   "comp": "낮음",
+   "comp": "높음",
    "hint": false
   },
   {
-   "kw": "네오큐파워",
+   "kw": "쇼파청소창업",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "홈케어사업",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "펜션청소기",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "쇼파세척기",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "패브릭소파케어",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "페브릭의자청소",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "무선카펫청소기",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "국민아기변기",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "애완동물털청소기",
    "vol": 10,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "렌토킬엔가드",
+   "kw": "얼룩청소기",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "매트리스습식",
    "vol": 10,
    "comp": "낮음",
    "hint": false
   },
   {
-   "kw": "해썹청소용품",
+   "kw": "고압물청소",
    "vol": 10,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "시체냄새제거",
+   "kw": "습식청소기중고",
    "vol": 10,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "장화소독조",
+   "kw": "빈대없애는법",
    "vol": 10,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "HACCP인증컨설팅",
+   "kw": "빈대퇴치업체",
    "vol": 10,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "모기퇴치LED",
+   "kw": "집먼지진드기퇴치법",
    "vol": 10,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "벌레기피등",
+   "kw": "집진드기청소",
    "vol": 10,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "벌레퇴치조명",
+   "kw": "카펫스팀청소",
    "vol": 10,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "실외모기퇴치기",
-   "vol": 10,
-   "comp": "낮음",
-   "hint": false
-  },
-  {
-   "kw": "축사모기퇴치",
-   "vol": 10,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "제너럴패브릭",
-   "vol": 10,
-   "comp": "중간",
-   "hint": true
-  },
-  {
-   "kw": "오리비온",
-   "vol": 10,
-   "comp": "낮음",
-   "hint": true
-  },
-  {
-   "kw": "무화과추출물",
+   "kw": "케이씨제너레이션",
    "vol": 10,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "아이슬란드이끼추출물",
-   "vol": 10,
-   "comp": "낮음",
-   "hint": false
-  },
-  {
-   "kw": "라다넘오일",
-   "vol": 10,
-   "comp": "낮음",
-   "hint": false
-  },
-  {
-   "kw": "디카프릴릴카보네이트",
-   "vol": 10,
-   "comp": "낮음",
-   "hint": false
-  },
-  {
-   "kw": "디글리세린",
-   "vol": 10,
-   "comp": "낮음",
-   "hint": false
-  },
-  {
-   "kw": "감나무잎추출물",
-   "vol": 10,
-   "comp": "낮음",
-   "hint": false
-  },
-  {
-   "kw": "톳추출물",
-   "vol": 10,
-   "comp": "낮음",
-   "hint": false
-  },
-  {
-   "kw": "바오밥나무씨오일",
-   "vol": 10,
-   "comp": "낮음",
-   "hint": false
-  },
-  {
-   "kw": "소나무잎추출물",
-   "vol": 10,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "세테아릴글루코사이드",
+   "kw": "빈데",
    "vol": 10,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "복령추출물",
+   "kw": "매트리스탈취제",
    "vol": 10,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "4-터피네올",
-   "vol": 10,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "호스테일켈프추출물",
-   "vol": 10,
-   "comp": "낮음",
-   "hint": false
-  },
-  {
-   "kw": "호두추출물",
-   "vol": 10,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "알루미늄스테아레이트",
-   "vol": 10,
-   "comp": "낮음",
-   "hint": false
-  },
-  {
-   "kw": "알테로모나스발효추출물",
-   "vol": 10,
-   "comp": "낮음",
-   "hint": false
-  },
-  {
-   "kw": "애플민트잎추출물",
-   "vol": 10,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "바바수씨오일",
-   "vol": 10,
-   "comp": "낮음",
-   "hint": false
-  },
-  {
-   "kw": "캐모마일꽃수",
+   "kw": "침구미스트",
    "vol": 10,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "유차나무씨오일",
+   "kw": "휘튼치드",
    "vol": 10,
    "comp": "낮음",
    "hint": false
   },
   {
-   "kw": "올리고펩타이드-1",
+   "kw": "야생진드기퇴치제",
    "vol": 10,
    "comp": "낮음",
    "hint": false
   },
   {
-   "kw": "오디추출물",
+   "kw": "잉크얼룩",
    "vol": 10,
-   "comp": "낮음",
+   "comp": "중간",
    "hint": false
   },
   {
-   "kw": "할미꽃추출물",
+   "kw": "이불진드기퇴치",
    "vol": 10,
    "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "살벌레",
+   "vol": 10,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "바이오미스트내츄럴인섹트킬라",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "바이오미스트드림",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "브라운버그라인",
+   "vol": 10,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "천연모기약",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "FSMH1621",
+   "vol": 10,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "렌탈홈페이지",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "스윙무선청소기",
+   "vol": 10,
+   "comp": "낮음",
    "hint": false
   }
  ]
