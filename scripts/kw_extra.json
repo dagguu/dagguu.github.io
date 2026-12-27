@@ -1,42 +1,264 @@
 {
- "updated": "2026-12-27 18:59",
+ "updated": "2026-12-27 19:04",
  "hints": [
-  "루이홈케어",
-  "호랑이키친",
-  "연월당",
-  "아임세이프",
-  "트렌드리빙"
+  "앙방",
+  "디그램",
+  "펠체아주라",
+  "리놀라",
+  "imbeall"
  ],
  "rows": [
   {
-   "kw": "호랑이키친",
-   "vol": 60,
-   "comp": "낮음",
-   "hint": true
+   "kw": "라보에이치샴푸",
+   "vol": 27860,
+   "comp": "높음",
+   "hint": false
   },
   {
-   "kw": "트렌드리빙",
-   "vol": 40,
+   "kw": "아베다",
+   "vol": 17430,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "아윤채샴푸",
+   "vol": 16980,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "실크테라피",
+   "vol": 14740,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "아베다샴푸",
+   "vol": 12800,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "아모스녹차실감샴푸",
+   "vol": 11400,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "케라시스샴푸",
+   "vol": 11400,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "려샴푸",
+   "vol": 9640,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "쿤달샴푸",
+   "vol": 9400,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "아로마티카샴푸",
+   "vol": 9230,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "라보에이치",
+   "vol": 8440,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "마이녹셀샴푸",
+   "vol": 8150,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "실크테라피헤어에센스",
+   "vol": 6110,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "카페인샴푸",
+   "vol": 4200,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "닥터방기원샴푸",
+   "vol": 3810,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "르네휘테르샴푸",
+   "vol": 3750,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "아베다트리트먼트",
+   "vol": 2660,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "어성초샴푸",
+   "vol": 2230,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "히스테모샴푸",
+   "vol": 2120,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "루톤",
+   "vol": 2110,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "시세이도프로페셔널",
+   "vol": 1570,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "펠체아주라",
+   "vol": 1300,
    "comp": "중간",
    "hint": true
   },
   {
-   "kw": "연월당",
+   "kw": "려루트젠",
+   "vol": 1280,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "메르헨트샴푸",
+   "vol": 1180,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "흑곡샴푸",
+   "vol": 620,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "정직한실험실",
+   "vol": 590,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "앙방",
+   "vol": 460,
+   "comp": "중간",
+   "hint": true
+  },
+  {
+   "kw": "독일샴푸",
+   "vol": 410,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "바이오틴탈모샴푸",
+   "vol": 390,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "실크테라피본드앤리페어",
+   "vol": 380,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "ROOTON",
+   "vol": 370,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "루톤헤어토닉",
+   "vol": 300,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "더마프샴푸",
+   "vol": 290,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "보타닉샴푸",
+   "vol": 150,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "리놀라",
+   "vol": 90,
+   "comp": "중간",
+   "hint": true
+  },
+  {
+   "kw": "블랙셀",
+   "vol": 90,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "디그램",
+   "vol": 70,
+   "comp": "중간",
+   "hint": true
+  },
+  {
+   "kw": "제비꽃샴푸",
+   "vol": 45,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "아카셀",
    "vol": 25,
-   "comp": "낮음",
-   "hint": true
-  },
-  {
-   "kw": "루이홈케어",
-   "vol": 10,
-   "comp": "낮음",
-   "hint": true
-  },
-  {
-   "kw": "아임세이프",
-   "vol": 10,
    "comp": "중간",
-   "hint": true
+   "hint": false
+  },
+  {
+   "kw": "IMBEALL",
+   "vol": 10,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "마미띠에",
+   "vol": 10,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "솔금",
+   "vol": 10,
+   "comp": "낮음",
+   "hint": false
   }
  ]
 }
