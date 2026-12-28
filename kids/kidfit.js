@@ -1626,7 +1626,10 @@
         sold = "<a class='ps win' href='#none' onclick='return false'><span class='wh'><i>📦 꼭 읽어 주세요</i><b>겨울 시즌 품절 기간 안내</b><small>주문 후 품절 안내를 받으실 수 있어요</small></span><span class='wl sd'><span>🔔 품절되면 바로 연락드려요</span><span>💳 품절 상품만 부분 취소(환불)</span><span>📦 나머지 상품은 그대로 발송</span><span>🔁 다른 색상·사이즈로 변경 가능</span></span><span class='wf'>찾으시는 상품이 있으면 카카오톡으로 재고 먼저 물어봐 주세요</span></a>";
         first = sold + first;
       }
-      var n = 1 + BM_BAN.length + (dkd ? 1 : 0) + (win ? 1 : 0) + (sold ? 1 : 0);
+      /* 2026-12-28 시온님 "스윗드림코튼실내복 공구중 다꾸키즈 팝업으로 홍보": 홈 팝업 첫 장(품절·마감되면 이 줄을 지운다) */
+      var sd = "<a class='ps' href='/product/detail.html?product_no=4511&cate_no=75' style='background-image:url(https://ecimg.cafe24img.com/pg3599b80335735046/dagguu/web/product/big/20261222/92271faed84eb671b5aa8193fe898e6e.jpg)'><i class='s1'>🧸 공구 진행 중</i><i class='s2'>품절 시 마감</i><span class='tx'><b>스윗드림 코튼<br>시보리 실내복</b><small>공구가 15,900원 · 포근한 코튼 시보리</small></span></a>";
+      first = sd + first;
+      var n = 1 + BM_BAN.length + (dkd ? 1 : 0) + (win ? 2 : 0) + (sold ? 1 : 0) + 1;
       var p = document.createElement("div"); p.id = "dk-pop";
       if (!document.getElementById("dk-pop2-css")) { var st = document.createElement("style"); st.id = "dk-pop2-css";
         st.textContent = "#dk-pop .pr{position:relative}#dk-pop .pt{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none}#dk-pop .pt::-webkit-scrollbar{display:none}" +

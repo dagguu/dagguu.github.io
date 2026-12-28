@@ -508,7 +508,10 @@ function aiBox(open){
 function gongguBanner(place){
   var g=(seed&&seed.gongguLink)||{}, u=safeUrl(g.u||"https://link.snscommerce.com/dagguu"); if(!u) return "";
   var ga=function(k){ return ' onclick="try{gtag(\'event\',\'gonggu_link_click\',{place:\''+place+'\',banner:\''+k+'\'})}catch(e){}"'; };
-  var h='<a class="gglink" '+ext(u)+ga("main")+'><span class="ggi">🛍️</span><span class="ggt"><small>'+esc(g.d||"다꾸 공구")+'</small><b>'+esc(g.t||"쿠팡보다 싸게 모실게요")+'</b></span><span class="gga">보러가기 ›</span></a>';
+  /* 2026-12-28 시온님 "스윗드림코튼실내복 공구중 다꾸체험단 배너로 홍보": data.json kidsPromo {u,img,d,t,off} — off:true 면 숨김 */
+  var kp=(seed&&seed.kidsPromo)||{}, kh="";
+  if(!kp.off){ var ku=safeUrl(kp.u||"https://dagguukids.com/product/detail.html?product_no=4511"); if(ku) kh='<a class="gglink ggkid" '+ext(ku)+ga("kids_sweetdream")+'><span class="ggstk"><img src="'+esc(kp.img||"https://ecimg.cafe24img.com/pg3599b80335735046/dagguu/web/product/big/20261222/92271faed84eb671b5aa8193fe898e6e.jpg")+'" alt="스윗드림 코튼 시보리 실내복" onerror="this.remove()"></span><span class="ggt"><small>'+esc(kp.d||"다꾸키즈 공구중 · 품절 시 마감")+'</small><b>'+esc(kp.t||"스윗드림 코튼 실내복 15,900원")+'</b></span><span class="gga">보러가기 ›</span></a>'; }
+  var h=kh+'<a class="gglink" '+ext(u)+ga("main")+'><span class="ggi">🛍️</span><span class="ggt"><small>'+esc(g.d||"다꾸 공구")+'</small><b>'+esc(g.t||"쿠팡보다 싸게 모실게요")+'</b></span><span class="gga">보러가기 ›</span></a>';
   var o=(seed&&seed.gongguOikos)||{}; if(o.off) return h;
   var ou=safeUrl(o.u||u), imgs=o.imgs||["https://saas-file.styleseller.co.kr/THUMBNAIL/a53db183-8359-4291-af4d-080bd170e57b.jpg","https://saas-file.styleseller.co.kr/THUMBNAIL/368cf4b9-c227-4a65-9ffb-3fbb2a6cb201.jpg","https://saas-file.styleseller.co.kr/THUMBNAIL/fabe2f58-e2b4-48a4-be3d-c35d82a083e3.jpg"];
   h+='<a class="gglink ggok" '+ext(ou)+ga("oikos")+'><span class="ggstk">'+imgs.slice(0,3).map(function(x){return '<img src="'+esc(x)+'" alt="오이코스 공구 상품" onerror="this.remove()">';}).join("")+'</span><span class="ggt"><small>'+esc(o.d||"인테리어 감성템")+'</small><b>'+esc(o.t||"오이코스 공구중")+'</b></span><span class="gga">보러가기 ›</span></a>';
