@@ -1,5 +1,5 @@
 {
- "at": "2026-12-28 17:25",
+ "at": "2026-12-28 19:56",
  "checkIn": "2027-01-02",
  "stays": {
   "boeun-school-glamping": {
@@ -684,19 +684,6 @@
      "kw": "가평읍",
      "region": "가평",
      "type": "CITY",
-     "pages": 13,
-     "n": 600,
-     "keys": [
-      "totalCount",
-      "page",
-      "size"
-     ],
-     "total": 1695
-    },
-    {
-     "kw": "가평",
-     "region": "가평",
-     "type": "CITY",
      "pages": 27,
      "n": 1348,
      "keys": [
@@ -1019,6 +1006,40 @@
     }
    ],
    "hit": "경주 데메테르풀빌라",
+   "hitKeys": [
+    "deepLink",
+    "imageUrl",
+    "itemId",
+    "itemName",
+    "originalPrice",
+    "productUrl",
+    "reviewCount",
+    "reviewScore",
+    "salePrice",
+    "starRating"
+   ]
+  },
+  "gyeongju-heybreeze-poolvilla": {
+   "name": "경주 헤이브리즈 풀빌라펜션",
+   "city": "경주",
+   "auto": [],
+   "pages": 0,
+   "tried": [
+    {
+     "kw": "경주",
+     "region": "경주",
+     "type": "CITY",
+     "pages": 7,
+     "n": 345,
+     "keys": [
+      "totalCount",
+      "page",
+      "size"
+     ],
+     "total": 1689
+    }
+   ],
+   "hit": "경주 헤이브리즈 풀빌라펜션",
    "hitKeys": [
     "deepLink",
     "imageUrl",
