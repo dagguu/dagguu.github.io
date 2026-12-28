@@ -1,9 +1,5 @@
 {
-<<<<<<< Updated upstream
- "at": "2026-12-28 10:45",
-=======
- "at": "2026-12-24 17:44",
->>>>>>> Stashed changes
+ "at": "2026-12-28 17:25",
  "checkIn": "2027-01-02",
  "stays": {
   "boeun-school-glamping": {
@@ -372,6 +368,40 @@
     "starRating"
    ]
   },
+  "chuncheon-kracra-fishing": {
+   "name": "춘천 크라크라 낚시펜션",
+   "city": "춘천",
+   "auto": [],
+   "pages": 0,
+   "tried": [
+    {
+     "kw": "춘천",
+     "region": "춘천",
+     "type": "CITY",
+     "pages": 10,
+     "n": 495,
+     "keys": [
+      "totalCount",
+      "page",
+      "size"
+     ],
+     "total": 683
+    }
+   ],
+   "hit": "춘천 크라크라 낚시펜션",
+   "hitKeys": [
+    "deepLink",
+    "imageUrl",
+    "itemId",
+    "itemName",
+    "originalPrice",
+    "productUrl",
+    "reviewCount",
+    "reviewScore",
+    "salePrice",
+    "starRating"
+   ]
+  },
   "chuncheon-my-cabin": {
    "name": "스테이 마이캐빈 펜션",
    "city": "춘천",
@@ -654,6 +684,19 @@
      "kw": "가평읍",
      "region": "가평",
      "type": "CITY",
+     "pages": 13,
+     "n": 600,
+     "keys": [
+      "totalCount",
+      "page",
+      "size"
+     ],
+     "total": 1695
+    },
+    {
+     "kw": "가평",
+     "region": "가평",
+     "type": "CITY",
      "pages": 27,
      "n": 1348,
      "keys": [
@@ -776,11 +819,7 @@
       "page",
       "size"
      ],
-<<<<<<< Updated upstream
      "total": 932
-=======
-     "total": 935
->>>>>>> Stashed changes
     }
    ],
    "hit": "거제도 까사델문도펜션",
@@ -814,11 +853,7 @@
       "page",
       "size"
      ],
-<<<<<<< Updated upstream
      "total": 932
-=======
-     "total": 935
->>>>>>> Stashed changes
     }
    ],
    "hit": "거제 루셀로",
@@ -1469,11 +1504,7 @@
       "page",
       "size"
      ],
-<<<<<<< Updated upstream
      "total": 849
-=======
-     "total": 845
->>>>>>> Stashed changes
     }
    ],
    "hit": "포항 안도 by 네이처",
@@ -1507,11 +1538,7 @@
       "page",
       "size"
      ],
-<<<<<<< Updated upstream
      "total": 849
-=======
-     "total": 845
->>>>>>> Stashed changes
     }
    ],
    "hit": "포항 바이더씨 풀빌라",
@@ -1545,11 +1572,7 @@
       "page",
       "size"
      ],
-<<<<<<< Updated upstream
      "total": 849
-=======
-     "total": 845
->>>>>>> Stashed changes
     }
    ],
    "hit": "데이토나 풀 빌라",
@@ -1583,11 +1606,7 @@
       "page",
       "size"
      ],
-<<<<<<< Updated upstream
      "total": 849
-=======
-     "total": 845
->>>>>>> Stashed changes
     }
    ],
    "hit": "포항 모딜레풀빌라",
@@ -1604,7 +1623,6 @@
     "starRating"
    ]
   },
-<<<<<<< Updated upstream
   "pohang-starscape-poolvilla": {
    "name": "포항 스타스케이프 풀빌라",
    "city": "포항",
@@ -1639,8 +1657,6 @@
     "starRating"
    ]
   },
-=======
->>>>>>> Stashed changes
   "pyeongtaek-aneuk-ryokan": {
    "name": "아늑 료칸 호텔 송탄점",
    "city": "평택",
@@ -1862,11 +1878,7 @@
       "page",
       "size"
      ],
-<<<<<<< Updated upstream
      "total": 2977
-=======
-     "total": 2969
->>>>>>> Stashed changes
     }
    ],
    "hit": "케이브 료칸 호텔 by 아늑 성신여대점",
@@ -1894,17 +1906,13 @@
      "region": "서울",
      "type": "CITY",
      "pages": 10,
-     "n": 499,
+     "n": 500,
      "keys": [
       "totalCount",
       "page",
       "size"
      ],
-<<<<<<< Updated upstream
      "total": 2977
-=======
-     "total": 2969
->>>>>>> Stashed changes
     }
    ],
    "hit": "프레이저 플레이스 센트럴 서울",
@@ -2013,11 +2021,7 @@
      "region": "전주",
      "type": "CITY",
      "pages": 15,
-<<<<<<< Updated upstream
      "n": 682,
-=======
-     "n": 681,
->>>>>>> Stashed changes
      "keys": [
       "totalCount",
       "page",
