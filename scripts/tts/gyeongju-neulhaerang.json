@@ -1,0 +1,78 @@
+{
+ "slug": "gyeongju-neulhaerang",
+ "voice": "tc_68f9c6a72f0f04a417bb136f",
+ "voiceName": "문정",
+ "tempo": 1.25,
+ "stay": "gyeongju-neulhaerang",
+ "imgDate": "2026-11-03",
+ "look": "day",
+ "title": [
+  "바다 앞 테라스에서",
+  "불멍하는 감포 풀빌라"
+ ],
+ "thumb": {
+  "img": "ai:5",
+  "sec": 2.0,
+  "label": "경주 감포 바닷가",
+  "aerial": false
+ },
+ "scenes": [
+  {
+   "t": "새해 해돋이 보러 가면서, 불멍까지 하고 싶으신가요?",
+   "en": "Want a sunrise trip with a fire pit too?",
+   "img": "ai:5",
+   "hl": [
+    "불멍"
+   ]
+  },
+  {
+   "t": "경주 감포 바닷가, 해변까지 걸어서 5분인 독채 풀빌라인데요,",
+   "en": "This private pool villa in Gampo is a 5-minute walk to the beach,",
+   "img": "ai:4",
+   "hl": [
+    "걸어서 5분"
+   ]
+  },
+  {
+   "t": "바다 앞 테라스에 앉아 불멍을 할 수 있어요.",
+   "en": "You can enjoy a fire pit on the terrace facing the sea.",
+   "img": "ai:1",
+   "hl": [
+    "불멍"
+   ]
+  },
+  {
+   "t": "하얀 건물마다 수영장이 붙어 있고요,",
+   "en": "Each white building has its own pool,",
+   "img": "ai:2",
+   "hl": [
+    "수영장"
+   ]
+  },
+  {
+   "t": "해가 지면 통창 불빛이 테라스까지 번져요.",
+   "en": "and after sunset, warm light spills onto the terrace.",
+   "img": "ai:3",
+   "hl": [
+    "통창 불빛"
+   ]
+  },
+  {
+   "t": "테라스 바비큐는 겨울에도 할 수 있어요.",
+   "en": "Terrace barbecue works even in winter.",
+   "img": "ai:3",
+   "hl": [
+    "겨울에도"
+   ]
+  },
+  {
+   "t": "바다 보며 불멍하고 쉬기 좋은 곳이에요.",
+   "en": "A great place to relax by the fire with a sea view.",
+   "img": "ai:1",
+   "hl": [
+    "바다"
+   ]
+  }
+ ],
+ "hook_type": "상황"
+}
