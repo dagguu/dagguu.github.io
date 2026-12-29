@@ -1568,9 +1568,10 @@ input,select,textarea{font-size:16px!important}
 .cpsi .glow{position:absolute;width:92%;aspect-ratio:1;left:4%;top:4%;border-radius:50%;background:radial-gradient(circle,var(--g) 0%,rgba(255,255,255,.55) 45%,rgba(255,255,255,0) 70%)}
 .cpsi .pod{position:absolute;left:6%;right:-4%;bottom:9%;height:15%;border-radius:50%;background:radial-gradient(ellipse at center,rgba(0,0,0,.16),rgba(0,0,0,0) 70%)}
 .cpsi img{position:absolute;object-fit:contain;mix-blend-mode:multiply;filter:drop-shadow(0 6px 8px rgba(0,0,0,.12))}
-.cpsi .c0{height:74%;left:26%;bottom:13%;z-index:3}
-.cpsi .c1{height:54%;left:2%;bottom:12%;z-index:2}
-.cpsi .c2{height:58%;right:-2%;bottom:12%;z-index:1}
+.cpsi img{aspect-ratio:1}
+.cpsi .c0{width:50%;left:25%;bottom:11%;z-index:3}
+.cpsi .c1{width:36%;left:-1%;bottom:11%;z-index:2}
+.cpsi .c2{width:36%;right:-1%;bottom:13%;z-index:1}
 .cpsi .spk{position:absolute;color:var(--a);opacity:.55;font-size:16px}.cpsi .s1{left:8%;top:14%}.cpsi .s2{right:10%;top:8%;font-size:12px}
 .cpsd{position:absolute;left:0;right:0;bottom:28px;display:flex;justify-content:center;gap:6px;pointer-events:none}.cpsd i{width:7px;height:7px;border-radius:50%;background:rgba(255,255,255,.7);box-shadow:0 0 0 1px rgba(0,0,0,.08)}.cpsd i.on{background:#fff;box-shadow:0 0 0 1px rgba(0,0,0,.25)}
 .cpsad{margin:5px 2px 0;font-size:11px;color:#999}
