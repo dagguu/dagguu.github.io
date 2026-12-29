@@ -1558,8 +1558,8 @@ input,select,textarea{font-size:16px!important}
 
 /* 쿠팡 기획전 슬라이드(2026-12-29, 쿠팡 앱 배너 느낌: 큰 2줄 제목·상품 받침대 장면) */
 .cps{margin:0 0 10px;position:relative}.cpst{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;border-radius:18px}.cpst::-webkit-scrollbar{display:none}
-.cpsl{flex:0 0 100%;scroll-snap-align:start;position:relative;display:flex;align-items:center;aspect-ratio:2.15/1;max-height:330px;padding:0 0 0 6%;box-sizing:border-box;text-decoration:none;overflow:hidden}
-.cpsx{position:relative;z-index:3;flex:0 0 50%;min-width:0;display:flex;flex-direction:column;gap:6px}
+.cpsl{flex:0 0 100%;scroll-snap-align:start;position:relative;display:flex;align-items:center;aspect-ratio:2/1;max-height:330px;padding:0 0 0 6%;box-sizing:border-box;text-decoration:none;overflow:hidden}
+.cpsx{position:relative;z-index:4;flex:0 0 46%;min-width:0;display:flex;flex-direction:column;gap:6px}
 .cpsx i{font-style:normal;font-size:clamp(11px,3vw,14px);font-weight:800;color:var(--a);border-top:1.5px solid var(--a);border-bottom:1.5px solid var(--a);padding:3px 2px;align-self:flex-start;letter-spacing:-.3px}
 .cpsx b{font-size:clamp(22px,7vw,36px);font-weight:900;line-height:1.18;letter-spacing:-1.5px;color:var(--c);word-break:keep-all}
 .cpsx b em{font-style:normal;color:var(--a)}
@@ -1569,9 +1569,9 @@ input,select,textarea{font-size:16px!important}
 .cpsi .pod{position:absolute;left:6%;right:-4%;bottom:9%;height:15%;border-radius:50%;background:radial-gradient(ellipse at center,rgba(0,0,0,.16),rgba(0,0,0,0) 70%)}
 .cpsi img{position:absolute;object-fit:contain;mix-blend-mode:multiply;filter:drop-shadow(0 6px 8px rgba(0,0,0,.12))}
 .cpsi img{aspect-ratio:1}
-.cpsi .c0{width:50%;left:25%;bottom:11%;z-index:3}
-.cpsi .c1{width:36%;left:-1%;bottom:11%;z-index:2}
-.cpsi .c2{width:36%;right:-1%;bottom:13%;z-index:1}
+.cpsi .c0{width:76%;left:14%;bottom:4%;z-index:3}
+.cpsi .c1{width:48%;left:-12%;bottom:6%;z-index:2}
+.cpsi .c2{width:48%;right:-14%;bottom:10%;z-index:1}
 .cpsi .spk{position:absolute;color:var(--a);opacity:.55;font-size:16px}.cpsi .s1{left:8%;top:14%}.cpsi .s2{right:10%;top:8%;font-size:12px}
 .cpsd{position:absolute;left:0;right:0;bottom:28px;display:flex;justify-content:center;gap:6px;pointer-events:none}.cpsd i{width:7px;height:7px;border-radius:50%;background:rgba(255,255,255,.7);box-shadow:0 0 0 1px rgba(0,0,0,.08)}.cpsd i.on{background:#fff;box-shadow:0 0 0 1px rgba(0,0,0,.25)}
 .cpsad{margin:5px 2px 0;font-size:11px;color:#999}
