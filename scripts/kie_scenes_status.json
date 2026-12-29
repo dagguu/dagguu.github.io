@@ -1,42 +1,82 @@
 {
- "at": "2026-12-28T11:04:26.086697",
- "name": "gyeongju-heybreeze-poolvilla",
+ "at": "2026-12-29T08:45:51.793752",
+ "name": "seoul-gangnam-gudo",
  "jobs": [
   {
    "img": "ai:1",
-   "taskId": "60656b48cd83b1a75730b9859d595e45",
+   "taskId": "d05beabf74b5b5198d59b35772f3d8e8",
    "state": "success",
    "credits": 35.0,
-   "file": "video/2026-12-28/gyeongju-heybreeze-poolvilla/clip_ai1.mp4"
+   "file": "video/2026-12-29/seoul-gangnam-gudo/clip_ai1.mp4"
   },
   {
    "img": "ai:2",
-   "taskId": "70617ca5b89cf4b9868eb4246ab28430",
+   "taskId": "cc58d8c2191d02a045cf6dab39766810",
    "state": "success",
    "credits": 35.0,
-   "file": "video/2026-12-28/gyeongju-heybreeze-poolvilla/clip_ai2.mp4"
-  },
-  {
-   "img": "ai:3",
-   "taskId": "8fef57b26df8dd9a457a06bc701467bc",
-   "state": "success",
-   "credits": 35.0,
-   "file": "video/2026-12-28/gyeongju-heybreeze-poolvilla/clip_ai3.mp4"
+   "file": "video/2026-12-29/seoul-gangnam-gudo/clip_ai2.mp4"
   },
   {
    "img": "ai:4",
-   "taskId": "5dd685314a50d60ecc44ff1959596963",
+   "taskId": "ddbb59605c3eac953cfc7fb74ded0dc4",
    "state": "success",
    "credits": 35.0,
-   "file": "video/2026-12-28/gyeongju-heybreeze-poolvilla/clip_ai4.mp4"
+   "file": "video/2026-12-29/seoul-gangnam-gudo/clip_ai4.mp4"
   },
   {
    "img": "ai:5",
-   "taskId": "72152768d1f413d9c3d15d4b75feca1b",
+   "taskId": "f5071b0d404c29cbd5387a0bab93a722",
    "state": "success",
    "credits": 35.0,
-   "file": "video/2026-12-28/gyeongju-heybreeze-poolvilla/clip_ai5.mp4"
+   "file": "video/2026-12-29/seoul-gangnam-gudo/clip_ai5.mp4"
+  },
+  {
+   "img": "ai:6",
+   "taskId": "9e7c1c288cf1403d1ce1f9e13786c203",
+   "state": "success",
+   "credits": 35.0,
+   "file": "video/2026-12-29/seoul-gangnam-gudo/clip_ai6.mp4"
+  },
+  {
+   "img": "ai:7",
+   "taskId": "6281b15d87e794ed8690d5aaf801e069",
+   "state": "success",
+   "credits": 35.0,
+   "file": "video/2026-12-29/seoul-gangnam-gudo/clip_ai7.mp4"
+  },
+  {
+   "img": "ai:8",
+   "taskId": "6f7cb0548fb301f2b91fd7336316cbaf",
+   "state": "success",
+   "credits": 35.0,
+   "file": "video/2026-12-29/seoul-gangnam-gudo/clip_ai8.mp4"
+  },
+  {
+   "img": "ai:10",
+   "taskId": "92aafc6ddf4985685c4fd8dcd7fe7d17",
+   "state": "success",
+   "credits": 35.0,
+   "file": "video/2026-12-29/seoul-gangnam-gudo/clip_ai10.mp4"
+  },
+  {
+   "img": "ai:9",
+   "taskId": "2bedcfbeaee7a0052493916367e3bf1d",
+   "state": "success",
+   "credits": 35.0,
+   "file": "video/2026-12-29/seoul-gangnam-gudo/clip_ai9.mp4"
+  },
+  {
+   "img": "ai:11",
+   "taskId": null,
+   "state": "error",
+   "msg": "Credits insufficient : Your current balance isn’t enough to run this request. Please top up to continue."
+  },
+  {
+   "img": "ai:3",
+   "taskId": null,
+   "state": "error",
+   "msg": "Credits insufficient : Your current balance isn’t enough to run this request. Please top up to continue."
   }
  ],
- "credits_total": 175.0
+ "credits_total": 315.0
 }
