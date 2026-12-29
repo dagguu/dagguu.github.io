@@ -23,10 +23,11 @@ jobs:
         run: |
           git config user.name "dagguu"; git config user.email "eun901002@gmail.com"
           for i in 1 2 3; do
-            git add scripts/stay_mrt.json scripts/stay_mrt_status.json scripts/stay_mrt_cand.json
-            git stash -q || true
-            git pull --rebase -q || true
-            git stash pop -q || true
+            # 2026-12-29: stash pop 충돌 표시(<<<<<<<)가 그대로 커밋돼 json 이 깨졌음 → 이번 결과를 따로 두고 원격 최신으로 맞춘 뒤 덮어씀
+            mkdir -p /tmp/mrt; cp scripts/stay_mrt.json scripts/stay_mrt_status.json scripts/stay_mrt_cand.json /tmp/mrt/ 2>/dev/null || true
+            git fetch -q origin main && git reset -q --hard origin/main
+            cp /tmp/mrt/*.json scripts/ 2>/dev/null || true
+            python3 -c "import json,glob;[json.load(open(f)) for f in glob.glob('scripts/stay_mrt*.json')]" || { echo "json 깨짐 → 저장 안 함"; exit 1; }
             python3 scripts/gen_stays.py
             git add scripts/stay_mrt.json scripts/stay_mrt_status.json scripts/stay_mrt_cand.json m/ index.html sitemap.xml
             git diff --cached --quiet && break
