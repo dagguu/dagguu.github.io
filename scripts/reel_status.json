@@ -1,6 +1,6 @@
 {
- "at": "2026-12-28T09:01:53.668935",
- "name": "chuncheon-kracra-fishing",
+ "at": "2026-12-29T08:55:09.630566",
+ "name": "seoul-gangnam-gudo",
  "font": "Jalnan",
  "fontInfo": {
   "error": [],
@@ -10,118 +10,127 @@
   "family": "Jalnan",
   "src": "https://cdn.jsdelivr.net/gh/projectnoonnu/noonfonts_four@1.2/JalnanOTF00.woff"
  },
- "gapCut": 3.37,
- "dur": 23.43,
- "cuts": 12,
+ "gapCut": 3.96,
+ "dur": 26.12,
+ "cuts": 15,
  "plan": [
   {
    "video": true,
    "tr": false,
-   "t": "낚시 좋아하는 분들!",
+   "t": "친구 여섯 명, 객실 두 개 잡기 아까우신가요?",
    "img": "ai:1",
    "start": 0.0,
-   "end": 1.9,
+   "end": 3.18,
    "cuts": 1
   },
   {
    "video": true,
    "tr": false,
-   "t": "춘천 산속 저수지 앞에 하얀 집이 있는데요,",
+   "t": "강남역 근처 호텔인데요,",
    "img": "ai:2",
-   "start": 1.9,
-   "end": 4.29,
+   "start": 3.18,
+   "end": 4.39,
    "cuts": 1
   },
   {
    "video": true,
    "tr": false,
-   "t": "문만 열면 바로 앞이 낚시터예요.",
-   "img": "ai:3",
-   "start": 4.29,
-   "end": 6.29,
-   "cuts": 1
-  },
-  {
-   "video": true,
-   "tr": false,
-   "t": "거실 유리문 너머로 물이 정면에 보이고,",
+   "t": "여섯 명이 객실 하나에 묵을 수 있어요.",
    "img": "ai:4",
-   "start": 6.29,
-   "end": 8.55,
+   "start": 4.39,
+   "end": 6.31,
    "cuts": 1
   },
   {
    "video": true,
    "tr": false,
-   "t": "객실은 전부 복층이라",
+   "t": "계단 달린 2층 침대도 있고요.",
    "img": "ai:5",
-   "start": 8.55,
-   "end": 9.85,
+   "start": 6.31,
+   "end": 8.07,
    "cuts": 1
   },
   {
    "video": true,
    "tr": false,
-   "t": "계단 위 다락에서 잠들 수 있어요.",
+   "t": "더 큰 객실은 여덟 명까지 되는데,",
    "img": "ai:6",
-   "start": 9.85,
-   "end": 11.63,
+   "start": 8.07,
+   "end": 9.92,
    "cuts": 1
   },
   {
    "video": true,
    "tr": false,
-   "t": "후기를 보면 대부분",
+   "t": "낮은 침대가 나란히 놓인 객실도 있어요.",
    "img": "ai:7",
-   "start": 11.63,
-   "end": 12.71,
+   "start": 9.92,
+   "end": 12.08,
    "cuts": 1
   },
   {
    "video": true,
    "tr": false,
-   "t": "사장님이 친절하게 낚시를 알려 준대요.",
+   "t": "창가 욕조가 있는 객실도 있고,",
    "img": "ai:8",
-   "start": 12.71,
-   "end": 14.69,
+   "start": 12.08,
+   "end": 13.85,
    "cuts": 1
   },
   {
    "video": true,
    "tr": false,
-   "t": "잡은 물고기 손질하는 법까지요.",
+   "t": "나무 사우나까지 갖춘 객실도 있어요.",
+   "img": "ai:10",
+   "start": 13.85,
+   "end": 15.88,
+   "cuts": 1
+  },
+  {
+   "video": true,
+   "tr": false,
+   "t": "추운 날, 따뜻한 물에 몸 녹이기 좋겠죠?",
    "img": "ai:9",
-   "start": 14.69,
-   "end": 16.35,
+   "start": 15.88,
+   "end": 18.14,
    "cuts": 1
   },
   {
-   "video": true,
+   "video": false,
    "tr": false,
-   "t": "눈 내린 겨울 풍경도 예뻐요.",
+   "t": "공용 주방이랑 피트니스도, 추가 요금 없이 써요.",
    "img": "ai:11",
-   "start": 16.35,
-   "end": 17.94,
+   "start": 18.14,
+   "end": 20.54,
+   "cuts": 2
+  },
+  {
+   "video": false,
+   "tr": false,
+   "t": "밤엔 바에서 한잔해도 좋아요.",
+   "img": "ai:3",
+   "start": 20.54,
+   "end": 22.05,
+   "cuts": 2
+  },
+  {
+   "video": true,
+   "tr": false,
+   "t": "멀리 안 가도 강남 한복판에서",
+   "img": "ai:1",
+   "start": 22.05,
+   "end": 23.71,
    "cuts": 1
   },
   {
    "video": true,
    "tr": false,
-   "t": "저녁엔 바비큐로 하루를 마무리하고,",
-   "img": "ai:12",
-   "start": 17.94,
-   "end": 20.05,
-   "cuts": 1
-  },
-  {
-   "video": true,
-   "tr": false,
-   "t": "멀리 안 가도 물가에서 조용히 쉬기 좋은 곳이에요.",
-   "img": "ai:2",
-   "start": 20.05,
-   "end": 23.43,
+   "t": "다 같이 쉬기 좋은 곳이에요.",
+   "img": "ai:6",
+   "start": 23.71,
+   "end": 26.12,
    "cuts": 1
   }
  ],
- "file": "reels/chuncheon-kracra-fishing/reel.mp4"
+ "file": "reels/seoul-gangnam-gudo/reel.mp4"
 }
