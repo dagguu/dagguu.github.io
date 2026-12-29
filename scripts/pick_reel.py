@@ -63,14 +63,16 @@ def new_rank(x):
     a = _K(x["name"]) if OPEN_CAMP else ""
     tb = 8 + uniq(x) + (4 if is_top(x.get("name")) else 0) + (2 if any("할인" in w for w in why) else 0) + (1 if a and len(a) >= 3 and any(a in b for b in OPEN_CAMP) else 0)
     return lvl * 1000 + tier * 100 + tb, lab
+SUNRISE = re.compile(r"오션|바다|해변|해안|비치|일출|해돋이|동해|수평선|바닷가|씨뷰|오션뷰|강릉|양양|속초|고성|삼척|동해|울진|영덕|포항|경주|울산|울주|기장|해운대|거제|남해|여수|제주|서귀포|성산")
 def score(x):
     s = " ".join(str(x.get(f) or "") for f in ("name", "area", "memo", "tags", "note"))
+    sun = 2000 if ("2026-12-30" <= TODAY <= "2027-01-15" and SUNRISE.search(s)) else 0   # 2026-12-29 시온님 "내일부터는 해돋이 영상으로": 바다 해돋이 보이는 숙소 먼저
     v = new_rank(x)[0] + (1500 if x.get("viral") else 0) + uniq(x)  # viral = 시온님이 보낸 조회수 터진 릴스 숙소(2026-10-31), 확인된 신상 바로 다음 순서
     v = v+ (3 if WARM.search(s) else 0) + min(3, len(set(HOOK.findall(s)))) + signals(x.get("name"), x.get("slug"))[0]   # 여기어때 잘 팔림·검색량·오픈런·마이리얼트립·쿠팡 할인(yeogi_top.signals)
     city = (x.get("area") or "").split(" ")[-1]
     if city and any(city in a for a in recent_area): v -= 2
     v -= len(set(HOOK.findall(s)) & recent_words)
-    return v
+    return v + sun
 todo = [x for x in L if not x.get("kind") and x.get("slug") not in made and not str(x.get("done", "")).startswith(("쿠팡에 없음", "사진 부족", "링크 없음", "패스"))]
 rnd = random.Random("reel" + TODAY); rnd.shuffle(todo)
 todo.sort(key=lambda x: -score(x))

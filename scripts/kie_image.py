@@ -29,6 +29,8 @@ imgp = {x["n"]: x["img"] for x in PL if x.get("img")}
 photos = P.get("photos", [])
 srcs = {int(x["n"]): x["src"] for x in PL if x.get("src")}
 LOOK0 = next((x.get("look") for x in PL if x.get("look")), "day")  # 숙소 기본 색감(첫 항목 등에 "look": day|moody|warm|pastel)
+SUNRISE_UNTIL = "2027-01-15"  # 2026-12-29 시온님 "내일부터는 해돋이 영상으로" — 이 날짜까지 색감 지정이 없는 장면은 해돋이(sunrise)
+if LOOK0 == "day" and "2026-12-30" <= datetime.datetime.now(datetime.timezone(datetime.timedelta(hours=9))).strftime("%Y-%m-%d") <= SUNRISE_UNTIL: LOOK0 = "sunrise"
 times = {int(x["n"]): x.get("time") or LOOK0 for x in PL}  # 2026-10-31 시온님: 하루 흐름(낮 → 노을 → 밤), 장면마다 "time": day|sunset|night  # 장면별 사진 주소(여기어때·마이리얼트립 숙소 사진 등)
 nums = [int(x) for x in a.only.split(",") if x.strip()] if a.only else sorted(imgp)
 def call(url, body=None):
@@ -64,6 +66,8 @@ TONE = " Color and light (winter tone): clear bright winter day - a vivid deep-b
 XMAS_ON = False  # 2026-12-29 시온님 "이제 체험단 피드나 릴스 만들 때 크리스마스 분위기 빼줘" (내년 12월에 켜려면 True)
 XMAS = " Christmas mood (December): add a few tasteful, realistic Christmas decorations that look like the host put them up - warm white fairy string lights, a small decorated Christmas tree with warm lights in a corner of the room or on the terrace, a green wreath with a red ribbon on the door or wall, a few red and gold ornaments or candles on a table. Keep it subtle and cozy (not cluttered, no inflatable or cartoon decorations, no Santa costumes, no text or signs). Decorations only sit on existing surfaces; the building, rooms, furniture, windows and view stay exactly the same."  # 2026-11-29 시온님 "12월 한달동안 크리스마스 느낌나게"
 TONE_T = {  # 하루 흐름 장면용 (기본 day = TONE)
+    # 2026-12-29 시온님 "내일부터는 해돋이 영상으로": 새해 해돋이 색감
+    "sunrise": " Color and light (winter tone): new year sunrise - the sun just rising over the horizon (over the sea if the sea is visible, otherwise over the hills), golden-orange and soft pink sky fading to clear blue, long warm golden light falling on the building, water and snow, warm morning glow through the windows indoors; bright, clear and hopeful, not dark or hazy, keep the real place unchanged." + WINTER,
     "sunset": " Color and light (winter tone): late-afternoon sunset - warm orange and pink sky glow over the snowy hills, soft low sunlight, warm lights starting to glow inside, gentle steam over warm water; still bright and clear, not dark or murky, keep the real place unchanged." + WINTER,
     "night": " Color and light (winter tone): early night (blue hour) - deep navy sky with a few stars, warm yellow lights glowing from windows and lanterns, soft reflections on water, gentle steam; clean and clear, details still visible, not pitch-black or noisy, keep the real place unchanged." + WINTER,
     # 2026-10-31 시온님 "숙소마다 특색이 있으니 색감은 알아서": 숙소 콘셉트별 색감

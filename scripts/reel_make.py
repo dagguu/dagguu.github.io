@@ -15,7 +15,7 @@ st["font"] = FAM; st["fontInfo"] = FU
 J = json.load(open(f"scripts/tts/{a.name}.json", encoding="utf-8")); SC = J["scenes"]
 P = json.load(open(f"scripts/stays/{J['stay']}.json", encoding="utf-8"))
 # 2026-10-31 시온님 "숙소마다 특색이 있으니 색감은 알아서": tts json "look" 으로 마지막 보정을 숙소 콘셉트에 맞춤
-GRADE = {"day": "eq=brightness=0.01:contrast=1.03:saturation=1.03",
+GRADE = {"sunrise": "eq=brightness=0.02:contrast=1.04:saturation=1.08,colorbalance=rs=0.04:gs=0.01:bs=-0.03", "day": "eq=brightness=0.01:contrast=1.03:saturation=1.03",
          "moody": "eq=contrast=1.04:saturation=1.03,colorbalance=rs=0.02:bs=-0.01",
          "warm": "eq=brightness=0.01:contrast=1.03:saturation=1.04,colorbalance=rs=0.02:bs=-0.01",
          "pastel": "eq=brightness=0.04:contrast=1.02:saturation=0.96:gamma=1.04,unsharp=5:5:0.5:5:5:0.0"}
