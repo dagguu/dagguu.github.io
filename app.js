@@ -2785,7 +2785,7 @@ function applyBtns(it,url,src){
   return h;
 }
 /* 신청 팝업의 숙소·제품 바로가기(2026-11-18 시온님). 잠금·강제 이동 없이 버튼만 둔다(쿠팡 운영정책 4.1-2 무효클릭) */
-function apGoBtn(it){ var u=priceUrl(it); if(!u) return ''; return apWait(catOf(it),ext(u),isSrch(it)); }
+function apGoBtn(it){ var u=priceUrl(it); if(!u) return ''; var h=apWait(catOf(it),ext(u),isSrch(it)); return cpSeen(it.id)?h.replace(/<p class="apnext">[^<]*<\/p>/,'').replace('<span><b>2</b>신청하기</span>','<span class="on"><b>2</b>신청하기</span>'):h; }
 /* 2026-12-02 시온님 "나도 이렇게"(모아드 '공구 참여 전에 잠깐!' 창): 신청 전에 쿠팡 가격 확인 안내. 신청 버튼은 같은 창에 그대로 둔다(쿠팡으로만 보내는 가림 창 X, 운영정책 4.1-2·4.1-8) */
 var apWait=function(c,attr,sr){
   var n=c==="stay"?"숙소":(c==="etc"?"입장권":"상품");
@@ -2836,7 +2836,9 @@ function goWait(url,src,it,cp){  /* cp=true: 쿠팡 상품 페이지로 이동(�
 }
 /* 상세 페이지 아래 "제품 상세 보기/숙소 사진 보기" 버튼도 쿠팡으로 가기 전 다꾸키즈 화면(2026-11-18 시온님) */
 /* 2026-11-23 시온님 "쿠팡으로 이동 중이에요 안 뜨게": 쿠팡 링크는 대기 화면 없이 바로 연다(위 상세 버튼 가로채기 뺌) */
-function cpSeen(id,set){ try{ var o=JSON.parse(localStorage.getItem("dakku-cpseen")||"{}"); if(set){ o[id]=Date.now(); localStorage.setItem("dakku-cpseen",JSON.stringify(o)); } return !!o[id]; }catch(e){ return !!set; } }
+/* 2026-12-29 시온님 "쿠팡링크 한번 눌렀던 사람은 바로 체험단 바로가기 버튼도 누를 수 있게": 어떤 쿠팡 링크든 24시간 안에 한 번 눌렀으면 모든 체험단 신청 버튼이 바로 열림 */
+function cpSeen(id,set){ try{ var o=JSON.parse(localStorage.getItem("dakku-cpseen")||"{}"); if(set){ o[id]=Date.now(); o._any=Date.now(); localStorage.setItem("dakku-cpseen",JSON.stringify(o)); } return !!o[id]||(o._any&&Date.now()-o._any<864e5); }catch(e){ return !!set; } }
+document.addEventListener("click",function(e){ var a=e.target.closest&&e.target.closest("a[href]"); if(!a) return; if(/(^https?:\/\/)?(link\.coupang\.com|coupa\.ng|(www\.|trip\.|pages\.|shop\.)?coupang\.com)/.test(a.getAttribute("href")||"")) cpSeen("_any",1); },true);
 function cpWin(e,a){ try{ var u=a.getAttribute("href"); if(!u) return; var w=window.open(u,"_blank"); if(!w) return; e.preventDefault(); try{ w.opener=null; }catch(_){} var t0=Date.now(); var fin=function(){ if(Date.now()-t0<1500) return; try{ w.close(); }catch(_){} document.removeEventListener("visibilitychange",vis); window.removeEventListener("focus",fin); }; var vis=function(){ if(document.visibilityState==="visible") fin(); }; document.addEventListener("visibilitychange",vis); window.addEventListener("focus",fin); }catch(_){} }  /* 2026-12-02 시온님 "쿠팡 갔다 오면 쿠팡 창 꺼줘": 돌아오면 연 쿠팡 창을 닫음 */
 function apAfter(w){ setTimeout(function(){ var l=w.querySelector(".aplock"); if(l){ l.hidden=false; } var a=w.querySelector(".apw"); if(!a) return; var d=document.createElement("div"); d.className="apdone"; d.innerHTML='<div class="apstep"><span class="ok"><b>✓</b>확인 완료</span><i class="on"></i><span class="on"><b>2</b>신청하기</span></div><h3>이제 신청할 차례예요</h3><p>원하는 방법으로 신청해 주세요.</p>'; a.replaceWith(d); },300); }
 function applyPopup(it){
