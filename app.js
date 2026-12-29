@@ -542,7 +542,7 @@ function cpSlidesHtml(){
     return '<a class="cpsl" style="background:'+c.bg+';--c:'+c.c+';--a:'+c.a+';--g:'+c.g+'" '+ext(safeUrl(x.u))+' onclick="try{gtag(\'event\',\'cp_slide_click\',{t:\''+t.replace(/'/g,"")+'\'})}catch(e){}">'+
       '<span class="cpsx"><i>'+(x.src==="brand"?"쿠팡 브랜드관":"쿠팡 기획전")+'</i><b>'+esc(ln[0])+(ln[1]?'<br><em>'+esc(ln[1])+'</em>':'')+'</b><small>인기 상품 골라담기 ›</small></span>'+
       '<span class="cpsi"><span class="glow"></span><span class="pod"></span>'+x.imgs.slice(0,3).map(function(u,k){ return '<img class="c'+k+'" src="'+esc(u)+'" alt="" loading="'+(i?'lazy':'eager')+'" referrerpolicy="no-referrer" onerror="this.remove()">'; }).join("")+'<span class="spk s1">✦</span><span class="spk s2">✦</span></span></a>';
-  }).join("")+'</div>'+(L.length>1?'<div class="cpsd">'+L.map(function(_,i){ return '<i'+(i?'':' class="on"')+'></i>'; }).join("")+'</div>':'')+'<p class="cpsad">광고 · 쿠팡 파트너스 활동으로 일정액의 수수료를 받을 수 있어요</p></div>';
+  }).join("")+'</div>'+(L.length>1?'<div class="cpsd">'+L.map(function(_,i){ return '<i'+(i?'':' class="on"')+'></i>'; }).join("")+'</div>':'')+'</div>';  /* 배너 아래 광고 문구는 2026-12-29 시온님 요청으로 뺌 — 바로 위 사이트 맨 위 쿠팡 파트너스 대가성 문구가 늘 보임 */
 }
 var cpsT; function startCps(){
   clearInterval(cpsT); var tr=document.querySelector("[data-cps] .cpst"); if(!tr||tr.children.length<2) return;
