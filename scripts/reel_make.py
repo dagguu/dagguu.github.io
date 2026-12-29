@@ -40,6 +40,10 @@ def thumb():
             c1 = clip(a1)
             if c1: ti, sec = a1, max(0.5, vlen(c1) - 0.6)
     tsrc = clip(ti) or src(ti)
+    # 2026-12-29 시온님 "썸네일을 이런 디자인으로(사진 배경 + 꾸민 글씨)": cover_deco.py (꼬리표 thumb.label·이모지 thumb.emoji·스타일 thumb.style). 안 되면 예전 reel_thumb.py
+    cmd = [sys.executable, "scripts/cover_deco.py", tsrc, OUT + "/thumb.jpg", "--sec", str(sec), "--label", th.get("label", ""), "--l1", TT[0], "--l2", TT[1] if len(TT) > 1 else "", "--l3", TT[2] if len(TT) > 2 else "", "--emoji", th.get("emoji", "")]
+    if th.get("style") is not None: cmd += ["--style", str(th["style"])]
+    if th.get("deco", True) and subprocess.run(cmd).returncode == 0: return
     subprocess.run([sys.executable, "scripts/reel_thumb.py", tsrc, OUT + "/thumb.jpg", TT[0], TT[1] if len(TT) > 1 else "", str(sec)], check=False)
 TEXT = " ".join(s["t"] for s in SC)
 if a.thumb_only: R = {"audio": "", "words": [{"start": 0, "end": 1, "text": ""}]}

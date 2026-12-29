@@ -25,7 +25,7 @@ jobs:
           sudo timeout -k 5 120 apt-get install -y -qq --no-install-recommends fonts-noto-cjk >/dev/null 2>&1 || echo "noto 건너뜀"
           which ffmpeg
         timeout-minutes: 20
-      - run: pip install -q requests pillow fonttools && timeout 240 python scripts/get_font.py; git fetch -q origin insta
+      - run: pip install -q requests pillow fonttools playwright && (timeout 240 python -m playwright install --with-deps chromium >/dev/null || echo 'playwright 건너뜀') && timeout 240 python scripts/get_font.py; git fetch -q origin insta
       - env:
           TYPECAST_API_KEY: ${{ secrets.TYPECAST_API_KEY }}
         run: python scripts/reel_make.py --name "${{ inputs.name }}" ${{ inputs.thumb == 'y' && '--thumb-only' || '' }}

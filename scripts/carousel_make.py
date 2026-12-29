@@ -45,15 +45,17 @@ body{width:1080px;height:1350px;overflow:hidden;font-family:'Noto Sans CJK KR','
 .ln{white-space:nowrap}
 .cap{position:absolute;left:90px;right:90px;bottom:120px;background:rgba(238,238,238,.9);border:2px solid rgba(40,40,40,.75);
  padding:30px 34px;text-align:center;color:#222;font-size:40px;font-weight:500;line-height:1.45;letter-spacing:-.5px;word-break:keep-all}
-.cap b{font-weight:800;color:#111}.cap .red{display:block;color:#e2463c;font-weight:800;margin-bottom:6px}
+.cap b{font-weight:800;color:#111}.cap .en{display:block;margin-top:8px;font-size:26px;font-weight:500;color:#666;line-height:1.3;letter-spacing:0}.cap .red{display:block;color:#e2463c;font-weight:800;margin-bottom:6px}
 """
 import re
 def capfmt(t):
     """2장부터 자막 상자 글(2026-10-30 시온님 룸투어 피드 참고): 줄바꿈 \\n, **굵게**, {"red": 빨간 첫 줄, "t": 글}."""
-    red = ""
+    red = ""; en0 = t.get("en", "") if isinstance(t, dict) else ""
     if isinstance(t, dict): red, t = t.get("red", ""), t.get("t", "")
+    t0 = {"en": en0}
+    en = t0.get("en", "")  # 2026-12-29 시온님 "영상 자막 아래 작은 글씨로 영어 문장도" → 자막 상자 cap {"t","en"}
     h = re.sub(r"\*\*(.+?)\*\*", r"<b>\1</b>", e(t).replace("\n", "<br>"))
-    return (f"<span class='red'>{e(red)}</span>" if red else "") + h
+    return (f"<span class='red'>{e(red)}</span>" if red else "") + h + (f"<span class='en'>{e(en)}</span>" if en else "")
 FIT = """()=>{const t=document.querySelector('.t'); if(!t) return; const L=[...t.querySelectorAll('.ln')], max=t.clientWidth;
   const over=()=>L.some(l=>l.scrollWidth>max+1);
   if(over()) L.forEach(l=>{ if(l.scrollWidth>max+1) l.textContent=l.textContent.replace(/[\\s]*[\\u2600-\\u27BF\\u{1F300}-\\u{1FAFF}\\uFE0F\\u200D]+[\\s]*$/u,''); });
@@ -69,7 +71,9 @@ with sync_playwright() as pw:
     pages = [("cover.png", cover_html), ("wm.png", wm_html)]
     for i, sc in enumerate(J["scenes"][:5], 1):
         if i > 1 and (sc.get("cap") or sc.get("stickers")):
-            capd = f"<div class='cap'>{capfmt(sc['cap'])}</div>" if sc.get("cap") else ""
+            cp = sc.get("cap")
+            if cp and sc.get("en"): cp = dict(cp, en=sc["en"]) if isinstance(cp, dict) else {"t": cp, "en": sc["en"]}
+            capd = f"<div class='cap'>{capfmt(cp)}</div>" if cp else ""
             pages.append((f"ov{i}.png", f"{HEAD}{stickers_html(sc.get('stickers'))}{capd}<div class='wm'>{e(handle)}</div></div></body></html>"))
     for name, h in pages:
         try: pg.set_content(h, wait_until="networkidle", timeout=20000)
@@ -78,6 +82,13 @@ with sync_playwright() as pw:
         if name == "cover.png": pg.evaluate(FIT)
         pg.screenshot(path=os.path.join(tmp, name), omit_background=True)
     b.close()
+# 2026-12-29 시온님 "피드나 릴스 썸네일을 이런 디자인으로(사진 배경 + 꾸민 글씨)": 첫 장 글씨를 cover_deco.py 꾸민 글씨로.
+# cover {"label": 작은 꼬리표, "l1","l2"(,"l3"), "emoji", "style"} — "deco": false 면 예전 표지 글씨.
+if c.get("deco", True):
+    cmd = [sys.executable, os.path.join(os.path.dirname(os.path.abspath(__file__)), "cover_deco.py"), "-", os.path.join(tmp, "cover.png"), "--overlay", "--w", str(W), "--h", str(H), "--size", "feed",
+           "--label", c.get("label") or c.get("tags", "").replace("#", " ").strip()[:16], "--l1", c["l1"], "--l2", c.get("l2", ""), "--l3", c.get("l3", ""), "--handle", handle, "--emoji", c.get("emoji", "")]
+    if c.get("style") is not None: cmd += ["--style", str(c["style"])]
+    if subprocess.run(cmd).returncode != 0: print("꾸민 표지 실패 → 예전 표지")
 
 # 9:16(1080x1920) → 가운데 4:5(1080x1350). 장면 json 에 "y": 0~1 을 넣으면 자르는 높이 위치(0 위, 0.5 가운데, 1 아래)
 # "z": 1~1.6 이면 그만큼 확대한 뒤 자른다(AI 가 위·아래를 이상하게 늘린 장면에서 그 부분을 빼려고, 2026-11-07)
