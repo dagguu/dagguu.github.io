@@ -534,13 +534,25 @@ function cpsLines(t){
   var best=1,bd=1e9; for(var k=1;k<w.length;k++){ var a=w.slice(0,k).join(" ").length,b=w.slice(k).join(" ").length,d=Math.abs(a-b); if(d<bd){ bd=d; best=k; } }
   return [w.slice(0,best).join(" "),w.slice(best).join(" ")];
 }
+/* 2026-12-29 시온님 "문구 더 자극적으로(반값세일·연말결산·깜짝특가·반짝세일·오늘의 인기상품)": 사실과 맞는 말만 고름 — 반값은 할인율 50%↑ 확인될 때만 */
+function cpsHook(x,i){
+  var t=String(x.t||""), r=+x.rate||0, m=new Date().getMonth()+1, d=new Date().getDate();
+  if(r>=50) return "오늘 반값세일 최대 "+r+"%";
+  if(r>=10) return "반짝세일 최대 "+r+"%";
+  if(/특가/.test(t)) return "깜짝특가";
+  if(/할인|세일|SALE/i.test(t)) return "반짝세일";
+  if(/인기|베스트|BEST|랭킹|급상승|Pick|핫/i.test(t)) return "오늘의 인기상품";
+  if(m===12&&d>=20) return i%2?"연말결산 쇼핑":"연말결산 인기템";
+  if(m===1&&d<=15) return "새해 첫 쇼핑";
+  return x.src==="brand"?"오늘의 브랜드관":"오늘의 인기상품";
+}
 function cpSlidesHtml(){
   var L=(Array.isArray(seed.cpSlides)?seed.cpSlides:[]).filter(function(x){ return safeUrl(x.u)&&x.imgs&&x.imgs.length>=2; });
   if(!L.length) return "";
   return '<div class="cps" data-cps><div class="cpst">'+L.map(function(x,i){
     var c=CPS_BG[i%CPS_BG.length], ln=cpsLines(x.t), t=esc(x.t);
     return '<a class="cpsl" style="background:'+c.bg+';--c:'+c.c+';--a:'+c.a+';--g:'+c.g+'" '+ext(safeUrl(x.u))+' onclick="try{gtag(\'event\',\'cp_slide_click\',{t:\''+t.replace(/'/g,"")+'\'})}catch(e){}">'+
-      '<span class="cpsx"><i>'+(x.src==="brand"?"쿠팡 브랜드관":"쿠팡 기획전")+'</i><b>'+esc(ln[0])+(ln[1]?'<br><em>'+esc(ln[1])+'</em>':'')+'</b><small>인기 상품 골라담기 ›</small></span>'+
+      '<span class="cpsx"><i>'+esc(cpsHook(x,i))+'</i><b>'+esc(ln[0])+(ln[1]?'<br><em>'+esc(ln[1])+'</em>':'')+'</b><small>'+(x.src==="brand"?"쿠팡 브랜드관":"쿠팡 기획전")+' 바로가기 ›</small></span>'+
       '<span class="cpsi"><span class="glow"></span><span class="pod"></span>'+x.imgs.slice(0,3).map(function(u,k){ return '<img class="c'+k+'" src="'+esc(u)+'" alt="" loading="'+(i?'lazy':'eager')+'" referrerpolicy="no-referrer" onerror="this.remove()">'; }).join("")+'<span class="spk s1">✦</span><span class="spk s2">✦</span></span></a>';
   }).join("")+'</div>'+(L.length>1?'<div class="cpsd">'+L.map(function(_,i){ return '<i'+(i?'':' class="on"')+'></i>'; }).join("")+'</div>':'')+'</div>';  /* 배너 아래 광고 문구는 2026-12-29 시온님 요청으로 뺌 — 바로 위 사이트 맨 위 쿠팡 파트너스 대가성 문구가 늘 보임 */
 }

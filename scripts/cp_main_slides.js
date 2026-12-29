@@ -18,7 +18,8 @@
       if (!t || /^쿠팡( 모바일)?$/.test(t)) continue;
       const imgs = [...new Set([...html.matchAll(/thumbnail\d*\.coupangcdn\.com\/thumbnails\/remote\/\d+x\d+ex\/image\/[^"'\s\\|)]+\.(?:jpg|png|webp)/g)].map(m => 'https://' + m[0].replace(/remote\/\d+x\d+ex/, 'remote/492x492ex')))].slice(0, 3);
       if (imgs.length < 2) continue;
-      out.push({ t, cpUrl: u, imgs, src: u.includes('shop.coupang.com') ? 'brand' : 'event' });
+      const rates = [...html.matchAll(/"discountRate"\s*:\s*"?(\d{1,2})/g)].map(m => +m[1]).filter(n => n > 0 && n < 100);  // 실제 할인율(있을 때만)
+      out.push({ t, cpUrl: u, imgs, src: u.includes('shop.coupang.com') ? 'brand' : 'event', rate: rates.length ? Math.max(...rates) : 0 });
     } catch (e) {}
     await new Promise(r => setTimeout(r, 800));
   }

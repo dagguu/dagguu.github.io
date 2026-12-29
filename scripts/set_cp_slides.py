@@ -12,7 +12,7 @@ old = {x.get("cpUrl"): x.get("u") for x in d.get("cpSlides", []) if x.get("u")}
 out = []
 for x in new:
     if is_banned(x.get("t", "")): continue
-    y = {"t": x["t"], "cpUrl": x["cpUrl"], "imgs": x["imgs"][:3], "src": x.get("src", "event"), "u": old.get(x["cpUrl"], "")}
+    y = {"t": x["t"], "cpUrl": x["cpUrl"], "imgs": x["imgs"][:3], "src": x.get("src", "event"), "rate": int(x.get("rate") or 0), "u": old.get(x["cpUrl"], "")}
     out.append(y)
 d["cpSlides"] = out[:10]
 d["cpSlidesAt"] = datetime.datetime.now(datetime.timezone(datetime.timedelta(hours=9))).strftime("%Y-%m-%d %H:%M")
