@@ -12,7 +12,8 @@
  ],
  "thumb": {
   "img": "ai:4",
-  "sec": 0.1
+  "sec": 0.3,
+  "aerial": false
  },
  "caption_note": [
   "패밀리·프리미어 객실 기준 6인(최대 6인, 더블 2 + 싱글 2) · 프리미어는 화장실 2개 · 다다미 기준 5인 · 펜트하우스 기준 8인(간단 취사 가능) · 2층 침대·창가 욕조·사우나는 객실마다 달라요",
@@ -28,91 +29,88 @@
    "img": "ai:1",
    "hl": [
     "여섯 명"
-   ]
+   ],
+   "en": "Six friends, but don't want to book two rooms?"
   },
   {
    "t": "강남역 근처 호텔인데요,",
    "img": "ai:2",
    "hl": [
     "강남역"
-   ]
+   ],
+   "en": "This hotel is near Gangnam Station,"
   },
   {
    "t": "여섯 명이 객실 하나에 묵을 수 있어요.",
    "img": "ai:4",
    "hl": [
     "객실 하나"
-   ]
+   ],
+   "en": "and six people can stay in one room."
   },
   {
    "t": "계단 달린 2층 침대도 있고요.",
    "img": "ai:5",
    "hl": [
     "2층 침대"
-   ]
+   ],
+   "en": "There's even a bunk bed with a ladder."
   },
   {
-   "t": "더 큰 객실은 여덟 명까지 되는데,",
+   "t": "큰 객실은 여덟 명까지 되고,",
    "img": "ai:6",
    "hl": [
     "여덟 명"
-   ]
+   ],
+   "en": "Bigger rooms fit up to eight people,"
   },
   {
-   "t": "낮은 침대가 나란히 놓인 객실도 있어요.",
-   "img": "ai:7",
-   "hl": [
-    "나란히"
-   ]
-  },
-  {
-   "t": "창가 욕조가 있는 객실도 있고,",
+   "t": "창가 욕조가 있는 객실도 있어요.",
    "img": "ai:8",
    "hl": [
     "창가 욕조"
-   ]
+   ],
+   "en": "and some rooms have a bathtub by the window."
   },
   {
-   "t": "나무 사우나까지 갖춘 객실도 있어요.",
+   "t": "나무 사우나가 있는 객실도 있고요.",
    "img": "ai:10",
    "hl": [
     "사우나"
-   ]
+   ],
+   "en": "Some even have a wooden sauna."
   },
   {
    "t": "추운 날, 따뜻한 물에 몸 녹이기 좋겠죠?",
    "img": "ai:9",
    "hl": [
     "따뜻한 물"
-   ]
+   ],
+   "en": "Nice for warming up on a cold day."
   },
   {
    "t": "공용 주방이랑 피트니스도, 추가 요금 없이 써요.",
    "img": "ai:11",
    "hl": [
     "추가 요금"
-   ]
+   ],
+   "en": "The shared kitchen and gym cost nothing extra."
   },
   {
    "t": "밤엔 바에서 한잔해도 좋아요.",
    "img": "ai:3",
    "hl": [
     "바에서"
-   ]
+   ],
+   "en": "At night, have a drink at the bar."
   },
   {
-   "t": "멀리 안 가도 강남 한복판에서",
-   "img": "ai:1",
-   "hl": [
-    "강남 한복판"
-   ]
-  },
-  {
-   "t": "다 같이 쉬기 좋은 곳이에요.",
-   "img": "ai:6",
+   "t": "멀리 안 가도 강남에서 다 같이 쉬기 좋은 곳이에요.",
+   "img": "ai:7",
    "hl": [
     "다 같이"
-   ]
+   ],
+   "en": "A place to rest together, right in Gangnam."
   }
  ]
 }
