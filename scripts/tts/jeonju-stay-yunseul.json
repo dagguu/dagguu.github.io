@@ -1,0 +1,61 @@
+{
+ "slug": "jeonju-stay-yunseul",
+ "voice": "tc_68f9c6a72f0f04a417bb136f",
+ "voiceName": "문정",
+ "tempo": 1.25,
+ "stay": "jeonju-stay-yunseul",
+ "imgDate": "2026-12-22",
+ "look": "day",
+ "title": [
+  "한옥마을 한가운데서",
+  "자쿠지 반신욕 하는 독채"
+ ],
+ "thumb": {
+  "img": "ai:1",
+  "sec": 2.0,
+  "label": "전주 한옥마을 안쪽",
+  "aerial": false
+ },
+ "scenes": [
+  {
+   "t": "한옥에서 노천탕 기분 내보고 싶으셨나요?",
+   "en": "Want an open-air bath feeling in a hanok?",
+   "img": "ai:1",
+   "hl": []
+  },
+  {
+   "t": "전주한옥마을 안쪽 골목의 하얀 한옥 독채인데요,",
+   "en": "This white hanok sits in an alley of Jeonju Hanok Village,",
+   "img": "ai:2",
+   "hl": []
+  },
+  {
+   "t": "서까래 아래 넓은 방 한쪽에 자쿠지가 있어요.",
+   "en": "A jacuzzi sits in the big room under wooden rafters.",
+   "img": "ai:3",
+   "hl": []
+  },
+  {
+   "t": "문을 열면 안뜰을 보며 몸을 담글 수 있고요,",
+   "en": "Open the doors and soak while looking at the courtyard,",
+   "img": "ai:1",
+   "hl": []
+  },
+  {
+   "t": "건식 사우나도 있어요.",
+   "en": "and there's a dry sauna too.",
+   "img": "ai:4",
+   "hl": []
+  },
+  {
+   "t": "추운 날 한옥에서 따뜻하게 쉬기 좋은 곳이에요.",
+   "en": "A cozy hanok to warm up on cold days.",
+   "img": "ai:5",
+   "hl": []
+  }
+ ],
+ "hook_type": "상황",
+ "caption_note": [
+  "2026-12-29 시온님 요청: 릴스 없던 감성숙소 일괄 제작, 장면 영상은 예전 영상 피드용 재사용."
+ ]
+}
