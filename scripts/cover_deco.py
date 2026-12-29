@@ -27,23 +27,42 @@ img = "" if a.overlay else "data:image/jpeg;base64," + base64.b64encode(open(src
 st = a.style if a.style >= 0 else datetime.date.today().toordinal() % 4
 E = html.escape
 FONT = "file://" + os.path.join(ROOT, "assets", "fonts")
-# 스타일 4가지: [제목 글꼴, 줄마다 (채움색, 테두리색, 빛 번짐색), 꼬리표 (바탕, 글씨, 글꼴)]
+# 스타일 4가지 (2026-12-29 시온님 "폰트도 다르고 테두리 굵기도 다르고" → 보여준 표지에 맞춤):
+#  줄마다 dict: f 글꼴, w 굵기, c 채움, o 테두리색, sw 보이는 테두리 굵기(px, 글씨 150px 기준), g 빛 번짐(색 또는 ""), k 크기 배율
+#  꼬리표: (바탕, 글씨색, 글꼴, 굵기)
+GA = "Gaegu"; GO = "Gothic A1"; PEN = "Nanum Pen Script"
 S = [
-    ("Jua", [("#ffe98a", "#2b2b2b", "none"), ("#ffffff", "#2b2b2b", "none"), ("#ffe98a", "#2b2b2b", "none")], ("#ffffff", "#222", "Jua")),
-    ("Do Hyeon", [("#ffffff", "#ff4f8e", "#ff8fb8"), ("#ffe3ee", "#d93a74", "#ff6fa5"), ("#ffffff", "#ff4f8e", "#ff8fb8")], ("#ffd1e3", "#7a2747", "Do Hyeon")),
-    ("Jua", [("#d4f1ff", "#1f5c8f", "#7cc8ff"), ("#fff27a", "#2b2b2b", "none"), ("#d4f1ff", "#1f5c8f", "#7cc8ff")], ("#1f1f1f", "#ffffff", "Do Hyeon")),
-    ("Single Day", [("#ffffff", "#3a3a3a", "none"), ("#c9f7a8", "#2f2f2f", "none"), ("#ffffff", "#3a3a3a", "none")], ("#fff6a8", "#333", "Cute Font")),
+    # 0 "해돋이 보러 가기 딱 좋은 / 전국 감성숙소 / 추천": 손글씨 연노랑 + 얇은 진회색 테두리, 마지막 줄 굵은 고딕 흰 글씨 + 얇은 검은 테두리, 흰 둥근 꼬리표
+    ([dict(f=GA, w=700, c="#ffe98a", o="#2a2a2a", sw=4.5, th=3.5, g="", k=1.0), dict(f=GO, w=900, c="#ffffff", o="#1e1e1e", sw=4, th=0.5, g="", k=1.0), dict(f=GA, w=700, c="#ffe98a", o="#2a2a2a", sw=4.5, th=3.5, g="", k=1.0)],
+     ("#ffffff", "#1e1e1e", GA, 700, "16px")),
+    # 1 "줄, 인파, 돈 걱정 없는 / 3세 아이와 / 가기 좋은 곳": 굵은 둥근 글씨 노랑 + 진한 테두리, 둘째 줄 하늘색 + 흰 빛
+    ([dict(f="Jua", w=400, c="#fff0a0", o="#3a3226", sw=5, g="rgba(255,255,255,.9)", k=1.0), dict(f="Jua", w=400, c="#b9dcff", o="#ffffff", sw=4, g="#7fb6ff", k=1.0), dict(f="Jua", w=400, c="#fff0a0", o="#3a3226", sw=5, g="", k=1.0)],
+     ("rgba(255,255,255,.85)", "#333", GA, 700, "40px")),
+    # 2 "부업하는 3년차 직장인 / 인스타그램 / 3개월 운영한": 검은 꼬리표, 흰 굵은 고딕 + 얇은 검은 테두리, 분홍 줄 + 흰 빛
+    ([dict(f=GO, w=900, c="#ffffff", o="#222222", sw=3, g="rgba(0,0,0,.25)", k=1.0), dict(f=GO, w=900, c="#ffc2dc", o="#ffffff", sw=3, g="#ff8fc0", k=1.0), dict(f=GO, w=900, c="#ffc2dc", o="#ffffff", sw=3, g="#ff8fc0", k=1.0)],
+     ("#111111", "#ffffff", GO, 800, "4px")),
+    # 3 "자취 1년차 (취향)대로 요리하기": 펜 손글씨 연노랑 + 얇은 테두리, 둘째 줄 분홍 + 흰 빛 크게
+    ([dict(f=PEN, w=400, c="#fff3a6", o="#2f2f2f", sw=3.5, th=2.5, g="", k=1.15), dict(f=GA, w=700, c="#ffb3dd", o="#ffffff", sw=4, th=3, g="#ffffff", k=1.0), dict(f=PEN, w=400, c="#fff3a6", o="#2f2f2f", sw=3.5, th=2.5, g="", k=1.15)],
+     ("#fff6a8", "#333", GA, 700, "4px")),
 ][st]
 lines = [x for x in (a.l1, a.l2, a.l3) if x]
-def fs(t, i):  # 줄 길이에 맞춰 글씨 크기
+def fs(t, d):  # 줄 길이에 맞춰 글씨 크기
     n = len(t.replace(" ", "")) + 0.4 * t.count(" ")
-    base = 168 if i == 0 else 190
-    return int(max(84, min(base, 980 / max(1, n))))
-ttl = "".join(
-    f'<div class="ln" style="font-size:{fs(t, i)}px;color:{c};-webkit-text-stroke:{max(8, fs(t, i)//11)}px {o};'
-    f'text-shadow:{("0 0 26px " + g + ",0 0 10px " + g) if g != "none" else "0 8px 0 rgba(0,0,0,.18)"}"><span>{E(t)}</span></div>'
-    for i, (t, (c, o, g)) in enumerate(zip(lines, S[1])))
-lb = f'<div class="lb" style="background:{S[2][0]};color:{S[2][1]};font-family:\'{S[2][2]}\'">{E(a.label)}</div>' if a.label else ""
+    return int(max(84, min(178, 940 / max(1, n))) * d["k"])
+def css(t, d, front=False):
+    z = fs(t, d); th = d.get("th", 0) / 150
+    sw = (d["sw"] / 150 + th) * 2  # 뒤 층: 바깥 테두리 + 굵게 (em, 글씨 크기 따라감)
+    if front: sw = th * 2           # 앞 층: 채움색으로 굵게
+    sh = f"0 0 .08em {d['g']},0 0 .16em {d['g']}" if (d["g"] and not front) else "none"
+    ls = "-.045em" if d["f"] == GA else "-.02em" if d["f"] == PEN else "-.008em"
+    base = f"letter-spacing:{ls};font-family:'{d['f']}';font-weight:{d['w']};color:{d['c']};-webkit-text-stroke:{sw:.4f}em {d['c'] if front else d['o']};text-shadow:{sh}"
+    return base if front else f"font-size:{z}px;" + base
+def line(t, d):
+    if not d.get("th"): return f'<div class="ln" style="{css(t, d)}"><span>{E(t)}</span></div>'
+    return f'<div class="ln lyr" style="{css(t, d)}"><span>{E(t)}</span><i style="{css(t, d, True)}">{E(t)}</i></div>'
+ttl = "".join(line(t, d) for t, d in zip(lines, S[0]))
+L0 = S[1]
+lb = f'<div class="lb" style="background:{L0[0]};color:{L0[1]};font-family:\'{L0[2]}\';font-weight:{L0[3]};border-radius:{L0[4]};letter-spacing:{'-.06em' if L0[2]==GA else '0'}">{E(a.label)}</div>' if a.label else ""
 # 손그림 스티커(흰 선)
 flower = '<svg viewBox="0 0 100 100"><path d="M50 28c6-16 30-14 28 4 18-2 22 22 6 28 10 14-6 32-22 20-6 16-30 14-28-4-18 2-22-22-6-28-10-14 6-32 22-20z" fill="none" stroke="#fff" stroke-width="7" stroke-linejoin="round"/></svg>'
 spark = '<svg viewBox="0 0 100 100"><path d="M50 4C54 38 62 46 96 50 62 54 54 62 50 96 46 62 38 54 4 50 38 46 46 38 50 4z" fill="#fff"/></svg>'
@@ -56,6 +75,7 @@ cy = 960 if a.size == "reel" else 675
 doc = f"""<!DOCTYPE html><html><head><meta charset="utf-8">
 <link rel="stylesheet" href="{FONT}/jua/font.css"><link rel="stylesheet" href="{FONT}/do-hyeon/font.css">
 <link rel="stylesheet" href="{FONT}/single-day/font.css"><link rel="stylesheet" href="{FONT}/cute-font/font.css">
+<link rel="stylesheet" href="{FONT}/gaegu/font.css"><link rel="stylesheet" href="{FONT}/gothic-a1/font.css"><link rel="stylesheet" href="{FONT}/nanum-pen-script/font.css">
 <style>
 *{{margin:0;padding:0;box-sizing:border-box}}
 body{{width:{W}px;height:{H}px;overflow:hidden;position:relative;background:{'transparent' if a.overlay else '#000'}}}
@@ -64,8 +84,8 @@ body{{width:{W}px;height:{H}px;overflow:hidden;position:relative;background:{'tr
 .hd{{position:absolute;top:{170 if a.size=='reel' else 60}px;width:100%;text-align:center;font:400 40px 'Single Day';color:#fff;opacity:.92;text-shadow:0 2px 6px rgba(0,0,0,.35)}}
 .box{{position:absolute;left:0;right:0;top:{cy}px;transform:translateY(-50%);display:flex;flex-direction:column;align-items:center;gap:6px;padding:0 50px}}
 .emo{{font-size:96px;line-height:1;margin-bottom:14px;filter:drop-shadow(0 4px 6px rgba(0,0,0,.25))}}
-.lb{{font-size:56px;padding:10px 28px 6px;border-radius:18px;margin-bottom:18px;box-shadow:0 4px 12px rgba(0,0,0,.18)}}
-.ln{{font-family:'{S[0]}';line-height:1.08;text-align:center;paint-order:stroke fill;letter-spacing:-2px;white-space:nowrap}}
+.lb{{font-size:58px;-webkit-text-stroke:.035em currentColor;line-height:1.15;padding:8px 30px 6px;margin-bottom:22px;box-shadow:0 3px 10px rgba(0,0,0,.15)}}
+.ln{{line-height:1.12;text-align:center;paint-order:stroke fill;white-space:nowrap;position:relative}} .lyr i{{position:absolute;left:0;right:0;top:0;font-style:normal;paint-order:stroke fill}}
 .st{{position:absolute;filter:drop-shadow(0 2px 4px rgba(0,0,0,.25))}} .st svg{{width:100%;height:auto;display:block}}
 </style></head><body>{"" if a.overlay else '<div class="bg"></div>'}<div class="sh"></div>{stk}
 <div class="hd">{E(a.handle)}</div><div class="box">{emo}{lb}{ttl}</div></body></html>"""
@@ -77,6 +97,12 @@ with sync_playwright() as p:
     pg = b.new_page(viewport={"width": W, "height": H})
     pg.goto("file://" + hp); pg.wait_for_timeout(300); pg.evaluate("document.fonts.ready")
     pg.wait_for_timeout(500)
+    pg.evaluate("""()=>{const T=%d;const L=[...document.querySelectorAll('.ln')];L.forEach(l=>{const sp=l.querySelector('span');let f=parseFloat(l.style.fontSize),f0=f;
+      const w=()=>sp.getBoundingClientRect().width;
+      while(w()<T*0.86&&f<f0*1.45){f+=4;l.style.fontSize=f+'px'}
+      while(w()>T&&f>60){f-=4;l.style.fontSize=f+'px'}});
+      if(L.length>1){const m=parseFloat(L[0].style.fontSize)*1.0;L.slice(1).forEach(l=>{if(parseFloat(l.style.fontSize)>m)l.style.fontSize=m+'px'})}}""" % (W - 140))
+    pg.wait_for_timeout(200)
     if a.overlay or a.out.endswith(".png"): pg.screenshot(path=a.out, omit_background=True)
     else: pg.screenshot(path=a.out, type="jpeg", quality=92)
     b.close()
