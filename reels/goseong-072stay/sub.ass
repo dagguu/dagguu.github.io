@@ -1,0 +1,43 @@
+[Script Info]
+ScriptType: v4.00+
+WrapStyle: 2
+PlayResX: 1080
+PlayResY: 1920
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, OutlineColour, BackColour, Bold, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV
+Style: D,Jalnan,80,&H00FFFFFF,&H00000000,&H64000000,1,1,6,3,5,60,60,0
+Style: E,Noto Sans CJK KR,40,&H00FFFFFF,&H00000000,&H64000000,0,1,3,2,5,80,80,0
+Style: T,Jalnan,118,&H00FFFFFF,&H00000000,&H90000000,1,1,6,5,8,50,50,330
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 1,0:00:00.00,0:00:00.80,T,,0,0,0,,{\fad(0,120)}{\fs86}바닷바람{\fnNoto Sans CJK KR Black} {\fnJalnan}쐬고{\fnNoto Sans CJK KR Black} {\fnJalnan}들어가는\N{\c&H00FFFF&}고성{\fnNoto Sans CJK KR Black} {\fnJalnan}실내{\fnNoto Sans CJK KR Black} {\fnJalnan}온수풀
+Dialogue: 0,0:00:00.80,0:00:03.33,E,,0,0,0,,{\pos(540,910)}How about watching the New Year sunrise from a rooftop?
+Dialogue: 0,0:00:00.80,0:00:01.60,D,,0,0,0,,{\i1\pos(540,830)}새해{\fnNoto Sans CJK KR Black} {\fnJalnan}해돋이
+Dialogue: 0,0:00:01.60,0:00:02.54,D,,0,0,0,,{\i1\pos(540,830)}숙소{\fnNoto Sans CJK KR Black} {\fnJalnan}루프탑에서
+Dialogue: 0,0:00:02.54,0:00:03.33,D,,0,0,0,,{\i1\pos(540,830)}보면{\fnNoto Sans CJK KR Black} {\fnJalnan}어떨까요?
+Dialogue: 0,0:00:03.33,0:00:06.38,E,,0,0,0,,{\pos(540,910)}This new pool villa sits near Ayajin beach in Goseong,
+Dialogue: 0,0:00:03.38,0:00:04.12,D,,0,0,0,,{\i1\pos(540,830)}강원{\fnNoto Sans CJK KR Black} {\fnJalnan}고성
+Dialogue: 0,0:00:04.12,0:00:04.82,D,,0,0,0,,{\i1\pos(540,830)}아야진{\fnNoto Sans CJK KR Black} {\fnJalnan}바닷가
+Dialogue: 0,0:00:04.82,0:00:05.45,D,,0,0,0,,{\i1\pos(540,830)}가까이{\fnNoto Sans CJK KR Black} {\fnJalnan}새로
+Dialogue: 0,0:00:05.45,0:00:06.38,D,,0,0,0,,{\i1\pos(540,830)}지은{\fnNoto Sans CJK KR Black} {\fnJalnan}풀빌라인데요
+Dialogue: 0,0:00:06.38,0:00:08.88,E,,0,0,0,,{\pos(540,910)}Both buildings have a heated indoor pool all year.
+Dialogue: 0,0:00:06.43,0:00:06.98,D,,0,0,0,,{\i1\pos(540,830)}두{\fnNoto Sans CJK KR Black} {\fnJalnan}동{\fnNoto Sans CJK KR Black} {\fnJalnan}모두
+Dialogue: 0,0:00:06.98,0:00:07.72,D,,0,0,0,,{\i1\pos(540,830)}안에{\fnNoto Sans CJK KR Black} {\fnJalnan}사계절
+Dialogue: 0,0:00:07.72,0:00:08.50,D,,0,0,0,,{\i1\pos(540,830)}실내{\fnNoto Sans CJK KR Black} {\fnJalnan}온수풀이
+Dialogue: 0,0:00:08.50,0:00:08.88,D,,0,0,0,,{\i1\pos(540,830)}있어요
+Dialogue: 0,0:00:08.88,0:00:11.45,E,,0,0,0,,{\pos(540,910)}In the morning, watch the sunrise from the ocean-view rooftop,
+Dialogue: 0,0:00:08.93,0:00:09.91,D,,0,0,0,,{\i1\pos(540,830)}아침엔{\fnNoto Sans CJK KR Black} {\fnJalnan}오션뷰
+Dialogue: 0,0:00:09.91,0:00:10.77,D,,0,0,0,,{\i1\pos(540,830)}루프탑에서{\fnNoto Sans CJK KR Black} {\fnJalnan}해{\fnNoto Sans CJK KR Black} {\fnJalnan}뜨는
+Dialogue: 0,0:00:10.77,0:00:11.13,D,,0,0,0,,{\i1\pos(540,830)}걸{\fnNoto Sans CJK KR Black} {\fnJalnan}볼{\fnNoto Sans CJK KR Black} {\fnJalnan}수
+Dialogue: 0,0:00:11.13,0:00:11.45,D,,0,0,0,,{\i1\pos(540,830)}있고요
+Dialogue: 0,0:00:11.45,0:00:13.44,E,,0,0,0,,{\pos(540,910)}then have breakfast in the bright kitchen.
+Dialogue: 0,0:00:11.50,0:00:12.35,D,,0,0,0,,{\i1\pos(540,830)}밝은{\fnNoto Sans CJK KR Black} {\fnJalnan}주방에서
+Dialogue: 0,0:00:12.35,0:00:12.95,D,,0,0,0,,{\i1\pos(540,830)}아침도{\fnNoto Sans CJK KR Black} {\fnJalnan}먹을
+Dialogue: 0,0:00:12.95,0:00:13.44,D,,0,0,0,,{\i1\pos(540,830)}수{\fnNoto Sans CJK KR Black} {\fnJalnan}있어요
+Dialogue: 0,0:00:13.44,0:00:17.11,E,,0,0,0,,{\pos(540,910)}Feel the sea breeze, then warm up in the water.
+Dialogue: 0,0:00:13.49,0:00:14.40,D,,0,0,0,,{\i1\pos(540,830)}바닷바람{\fnNoto Sans CJK KR Black} {\fnJalnan}쐬고
+Dialogue: 0,0:00:14.40,0:00:15.12,D,,0,0,0,,{\i1\pos(540,830)}따뜻한{\fnNoto Sans CJK KR Black} {\fnJalnan}물에
+Dialogue: 0,0:00:15.12,0:00:15.82,D,,0,0,0,,{\i1\pos(540,830)}들어가기{\fnNoto Sans CJK KR Black} {\fnJalnan}좋은
+Dialogue: 0,0:00:15.82,0:00:17.11,D,,0,0,0,,{\i1\pos(540,830)}곳이에요

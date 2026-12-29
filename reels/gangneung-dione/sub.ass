@@ -1,0 +1,40 @@
+[Script Info]
+ScriptType: v4.00+
+WrapStyle: 2
+PlayResX: 1080
+PlayResY: 1920
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, OutlineColour, BackColour, Bold, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV
+Style: D,Jalnan,80,&H00FFFFFF,&H00000000,&H64000000,1,1,6,3,5,60,60,0
+Style: E,Noto Sans CJK KR,40,&H00FFFFFF,&H00000000,&H64000000,0,1,3,2,5,80,80,0
+Style: T,Jalnan,118,&H00FFFFFF,&H00000000,&H90000000,1,1,6,5,8,50,50,330
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 1,0:00:00.00,0:00:00.80,T,,0,0,0,,{\fad(0,120)}{\fs105}미끄럼틀{\fnNoto Sans CJK KR Black} {\fnJalnan}타고{\fnNoto Sans CJK KR Black} {\fnJalnan}풍덩\N{\c&H00FFFF&}하늘창{\fnNoto Sans CJK KR Black} {\fnJalnan}아래{\fnNoto Sans CJK KR Black} {\fnJalnan}수영장
+Dialogue: 0,0:00:00.80,0:00:02.55,E,,0,0,0,,{\pos(540,910)}For families looking for a place to swim with kids!
+Dialogue: 0,0:00:00.80,0:00:01.60,D,,0,0,0,,{\i1\pos(540,830)}아이랑{\fnNoto Sans CJK KR Black} {\fnJalnan}물놀이할
+Dialogue: 0,0:00:01.60,0:00:02.23,D,,0,0,0,,{\i1\pos(540,830)}숙소{\fnNoto Sans CJK KR Black} {\fnJalnan}찾는
+Dialogue: 0,0:00:02.23,0:00:02.55,D,,0,0,0,,{\i1\pos(540,830)}분들!
+Dialogue: 0,0:00:02.55,0:00:05.07,E,,0,0,0,,{\pos(540,910)}This spa pension sits near Sungeut Beach in Gangneung,
+Dialogue: 0,0:00:02.60,0:00:03.36,D,,0,0,0,,{\i1\pos(540,830)}강릉{\fnNoto Sans CJK KR Black} {\fnJalnan}사천
+Dialogue: 0,0:00:03.36,0:00:04.26,D,,0,0,0,,{\i1\pos(540,830)}순긋해변{\fnNoto Sans CJK KR Black} {\fnJalnan}가까운
+Dialogue: 0,0:00:04.26,0:00:05.07,D,,0,0,0,,{\i1\pos(540,830)}스파{\fnNoto Sans CJK KR Black} {\fnJalnan}펜션인데요
+Dialogue: 0,0:00:05.07,0:00:07.70,E,,0,0,0,,{\pos(540,910)}Pool villa rooms have private pools with water slides,
+Dialogue: 0,0:00:05.12,0:00:05.95,D,,0,0,0,,{\i1\pos(540,830)}풀빌라{\fnNoto Sans CJK KR Black} {\fnJalnan}객실엔
+Dialogue: 0,0:00:05.95,0:00:06.73,D,,0,0,0,,{\i1\pos(540,830)}미끄럼틀{\fnNoto Sans CJK KR Black} {\fnJalnan}달린
+Dialogue: 0,0:00:06.73,0:00:07.40,D,,0,0,0,,{\i1\pos(540,830)}개별{\fnNoto Sans CJK KR Black} {\fnJalnan}수영장이
+Dialogue: 0,0:00:07.40,0:00:07.70,D,,0,0,0,,{\i1\pos(540,830)}있고요
+Dialogue: 0,0:00:07.70,0:00:08.99,E,,0,0,0,,{\pos(540,910)}with skylights letting in the light.
+Dialogue: 0,0:00:07.75,0:00:08.54,D,,0,0,0,,{\i1\pos(540,830)}하늘창으로{\fnNoto Sans CJK KR Black} {\fnJalnan}빛이
+Dialogue: 0,0:00:08.54,0:00:08.99,D,,0,0,0,,{\i1\pos(540,830)}들어와요
+Dialogue: 0,0:00:08.99,0:00:10.96,E,,0,0,0,,{\pos(540,910)}Pension rooms are lofts with spas.
+Dialogue: 0,0:00:09.04,0:00:09.82,D,,0,0,0,,{\i1\pos(540,830)}펜션{\fnNoto Sans CJK KR Black} {\fnJalnan}객실은
+Dialogue: 0,0:00:09.82,0:00:10.59,D,,0,0,0,,{\i1\pos(540,830)}복층에{\fnNoto Sans CJK KR Black} {\fnJalnan}스파가
+Dialogue: 0,0:00:10.59,0:00:10.96,D,,0,0,0,,{\i1\pos(540,830)}있어요
+Dialogue: 0,0:00:10.96,0:00:13.79,E,,0,0,0,,{\pos(540,910)}A cozy place to rest after a seaside trip.
+Dialogue: 0,0:00:11.01,0:00:11.57,D,,0,0,0,,{\i1\pos(540,830)}바다{\fnNoto Sans CJK KR Black} {\fnJalnan}여행
+Dialogue: 0,0:00:11.57,0:00:12.20,D,,0,0,0,,{\i1\pos(540,830)}뒤{\fnNoto Sans CJK KR Black} {\fnJalnan}따뜻하게
+Dialogue: 0,0:00:12.20,0:00:12.68,D,,0,0,0,,{\i1\pos(540,830)}쉬기{\fnNoto Sans CJK KR Black} {\fnJalnan}좋은
+Dialogue: 0,0:00:12.68,0:00:13.79,D,,0,0,0,,{\i1\pos(540,830)}곳이에요

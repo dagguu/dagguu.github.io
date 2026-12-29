@@ -1,0 +1,41 @@
+[Script Info]
+ScriptType: v4.00+
+WrapStyle: 2
+PlayResX: 1080
+PlayResY: 1920
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, OutlineColour, BackColour, Bold, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV
+Style: D,Jalnan,80,&H00FFFFFF,&H00000000,&H64000000,1,1,6,3,5,60,60,0
+Style: E,Noto Sans CJK KR,40,&H00FFFFFF,&H00000000,&H64000000,0,1,3,2,5,80,80,0
+Style: T,Jalnan,118,&H00FFFFFF,&H00000000,&H90000000,1,1,6,5,8,50,50,330
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 1,0:00:00.00,0:00:00.80,T,,0,0,0,,{\fad(0,120)}{\fs91}지리산{\fnNoto Sans CJK KR Black} {\fnJalnan}자락{\fnNoto Sans CJK KR Black} {\fnJalnan}한옥{\fnNoto Sans CJK KR Black} {\fnJalnan}앞\N{\c&H00FFFF&}나만{\fnNoto Sans CJK KR Black} {\fnJalnan}쓰는{\fnNoto Sans CJK KR Black} {\fnJalnan}야외{\fnNoto Sans CJK KR Black} {\fnJalnan}자쿠지
+Dialogue: 0,0:00:00.80,0:00:03.48,E,,0,0,0,,{\pos(540,910)}For those who want a jacuzzi all to themselves!
+Dialogue: 0,0:00:00.80,0:00:01.47,D,,0,0,0,,{\i1\pos(540,830)}다른{\fnNoto Sans CJK KR Black} {\fnJalnan}손님
+Dialogue: 0,0:00:01.47,0:00:02.21,D,,0,0,0,,{\i1\pos(540,830)}신경{\fnNoto Sans CJK KR Black} {\fnJalnan}안{\fnNoto Sans CJK KR Black} {\fnJalnan}쓰고
+Dialogue: 0,0:00:02.21,0:00:02.92,D,,0,0,0,,{\i1\pos(540,830)}자쿠지{\fnNoto Sans CJK KR Black} {\fnJalnan}즐기고
+Dialogue: 0,0:00:02.92,0:00:03.48,D,,0,0,0,,{\i1\pos(540,830)}싶은{\fnNoto Sans CJK KR Black} {\fnJalnan}분들!
+Dialogue: 0,0:00:03.48,0:00:06.36,E,,0,0,0,,{\pos(540,910)}Hanok rooms and glamping sit together below Jirisan,
+Dialogue: 0,0:00:03.53,0:00:04.21,D,,0,0,0,,{\i1\pos(540,830)}지리산{\fnNoto Sans CJK KR Black} {\fnJalnan}자락
+Dialogue: 0,0:00:04.21,0:00:04.96,D,,0,0,0,,{\i1\pos(540,830)}한옥{\fnNoto Sans CJK KR Black} {\fnJalnan}펜션과
+Dialogue: 0,0:00:04.96,0:00:05.71,D,,0,0,0,,{\i1\pos(540,830)}글램핑이{\fnNoto Sans CJK KR Black} {\fnJalnan}함께
+Dialogue: 0,0:00:05.71,0:00:06.36,D,,0,0,0,,{\i1\pos(540,830)}있는{\fnNoto Sans CJK KR Black} {\fnJalnan}곳인데요
+Dialogue: 0,0:00:06.36,0:00:08.68,E,,0,0,0,,{\pos(540,910)}and every room has its own outdoor jacuzzi.
+Dialogue: 0,0:00:06.41,0:00:07.30,D,,0,0,0,,{\i1\pos(540,830)}객실마다{\fnNoto Sans CJK KR Black} {\fnJalnan}개인
+Dialogue: 0,0:00:07.30,0:00:08.03,D,,0,0,0,,{\i1\pos(540,830)}야외{\fnNoto Sans CJK KR Black} {\fnJalnan}자쿠지가
+Dialogue: 0,0:00:08.03,0:00:08.68,D,,0,0,0,,{\i1\pos(540,830)}딸려{\fnNoto Sans CJK KR Black} {\fnJalnan}있어요
+Dialogue: 0,0:00:08.68,0:00:10.52,E,,0,0,0,,{\pos(540,910)}There are glamping tents with jacuzzis too,
+Dialogue: 0,0:00:08.73,0:00:09.49,D,,0,0,0,,{\i1\pos(540,830)}자쿠지가{\fnNoto Sans CJK KR Black} {\fnJalnan}딸린
+Dialogue: 0,0:00:09.49,0:00:10.19,D,,0,0,0,,{\i1\pos(540,830)}글램핑{\fnNoto Sans CJK KR Black} {\fnJalnan}텐트도
+Dialogue: 0,0:00:10.19,0:00:10.52,D,,0,0,0,,{\i1\pos(540,830)}있고요
+Dialogue: 0,0:00:10.52,0:00:12.43,E,,0,0,0,,{\pos(540,910)}and you end the day by the fire.
+Dialogue: 0,0:00:10.57,0:00:11.11,D,,0,0,0,,{\i1\pos(540,830)}해가{\fnNoto Sans CJK KR Black} {\fnJalnan}지면
+Dialogue: 0,0:00:11.11,0:00:11.87,D,,0,0,0,,{\i1\pos(540,830)}불멍으로{\fnNoto Sans CJK KR Black} {\fnJalnan}하루를
+Dialogue: 0,0:00:11.87,0:00:12.43,D,,0,0,0,,{\i1\pos(540,830)}마무리해요
+Dialogue: 0,0:00:12.43,0:00:15.56,E,,0,0,0,,{\pos(540,910)}Five minutes to the valley, a great Jirisan getaway.
+Dialogue: 0,0:00:12.48,0:00:13.34,D,,0,0,0,,{\i1\pos(540,830)}계곡까지{\fnNoto Sans CJK KR Black} {\fnJalnan}5분
+Dialogue: 0,0:00:13.34,0:00:14.11,D,,0,0,0,,{\i1\pos(540,830)}지리산에서{\fnNoto Sans CJK KR Black} {\fnJalnan}쉬기
+Dialogue: 0,0:00:14.11,0:00:15.56,D,,0,0,0,,{\i1\pos(540,830)}좋은{\fnNoto Sans CJK KR Black} {\fnJalnan}곳이에요

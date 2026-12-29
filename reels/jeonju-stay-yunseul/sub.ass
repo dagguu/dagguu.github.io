@@ -1,0 +1,39 @@
+[Script Info]
+ScriptType: v4.00+
+WrapStyle: 2
+PlayResX: 1080
+PlayResY: 1920
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, OutlineColour, BackColour, Bold, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV
+Style: D,Jalnan,80,&H00FFFFFF,&H00000000,&H64000000,1,1,6,3,5,60,60,0
+Style: E,Noto Sans CJK KR,40,&H00FFFFFF,&H00000000,&H64000000,0,1,3,2,5,80,80,0
+Style: T,Jalnan,118,&H00FFFFFF,&H00000000,&H90000000,1,1,6,5,8,50,50,330
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 1,0:00:00.00,0:00:00.80,T,,0,0,0,,{\fad(0,120)}{\fs83}한옥마을{\fnNoto Sans CJK KR Black} {\fnJalnan}한가운데서\N{\c&H00FFFF&}자쿠지{\fnNoto Sans CJK KR Black} {\fnJalnan}반신욕{\fnNoto Sans CJK KR Black} {\fnJalnan}하는{\fnNoto Sans CJK KR Black} {\fnJalnan}독채
+Dialogue: 0,0:00:00.80,0:00:02.88,E,,0,0,0,,{\pos(540,910)}Want an open-air bath feeling in a hanok?
+Dialogue: 0,0:00:00.80,0:00:01.77,D,,0,0,0,,{\i1\pos(540,830)}한옥에서{\fnNoto Sans CJK KR Black} {\fnJalnan}노천탕
+Dialogue: 0,0:00:01.77,0:00:02.33,D,,0,0,0,,{\i1\pos(540,830)}기분{\fnNoto Sans CJK KR Black} {\fnJalnan}내보고
+Dialogue: 0,0:00:02.33,0:00:02.88,D,,0,0,0,,{\i1\pos(540,830)}싶으셨나요?
+Dialogue: 0,0:00:02.88,0:00:05.75,E,,0,0,0,,{\pos(540,910)}This white hanok sits in an alley of Jeonju Hanok Village,
+Dialogue: 0,0:00:02.93,0:00:04.08,D,,0,0,0,,{\i1\pos(540,830)}전주한옥마을{\fnNoto Sans CJK KR Black} {\fnJalnan}안쪽
+Dialogue: 0,0:00:04.08,0:00:04.82,D,,0,0,0,,{\i1\pos(540,830)}골목의{\fnNoto Sans CJK KR Black} {\fnJalnan}하얀
+Dialogue: 0,0:00:04.82,0:00:05.75,D,,0,0,0,,{\i1\pos(540,830)}한옥{\fnNoto Sans CJK KR Black} {\fnJalnan}독채인데요
+Dialogue: 0,0:00:05.75,0:00:08.27,E,,0,0,0,,{\pos(540,910)}A jacuzzi sits in the big room under wooden rafters.
+Dialogue: 0,0:00:05.80,0:00:06.42,D,,0,0,0,,{\i1\pos(540,830)}서까래{\fnNoto Sans CJK KR Black} {\fnJalnan}아래
+Dialogue: 0,0:00:06.42,0:00:07.44,D,,0,0,0,,{\i1\pos(540,830)}넓은{\fnNoto Sans CJK KR Black} {\fnJalnan}방{\fnNoto Sans CJK KR Black} {\fnJalnan}한쪽에
+Dialogue: 0,0:00:07.44,0:00:08.27,D,,0,0,0,,{\i1\pos(540,830)}자쿠지가{\fnNoto Sans CJK KR Black} {\fnJalnan}있어요
+Dialogue: 0,0:00:08.27,0:00:10.79,E,,0,0,0,,{\pos(540,910)}Open the doors and soak while looking at the courtyard,
+Dialogue: 0,0:00:08.32,0:00:09.06,D,,0,0,0,,{\i1\pos(540,830)}문을{\fnNoto Sans CJK KR Black} {\fnJalnan}열면
+Dialogue: 0,0:00:09.06,0:00:09.78,D,,0,0,0,,{\i1\pos(540,830)}안뜰을{\fnNoto Sans CJK KR Black} {\fnJalnan}보며
+Dialogue: 0,0:00:09.78,0:00:10.32,D,,0,0,0,,{\i1\pos(540,830)}몸을{\fnNoto Sans CJK KR Black} {\fnJalnan}담글
+Dialogue: 0,0:00:10.32,0:00:10.79,D,,0,0,0,,{\i1\pos(540,830)}수{\fnNoto Sans CJK KR Black} {\fnJalnan}있고요
+Dialogue: 0,0:00:10.79,0:00:12.06,E,,0,0,0,,{\pos(540,910)}and there's a dry sauna too.
+Dialogue: 0,0:00:10.84,0:00:11.62,D,,0,0,0,,{\i1\pos(540,830)}건식{\fnNoto Sans CJK KR Black} {\fnJalnan}사우나도
+Dialogue: 0,0:00:11.62,0:00:12.06,D,,0,0,0,,{\i1\pos(540,830)}있어요
+Dialogue: 0,0:00:12.06,0:00:15.59,E,,0,0,0,,{\pos(540,910)}A cozy hanok to warm up on cold days.
+Dialogue: 0,0:00:12.11,0:00:13.21,D,,0,0,0,,{\i1\pos(540,830)}추운{\fnNoto Sans CJK KR Black} {\fnJalnan}날{\fnNoto Sans CJK KR Black} {\fnJalnan}한옥에서
+Dialogue: 0,0:00:13.21,0:00:14.07,D,,0,0,0,,{\i1\pos(540,830)}따뜻하게{\fnNoto Sans CJK KR Black} {\fnJalnan}쉬기
+Dialogue: 0,0:00:14.07,0:00:15.59,D,,0,0,0,,{\i1\pos(540,830)}좋은{\fnNoto Sans CJK KR Black} {\fnJalnan}곳이에요

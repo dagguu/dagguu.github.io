@@ -1,0 +1,36 @@
+[Script Info]
+ScriptType: v4.00+
+WrapStyle: 2
+PlayResX: 1080
+PlayResY: 1920
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, OutlineColour, BackColour, Bold, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV
+Style: D,Jalnan,80,&H00FFFFFF,&H00000000,&H64000000,1,1,6,3,5,60,60,0
+Style: E,Noto Sans CJK KR,40,&H00FFFFFF,&H00000000,&H64000000,0,1,3,2,5,80,80,0
+Style: T,Jalnan,118,&H00FFFFFF,&H00000000,&H90000000,1,1,6,5,8,50,50,330
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 1,0:00:00.00,0:00:00.80,T,,0,0,0,,{\fad(0,120)}{\fs91}통창{\fnNoto Sans CJK KR Black} {\fnJalnan}너머{\fnNoto Sans CJK KR Black} {\fnJalnan}바다를{\fnNoto Sans CJK KR Black} {\fnJalnan}보며\N{\c&H00FFFF&}보령{\fnNoto Sans CJK KR Black} {\fnJalnan}바닷가{\fnNoto Sans CJK KR Black} {\fnJalnan}앞{\fnNoto Sans CJK KR Black} {\fnJalnan}풀빌라
+Dialogue: 0,0:00:00.80,0:00:03.17,E,,0,0,0,,{\pos(540,910)}Want to swim with a sea view, even in winter?
+Dialogue: 0,0:00:00.80,0:00:01.72,D,,0,0,0,,{\i1\pos(540,830)}겨울에도{\fnNoto Sans CJK KR Black} {\fnJalnan}바다
+Dialogue: 0,0:00:01.72,0:00:02.60,D,,0,0,0,,{\i1\pos(540,830)}보며{\fnNoto Sans CJK KR Black} {\fnJalnan}물놀이하고
+Dialogue: 0,0:00:02.60,0:00:03.17,D,,0,0,0,,{\i1\pos(540,830)}싶으셨나요?
+Dialogue: 0,0:00:03.17,0:00:05.63,E,,0,0,0,,{\pos(540,910)}This pool villa sits right by Muchangpo Beach in Boryeong,
+Dialogue: 0,0:00:03.22,0:00:04.47,D,,0,0,0,,{\i1\pos(540,830)}보령{\fnNoto Sans CJK KR Black} {\fnJalnan}무창포해수욕장
+Dialogue: 0,0:00:04.47,0:00:05.63,D,,0,0,0,,{\i1\pos(540,830)}바로{\fnNoto Sans CJK KR Black} {\fnJalnan}앞{\fnNoto Sans CJK KR Black} {\fnJalnan}풀빌라인데요
+Dialogue: 0,0:00:05.63,0:00:08.05,E,,0,0,0,,{\pos(540,910)}It has private indoor pools surrounded by glass.
+Dialogue: 0,0:00:05.68,0:00:06.64,D,,0,0,0,,{\i1\pos(540,830)}통창으로{\fnNoto Sans CJK KR Black} {\fnJalnan}둘러싼
+Dialogue: 0,0:00:06.64,0:00:07.27,D,,0,0,0,,{\i1\pos(540,830)}실내{\fnNoto Sans CJK KR Black} {\fnJalnan}개별
+Dialogue: 0,0:00:07.27,0:00:08.05,D,,0,0,0,,{\i1\pos(540,830)}수영장이{\fnNoto Sans CJK KR Black} {\fnJalnan}있어요
+Dialogue: 0,0:00:08.05,0:00:09.82,E,,0,0,0,,{\pos(540,910)}Some rooms have a window-side spa,
+Dialogue: 0,0:00:08.11,0:00:08.79,D,,0,0,0,,{\i1\pos(540,830)}일부{\fnNoto Sans CJK KR Black} {\fnJalnan}객실엔
+Dialogue: 0,0:00:08.79,0:00:09.45,D,,0,0,0,,{\i1\pos(540,830)}창가{\fnNoto Sans CJK KR Black} {\fnJalnan}스파도
+Dialogue: 0,0:00:09.45,0:00:09.82,D,,0,0,0,,{\i1\pos(540,830)}있고요
+Dialogue: 0,0:00:09.82,0:00:11.65,E,,0,0,0,,{\pos(540,910)}and you can see the beach from the bedroom.
+Dialogue: 0,0:00:09.87,0:00:10.90,D,,0,0,0,,{\i1\pos(540,830)}침실{\fnNoto Sans CJK KR Black} {\fnJalnan}통창으로도
+Dialogue: 0,0:00:10.90,0:00:11.65,D,,0,0,0,,{\i1\pos(540,830)}해변이{\fnNoto Sans CJK KR Black} {\fnJalnan}보여요
+Dialogue: 0,0:00:11.65,0:00:14.20,E,,0,0,0,,{\pos(540,910)}The beach is a 2-minute walk away.
+Dialogue: 0,0:00:11.70,0:00:12.67,D,,0,0,0,,{\i1\pos(540,830)}해변까지{\fnNoto Sans CJK KR Black} {\fnJalnan}걸어서
+Dialogue: 0,0:00:12.67,0:00:14.20,D,,0,0,0,,{\i1\pos(540,830)}2분인{\fnNoto Sans CJK KR Black} {\fnJalnan}곳이에요
