@@ -47,6 +47,10 @@ S = [
      ("#fff6a8", "#333", GA, 700, "4px")),
 ][st]
 lines = [x for x in (a.l1, a.l2, a.l3) if x]
+# 2026-12-29 시온님 글꼴 결정: 소제목(꼬리표) 교보손글씨2019 · 제목1(첫 줄) 카페24 써라운드 · 제목2(둘째 줄) 코트라 볼드체 (셋째 줄은 제목1과 같게). 색·테두리는 스타일대로.
+for i, d in enumerate(S[0]):
+    d["f"] = "Kotra Bold" if i == 1 else "Ssurround"; d["w"] = 400; d["th"] = min(d.get("th", 0), 1.5)
+S = (S[0], (S[1][0], S[1][1], "Kyobo Hand", 400, S[1][4]))
 FMAP = {"교보손글씨": "Kyobo Hand", "꼬꼬마": "Kkokkoma", "몽글몽글": "Monggeul", "코트라": "Kotra Bold", "단정해": "Danjunghae", "경기천년": "Gyeonggi Title", "써라운드": "Ssurround", "개구": GA, "도현": "Do Hyeon", "주아": "Jua"}
 if a.font:
     ff = next((v for k, v in FMAP.items() if k in a.font), a.font)
@@ -60,7 +64,7 @@ def css(t, d, front=False):
     sw = (d["sw"] / 150 + th) * 2  # 뒤 층: 바깥 테두리 + 굵게 (em, 글씨 크기 따라감)
     if front: sw = th * 2           # 앞 층: 채움색으로 굵게
     sh = f"0 0 .08em {d['g']},0 0 .16em {d['g']}" if (d["g"] and not front) else "none"
-    ls = "-.045em" if d["f"] == GA else "-.02em" if d["f"] == PEN else "-.008em"
+    ls = "-.045em" if d["f"] == GA else "-.02em" if d["f"] == PEN else "-.02em"
     base = f"letter-spacing:{ls};font-family:'{d['f']}';font-weight:{d['w']};color:{d['c']};-webkit-text-stroke:{sw:.4f}em {d['c'] if front else d['o']};text-shadow:{sh}"
     return base if front else f"font-size:{z}px;" + base
 def line(t, d):
@@ -68,7 +72,7 @@ def line(t, d):
     return f'<div class="ln lyr" style="{css(t, d)}"><span>{E(t)}</span><i style="{css(t, d, True)}">{E(t)}</i></div>'
 ttl = "".join(line(t, d) for t, d in zip(lines, S[0]))
 L0 = S[1]
-lb = f'<div class="lb" style="background:{L0[0]};color:{L0[1]};font-family:\'{L0[2]}\';font-weight:{L0[3]};border-radius:{L0[4]};letter-spacing:{'-.06em' if L0[2]==GA else '0'}">{E(a.label)}</div>' if a.label else ""
+lb = f'<div class="lb" style="background:{L0[0]};color:{L0[1]};font-family:\'{L0[2]}\';font-weight:{L0[3]};border-radius:{L0[4]};letter-spacing:{'-.06em' if L0[2]==GA else '-.02em'}">{E(a.label)}</div>' if a.label else ""
 # 손그림 스티커(흰 선)
 flower = '<svg viewBox="0 0 100 100"><path d="M50 28c6-16 30-14 28 4 18-2 22 22 6 28 10 14-6 32-22 20-6 16-30 14-28-4-18 2-22-22-6-28-10-14 6-32 22-20z" fill="none" stroke="#fff" stroke-width="7" stroke-linejoin="round"/></svg>'
 spark = '<svg viewBox="0 0 100 100"><path d="M50 4C54 38 62 46 96 50 62 54 54 62 50 96 46 62 38 54 4 50 38 46 46 38 50 4z" fill="#fff"/></svg>'
