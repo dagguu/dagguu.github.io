@@ -1,6 +1,6 @@
 {
- "at": "2026-12-29T08:59:48.148006",
- "name": "seoul-gangnam-gudo",
+ "at": "2026-12-29T11:34:33.031715",
+ "name": "goseong-stage-poolvilla",
  "font": "Jalnan",
  "fontInfo": {
   "error": [],
@@ -10,109 +10,73 @@
   "family": "Jalnan",
   "src": "https://cdn.jsdelivr.net/gh/projectnoonnu/noonfonts_four@1.2/JalnanOTF00.woff"
  },
- "gapCut": 3.51,
- "dur": 23.33,
- "cuts": 13,
+ "gapCut": 2.4,
+ "dur": 18.28,
+ "cuts": 9,
  "plan": [
   {
    "video": true,
    "tr": false,
-   "t": "친구 여섯 명, 객실 두 개 잡기 아까우신가요?",
-   "img": "ai:1",
-   "start": 0.0,
-   "end": 3.41,
-   "cuts": 1
-  },
-  {
-   "video": true,
-   "tr": false,
-   "t": "강남역 근처 호텔인데요,",
+   "t": "새해 첫 해, 어디서 볼지 정하셨나요?",
    "img": "ai:2",
-   "start": 3.41,
-   "end": 4.77,
+   "start": 0.0,
+   "end": 2.98,
+   "cuts": 1
+  },
+  {
+   "video": false,
+   "tr": false,
+   "t": "고성 바다 바로 앞, 숙소에서 이렇게 동해 일출이 보여요.",
+   "img": "p:7",
+   "start": 2.98,
+   "end": 6.05,
+   "cuts": 3
+  },
+  {
+   "video": true,
+   "tr": false,
+   "t": "창가 스파에 몸 담그면, 바다가 창밖으로 펼쳐지고요.",
+   "img": "ai:1",
+   "start": 6.05,
+   "end": 8.88,
    "cuts": 1
   },
   {
    "video": true,
    "tr": false,
-   "t": "여섯 명이 객실 하나에 묵을 수 있어요.",
-   "img": "ai:4",
-   "start": 4.77,
-   "end": 6.63,
-   "cuts": 1
-  },
-  {
-   "video": true,
-   "tr": false,
-   "t": "계단 달린 2층 침대도 있고요.",
-   "img": "ai:5",
-   "start": 6.63,
-   "end": 8.46,
-   "cuts": 1
-  },
-  {
-   "video": true,
-   "tr": false,
-   "t": "큰 객실은 여덟 명까지 되고,",
+   "t": "조명 켜진 실내 수영장이 있는 객실도 있어요.",
    "img": "ai:6",
-   "start": 8.46,
-   "end": 9.99,
+   "start": 8.88,
+   "end": 11.39,
    "cuts": 1
   },
   {
    "video": true,
    "tr": false,
-   "t": "창가 욕조가 있는 객실도 있어요.",
-   "img": "ai:8",
-   "start": 9.99,
-   "end": 11.93,
+   "t": "거실에도 큰 통창이 있어서,",
+   "img": "ai:4",
+   "start": 11.39,
+   "end": 12.82,
    "cuts": 1
   },
   {
    "video": true,
    "tr": false,
-   "t": "나무 사우나가 있는 객실도 있고요.",
-   "img": "ai:10",
-   "start": 11.93,
-   "end": 13.67,
+   "t": "방 안에서도 동해가 보여요.",
+   "img": "ai:5",
+   "start": 12.82,
+   "end": 14.27,
    "cuts": 1
   },
   {
    "video": true,
    "tr": false,
-   "t": "추운 날, 따뜻한 물에 몸 녹이기 좋겠죠?",
-   "img": "ai:9",
-   "start": 13.67,
-   "end": 15.76,
-   "cuts": 1
-  },
-  {
-   "video": false,
-   "tr": false,
-   "t": "공용 주방이랑 피트니스도, 추가 요금 없이 써요.",
-   "img": "ai:11",
-   "start": 15.76,
-   "end": 18.23,
-   "cuts": 2
-  },
-  {
-   "video": false,
-   "tr": false,
-   "t": "밤엔 바에서 한잔해도 좋아요.",
-   "img": "ai:3",
-   "start": 18.23,
-   "end": 19.98,
-   "cuts": 2
-  },
-  {
-   "video": true,
-   "tr": false,
-   "t": "멀리 안 가도 강남에서 다 같이 쉬기 좋은 곳이에요.",
-   "img": "ai:7",
-   "start": 19.98,
-   "end": 23.33,
+   "t": "해변까지 걸어서 5분, 해 뜨는 바다 보러 가기 딱 좋은 곳이에요.",
+   "img": "ai:2",
+   "start": 14.27,
+   "end": 18.28,
    "cuts": 1
   }
  ],
- "file": "reels/seoul-gangnam-gudo/reel.mp4"
+ "file": "reels/goseong-stage-poolvilla/reel.mp4"
 }
