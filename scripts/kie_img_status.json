@@ -1,32 +1,48 @@
 {
- "at": "2026-12-29 17:33",
+ "at": "2026-12-29 19:51",
  "model": "google/nano-banana-edit",
  "res": "2K",
  "images": [
   {
+   "n": 1,
+   "taskId": "b4c4b0cd13b9998414b2f8a24d47e7a9",
+   "state": "success",
+   "credits": 4.0,
+   "src_url_is_input": false,
+   "file": "img/2026-12-29/gapyeong-goldmoon-poolvilla/1_edit.jpg"
+  },
+  {
+   "n": 2,
+   "taskId": "4e3f0c95afbbc7262a5bbfabb90603d0",
+   "state": "success",
+   "credits": 4.0,
+   "src_url_is_input": false,
+   "file": "img/2026-12-29/gapyeong-goldmoon-poolvilla/2_edit.jpg"
+  },
+  {
    "n": 3,
-   "taskId": "e509113f98c5c413c4b3d79e1b430317",
+   "taskId": "67320c9804c55b1f0d94d323d7e7b92c",
    "state": "success",
    "credits": 4.0,
    "src_url_is_input": false,
-   "file": "img/2026-12-29/seoul-gangnam-gudo/3_edit.jpg"
+   "file": "img/2026-12-29/gapyeong-goldmoon-poolvilla/3_edit.jpg"
   },
   {
-   "n": 10,
-   "taskId": "6316b6e8f414aa75b56e7898a64ddc33",
+   "n": 4,
+   "taskId": "eee74b08ea37674a5039fbc2fe2ddf5e",
    "state": "success",
    "credits": 4.0,
    "src_url_is_input": false,
-   "file": "img/2026-12-29/seoul-gangnam-gudo/10_edit.jpg"
+   "file": "img/2026-12-29/gapyeong-goldmoon-poolvilla/4_edit.jpg"
   },
   {
-   "n": 12,
-   "taskId": "494d20714570fcceb470178351f584d5",
+   "n": 5,
+   "taskId": "71ae62ab4d3e6490c6454394de3c6488",
    "state": "success",
    "credits": 4.0,
    "src_url_is_input": false,
-   "file": "img/2026-12-29/seoul-gangnam-gudo/12_edit.jpg"
+   "file": "img/2026-12-29/gapyeong-goldmoon-poolvilla/5_edit.jpg"
   }
  ],
- "slug": "seoul-gangnam-gudo"
+ "slug": "gapyeong-goldmoon-poolvilla"
 }
