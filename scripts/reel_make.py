@@ -26,8 +26,21 @@ def thumb():
     TT = J.get("title") or []
     if not TT: return
     th = J.get("thumb") or {}; ti = th.get("img") or next((x["img"] for x in SC if x["img"].startswith("p:")), SC[0]["img"])
+    sec = th.get("sec", 1.5)
+    # 2026-12-29 시온님 "앞으로는 숙소 릴스 커버사진을 드론샷처럼 하늘에서 찍은 사진으로": 1번 장면(드론 전경, move reveal)의
+    # 끝쪽 프레임(가장 높이 올라간 순간)을 표지로. 1번 장면이 드론샷이 아니면(드론 사진 없음) thumb.img 그대로. "thumb":{"aerial":false} 면 예전처럼.
+    if th.get("aerial", True):
+        try:
+            kf = next((f for f in (f"scripts/kie_prompts/{a.name}.json", f"scripts/kie_prompts/{J.get('stay')}.json") if os.path.exists(f)), None)
+            kp = json.load(open(kf, encoding="utf-8")) if kf else []
+            k1 = next((x for x in kp if int(x.get("n", 0)) == 1), {})
+        except Exception: k1 = {}
+        a1 = next((x["img"] for x in SC if x["img"] in ("ai:1", "p:1")), None)
+        if a1 and (k1.get("move") == "reveal" or k1.get("aerial")):
+            c1 = clip(a1)
+            if c1: ti, sec = a1, max(0.5, vlen(c1) - 0.6)
     tsrc = clip(ti) or src(ti)
-    subprocess.run([sys.executable, "scripts/reel_thumb.py", tsrc, OUT + "/thumb.jpg", TT[0], TT[1] if len(TT) > 1 else "", str(th.get("sec", 1.5))], check=False)
+    subprocess.run([sys.executable, "scripts/reel_thumb.py", tsrc, OUT + "/thumb.jpg", TT[0], TT[1] if len(TT) > 1 else "", str(sec)], check=False)
 TEXT = " ".join(s["t"] for s in SC)
 if a.thumb_only: R = {"audio": "", "words": [{"start": 0, "end": 1, "text": ""}]}
 else: r = requests.post("https://api.typecast.ai/v1/text-to-speech/with-timestamps", headers={"X-API-KEY": KEY, "Content-Type": "application/json"},
