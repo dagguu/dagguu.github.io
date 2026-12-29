@@ -517,9 +517,27 @@ function gongguBanner(place){
   h+='<a class="gglink ggok" '+ext(ou)+ga("oikos")+'><span class="ggstk">'+imgs.slice(0,3).map(function(x){return '<img src="'+esc(x)+'" alt="오이코스 공구 상품" onerror="this.remove()">';}).join("")+'</span><span class="ggt"><small>'+esc(o.d||"인테리어 감성템")+'</small><b>'+esc(o.t||"오이코스 공구중")+'</b></span><span class="gga">보러가기 ›</span></a>';
   return h;
 }
+/* 쿠팡 기획전 슬라이드(2026-12-29 시온님 "매일 쿠팡 메인 슬라이딩 배너로 내 수익링크"): data.json cpSlides — 쿠팡 배너 그림·로고는 쓰지 않고
+   기획전 이름 + 그 기획전 상품 사진(공식 상품 이미지)만, 링크는 coupang.yml 공식 deeplink(u). 매일 예약 작업이 scripts/cp_main_slides.js 로 갱신 */
+var CPS_BG=["linear-gradient(120deg,#3a1670,#8a3fd0 60%,#d46fd8)","linear-gradient(120deg,#0b3b7a,#1f6fe0 60%,#5fb0ff)","linear-gradient(120deg,#7a1f3d,#e0567f 60%,#ff9db8)","linear-gradient(120deg,#0f5132,#1f9d66 60%,#7fd9a8)","linear-gradient(120deg,#6b3b0e,#d9822b 60%,#ffc46b)"];
+function cpSlidesHtml(){
+  var L=(Array.isArray(seed.cpSlides)?seed.cpSlides:[]).filter(function(x){ return safeUrl(x.u)&&x.imgs&&x.imgs.length>=2; });
+  if(!L.length) return "";
+  var n=L.length;
+  return '<div class="cps" data-cps><div class="cpst">'+L.map(function(x,i){
+    return '<a class="cpsl" style="background:'+CPS_BG[i%CPS_BG.length]+'" '+ext(safeUrl(x.u))+' onclick="try{gtag(\'event\',\'cp_slide_click\',{t:\''+esc(x.t).replace(/'/g,"")+'\'})}catch(e){}"><span class="cpsx"><i>'+(x.src==="brand"?"쿠팡 브랜드관":"쿠팡 기획전")+'</i><b>'+esc(x.t)+'</b><span class="cpsb">구경하기 ›</span></span><span class="cpsi">'+x.imgs.slice(0,3).map(function(u,k){ return '<img class="c'+k+'" src="'+esc(u)+'" alt="" loading="'+(i?'lazy':'eager')+'" referrerpolicy="no-referrer" onerror="this.remove()">'; }).join("")+'</span><em class="cpsn">'+(i+1)+' / '+n+'</em></a>';
+  }).join("")+'</div><p class="cpsad">광고 · 쿠팡 파트너스 활동으로 일정액의 수수료를 받을 수 있어요</p></div>';
+}
+var cpsT; function startCps(){
+  clearInterval(cpsT); var tr=document.querySelector("[data-cps] .cpst"); if(!tr||tr.children.length<2) return;
+  var n=tr.children.length, hold=false; function idx(){ return Math.round(tr.scrollLeft/tr.clientWidth); }
+  tr.addEventListener("pointerdown",function(){ hold=true; }); tr.addEventListener("pointerup",function(){ setTimeout(function(){ hold=false; },3000); });
+  if(window.matchMedia&&window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+  cpsT=setInterval(function(){ if(hold||!document.body.contains(tr)) return; tr.scrollTo({left:tr.clientWidth*((idx()+1)%n),behavior:"smooth"}); },3500);
+}
 function homeView(){
   var td=ymd(today()), open=seed.items.filter(function(it){ return statusOf(it).key==="open"; });
-  var h='';
+  var h=cpSlidesHtml();
   var hmA=function(m){ return '<a href="'+m[2]+'"'+(m[3]?' class="hmhot"':'')+'><span class="hmi">'+m[0]+(m[3]?'<i class="hmb">'+m[3]+'</i>':'')+'</span><span>'+m[1]+'</span></a>'; }, hmH=HOME_MENU.findIndex(function(m){ return m[1]==="숙박"; }); if(hmH<1) hmH=Math.ceil(HOME_MENU.length/2);
   h+='<nav class="hmenu hms" aria-label="바로가기"><div class="hmr">'+HOME_MENU.slice(0,hmH).map(hmA).join("")+'</div><div class="hmr">'+HOME_MENU.slice(hmH).map(hmA).join("")+'</div></nav>';
   /* 2026-12-05 시온님: 인스타그램 체험단 맞팔 오픈채팅 띠 */
@@ -1712,7 +1730,7 @@ var wbT; function startWide(){
   wbT=setInterval(function(){ if(hold||!document.body.contains(tr)) return; tr.scrollTo({left:tr.clientWidth*((idx()+1)%n),behavior:"smooth"}); },3800);
 }
 function startSliders(){
-  startWide();
+  startWide(); startCps();
   clearInterval(slideT);
   var sl=document.querySelector("[data-slider]"); if(!sl) return;
   var tr=sl.querySelector(".strack"), dots=sl.querySelectorAll("[data-dot]"), n=tr.children.length; if(n<2) return;
