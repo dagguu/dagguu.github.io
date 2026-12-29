@@ -1,6 +1,6 @@
 {
- "at": "2026-12-29T11:34:33.031715",
- "name": "goseong-stage-poolvilla",
+ "at": "2026-12-29T11:39:48.090585",
+ "name": "ongjin-campnomad",
  "font": "Jalnan",
  "fontInfo": {
   "error": [],
@@ -10,73 +10,73 @@
   "family": "Jalnan",
   "src": "https://cdn.jsdelivr.net/gh/projectnoonnu/noonfonts_four@1.2/JalnanOTF00.woff"
  },
- "gapCut": 2.4,
- "dur": 18.28,
- "cuts": 9,
+ "gapCut": 2.23,
+ "dur": 18.93,
+ "cuts": 10,
  "plan": [
   {
    "video": true,
    "tr": false,
-   "t": "새해 첫 해, 어디서 볼지 정하셨나요?",
-   "img": "ai:2",
+   "t": "겨울엔 캠핑 가서 물놀이 못 한다고 생각하셨나요?",
+   "img": "ai:1",
    "start": 0.0,
-   "end": 2.98,
+   "end": 3.33,
    "cuts": 1
   },
   {
    "video": false,
    "tr": false,
-   "t": "고성 바다 바로 앞, 숙소에서 이렇게 동해 일출이 보여요.",
-   "img": "p:7",
-   "start": 2.98,
-   "end": 6.05,
-   "cuts": 3
+   "t": "인천 영흥도, 소나무숲 속 캠핑장인데요,",
+   "img": "p:2",
+   "start": 3.33,
+   "end": 5.66,
+   "cuts": 2
   },
   {
    "video": true,
    "tr": false,
-   "t": "창가 스파에 몸 담그면, 바다가 창밖으로 펼쳐지고요.",
-   "img": "ai:1",
-   "start": 6.05,
-   "end": 8.88,
-   "cuts": 1
-  },
-  {
-   "video": true,
-   "tr": false,
-   "t": "조명 켜진 실내 수영장이 있는 객실도 있어요.",
-   "img": "ai:6",
-   "start": 8.88,
-   "end": 11.39,
-   "cuts": 1
-  },
-  {
-   "video": true,
-   "tr": false,
-   "t": "거실에도 큰 통창이 있어서,",
-   "img": "ai:4",
-   "start": 11.39,
-   "end": 12.82,
-   "cuts": 1
-  },
-  {
-   "video": true,
-   "tr": false,
-   "t": "방 안에서도 동해가 보여요.",
-   "img": "ai:5",
-   "start": 12.82,
-   "end": 14.27,
-   "cuts": 1
-  },
-  {
-   "video": true,
-   "tr": false,
-   "t": "해변까지 걸어서 5분, 해 뜨는 바다 보러 가기 딱 좋은 곳이에요.",
+   "t": "지붕 덮인 돔 수영장을 사계절 미온수로 운영해요.",
    "img": "ai:2",
-   "start": 14.27,
-   "end": 18.28,
+   "start": 5.66,
+   "end": 8.22,
    "cuts": 1
+  },
+  {
+   "video": true,
+   "tr": false,
+   "t": "둥근 통창 달린 우주선 같은 카라반도 있고요,",
+   "img": "ai:4",
+   "start": 8.22,
+   "end": 10.59,
+   "cuts": 1
+  },
+  {
+   "video": true,
+   "tr": false,
+   "t": "숲 언덕 위 글램핑엔 개별 화장실과 샤워실이 있어요.",
+   "img": "ai:3",
+   "start": 10.59,
+   "end": 13.31,
+   "cuts": 1
+  },
+  {
+   "video": true,
+   "tr": false,
+   "t": "밤엔 불 켜진 캠핑장 풍경이 예쁘고요.",
+   "img": "ai:7",
+   "start": 13.31,
+   "end": 15.56,
+   "cuts": 1
+  },
+  {
+   "video": false,
+   "tr": false,
+   "t": "멀리 안 가도 캠핑이랑 물놀이, 둘 다 되는 곳이에요.",
+   "img": "p:5",
+   "start": 15.56,
+   "end": 18.93,
+   "cuts": 3
   }
  ],
- "file": "reels/goseong-stage-poolvilla/reel.mp4"
+ "file": "reels/ongjin-campnomad/reel.mp4"
 }
