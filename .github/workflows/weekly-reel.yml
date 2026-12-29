@@ -20,7 +20,7 @@ jobs:
             sudo timeout -k 10 300 apt-get install -y -qq --no-install-recommends -o Acquire::http::Timeout=20 ffmpeg fonts-noto-cjk >/dev/null && break
             sleep 10
           done
-          pip install -q pillow; git fetch -q origin insta
+          pip install -q pillow playwright; (timeout 240 python -m playwright install --with-deps chromium >/dev/null || echo 'playwright 건너뜀'); git fetch -q origin insta
         timeout-minutes: 15
       - run: python scripts/weekly_make.py --date "${{ inputs.date }}"
       - if: inputs.mail == 'y'

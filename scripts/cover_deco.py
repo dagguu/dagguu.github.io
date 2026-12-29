@@ -25,7 +25,7 @@ if src.startswith("http"):
     import urllib.request
     fr = tempfile.mktemp(suffix=".jpg"); urllib.request.urlretrieve(src, fr); src = fr
 img = "" if a.overlay else "data:image/jpeg;base64," + base64.b64encode(open(src, "rb").read()).decode()
-st = a.style if a.style >= 0 else datetime.date.today().toordinal() % 4
+st = a.style if a.style >= 0 else [0, 2, 3][datetime.date.today().toordinal() % 3]  # 2026-12-29 시온님: 하늘색(1)은 빼고 3가지만 돌림
 E = html.escape
 FONT = "file://" + os.path.join(ROOT, "assets", "fonts")
 # 스타일 4가지 (2026-12-29 시온님 "폰트도 다르고 테두리 굵기도 다르고" → 보여준 표지에 맞춤):

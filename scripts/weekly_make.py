@@ -100,6 +100,15 @@ lst = os.path.join(tmp, "list.txt"); open(lst, "w").write("".join(f"file '{p}'\n
 subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-f", "concat", "-safe", "0", "-i", lst, "-c:v", "libx264", "-preset", "slow", "-crf", "19",
                 "-movflags", "+faststart", "-an", os.path.join(out, "reel.mp4")], check=True)
 subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-ss", "0.5", "-i", os.path.join(out, "reel.mp4"), "-frames:v", "1", "-q:v", "2", os.path.join(out, "cover.jpg")], check=True)
+# 2026-12-29 시온님 "피드나 릴스 썸네일을 이런 디자인으로": "cover": {"label","l1","l2","style"} 가 있으면 첫 컷 영상 프레임 + 꾸민 글씨(cover_deco.py)
+CV = J.get("cover")
+if CV:
+    cs, ck = src_for(items[0]["slug"], intro[0])
+    if cs:
+        cmd = [sys.executable, os.path.join(ROOT, "scripts", "cover_deco.py"), cs, os.path.join(out, "cover.jpg"), "--sec", str(CV.get("sec", 2.0)),
+               "--label", CV.get("label", ""), "--l1", CV.get("l1", ""), "--l2", CV.get("l2", ""), "--l3", CV.get("l3", "")]
+        if CV.get("style") is not None: cmd += ["--style", str(CV["style"])]
+        if subprocess.run(cmd).returncode != 0: st["errors"].append("꾸민 표지 실패 → 첫 화면 표지")
 subprocess.run(["rm", "-rf", tmp])
 st["sec"] = round(float(subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", os.path.join(out, "reel.mp4")], capture_output=True, text=True).stdout or 0), 1)
 json.dump(st, open(os.path.join(ROOT, "scripts", "weekly_status.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
