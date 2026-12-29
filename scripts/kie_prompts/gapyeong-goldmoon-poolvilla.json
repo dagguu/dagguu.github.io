@@ -1,0 +1,53 @@
+[
+ {
+  "n": 1,
+  "src": "https://image.coupangcdn.com/image/static/booking/image/pension/ddnayo/33345a3e-9bac-4a0d-b9f4-ecb8442bc1c5.jpg",
+  "time": "dusk",
+  "move": "dolly",
+  "img": "Keep the place exactly as it is (same buildings, same walls, same windows, same pools, same furniture, same layout); do not add new buildings, signs, text or logos. Photorealistic. Keep the original photo area unchanged, only extend naturally above and below to fill a vertical 9:16 frame. No people anywhere. At blue-hour dusk, a large outdoor swimming pool with glowing turquoise water and lit underwater lights in the foreground, behind it a row of white gabled glamping cabins with warm lights in their tall glass fronts, small palm trees and straw parasols beside them, a dark forested mountain behind, soft pink and blue sky, light snow on the mountain slope and roofs, gentle steam rising from the warm pool water. One single continuous vertical 9:16 photo, not a collage, no split frames, no second picture above or below. Never mirror or flip the image.",
+  "prompt": "Very slow walk forward along the pool edge toward the glowing cabins, soft steam drifting over the warm water, water rippling gently.",
+  "look": "day"
+ },
+ {
+  "n": 2,
+  "src": "https://image.coupangcdn.com/image/static/booking/image/pension/ddnayo/5b80e81a-afca-4d35-a764-b8da3b16629d.jpg",
+  "time": "day",
+  "move": "dolly",
+  "img": "Keep the place exactly as it is (same buildings, same walls, same windows, same pools, same furniture, same layout); do not add new buildings, signs, text or logos. Photorealistic. Keep the original photo area unchanged, only extend naturally above and below to fill a vertical 9:16 frame. No people anywhere. A covered wooden deck of a glamping cabin with a tall slatted wooden wall on the right, a yellow wooden table with a small built-in grill and black folding camping chairs, a tripod hanging grill stand, beyond the deck a turquoise outdoor pool, straw parasols, palm trees and other white cabins, green forested mountains under a clear blue sky with light snow on the distant slopes, faint steam over the pool water. One single continuous vertical 9:16 photo, not a collage, no split frames, no second picture above or below. Never mirror or flip the image.",
+  "prompt": "Very slow push in past the table toward the pool view, faint steam drifting over the water.",
+  "look": "day",
+  "prop": {
+   "id": "i20261229-p27",
+   "img": "https://cdn.cdnreviewplace.co.kr/data/file/product/2026/12/29/thumb-329214_9eacc6e6941be478a9f3d428ef8c6caf1d3f82ee_420x420.jpg",
+   "what": "one dark brown hexagonal gift box with a cream tassel (closed lid)",
+   "where": "on the corner of the yellow wooden table, away from the grill"
+  }
+ },
+ {
+  "n": 3,
+  "src": "https://image.coupangcdn.com/image/static/booking/image/pension/ddnayo/a9a806c3-a1cb-4b35-a0de-02169e6c1dd8.jpg",
+  "time": "day",
+  "people": true,
+  "img": "Keep the place exactly as it is (same buildings, same walls, same windows, same pools, same furniture, same layout); do not add new buildings, signs, text or logos. Photorealistic. Keep the original photo area unchanged, only extend naturally above and below to fill a vertical 9:16 frame. This is an indoor room with a solid ceiling: extend only the same ceiling above and the same floor below; absolutely no sky and no new windows. Keep all furniture exactly as in the photo. A bright modern bedroom with two white beds with white bedding, a warm wooden headboard wall with a soft light strip, two round white rattan chairs with grey cushions, a round rug, a wall TV, a large sliding glass door at the back with sheer curtains, outside green forest and a snowy hillside in soft daylight. A young Korean woman in a long white skirt and a cream knit sweater stands far away by the glass door, small in the frame, seen from behind, looking out at the forest, not touching any furniture. One single continuous vertical 9:16 photo, not a collage, no split frames, no second picture above or below. Never mirror or flip the image.",
+  "prompt": "Very slow walk forward toward the glass door; the woman stands completely still. No hands, arms or body parts of the camera person ever appear in the frame.",
+  "look": "day"
+ },
+ {
+  "n": 4,
+  "src": "https://image.coupangcdn.com/image/static/booking/image/pension/ddnayo/53c6cb8c-3223-4388-9171-03be22327666.jpg",
+  "time": "day",
+  "move": "dolly",
+  "img": "Keep the place exactly as it is (same buildings, same walls, same windows, same pools, same furniture, same layout); do not add new buildings, signs, text or logos. Photorealistic. Keep the original photo area unchanged, only extend naturally above and below to fill a vertical 9:16 frame. No people anywhere. This is an indoor room with a solid ceiling: extend only the same ceiling above and the same floor below; absolutely no sky and no new windows. Keep all furniture exactly as in the photo. A bright double-height living room with a tall wooden slat wall, a wall-mounted fireplace screen and TV, a black metal spiral-like staircase leading up to a loft with glass railing, a small kitchen counter with rattan bar stools, a teal sofa and a patterned rug, warm ceiling lights, soft daylight. One single continuous vertical 9:16 photo, not a collage, no split frames, no second picture above or below. Never mirror or flip the image.",
+  "prompt": "Very slow walk forward through the living room, the camera tilting gently up toward the loft.",
+  "look": "day"
+ },
+ {
+  "n": 5,
+  "src": "https://image.coupangcdn.com/image/static/booking/image/pension/ddnayo/76fbbe06-d9da-4e8e-9777-4fc148a81a18.jpg",
+  "time": "day",
+  "move": "reveal",
+  "img": "Keep the place exactly as it is (same buildings, same walls, same windows, same pools, same furniture, same layout); do not add new buildings, signs, text or logos. Photorealistic. Keep the original photo area unchanged, only extend naturally above and below to fill a vertical 9:16 frame. No people anywhere. A wide high view of a resort complex in a mountain valley: a long white building on the left, a green futsal field, rows of white gabled glamping cabins around a turquoise pool with palm trees, layered forested mountains all around under a blue sky with white clouds, light snow on the mountain tops and slopes. One single continuous vertical 9:16 photo, not a collage, no split frames, no second picture above or below. Never mirror or flip the image.",
+  "prompt": "The view rises very slowly, revealing more of the mountain valley around the resort.",
+  "look": "day"
+ }
+]
