@@ -1556,18 +1556,21 @@ input,select,textarea{font-size:16px!important}
 .hbsd i{width:6px;height:6px;border-radius:3px;background:#d6d0e6;transition:width .2s}
 .hbsd i.on{width:16px;background:#6a3fc8}
 
-/* 쿠팡 기획전 슬라이드(2026-12-29, 쿠팡 앱 배너처럼 밝은 배경·큰 글씨·큰 사진) */
+/* 쿠팡 기획전 슬라이드(2026-12-29, 쿠팡 앱 배너 느낌: 큰 2줄 제목·상품 받침대 장면) */
 .cps{margin:0 0 10px;position:relative}.cpst{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;border-radius:18px}.cpst::-webkit-scrollbar{display:none}
-.cpsl{flex:0 0 100%;scroll-snap-align:start;position:relative;display:flex;align-items:center;aspect-ratio:2/1;max-height:340px;padding:0 0 0 22px;box-sizing:border-box;color:#1c1b22;text-decoration:none;overflow:hidden}
-.cpsx{flex:0 0 52%;min-width:0;display:flex;flex-direction:column;gap:7px;z-index:2}
-.cpsx i{font-style:normal;font-size:12px;font-weight:800;color:var(--cc);border-bottom:2px solid var(--cc);align-self:flex-start;padding-bottom:3px}
-.cpsx b{font-size:clamp(21px,6.2vw,32px);font-weight:900;line-height:1.2;letter-spacing:-1px;color:var(--cc);word-break:keep-all;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden;filter:brightness(.82)}
-.cpsx small{font-size:13px;font-weight:600;color:#55505f}
-.cpsb{margin-top:4px;font-size:13px;font-weight:800;background:var(--cc);color:#fff;border-radius:999px;padding:7px 14px;align-self:flex-start}
+.cpsl{flex:0 0 100%;scroll-snap-align:start;position:relative;display:flex;align-items:center;aspect-ratio:2.15/1;max-height:330px;padding:0 0 0 6%;box-sizing:border-box;text-decoration:none;overflow:hidden}
+.cpsx{position:relative;z-index:3;flex:0 0 50%;min-width:0;display:flex;flex-direction:column;gap:6px}
+.cpsx i{font-style:normal;font-size:clamp(11px,3vw,14px);font-weight:800;color:var(--a);border-top:1.5px solid var(--a);border-bottom:1.5px solid var(--a);padding:3px 2px;align-self:flex-start;letter-spacing:-.3px}
+.cpsx b{font-size:clamp(22px,7vw,36px);font-weight:900;line-height:1.18;letter-spacing:-1.5px;color:var(--c);word-break:keep-all}
+.cpsx b em{font-style:normal;color:var(--a)}
+.cpsx small{font-size:clamp(12px,3.4vw,15px);font-weight:700;color:var(--c);opacity:.8;margin-top:2px}
 .cpsi{position:relative;flex:1;height:100%}
-.cpsi span{position:absolute;background:#fff;border-radius:18px;box-shadow:0 10px 24px rgba(0,0,0,.12);overflow:hidden}.cpsi img{width:100%;height:100%;object-fit:contain;display:block}
-.cpsi .c0{width:68%;aspect-ratio:1;right:12%;top:50%;transform:translateY(-50%);z-index:3}
-.cpsi .c1{width:40%;aspect-ratio:1;left:-6%;bottom:9%;z-index:2;transform:rotate(-6deg)}
-.cpsi .c2{width:36%;aspect-ratio:1;right:-4%;top:6%;z-index:1;transform:rotate(7deg)}
-.cpsd{position:absolute;left:0;right:0;bottom:30px;display:flex;justify-content:center;gap:5px;pointer-events:none}.cpsd i{width:6px;height:6px;border-radius:50%;background:rgba(0,0,0,.18)}.cpsd i.on{background:#1c1b22;width:16px;border-radius:3px}
+.cpsi .glow{position:absolute;width:92%;aspect-ratio:1;left:4%;top:4%;border-radius:50%;background:radial-gradient(circle,var(--g) 0%,rgba(255,255,255,.55) 45%,rgba(255,255,255,0) 70%)}
+.cpsi .pod{position:absolute;left:6%;right:-4%;bottom:9%;height:15%;border-radius:50%;background:radial-gradient(ellipse at center,rgba(0,0,0,.16),rgba(0,0,0,0) 70%)}
+.cpsi img{position:absolute;object-fit:contain;mix-blend-mode:multiply;filter:drop-shadow(0 6px 8px rgba(0,0,0,.12))}
+.cpsi .c0{height:74%;left:26%;bottom:13%;z-index:3}
+.cpsi .c1{height:54%;left:2%;bottom:12%;z-index:2}
+.cpsi .c2{height:58%;right:-2%;bottom:12%;z-index:1}
+.cpsi .spk{position:absolute;color:var(--a);opacity:.55;font-size:16px}.cpsi .s1{left:8%;top:14%}.cpsi .s2{right:10%;top:8%;font-size:12px}
+.cpsd{position:absolute;left:0;right:0;bottom:28px;display:flex;justify-content:center;gap:6px;pointer-events:none}.cpsd i{width:7px;height:7px;border-radius:50%;background:rgba(255,255,255,.7);box-shadow:0 0 0 1px rgba(0,0,0,.08)}.cpsd i.on{background:#fff;box-shadow:0 0 0 1px rgba(0,0,0,.25)}
 .cpsad{margin:5px 2px 0;font-size:11px;color:#999}

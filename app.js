@@ -519,13 +519,29 @@ function gongguBanner(place){
 }
 /* 쿠팡 기획전 슬라이드(2026-12-29 시온님 "매일 쿠팡 메인 슬라이딩 배너로 내 수익링크"): data.json cpSlides — 쿠팡 배너 그림·로고는 쓰지 않고
    기획전 이름 + 그 기획전 상품 사진(공식 상품 이미지)만, 링크는 coupang.yml 공식 deeplink(u). 매일 예약 작업이 scripts/cp_main_slides.js 로 갱신 */
-var CPS_BG=[["#fde8ee","#d6336c"],["#e7f1fd","#1c64d1"],["#fff3d1","#c77700"],["#e6f6ec","#1f8a50"],["#efe8ff","#6a3fc8"],["#ffece0","#d4570f"]];
+/* 2026-12-29 시온님이 쿠팡 앱 배너 4장(사조대림·오뚜기·센카·반값세일) 보여주며 "이런 식으로": 큰 2~3줄 제목(둘째 줄 강조색)·위 작은 띠 글씨·아래 한 줄,
+   오른쪽은 상품 사진을 받침대 위에 세워 놓은 장면(흰 배경은 multiply 로 지움), 뒤에 둥근 빛. 쿠팡 배너 그림은 쓰지 않음 */
+var CPS_BG=[
+  {bg:"radial-gradient(120% 90% at 75% 40%,#fff6ec 0%,#ffd9c7 55%,#f5a98d 100%)",c:"#2a1410",a:"#d6332a",g:"#fff3e2"},
+  {bg:"linear-gradient(180deg,#eaf3fb 0%,#cfe3f5 100%)",c:"#163a6b",a:"#1c64d1",g:"#ffffff"},
+  {bg:"radial-gradient(120% 90% at 75% 40%,#fffbe8 0%,#fff0b8 60%,#ffd96b 100%)",c:"#2b2210",a:"#d97706",g:"#fffdf3"},
+  {bg:"linear-gradient(180deg,#eef8f1 0%,#cfeedb 100%)",c:"#12402a",a:"#1f8a50",g:"#ffffff"},
+  {bg:"radial-gradient(120% 90% at 75% 40%,#fbf7ff 0%,#e7dcff 60%,#c9b4ff 100%)",c:"#2a1656",a:"#6a3fc8",g:"#ffffff"},
+  {bg:"linear-gradient(180deg,#fff0f4 0%,#ffd3df 100%)",c:"#4a1024",a:"#d6336c",g:"#fff7fa"}];
+function cpsLines(t){
+  t=String(t||"").replace(/\s+/g," ").trim(); var w=t.split(" ");
+  if(w.length<2) return [t,""];
+  var best=1,bd=1e9; for(var k=1;k<w.length;k++){ var a=w.slice(0,k).join(" ").length,b=w.slice(k).join(" ").length,d=Math.abs(a-b); if(d<bd){ bd=d; best=k; } }
+  return [w.slice(0,best).join(" "),w.slice(best).join(" ")];
+}
 function cpSlidesHtml(){
   var L=(Array.isArray(seed.cpSlides)?seed.cpSlides:[]).filter(function(x){ return safeUrl(x.u)&&x.imgs&&x.imgs.length>=2; });
   if(!L.length) return "";
   return '<div class="cps" data-cps><div class="cpst">'+L.map(function(x,i){
-    var c=CPS_BG[i%CPS_BG.length], t=esc(x.t);
-    return '<a class="cpsl" style="background:'+c[0]+';--cc:'+c[1]+'" '+ext(safeUrl(x.u))+' onclick="try{gtag(\'event\',\'cp_slide_click\',{t:\''+t.replace(/'/g,"")+'\'})}catch(e){}"><span class="cpsx"><i>'+(x.src==="brand"?"쿠팡 브랜드관":"쿠팡 기획전")+'</i><b>'+t+'</b><small>인기 상품 모아보기</small><span class="cpsb">보러가기 ›</span></span><span class="cpsi">'+x.imgs.slice(0,3).map(function(u,k){ return '<span class="c'+k+'"><img src="'+esc(u)+'" alt="" loading="'+(i?'lazy':'eager')+'" referrerpolicy="no-referrer" onerror="this.parentNode.remove()"></span>'; }).join("")+'</span></a>';
+    var c=CPS_BG[i%CPS_BG.length], ln=cpsLines(x.t), t=esc(x.t);
+    return '<a class="cpsl" style="background:'+c.bg+';--c:'+c.c+';--a:'+c.a+';--g:'+c.g+'" '+ext(safeUrl(x.u))+' onclick="try{gtag(\'event\',\'cp_slide_click\',{t:\''+t.replace(/'/g,"")+'\'})}catch(e){}">'+
+      '<span class="cpsx"><i>'+(x.src==="brand"?"쿠팡 브랜드관":"쿠팡 기획전")+'</i><b>'+esc(ln[0])+(ln[1]?'<br><em>'+esc(ln[1])+'</em>':'')+'</b><small>인기 상품 골라담기 ›</small></span>'+
+      '<span class="cpsi"><span class="glow"></span><span class="pod"></span>'+x.imgs.slice(0,3).map(function(u,k){ return '<img class="c'+k+'" src="'+esc(u)+'" alt="" loading="'+(i?'lazy':'eager')+'" referrerpolicy="no-referrer" onerror="this.remove()">'; }).join("")+'<span class="spk s1">✦</span><span class="spk s2">✦</span></span></a>';
   }).join("")+'</div>'+(L.length>1?'<div class="cpsd">'+L.map(function(_,i){ return '<i'+(i?'':' class="on"')+'></i>'; }).join("")+'</div>':'')+'<p class="cpsad">광고 · 쿠팡 파트너스 활동으로 일정액의 수수료를 받을 수 있어요</p></div>';
 }
 var cpsT; function startCps(){
