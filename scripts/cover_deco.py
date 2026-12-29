@@ -11,6 +11,7 @@ ap.add_argument("src"); ap.add_argument("out")
 ap.add_argument("--label", default=""); ap.add_argument("--l1", default=""); ap.add_argument("--l2", default=""); ap.add_argument("--l3", default="")
 ap.add_argument("--style", type=int, default=-1); ap.add_argument("--size", default="reel"); ap.add_argument("--sec", default="1.0")
 ap.add_argument("--handle", default="@dagguu.trip"); ap.add_argument("--emoji", default="")
+ap.add_argument("--font", default="")  # 2026-12-29 시온님 글꼴 고르기: 교보손글씨·꼬꼬마·몽글몽글·코트라·단정해·경기천년·써라운드·개구·도현·주아
 ap.add_argument("--overlay", action="store_true")  # 사진 없이 투명 PNG(영상 피드 첫 장 위에 얹기)
 ap.add_argument("--w", type=int, default=0); ap.add_argument("--h", type=int, default=0)
 a = ap.parse_args()
@@ -46,6 +47,11 @@ S = [
      ("#fff6a8", "#333", GA, 700, "4px")),
 ][st]
 lines = [x for x in (a.l1, a.l2, a.l3) if x]
+FMAP = {"교보손글씨": "Kyobo Hand", "꼬꼬마": "Kkokkoma", "몽글몽글": "Monggeul", "코트라": "Kotra Bold", "단정해": "Danjunghae", "경기천년": "Gyeonggi Title", "써라운드": "Ssurround", "개구": GA, "도현": "Do Hyeon", "주아": "Jua"}
+if a.font:
+    ff = next((v for k, v in FMAP.items() if k in a.font), a.font)
+    for d in S[0]:
+        if d["f"] in (GA, PEN, "Jua"): d["f"] = ff; d["w"] = 400; d["th"] = min(d.get("th", 0), 2)
 def fs(t, d):  # 줄 길이에 맞춰 글씨 크기
     n = len(t.replace(" ", "")) + 0.4 * t.count(" ")
     return int(max(84, min(178, 940 / max(1, n))) * d["k"])
@@ -75,7 +81,7 @@ cy = 960 if a.size == "reel" else 675
 doc = f"""<!DOCTYPE html><html><head><meta charset="utf-8">
 <link rel="stylesheet" href="{FONT}/jua/font.css"><link rel="stylesheet" href="{FONT}/do-hyeon/font.css">
 <link rel="stylesheet" href="{FONT}/single-day/font.css"><link rel="stylesheet" href="{FONT}/cute-font/font.css">
-<link rel="stylesheet" href="{FONT}/gaegu/font.css"><link rel="stylesheet" href="{FONT}/gothic-a1/font.css"><link rel="stylesheet" href="{FONT}/nanum-pen-script/font.css">
+<link rel="stylesheet" href="{FONT}/extra/font.css"><link rel="stylesheet" href="{FONT}/gaegu/font.css"><link rel="stylesheet" href="{FONT}/gothic-a1/font.css"><link rel="stylesheet" href="{FONT}/nanum-pen-script/font.css">
 <style>
 *{{margin:0;padding:0;box-sizing:border-box}}
 body{{width:{W}px;height:{H}px;overflow:hidden;position:relative;background:{'transparent' if a.overlay else '#000'}}}
