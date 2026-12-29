@@ -155,6 +155,7 @@ def ts(t): t = max(0, t); return f"{int(t//3600)}:{int(t%3600//60):02d}:{t%60:05
 L = ["[Script Info]", "ScriptType: v4.00+", "WrapStyle: 2", "PlayResX: 1080", "PlayResY: 1920", "", "[V4+ Styles]",
      "Format: Name, Fontname, Fontsize, PrimaryColour, OutlineColour, BackColour, Bold, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV",
      "Style: D,"+FAM+",80,&H00FFFFFF,&H00000000,&H64000000,1,1,6,3,5,60,60,0",  # 2026-10-30 22:02 시온님 "원래대로, 글씨 크기만 중간으로" (104 → 80)
+     "Style: E,Noto Sans CJK KR,40,&H00FFFFFF,&H00000000,&H64000000,0,1,3,2,5,80,80,0",  # 2026-12-29 시온님 "자막 아래 작은 글씨로 영어 문장도 같이": 장면 "en"
      "Style: T,"+FAM+",118,&H00FFFFFF,&H00000000,&H90000000,1,1,6,5,8,50,50,330", "", "[Events]",  # T = 처음 1.6초 큰 제목(흰 글씨 두 줄)
      "Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text"]
 TT = J.get("title") or []
@@ -176,6 +177,9 @@ def chunk(ws):
         cur.append(w)
     return out + ([cur] if cur else [])
 for i, s in enumerate(SC):
+    if s.get("en"):  # 영어 문장: 그 장면 내내 한글 자막 바로 아래 작은 글씨(기울임 없이)
+        e0 = TD if i == 0 else starts[i]; e1 = ends[i] if i + 1 < len(SC) else dur
+        L.append(f"Dialogue: 0,{ts(e0)},{ts(e1)},E,,0,0,0,,{{\\pos(540,910)}}" + str(s["en"]).replace("\n", " ").strip())
     ws = wsc[i]; chunks = chunk(ws)
     for c, ch in enumerate(chunks):
         a0 = TD if (i == 0 and c == 0) else ch[0]["start"]  # 2026-10-30 22:04 시온님: 제목이 떠 있어도 자막은 TTS 그대로  # 첫 자막은 0초부터(2026-10-28 선재담 첫 프레임에 글자 없음 → 건너뛰기 84.9%)
