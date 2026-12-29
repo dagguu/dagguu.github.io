@@ -519,20 +519,21 @@ function gongguBanner(place){
 }
 /* 쿠팡 기획전 슬라이드(2026-12-29 시온님 "매일 쿠팡 메인 슬라이딩 배너로 내 수익링크"): data.json cpSlides — 쿠팡 배너 그림·로고는 쓰지 않고
    기획전 이름 + 그 기획전 상품 사진(공식 상품 이미지)만, 링크는 coupang.yml 공식 deeplink(u). 매일 예약 작업이 scripts/cp_main_slides.js 로 갱신 */
-var CPS_BG=["linear-gradient(120deg,#3a1670,#8a3fd0 60%,#d46fd8)","linear-gradient(120deg,#0b3b7a,#1f6fe0 60%,#5fb0ff)","linear-gradient(120deg,#7a1f3d,#e0567f 60%,#ff9db8)","linear-gradient(120deg,#0f5132,#1f9d66 60%,#7fd9a8)","linear-gradient(120deg,#6b3b0e,#d9822b 60%,#ffc46b)"];
+var CPS_BG=[["#fde8ee","#d6336c"],["#e7f1fd","#1c64d1"],["#fff3d1","#c77700"],["#e6f6ec","#1f8a50"],["#efe8ff","#6a3fc8"],["#ffece0","#d4570f"]];
 function cpSlidesHtml(){
   var L=(Array.isArray(seed.cpSlides)?seed.cpSlides:[]).filter(function(x){ return safeUrl(x.u)&&x.imgs&&x.imgs.length>=2; });
   if(!L.length) return "";
-  var n=L.length;
   return '<div class="cps" data-cps><div class="cpst">'+L.map(function(x,i){
-    return '<a class="cpsl" style="background:'+CPS_BG[i%CPS_BG.length]+'" '+ext(safeUrl(x.u))+' onclick="try{gtag(\'event\',\'cp_slide_click\',{t:\''+esc(x.t).replace(/'/g,"")+'\'})}catch(e){}"><span class="cpsx"><i>'+(x.src==="brand"?"쿠팡 브랜드관":"쿠팡 기획전")+'</i><b>'+esc(x.t)+'</b><span class="cpsb">구경하기 ›</span></span><span class="cpsi">'+x.imgs.slice(0,3).map(function(u,k){ return '<img class="c'+k+'" src="'+esc(u)+'" alt="" loading="'+(i?'lazy':'eager')+'" referrerpolicy="no-referrer" onerror="this.remove()">'; }).join("")+'</span><em class="cpsn">'+(i+1)+' / '+n+'</em></a>';
-  }).join("")+'</div><p class="cpsad">광고 · 쿠팡 파트너스 활동으로 일정액의 수수료를 받을 수 있어요</p></div>';
+    var c=CPS_BG[i%CPS_BG.length], t=esc(x.t);
+    return '<a class="cpsl" style="background:'+c[0]+';--cc:'+c[1]+'" '+ext(safeUrl(x.u))+' onclick="try{gtag(\'event\',\'cp_slide_click\',{t:\''+t.replace(/'/g,"")+'\'})}catch(e){}"><span class="cpsx"><i>'+(x.src==="brand"?"쿠팡 브랜드관":"쿠팡 기획전")+'</i><b>'+t+'</b><small>인기 상품 모아보기</small><span class="cpsb">보러가기 ›</span></span><span class="cpsi">'+x.imgs.slice(0,3).map(function(u,k){ return '<span class="c'+k+'"><img src="'+esc(u)+'" alt="" loading="'+(i?'lazy':'eager')+'" referrerpolicy="no-referrer" onerror="this.parentNode.remove()"></span>'; }).join("")+'</span></a>';
+  }).join("")+'</div>'+(L.length>1?'<div class="cpsd">'+L.map(function(_,i){ return '<i'+(i?'':' class="on"')+'></i>'; }).join("")+'</div>':'')+'<p class="cpsad">광고 · 쿠팡 파트너스 활동으로 일정액의 수수료를 받을 수 있어요</p></div>';
 }
 var cpsT; function startCps(){
   clearInterval(cpsT); var tr=document.querySelector("[data-cps] .cpst"); if(!tr||tr.children.length<2) return;
   var n=tr.children.length, hold=false; function idx(){ return Math.round(tr.scrollLeft/tr.clientWidth); }
   tr.addEventListener("pointerdown",function(){ hold=true; }); tr.addEventListener("pointerup",function(){ setTimeout(function(){ hold=false; },3000); });
   if(window.matchMedia&&window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+  var ds=document.querySelectorAll("[data-cps] .cpsd i"); tr.addEventListener("scroll",function(){ var k=idx(); [].forEach.call(ds,function(d,m){ d.classList.toggle("on",m===k); }); },{passive:true});
   cpsT=setInterval(function(){ if(hold||!document.body.contains(tr)) return; tr.scrollTo({left:tr.clientWidth*((idx()+1)%n),behavior:"smooth"}); },3500);
 }
 function homeView(){
