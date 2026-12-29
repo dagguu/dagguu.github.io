@@ -1,5 +1,5 @@
 {
- "at": "2026-12-29 17:23",
+ "at": "2026-12-29 19:51",
  "checkIn": "2027-01-02",
  "stays": {
   "boeun-school-glamping": {
@@ -661,6 +661,40 @@
     }
    ],
    "hit": "가평 글램하바나",
+   "hitKeys": [
+    "deepLink",
+    "imageUrl",
+    "itemId",
+    "itemName",
+    "originalPrice",
+    "productUrl",
+    "reviewCount",
+    "reviewScore",
+    "salePrice",
+    "starRating"
+   ]
+  },
+  "gapyeong-goldmoon-poolvilla": {
+   "name": "가평 골드문 풀빌라&글램핑",
+   "city": "가평",
+   "auto": [],
+   "pages": 0,
+   "tried": [
+    {
+     "kw": "가평",
+     "region": "가평",
+     "type": "CITY",
+     "pages": 2,
+     "n": 100,
+     "keys": [
+      "totalCount",
+      "page",
+      "size"
+     ],
+     "total": 1698
+    }
+   ],
+   "hit": "가평 골드문 풀빌라&글램핑",
    "hitKeys": [
     "deepLink",
     "imageUrl",
