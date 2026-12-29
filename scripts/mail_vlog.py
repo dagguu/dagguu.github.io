@@ -12,7 +12,7 @@ msg = EmailMessage()
 msg['Subject'] = os.environ.get('SUBJECT') or '[다꾸] 스레드 초안'
 msg['From'] = addr; msg['To'] = addr
 msg.set_content(body)
-msg.add_attachment(body.encode('utf-8'), maintype='text', subtype='plain', filename='스레드초안.txt')
+msg.add_attachment(body.encode('utf-8-sig'), maintype='text', subtype='plain', filename='스레드초안.txt')
 n = 0
 for i, u in enumerate((os.environ.get('PHOTOS') or '').split(), 1):
     try:

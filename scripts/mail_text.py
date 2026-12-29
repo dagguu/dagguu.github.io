@@ -11,7 +11,7 @@ title = os.environ.get('MAIL_TITLE', '초안').strip() or '초안'
 body = base64.b64decode(os.environ.get('MAIL_BODY', '')).decode('utf-8')
 m = EmailMessage(); m['Subject'] = f'[다꾸] {title}'; m['From'] = addr; m['To'] = addr
 m.set_content(body)
-m.add_attachment(body.encode('utf-8'), maintype='text', subtype='plain', filename=f'{title}.txt')
+m.add_attachment(body.encode('utf-8-sig'), maintype='text', subtype='plain', filename=f'{title}.txt')
 # 카드 이미지도 같은 메일에(2026-12-22 시온님 "메일 보낼 때 이미지랑 초안 같이")
 pat = os.environ.get('MAIL_FILES', '').strip()
 for f in (sorted(glob.glob(pat)) if pat else []):

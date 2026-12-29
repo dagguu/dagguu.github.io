@@ -30,7 +30,7 @@ msg['Subject'] = f'[다꾸 채널 소식] {day} 텍스트형 + 카드 {len(imgs)
 msg['From'] = addr
 msg['To'] = addr
 msg.set_content(body)
-msg.add_attachment(body.encode('utf-8'), maintype='text', subtype='plain', filename=f'채널소식_{day}.txt')
+msg.add_attachment(body.encode('utf-8-sig'), maintype='text', subtype='plain', filename=f'채널소식_{day}.txt')
 for p in imgs:
     msg.add_attachment(open(p, 'rb').read(), maintype='image', subtype='jpeg', filename=f'{day}_{os.path.basename(p)}')
 with smtplib.SMTP_SSL('smtp.naver.com', 465) as s:

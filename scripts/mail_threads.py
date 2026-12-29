@@ -41,7 +41,7 @@ msg['Subject'] = f'[다꾸 스레드 초안] {first[5:]}~{last[5:]} 글 {len(ite
 msg['From'] = addr
 msg['To'] = addr
 msg.set_content(body)
-msg.add_attachment(body.encode('utf-8'), maintype='text', subtype='plain', filename=f'스레드초안_{first}.txt')
+msg.add_attachment(body.encode('utf-8-sig'), maintype='text', subtype='plain', filename=f'스레드초안_{first}.txt')
 for p, name in imgs:
     msg.add_attachment(open(p, 'rb').read(), maintype='image', subtype='jpeg', filename=name)
 with smtplib.SMTP_SSL('smtp.naver.com', 465) as s:

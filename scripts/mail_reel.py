@@ -17,7 +17,7 @@ msg = EmailMessage()
 msg['Subject'] = os.environ.get('SUBJECT') or f'[다꾸 인스타] 오늘의 릴스 {name}'
 msg['From'] = addr; msg['To'] = addr
 msg.set_content(body)
-msg.add_attachment(body.encode('utf-8'), maintype='text', subtype='plain', filename='릴스_대본_캡션.txt')
+msg.add_attachment(body.encode('utf-8-sig'), maintype='text', subtype='plain', filename='릴스_대본_캡션.txt', params={'charset': 'utf-8'})  # 2026-12-29 시온님 "txt 열면 캡션이 안 적혀 있어" → BOM·charset
 if get(f'reels/{name}/thumb.jpg', 'thumb.jpg'):
     msg.add_attachment(open('thumb.jpg', 'rb').read(), maintype='image', subtype='jpeg', filename='썸네일.jpg')
 if get(f'reels/{name}/reel.mp4', 'reel.mp4'):
