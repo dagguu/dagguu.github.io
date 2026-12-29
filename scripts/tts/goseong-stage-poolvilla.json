@@ -1,0 +1,81 @@
+{
+ "slug": "goseong-stage-poolvilla",
+ "voice": "tc_68f9c6a72f0f04a417bb136f",
+ "voiceName": "문정",
+ "tempo": 1.25,
+ "stay": "goseong-stage-poolvilla",
+ "imgDate": "2026-11-04",
+ "look": "day",
+ "title": [
+  "새해 첫 해 보러 가는",
+  "고성 바다 앞 스파 숙소"
+ ],
+ "thumb": {
+  "img": "ai:2",
+  "sec": 2.5,
+  "label": "강원 고성 바다 앞",
+  "aerial": false
+ },
+ "scenes": [
+  {
+   "t": "새해 첫 해, 어디서 볼지 정하셨나요?",
+   "en": "Still deciding where to see the first sunrise?",
+   "img": "ai:2",
+   "hl": [
+    "새해 첫 해"
+   ]
+  },
+  {
+   "t": "고성 바다 바로 앞, 숙소에서 이렇게 동해 일출이 보여요.",
+   "en": "Right by the sea in Goseong, you can see the sunrise from here.",
+   "img": "p:7",
+   "hl": [
+    "동해 일출"
+   ]
+  },
+  {
+   "t": "창가 스파에 몸 담그면, 바다가 창밖으로 펼쳐지고요.",
+   "en": "Soak in the window-side spa with the sea right outside.",
+   "img": "ai:1",
+   "hl": [
+    "창가 스파"
+   ]
+  },
+  {
+   "t": "조명 켜진 실내 수영장이 있는 객실도 있어요.",
+   "en": "Some rooms have a lit indoor pool.",
+   "img": "ai:6",
+   "hl": [
+    "실내 수영장"
+   ]
+  },
+  {
+   "t": "거실에도 큰 통창이 있어서,",
+   "en": "The living room has big glass windows too,",
+   "img": "ai:4",
+   "hl": [
+    "큰 통창"
+   ]
+  },
+  {
+   "t": "방 안에서도 동해가 보여요.",
+   "en": "so you can see the East Sea from inside.",
+   "img": "ai:5",
+   "hl": [
+    "동해"
+   ]
+  },
+  {
+   "t": "해변까지 걸어서 5분, 해 뜨는 바다 보러 가기 딱 좋은 곳이에요.",
+   "en": "The beach is a 5-minute walk, perfect for a sunrise trip.",
+   "img": "ai:2",
+   "hl": [
+    "걸어서 5분"
+   ]
+  }
+ ],
+ "hook_type": "상황",
+ "caption_note": [
+  "2026-12-29 시온님 요청으로 만든 릴스. 장면 영상은 2026-11-04 영상 피드용으로 만든 것 재사용(크레딧 0), 일출 장면은 숙소 사진 7번 '숙소에서 본 동해 일출'."
+ ]
+}
