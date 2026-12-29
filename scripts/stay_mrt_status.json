@@ -1,5 +1,5 @@
 {
- "at": "2026-12-29 13:02",
+ "at": "2026-12-29 17:23",
  "checkIn": "2027-01-02",
  "stays": {
   "boeun-school-glamping": {
@@ -1858,8 +1858,8 @@
      "kw": "인천",
      "region": "인천",
      "type": "CITY",
-     "pages": 21,
-     "n": 1000,
+     "pages": 37,
+     "n": 1850,
      "keys": [
       "totalCount",
       "page",
@@ -1868,7 +1868,19 @@
      "total": 2103
     }
    ],
-   "kept": true
+   "hit": "대부도(선재도)선재담글램핑&카라반 리조트",
+   "hitKeys": [
+    "deepLink",
+    "imageUrl",
+    "itemId",
+    "itemName",
+    "originalPrice",
+    "productUrl",
+    "reviewCount",
+    "reviewScore",
+    "salePrice",
+    "starRating"
+   ]
   },
   "seoul-cave-ryokan": {
    "name": "케이브 료칸 호텔 by 아늑 성신여대점",
@@ -1925,6 +1937,40 @@
     }
    ],
    "hit": "프레이저 플레이스 센트럴 서울",
+   "hitKeys": [
+    "deepLink",
+    "imageUrl",
+    "itemId",
+    "itemName",
+    "originalPrice",
+    "productUrl",
+    "reviewCount",
+    "reviewScore",
+    "salePrice",
+    "starRating"
+   ]
+  },
+  "seoul-gangnam-gudo": {
+   "name": "구도 컬렉티브 강남",
+   "city": "서울",
+   "auto": [],
+   "pages": 0,
+   "tried": [
+    {
+     "kw": "서울",
+     "region": "서울",
+     "type": "CITY",
+     "pages": 5,
+     "n": 250,
+     "keys": [
+      "totalCount",
+      "page",
+      "size"
+     ],
+     "total": 2981
+    }
+   ],
+   "hit": "구도 컬렉티브 강남",
    "hitKeys": [
     "deepLink",
     "imageUrl",
