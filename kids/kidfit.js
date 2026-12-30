@@ -1797,6 +1797,17 @@
       if (sp.getAttribute("data-dkn")) return; var t = sp.textContent, n = bmName(t); if (n && n !== t) { sp.setAttribute("title", t); sp.textContent = n; } sp.setAttribute("data-dkn", "1");
     });
   }
+  /* 2026-12-30 시온님: 목록 가격 = 원래 가격(줄그은 가격) 굵은 검정 + 할인가 줄 숨김 + 쿠폰적용가 빨간 큰 글씨 (쿠폰적용가가 보일 때만 — 비로그인 손님) */
+  function cpBig(){
+    [].forEach.call(document.querySelectorAll("ul.spec li.dk-cp"), function(cp){
+      var ul = cp.parentNode; if (!ul || ul.getAttribute("data-dkcb")) return; ul.setAttribute("data-dkcb", "1");
+      var orig = null, sale = null;
+      [].forEach.call(ul.children, function(li){ if (li === cp || li.style.display === "none") return; var sp = li.querySelector("span[style*='line-through']"); if (sp && !orig) { orig = sp; return; } if (!sale && /[0-9],?[0-9]*원/.test(li.textContent) && !/dk-/.test(li.className)) sale = li; });
+      if (orig) { orig.style.setProperty("color", "#111", "important"); orig.style.setProperty("font-weight", "800", "important"); orig.style.setProperty("font-size", "15px", "important"); if (sale) sale.style.setProperty("display", "none", "important"); }
+      var cs = cp.querySelector("span"); if (cs) { cs.style.setProperty("color", "#e02020", "important"); cs.style.setProperty("font-size", "18px", "important"); cs.style.setProperty("font-weight", "800", "important"); }
+    });
+  }
+  (function(){ var tm9; try { new MutationObserver(function(){ clearTimeout(tm9); tm9 = setTimeout(function(){ try { cpBig(); } catch(e){} }, 250); }).observe(document.documentElement, { childList: true, subtree: true }); } catch(e){} try { cpBig(); } catch(e){} })();
   (function(){ var tm; try { new MutationObserver(function(){ clearTimeout(tm); tm = setTimeout(bmNames, 200); }).observe(document.documentElement, { childList: true, subtree: true }); } catch(e){} })();
 
   /* ---------- ⑮ 상품 공유 (2026-11-13 시온님이 바잇미 상품 화면·공유 창 보여주며 "공유 모양 저 위치, 말풍선, 클릭하면 저렇게") ----------
