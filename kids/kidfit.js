@@ -622,6 +622,35 @@
       }).catch(function(){ BEST_ASK = 0; });
     })(0);
   }
+  /* 2026-12-30 시온님 "SALE 강조 딱지 붙여줘": 26겨울 세일(분류 79) 상품 사진 오른쪽 위 빨간 SALE 딱지 + 메뉴의 26겨울 세일 링크 옆 빨간 SALE */
+  function saleBadge(){
+    if (!document.getElementById("dk-sale-css")) { var st = document.createElement("style"); st.id = "dk-sale-css";
+      st.textContent = ".dk-sale{position:absolute;right:8px;top:8px;z-index:3;background:#e8202a;color:#fff;font:900 12px/1 sans-serif;letter-spacing:.6px;padding:5px 7px 4px;border-radius:4px;box-shadow:0 2px 6px rgba(0,0,0,.2);pointer-events:none}.dk-sale.big{right:12px;top:12px;font-size:16px;padding:7px 10px 6px}.dk-salepill{display:inline-block;margin-left:4px;background:#e8202a;color:#fff!important;font:900 10px/1 sans-serif;letter-spacing:.4px;padding:3px 5px 2px;border-radius:3px;vertical-align:2px}";
+      document.head.appendChild(st); }
+    [].forEach.call(document.querySelectorAll("a[href*='cate_no=79']"), function(a){ if (!a.querySelector(".dk-salepill") && !a.closest(".prdList")) { var b = document.createElement("span"); b.className = "dk-salepill"; b.textContent = "SALE"; a.appendChild(b); } });
+    function draw(set){
+      function put(th, big){ if (th.querySelector(".dk-sale")) return; if (getComputedStyle(th).position === "static") th.style.position = "relative"; var b = document.createElement("span"); b.className = "dk-sale" + (big ? " big" : ""); b.textContent = "SALE"; th.appendChild(b); }
+      [].forEach.call(document.querySelectorAll("ul.prdList > li, .dk-hdbox li, #dk-all li"), function(li){
+        var m = (li.id || "").match(/(\d+)$/), n = m && m[1];
+        if (!n) { var a = li.querySelector("a[href*='product_no='], a[href*='/product/']"); var h = a && a.getAttribute("href") || ""; m = h.match(/product_no=(\d+)/) || h.match(/\/(\d+)\/category\//) || h.match(/\/product\/[^\/]+\/(\d+)/); n = m && m[1]; }
+        if (n && set[n]) put(li.querySelector(".thumbnail") || li.querySelector(".prdImg") || li);
+      });
+      var pn = (window.iProductNo || (location.search.match(/product_no=(\d+)/) || [])[1] || (location.pathname.match(/\/product\/[^\/]+\/(\d+)/) || [])[1]);
+      var k2 = pn && set[pn] && document.querySelector(".keyImg, .xans-product-image .thumbnail, .xans-product-image");
+      if (k2) put(k2, 1);
+    }
+    try { var c = JSON.parse(sessionStorage.getItem("dk_sale79") || "null"); if (c && Date.now() - c.t < 1800000) { var o = {}; c.n.forEach(function(n){ o[n] = 1; }); return draw(o); } } catch(e){}
+    if (window.__dkSaleAsk) return; window.__dkSaleAsk = 1;
+    var all = [], H = { "X-Cafe24-Client-Id": "JzTmuiBPItGvZ6KG8g3aPC" };
+    (function pg(off){
+      fetch("https://dagguu.cafe24api.com/api/v2/products?category=79&display=T&selling=T&limit=100&offset=" + off + "&fields=product_no", { headers: H }).then(function(r){ return r.json(); }).then(function(j){
+        var ps = (j && j.products) || []; ps.forEach(function(p){ all.push(String(p.product_no)); });
+        if (ps.length === 100 && off < 1900) return pg(off + 100);
+        try { sessionStorage.setItem("dk_sale79", JSON.stringify({ t: Date.now(), n: all })); } catch(e){}
+        var o = {}; all.forEach(function(n){ o[n] = 1; }); draw(o);
+      }).catch(function(){});
+    })(0);
+  }
   function bestBadge(){
     bestLoad(function(){
       if (!document.getElementById("dk-best-css")) { var st = document.createElement("style"); st.id = "dk-best-css";
@@ -676,7 +705,7 @@
       b.className = "dk-rank" + (r <= 3 ? " top" : ""); b.textContent = r; th.appendChild(b);
     });
   }
-  (function(){ var tm4; try { new MutationObserver(function(){ clearTimeout(tm4); tm4 = setTimeout(function(){ try { bestBadge(); } catch(e){} try { rankNo(); } catch(e){} }, 300); }).observe(document.documentElement, { childList: true, subtree: true }); } catch(e){} })();
+  (function(){ var tm4; try { new MutationObserver(function(){ clearTimeout(tm4); tm4 = setTimeout(function(){ try { bestBadge(); } catch(e){} try { saleBadge(); setTimeout(saleBadge, 2000); } catch(e){} try { rankNo(); } catch(e){} }, 300); }).observe(document.documentElement, { childList: true, subtree: true }); } catch(e){} })();
   function dkHome(){ var p = location.pathname; return p === "/" || p === "/index.html"; }
   /* 2026-11-16 시온님 "홈페이지가 정신없어 정리": 떠 있는 것 줄이기 — 로그인 인사 토스트 숨김, 휴대폰 카톡 버튼은 상품 상세에서만 */
   function tidy(){
