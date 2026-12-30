@@ -2688,7 +2688,7 @@
   /* 2026-12-12 08:25 시온님 "상단메뉴 슬라이딩 말고 메뉴 두 줄로": 휴대폰 글자 메뉴를 옆으로 미는 대신 줄바꿈 두 줄 + 더보기 ▾ 로 나머지 펼침 */
   /* 2026-12-13 02:03 시온님 "상단 메뉴가 너무 많아": 휴대폰 글자 메뉴는 기획 메뉴(MKEEP)만 두 줄로 보이고, 분류(아우터·BABY·가격대·브랜드…)는 숨김.
      지금 보고 있는 분류면 그 칸은 보임. "전체 ▾"는 펼치지 않고 카테고리 창(bmCat)을 엶. */
-  var MKEEP = [/cate_no=54\b/, /cate_no=55\b/, /1%2B1|1\+1/, /cate_no=75\b/, /cate_no=66\b/, /cate_no=70\b/, /cate_no=78\b/, /%EC%BB%A4%ED%94%8C%EB%A3%A9|커플룩/, /coffee\.html(\?t=exp)?$/, /%EA%B8%B0%ED%9A%8D|기획/, /cate_no=56\b/];
+  var MKEEP = [/cate_no=79\b/, /cate_no=54\b/, /cate_no=55\b/, /1%2B1|1\+1/, /cate_no=75\b/, /cate_no=66\b/, /cate_no=70\b/, /cate_no=78\b/, /%EC%BB%A4%ED%94%8C%EB%A3%A9|커플룩/, /coffee\.html(\?t=exp)?$/, /%EA%B8%B0%ED%9A%8D|기획/, /cate_no=56\b/];
   function mnav2(){
     if (window.innerWidth > 1024) return;
     if (!document.getElementById("dk-mnav2")) { var st = document.createElement("style"); st.id = "dk-mnav2"; st.textContent = MNAV2_CSS + "@media(max-width:1024px){html body .dk-mnav a.dk-mx{display:none!important}}"; document.head.appendChild(st); }
@@ -2701,6 +2701,8 @@
       /* 2026-12-19 시온님 "최상단 메뉴에 공구": 공구가 셋째 줄로 밀려 안 보여서 1+1 바로 뒤로 */
       var gg = nav.querySelector("a[href*='cate_no=75']"), one = nav.querySelector("a[href*='1%2B1'], a[href*='1+1']");
       if (gg && one && one.nextElementSibling !== gg) nav.insertBefore(gg, one.nextElementSibling);
+      /* 2026-12-30 시온님 "모바일 상단에 26겨울세일 메뉴 안 보여": 공구 바로 뒤(첫 줄)로 */
+      var sl = nav.querySelector("a[href*='cate_no=79']"), af = gg || one; if (sl && af && af.nextElementSibling !== sl) nav.insertBefore(sl, af.nextElementSibling);
       var cur = nav.querySelector("a.dk-n"); if (cur && cur.offsetTop > 40) nav.insertBefore(cur, nav.querySelector("a"));
       if (nav.querySelector(".dk-mmore")) return;
       var b = document.createElement("span"); b.className = "dk-mmore"; b.setAttribute("role", "button"); b.textContent = "전체 ▾";
