@@ -629,7 +629,7 @@
       document.head.appendChild(st); }
     [].forEach.call(document.querySelectorAll("a[href*='cate_no=79']"), function(a){ if (!a.querySelector(".dk-salepill") && !a.closest(".prdList")) { var b = document.createElement("span"); b.className = "dk-salepill"; b.textContent = "SALE"; a.appendChild(b); } });
     function draw(set){
-      function put(th, big){ if (th.querySelector(".dk-sale")) return; if (getComputedStyle(th).position === "static") th.style.position = "relative"; var k = th.querySelectorAll(".dk-newdot, .dk-best" + (big ? ".big" : ":not(.big)")).length; var b = document.createElement("span"); b.className = "dk-sale" + (big ? " big" : ""); b.textContent = "SALE"; b.style.left = (big ? 12 + k * 58 : 8 + k * 42) + "px"; th.appendChild(b); }
+      function put(th, big){ [].forEach.call(th.querySelectorAll(".dk-newdot"), function(e){ e.style.display = "none"; }); if (th.querySelector(".dk-sale")) return; if (getComputedStyle(th).position === "static") th.style.position = "relative"; var k = th.querySelectorAll(".dk-best" + (big ? ".big" : ":not(.big)")).length; var b = document.createElement("span"); b.className = "dk-sale" + (big ? " big" : ""); b.textContent = "SALE"; b.style.left = (big ? 12 + k * 58 : 8 + k * 42) + "px"; th.appendChild(b); }
       [].forEach.call(document.querySelectorAll("ul.prdList > li, .dk-hdbox li, #dk-all li"), function(li){
         var m = (li.id || "").match(/(\d+)$/), n = m && m[1];
         if (!n) { var a = li.querySelector("a[href*='product_no='], a[href*='/product/']"); var h = a && a.getAttribute("href") || ""; m = h.match(/product_no=(\d+)/) || h.match(/\/(\d+)\/category\//) || h.match(/\/product\/[^\/]+\/(\d+)/); n = m && m[1]; }
