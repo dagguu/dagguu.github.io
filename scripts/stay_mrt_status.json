@@ -1,5 +1,5 @@
 {
- "at": "2026-12-30 11:17",
+ "at": "2026-12-30 17:26",
  "checkIn": "2027-01-09",
  "stays": {
   "boeun-school-glamping": {
@@ -1631,6 +1631,40 @@
     }
    ],
    "hit": "데이토나 풀 빌라",
+   "hitKeys": [
+    "deepLink",
+    "imageUrl",
+    "itemId",
+    "itemName",
+    "originalPrice",
+    "productUrl",
+    "reviewCount",
+    "reviewScore",
+    "salePrice",
+    "starRating"
+   ]
+  },
+  "pohang-jejuin-poolvilla": {
+   "name": "제주인포항풀빌라 펜션",
+   "city": "포항",
+   "auto": [],
+   "pages": 0,
+   "tried": [
+    {
+     "kw": "포항",
+     "region": "포항",
+     "type": "CITY",
+     "pages": 7,
+     "n": 337,
+     "keys": [
+      "totalCount",
+      "page",
+      "size"
+     ],
+     "total": 849
+    }
+   ],
+   "hit": "포항 제주인포항풀빌라",
    "hitKeys": [
     "deepLink",
     "imageUrl",
