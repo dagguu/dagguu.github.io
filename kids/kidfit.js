@@ -1399,7 +1399,8 @@
   ];
   /* 2026-12-21 시온님 "롤링배너 중 바로배송 상품 모아보기 빼줘" → B3 뺌 */
   /* 연말 SALE(B6)은 12/31까지(2026-12-24 시온님 "연말세일은 12/31일에 내릴게") */
-  var BM_BAN = (new Date(Date.now() + 9 * 3600e3).toISOString().slice(0, 10) <= "2026-12-31" ? [["6", "/product/list.html?cate_no=75"]] : []).concat([
+  /* 2026-12-30 시온님 "26겨울마감 SALE 롤링배너" → B7(26겨울 세일 79) 맨 앞 */
+  var BM_BAN = [["7", "/product/list.html?cate_no=79"]].concat(new Date(Date.now() + 9 * 3600e3).toISOString().slice(0, 10) <= "2026-12-31" ? [["6", "/product/list.html?cate_no=75"]] : []).concat([
     ["1", "/product/list.html?cate_no=55"], ["2", "/product/list.html?cate_no=75"], ["4", "/product/list.html?cate_no=52"], ["5", "/product/list.html?cate_no=47"]]);
   // 2026-11-22 크리스마스 배너(scripts/kids_cards.py XMAS_BAN)는 11/27까지 — 링크도 같은 날짜로
   (function(){ var t = new Date(Date.now() + 9 * 3600e3).toISOString().slice(0, 10);
@@ -1671,7 +1672,9 @@
       /* 2026-12-28 시온님 "스윗드림코튼실내복 공구중 다꾸키즈 팝업으로 홍보": 홈 팝업 첫 장(품절·마감되면 이 줄을 지운다) */
       var sd = "<a class='ps' href='/product/detail.html?product_no=4511&cate_no=75' style='background-image:url(https://ecimg.cafe24img.com/pg3599b80335735046/dagguu/web/upload/NNEditor/20261222/0ecf5f6a90f806f1f6e6d424f49b8fea.jpg)'><i class='s1'>🧸 공구 진행 중</i><i class='s2'>품절 시 마감</i><span class='tx'><b>스윗드림 코튼<br>시보리 실내복</b><small>공구가 15,900원 · 포근한 코튼 시보리</small></span></a>";
       first = sd + first;
-      var n = 1 + BM_BAN.length + (dkd ? 1 : 0) + (win ? 2 : 0) + (sold ? 1 : 0) + 1;
+      /* 2026-12-30 시온님 "26겨울마감 SALE 팝업" — 홈 팝업 첫 장(세일 끝나면 지운다) */
+      first = "<a class='ps' href='/product/list.html?cate_no=79' style='background-image:url(https://ecimg.cafe24img.com/pg3599b80335735046/dagguu/web/product/big/20261228/9142136880ef475021801622aeba4800.jpg)'><i class='s1' style='background:#e8202a'>❄️ 26겨울 마감세일</i><i class='s2'>SALE</i><span class='tx'><b>겨울옷<br>세일가로 만나요</b><small>디그린 · 미니로브 · 아토메메 · 아오스타 외<br>주문 후 품절로 취소될 수 있어요</small></span></a>" + first;
+      var n = 1 + BM_BAN.length + (dkd ? 1 : 0) + (win ? 2 : 0) + (sold ? 1 : 0) + 2;
       var p = document.createElement("div"); p.id = "dk-pop";
       if (!document.getElementById("dk-pop2-css")) { var st = document.createElement("style"); st.id = "dk-pop2-css";
         st.textContent = "#dk-pop .pr{position:relative}#dk-pop .pt{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none}#dk-pop .pt::-webkit-scrollbar{display:none}" +
