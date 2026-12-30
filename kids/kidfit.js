@@ -260,8 +260,9 @@
   }
 
   /* ---------- ② 추천 사이즈 ---------- */
+  var SALE_RE = /^\s*\(세일\)\s*/;  /* 2026-12-30 세일 상품 이름 앞 "(세일)" — 브랜드 읽을 때 뗌 */
   function brandT(){
-    var nm = ((document.querySelector('meta[property="og:title"]') || {}).content || document.title || "").split(" - ")[0].replace(/^다꾸키즈 [|] /, "");
+    var nm = ((document.querySelector('meta[property="og:title"]') || {}).content || document.title || "").split(" - ")[0].replace(/^다꾸키즈 [|] /, "").replace(SALE_RE, "");
     var b = nm.split(" ")[0];
     if (KG[b + "|니트"] && nm.indexOf("니트") >= 0) return KG[b + "|니트"];
     return KG[b] || null;
@@ -280,7 +281,7 @@
      ③ 몸무게가 더 크면 큰 쪽 ④ 몸무게가 더 작으면 키가 그 구간 아래쪽 절반일 때만 작은 쪽(크리스 102cm 16kg = S, 나율이 98cm 14kg = S) */
   var BT = null, MSP = null, recWhy = "", recUp = "";
   function brandName(){
-    var nm = ((document.querySelector('meta[property="og:title"]') || {}).content || document.title || "").split(" - ")[0].replace(/^다꾸키즈 [|] /, "");
+    var nm = ((document.querySelector('meta[property="og:title"]') || {}).content || document.title || "").split(" - ")[0].replace(/^다꾸키즈 [|] /, "").replace(SALE_RE, "");
     return (nm.split(" ")[0] || "").replace(/con$/i, "");
   }
   function loadBT(){
@@ -609,7 +610,7 @@
       if (bi >= MD_BRANDS.length) return fin();
       var b = MD_BRANDS[bi];
       fetch("https://dagguu.cafe24api.com/api/v2/products?product_name=" + encodeURIComponent(b) + "&display=T&selling=T&limit=100&offset=" + off + "&fields=product_no,product_name", { headers: H }).then(function(r){ return r.json(); }).then(function(j){
-        var ps = (j && j.products) || []; ps.forEach(function(p){ if (String(p.product_name || "").split(" ")[0] === b) md.push(p.product_no); });
+        var ps = (j && j.products) || []; ps.forEach(function(p){ if (String(p.product_name || "").replace(SALE_RE, "").split(" ")[0] === b) md.push(p.product_no); });
         if (ps.length === 100 && off < 900) return mdPg(bi, off + 100);
         mdPg(bi + 1, 0);
       }).catch(function(){ fin(); });
@@ -1836,7 +1837,7 @@
   function shareRow(){
     var h = document.querySelector(".infoArea .headingArea"); if (!h || h.querySelector(".dk-shrow")) return;
     shCss();
-    var nm = ((h.querySelector("h1,h2") || {}).textContent || "").trim(); var br = nm.split(/\s+/)[0] || "";
+    var nm = ((h.querySelector("h1,h2") || {}).textContent || "").trim().replace(SALE_RE, ""); var br = nm.split(/\s+/)[0] || "";
     var r = document.createElement("div"); r.className = "dk-shrow";
     r.innerHTML = (br ? "<a class='br' href='/product/search.html?keyword=" + encodeURIComponent(br) + "'>" + br + "</a>" : "<span></span>") +
       "<button type='button' class='dk-shbtn' aria-label='공유하기'>" + SHARE_SVG + "<span class='dk-shtip'>상품 링크 공유하고<br>최대 10% 포인트 받기</span></button>";
@@ -1861,7 +1862,7 @@
         "#dk-promo .p4{background:#fee500;color:#191919}#dk-promo .p4 .r{display:flex;align-items:center;justify-content:center}#dk-promo .p4 .r i{width:60px;height:60px;border-radius:50%;background:#3c1e1e;color:#fee500;font-style:normal;display:flex;align-items:center;justify-content:center;font-size:30px}" +
         "#dk-promo .p5{background:#efe4d6;color:#4a2f1b}#dk-promo .p5 .t b{color:#8a4b1f}#dk-promo .p5 .r{display:flex;align-items:center;justify-content:center;font-size:52px}";
       document.head.appendChild(st); }
-    var nm = ((document.querySelector(".infoArea .headingArea h1, .infoArea .headingArea h2") || {}).textContent || "").trim(), br = nm.split(/\s+/)[0] || "";
+    var nm = ((document.querySelector(".infoArea .headingArea h1, .infoArea .headingArea h2") || {}).textContent || "").trim().replace(SALE_RE, ""), br = nm.split(/\s+/)[0] || "";
     var logged = isLogged();
     /* 2026-12-22 시온님 "보라 원형에 [ 말고 꼬 라고, 다른 공구들도": 이름이 [공구/꼬]·[바배/공구/뽀] 처럼 시작하면 원 안 글자 = 업체 글자, 링크 = 공구 화면 그 업체 */
     var ggm = /^\[([^\]]*)\]$/.exec(br), ggc = ggm ? ggm[1].split("/").pop().trim() : "";
@@ -2074,7 +2075,7 @@
     function dleft(e){ var end = new Date(e + "T23:59:59+09:00").getTime(), now = Date.now(); if (now > end) return -1; return Math.floor((end - now) / 86400000); }
     function state(x){ if (!x.end) return "on"; if (x.start && Date.now() < kd(x.start).getTime()) return "soon"; return dleft(x.end) < 0 ? "end" : "on"; }
     function badge(x){ if (!x.end) return "상시 모집"; var s = state(x), d = dleft(x.end); return s === "end" ? "모집 마감" : s === "soon" ? md(x.start) + " 오픈" : (d === 0 ? "D-DAY" : "D-" + d); }
-    function pbrand(p){ return String(p.product_name || "").split(" ")[0].replace(/[(].*$/, "").replace(/con$/i, ""); }
+    function pbrand(p){ return String(p.product_name || "").replace(SALE_RE, "").split(" ")[0].replace(/[(].*$/, "").replace(/con$/i, ""); }
     function api(q, no){ return fetch("https://dagguu.cafe24api.com/api/v2/products?" + (no ? "product_no=" + no : "product_name=" + encodeURIComponent(q) + "&selling=T&display=T") + "&limit=5&fields=product_no,product_name,detail_image,list_image,price", { headers: { "X-Cafe24-Client-Id": "JzTmuiBPItGvZ6KG8g3aPC" } }).then(function(r){ return r.json(); }).then(function(j){ return (j.products || [])[0] || null; }).catch(function(){ return null; }); }
     function title(x, p){ var bn = x.brand || (p ? pbrand(p) : ""); return (bn && x.title.indexOf(bn) < 0 ? bn + " " : "") + x.title; }
     /* 2026-11-18 시온님 "인스타그램 커피체험단도 선정 후에 보내는거로": exp.json kind "coffee" = 커피 기프티콘(배송 없음) — 신청서에 주소 칸 없음, 미션·안내가 다름 */
@@ -2700,7 +2701,7 @@
   function modelSpec(){
     if (document.getElementById("dk-mspec")) return;
     var h = document.querySelector(".infoArea .headingArea h1, .infoArea .headingArea h2");
-    var br = (((h || {}).textContent || "").trim().split(/\s+/)[0] || "").replace(/con$/i, "");
+    var br = (((h || {}).textContent || "").trim().replace(SALE_RE, "").split(/\s+/)[0] || "").replace(/con$/i, "");
     if (!br) return;
     fetch("https://www.dagguu.com/kids/model_specs.json?d=" + new Date().toISOString().slice(0, 10)).then(function(r){ return r.json(); }).then(function(j){
       var x = (j.b || {})[br]; if (!x || !x.r || !x.r.length || document.getElementById("dk-mspec")) return;
@@ -2726,7 +2727,7 @@
       [].forEach.call(document.querySelectorAll("#prdDetail div, .cont div"), function(d){ if (!box && !d.querySelector("div") && /실측표가 준비 중이에요|사이즈표가 준비 중이에요/.test(d.textContent)) box = d; });
       if (!box) { if (++tries < 20) setTimeout(go, 500); return; }
       var h = document.querySelector(".infoArea .headingArea h1, .infoArea .headingArea h2");
-      var nm = ((h || {}).textContent || "").trim(), br = (nm.split(/\s+/)[0] || "").replace(/con$/i, "");
+      var nm = ((h || {}).textContent || "").trim().replace(SALE_RE, ""), br = (nm.split(/\s+/)[0] || "").replace(/con$/i, "");
       if (!br) return;
       fetch("https://www.dagguu.com/kids/brand_size_tbl.json?d=" + new Date().toISOString().slice(0, 10)).then(function(r){ return r.json(); }).then(function(tb){
         var x = tb[br]; if (!x || !x.t || !x.t.length) return;
