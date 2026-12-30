@@ -625,11 +625,11 @@
   /* 2026-12-30 시온님 "SALE 강조 딱지 붙여줘": 26겨울 세일(분류 79) 상품 사진 오른쪽 위 빨간 SALE 딱지 + 메뉴의 26겨울 세일 링크 옆 빨간 SALE */
   function saleBadge(){
     if (!document.getElementById("dk-sale-css")) { var st = document.createElement("style"); st.id = "dk-sale-css";
-      st.textContent = ".dk-sale{position:absolute;right:8px;top:8px;z-index:3;background:#e8202a;color:#fff;font:900 12px/1 sans-serif;letter-spacing:.6px;padding:5px 7px 4px;border-radius:4px;box-shadow:0 2px 6px rgba(0,0,0,.2);pointer-events:none}.dk-sale.big{right:12px;top:12px;font-size:16px;padding:7px 10px 6px}.dk-salepill{display:inline-block;margin-left:4px;background:#e8202a;color:#fff!important;font:900 10px/1 sans-serif;letter-spacing:.4px;padding:3px 5px 2px;border-radius:3px;vertical-align:2px}";
+      st.textContent = ".dk-sale{position:absolute;top:16px;z-index:3;background:#e8202a;color:#fff;font:900 12px/1 sans-serif;letter-spacing:.6px;padding:5px 7px 4px;border-radius:4px;box-shadow:0 2px 6px rgba(0,0,0,.2);pointer-events:none}.dk-sale.big{top:22px;font-size:16px;padding:7px 10px 6px}.dk-salepill{display:inline-block;margin-left:4px;background:#e8202a;color:#fff!important;font:900 10px/1 sans-serif;letter-spacing:.4px;padding:3px 5px 2px;border-radius:3px;vertical-align:2px}";
       document.head.appendChild(st); }
     [].forEach.call(document.querySelectorAll("a[href*='cate_no=79']"), function(a){ if (!a.querySelector(".dk-salepill") && !a.closest(".prdList")) { var b = document.createElement("span"); b.className = "dk-salepill"; b.textContent = "SALE"; a.appendChild(b); } });
     function draw(set){
-      function put(th, big){ if (th.querySelector(".dk-sale")) return; if (getComputedStyle(th).position === "static") th.style.position = "relative"; var b = document.createElement("span"); b.className = "dk-sale" + (big ? " big" : ""); b.textContent = "SALE"; th.appendChild(b); }
+      function put(th, big){ if (th.querySelector(".dk-sale")) return; if (getComputedStyle(th).position === "static") th.style.position = "relative"; var k = th.querySelectorAll(".dk-newdot, .dk-best" + (big ? ".big" : ":not(.big)")).length; var b = document.createElement("span"); b.className = "dk-sale" + (big ? " big" : ""); b.textContent = "SALE"; b.style.left = (big ? 12 + k * 58 : 8 + k * 42) + "px"; th.appendChild(b); }
       [].forEach.call(document.querySelectorAll("ul.prdList > li, .dk-hdbox li, #dk-all li"), function(li){
         var m = (li.id || "").match(/(\d+)$/), n = m && m[1];
         if (!n) { var a = li.querySelector("a[href*='product_no='], a[href*='/product/']"); var h = a && a.getAttribute("href") || ""; m = h.match(/product_no=(\d+)/) || h.match(/\/(\d+)\/category\//) || h.match(/\/product\/[^\/]+\/(\d+)/); n = m && m[1]; }
