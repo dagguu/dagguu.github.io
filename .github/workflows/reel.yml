@@ -38,10 +38,12 @@ jobs:
       - run: |
           git config user.name "dagguu"; git config user.email "eun901002@gmail.com"
           git add scripts/reel_status.json && git commit -qm "릴스 상태" || true
+          git pull -q --rebase -X theirs || { git rebase --abort; git reset -q --hard origin/main; }  # 동시 실행 상태 파일 충돌 막기
           for i in 1 2 3; do git pull -q --rebase && git push -q && break; sleep 5; done
           if [ -n "$(ls reel_out 2>/dev/null)" ]; then
             mv reel_out /tmp/reel_out; git checkout -q -B insta origin/insta
-            mkdir -p reels && cp -r /tmp/reel_out/* reels/
+            mkdir -p reels
+            if [ "${{ inputs.thumb }}" = "y" ]; then for d in /tmp/reel_out/*/; do n=$(basename "$d"); mkdir -p "reels/$n"; [ -s "$d/thumb.jpg" ] && cp "$d/thumb.jpg" "reels/$n/"; done; else cp -r /tmp/reel_out/* reels/; fi  # 2026-12-30 썸네일만 다시 만들 때 빈 voice.mp3 가 덮어써서 썸네일만 복사
             git add reels && git commit -qm "릴스 $(date +%F)" || exit 0
             for i in 1 2 3; do git push -q origin insta && break; git pull -q --rebase origin insta; done
           fi
