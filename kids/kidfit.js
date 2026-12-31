@@ -634,10 +634,12 @@
       [].forEach.call(document.querySelectorAll("ul.prdList > li, .dk-hdbox li, #dk-all li"), function(li){
         var m = (li.id || "").match(/(\d+)$/), n = m && m[1];
         if (!n) { var a = li.querySelector("a[href*='product_no='], a[href*='/product/']"); var h = a && a.getAttribute("href") || ""; m = h.match(/product_no=(\d+)/) || h.match(/\/(\d+)\/category\//) || h.match(/\/product\/[^\/]+\/(\d+)/); n = m && m[1]; }
-        if (n && set[n]) put(li.querySelector(".thumbnail") || li.querySelector(".prdImg") || li);
+        var nmEl = li.querySelector(".name"), isS = nmEl && /\(세일\)/.test(nmEl.textContent || "");  /* 2026-12-31: 이름 앞 (세일) 이면 분류 목록에 없어도 딱지(공개 API category 필터가 다 안 돌려줌) */
+        if ((n && set[n]) || isS) put(li.querySelector(".thumbnail") || li.querySelector(".prdImg") || li);
       });
       var pn = (window.iProductNo || (location.search.match(/product_no=(\d+)/) || [])[1] || (location.pathname.match(/\/product\/[^\/]+\/(\d+)/) || [])[1]);
-      var k2 = pn && set[pn] && document.querySelector(".keyImg, .xans-product-image .thumbnail, .xans-product-image");
+      var ogt = (document.querySelector("meta[property='og:title']") || {}).content || "";
+      var k2 = pn && (set[pn] || /^\s*\(세일\)/.test(ogt)) && document.querySelector(".keyImg, .xans-product-image .thumbnail, .xans-product-image");
       if (k2) put(k2, 1);
     }
     try { var c = JSON.parse(sessionStorage.getItem("dk_sale79") || "null"); if (c && Date.now() - c.t < 1800000) { var o = {}; c.n.forEach(function(n){ o[n] = 1; }); return draw(o); } } catch(e){}
