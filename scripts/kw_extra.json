@@ -1,4096 +1,1442 @@
 {
- "updated": "2026-12-31 19:00",
+ "updated": "2026-12-31 19:03",
  "hints": [
-  "비코",
-  "세포랩",
-  "세이카",
-  "메노킨",
-  "메디큐온",
-  "에이티",
-  "덴티미",
-  "누잠",
-  "단백미",
-  "헬씨드",
-  "메디슨벨",
-  "뉴바헤",
-  "샤오커오라",
-  "오아",
-  "모델로",
-  "닥터베리어",
-  "글루어트",
-  "오라틱스",
-  "리브루틴",
-  "블랙서",
-  "로에네",
-  "바디셀트"
+  "아포테",
+  "오하운",
+  "샐러디",
+  "풍년제과",
+  "정다운",
+  "디보",
+  "더조은",
+  "아임솔트",
+  "슈데이",
+  "딥퍼즈",
+  "MAXIMUS",
+  "퀵클린",
+  "백올",
+  "원웨이",
+  "카짐",
+  "묘미담",
+  "메종키토",
+  "올로린",
+  "청춘생활",
+  "오릭스"
  ],
  "rows": [
   {
-   "kw": "캔마트",
-   "vol": 88600,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "핫핑",
-   "vol": 87200,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "세포랩",
-   "vol": 81080,
-   "comp": "높음",
-   "hint": true
-  },
-  {
-   "kw": "안나앤플러스",
-   "vol": 76300,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "룸페커",
-   "vol": 76100,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "조아맘",
-   "vol": 67800,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "리리앤코",
-   "vol": 64700,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "로미스토리",
-   "vol": 58700,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "아이팜므",
-   "vol": 49250,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "육육걸즈",
-   "vol": 40100,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "오아",
-   "vol": 36850,
-   "comp": "높음",
-   "hint": true
-  },
-  {
-   "kw": "럭스위즈",
-   "vol": 31250,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "라일론",
-   "vol": 30680,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "마담4060",
-   "vol": 28550,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "디얼마미",
-   "vol": 19890,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "구강세정기",
-   "vol": 19700,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "누잠",
-   "vol": 15680,
+   "kw": "샐러디",
+   "vol": 60700,
    "comp": "낮음",
    "hint": true
   },
   {
-   "kw": "마우스피스",
-   "vol": 13440,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "로로텐",
-   "vol": 13230,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "바이로그인",
-   "vol": 12410,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "이갈이마우스피스",
-   "vol": 12040,
+   "kw": "후리스",
+   "vol": 53270,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "층간소음",
-   "vol": 11870,
+   "kw": "후드티",
+   "vol": 35800,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "샤오커오라",
-   "vol": 11850,
+   "kw": "후드집업",
+   "vol": 24300,
    "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "해외여행준비물",
+   "vol": 15100,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "플리스",
+   "vol": 13740,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "풍년제과",
+   "vol": 13310,
+   "comp": "중간",
    "hint": true
   },
   {
-   "kw": "모스캣",
-   "vol": 11190,
+   "kw": "나이키후드티",
+   "vol": 13070,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "누잠토퍼",
-   "vol": 9440,
+   "kw": "전주초코파이",
+   "vol": 12800,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "고불소치약",
+   "vol": 11170,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "정다운",
+   "vol": 8760,
    "comp": "낮음",
+   "hint": true
+  },
+  {
+   "kw": "어금니칫솔",
+   "vol": 7400,
+   "comp": "높음",
    "hint": false
   },
   {
-   "kw": "스티로폼",
-   "vol": 8650,
+   "kw": "나이키후드집업",
+   "vol": 6990,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "자율신경계검사",
-   "vol": 8390,
+   "kw": "기모후드집업",
+   "vol": 6830,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "결로",
-   "vol": 7950,
+   "kw": "전병",
+   "vol": 6230,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "메노킨",
-   "vol": 7850,
+   "kw": "PNB풍년제과",
+   "vol": 6100,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "일회용칫솔",
+   "vol": 5340,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "풍년제과초코파이",
+   "vol": 5050,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "전주풍년제과",
+   "vol": 4840,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "치솔",
+   "vol": 3830,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "여행용칫솔",
+   "vol": 3680,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "오버핏후드티",
+   "vol": 3640,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "첨단칫솔",
+   "vol": 3060,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "오릭스",
+   "vol": 2710,
    "comp": "중간",
    "hint": true
   },
   {
-   "kw": "결로현상",
-   "vol": 7750,
+   "kw": "여성후드티",
+   "vol": 2620,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "심짱마켓",
-   "vol": 6960,
+   "kw": "커플후드티",
+   "vol": 2240,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "디보",
+   "vol": 2240,
    "comp": "낮음",
-   "hint": false
-  },
-  {
-   "kw": "스플린트",
-   "vol": 6940,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "연세",
-   "vol": 6690,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "메노킨버블팩",
-   "vol": 6400,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "내츄럴가든",
-   "vol": 6240,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "몸빼",
-   "vol": 6160,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "엔알비",
-   "vol": 5980,
-   "comp": "낮음",
-   "hint": false
-  },
-  {
-   "kw": "메디슨벨",
-   "vol": 5740,
-   "comp": "중간",
    "hint": true
   },
   {
-   "kw": "이갈이방지",
-   "vol": 5660,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "수면마우스피스",
-   "vol": 4260,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "결로방지",
-   "vol": 4240,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "틀니세정제",
-   "vol": 4210,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "보온재",
-   "vol": 4000,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "동맥경화검사",
-   "vol": 3990,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "단열",
-   "vol": 3800,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "물치실",
-   "vol": 3710,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "세럼바르는순서",
-   "vol": 3400,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "뇌파검사",
-   "vol": 3340,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "폴리우레탄",
-   "vol": 3340,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "INSULATION",
-   "vol": 3260,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "덴티미",
-   "vol": 3200,
-   "comp": "중간",
-   "hint": true
-  },
-  {
-   "kw": "열반사단열재",
-   "vol": 2930,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "은박단열재",
-   "vol": 2860,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "그라스울",
-   "vol": 2650,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "이갈이원인",
-   "vol": 2410,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "글루어트",
-   "vol": 2410,
-   "comp": "중간",
-   "hint": true
-  },
-  {
-   "kw": "이갈이",
-   "vol": 2400,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "오라틱스",
-   "vol": 2390,
-   "comp": "중간",
-   "hint": true
-  },
-  {
-   "kw": "HRV",
-   "vol": 2380,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "유리섬유",
-   "vol": 2290,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "베란다결로방지",
-   "vol": 2260,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "스치로폼",
-   "vol": 2250,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "인슐레이션",
+   "kw": "전병과자",
    "vol": 2210,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "유창이앤씨",
-   "vol": 1900,
-   "comp": "낮음",
-   "hint": false
-  },
-  {
-   "kw": "이갈이스플린트",
-   "vol": 1890,
+   "kw": "나이키후드",
+   "vol": 2120,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "버블팩",
+   "kw": "ANNEX",
+   "vol": 2070,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "칫솔세트",
    "vol": 1840,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "BRAIN",
-   "vol": 1800,
-   "comp": "낮음",
+   "kw": "여자후드티",
+   "vol": 1830,
+   "comp": "높음",
    "hint": false
   },
   {
-   "kw": "의치",
-   "vol": 1800,
+   "kw": "여성의류쇼핑몰순위",
+   "vol": 1690,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "PNB초코파이",
+   "vol": 1620,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "외벽단열재",
-   "vol": 1790,
+   "kw": "휴대용칫솔",
+   "vol": 1530,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "덴티백구강유산균",
-   "vol": 1780,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "워터픽추천",
-   "vol": 1770,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "마우스피스수면용",
-   "vol": 1770,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "글라스울",
-   "vol": 1760,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "TID",
-   "vol": 1760,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "베란다결로",
-   "vol": 1720,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "닥터파이토구강유산균",
-   "vol": 1660,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "진정마스크팩",
-   "vol": 1650,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "색동호박",
-   "vol": 1640,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "키즈텐042",
-   "vol": 1630,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "나이트가드",
-   "vol": 1630,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "구강세정기추천",
-   "vol": 1560,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "구강세척기",
-   "vol": 1490,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "거품치약",
-   "vol": 1450,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "버블세럼",
-   "vol": 1440,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "교정기세척",
+   "kw": "별표",
    "vol": 1440,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "모델로",
-   "vol": 1440,
-   "comp": "높음",
-   "hint": true
-  },
-  {
-   "kw": "뇌파검사비용",
-   "vol": 1400,
-   "comp": "높음",
+   "kw": "제일연마",
+   "vol": 1330,
+   "comp": "중간",
    "hint": false
   },
   {
-   "kw": "뇌혈류검사",
-   "vol": 1390,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "미네랄울",
-   "vol": 1300,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "에이티",
+   "kw": "원웨이",
    "vol": 1280,
-   "comp": "중간",
+   "comp": "낮음",
    "hint": true
   },
   {
-   "kw": "바디셀트",
+   "kw": "ACO",
    "vol": 1260,
-   "comp": "중간",
-   "hint": true
-  },
-  {
-   "kw": "휴대용구강세정기",
-   "vol": 1250,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "모델로마스크",
-   "vol": 1250,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "비코",
-   "vol": 1240,
-   "comp": "중간",
-   "hint": true
-  },
-  {
-   "kw": "결로방지단열재",
-   "vol": 1230,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "교정기세정제",
-   "vol": 1220,
+   "kw": "칫솔치약세트",
+   "vol": 1200,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "자율신경실조증검사",
+   "kw": "여성후드집업",
    "vol": 1160,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "덴티백",
-   "vol": 1160,
-   "comp": "중간",
+   "kw": "후드티셔츠",
+   "vol": 1120,
+   "comp": "높음",
    "hint": false
   },
   {
-   "kw": "유지장치세척",
+   "kw": "요가하렘팬츠",
    "vol": 1060,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "스플린트가격",
-   "vol": 1040,
+   "kw": "마끼다청소기",
+   "vol": 990,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "메노킨버블마스크",
-   "vol": 1030,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "치아세척기",
-   "vol": 1020,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "수면용마우스피스",
-   "vol": 1000,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "HRV검사",
+   "kw": "더조은",
    "vol": 970,
+   "comp": "중간",
+   "hint": true
+  },
+  {
+   "kw": "수제초코파이",
+   "vol": 960,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "은박보온재",
-   "vol": 970,
-   "comp": "높음",
+   "kw": "YG1",
+   "vol": 960,
+   "comp": "중간",
    "hint": false
   },
   {
-   "kw": "옴니핏",
-   "vol": 950,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "벽단열재",
+   "kw": "여행용품",
    "vol": 930,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "워터핏",
-   "vol": 930,
+   "kw": "장진공구",
+   "vol": 920,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "이갈이방지마우스피스",
-   "vol": 930,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "버블마스크",
-   "vol": 910,
+   "kw": "어윈",
+   "vol": 900,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "결로곰팡이제거",
-   "vol": 910,
+   "kw": "친환경제품",
+   "vol": 850,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "EEG",
-   "vol": 880,
+   "kw": "얇은후드집업",
+   "vol": 820,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "진공단열재",
-   "vol": 860,
+   "kw": "미니치약",
+   "vol": 820,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "호감수",
-   "vol": 840,
-   "comp": "낮음",
-   "hint": false
-  },
-  {
-   "kw": "심짱",
-   "vol": 830,
-   "comp": "낮음",
-   "hint": false
-  },
-  {
-   "kw": "틀니세척",
-   "vol": 830,
+   "kw": "집업후드",
+   "vol": 810,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "치아세정기",
-   "vol": 780,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "그라스크로스",
-   "vol": 770,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "바닥단열재",
+   "kw": "오하운",
    "vol": 760,
    "comp": "높음",
+   "hint": true
+  },
+  {
+   "kw": "지벤매장",
+   "vol": 750,
+   "comp": "높음",
    "hint": false
   },
   {
-   "kw": "쿨링팩",
+   "kw": "퀵클린",
+   "vol": 710,
+   "comp": "중간",
+   "hint": true
+  },
+  {
+   "kw": "해외여행필수품",
+   "vol": 700,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "생존용품",
    "vol": 680,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "베란다단열",
-   "vol": 680,
-   "comp": "높음",
+   "kw": "전주PNB풍년제과",
+   "vol": 670,
+   "comp": "중간",
    "hint": false
   },
   {
-   "kw": "미지니",
-   "vol": 680,
-   "comp": "높음",
+   "kw": "전주초코파이원조",
+   "vol": 640,
+   "comp": "중간",
    "hint": false
   },
   {
-   "kw": "교정기세척기",
-   "vol": 650,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "마우스피스이갈이",
-   "vol": 650,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "스트레스검사",
+   "kw": "휴대용칫솔케이스",
    "vol": 630,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "그라스울단열재",
+   "kw": "치아착색제거",
    "vol": 590,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "아파트결로",
-   "vol": 590,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "베란다단열시공",
-   "vol": 580,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "화잘먹",
-   "vol": 580,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "누잠토퍼매트리스",
-   "vol": 580,
+   "kw": "전주풍년제과초코파이",
+   "vol": 550,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "버블마스크팩",
-   "vol": 570,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "캐릭터디자인",
-   "vol": 570,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "소음측정",
-   "vol": 570,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "오라틱스구강유산균",
-   "vol": 570,
+   "kw": "전주PNB",
+   "vol": 550,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "에이티호감수",
-   "vol": 550,
-   "comp": "낮음",
-   "hint": false
+   "kw": "카짐",
+   "vol": 540,
+   "comp": "중간",
+   "hint": true
   },
   {
-   "kw": "이갈이장치",
-   "vol": 550,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "뇌파",
+   "kw": "치약세트",
    "vol": 540,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "우레탄뿜칠",
+   "kw": "치약선물세트",
    "vol": 540,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "치아마모증",
-   "vol": 540,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "PPG",
+   "kw": "산요",
    "vol": 530,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "스프레이폼",
-   "vol": 510,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "폴리우레탄폼",
-   "vol": 510,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "아파트방음시공",
-   "vol": 500,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "보온단열재",
-   "vol": 490,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "온니꼬",
-   "vol": 490,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "세이카",
+   "kw": "아포테",
    "vol": 480,
    "comp": "중간",
    "hint": true
   },
   {
-   "kw": "단열재종류",
+   "kw": "카보",
    "vol": 480,
-   "comp": "높음",
+   "comp": "중간",
    "hint": false
   },
   {
-   "kw": "폼스프레이",
-   "vol": 480,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "메노킨30초퀵버블마스크",
+   "kw": "생강전병",
    "vol": 470,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "물광",
-   "vol": 470,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "TCD",
-   "vol": 460,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "쉬즈팝",
-   "vol": 460,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "VAC",
-   "vol": 450,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "글라스울단열재",
+   "kw": "재난물품",
    "vol": 450,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "메노킨30초팩",
-   "vol": 440,
+   "kw": "슈레더",
+   "vol": 450,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "사회적농업",
+   "kw": "SALADY",
    "vol": 440,
    "comp": "낮음",
    "hint": false
   },
   {
-   "kw": "심펏",
+   "kw": "이스카",
    "vol": 430,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "내화뿜칠",
-   "vol": 430,
+   "kw": "여행키트",
+   "vol": 410,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "단열스프레이",
-   "vol": 430,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "턱관절마우스피스",
-   "vol": 430,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "치유센터",
-   "vol": 420,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "브레인맵",
-   "vol": 420,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "TDCS",
-   "vol": 420,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "누잠매트리스토퍼",
-   "vol": 420,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "불연재",
-   "vol": 400,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "유리섬유단열재",
-   "vol": 400,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "MENOKIN",
-   "vol": 390,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "단열간봉",
-   "vol": 390,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "난연우레탄폼",
-   "vol": 390,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "퍼라이트뿜칠",
-   "vol": 390,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "인비절라인세척",
-   "vol": 390,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "교정기케이스",
-   "vol": 390,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "클리움",
-   "vol": 390,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "수면마스크팩",
+   "kw": "1회용칫솔",
    "vol": 380,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "마우스가드",
-   "vol": 380,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "아파트단열공사",
+   "kw": "청춘생활",
    "vol": 370,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "덴티",
-   "vol": 360,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "심짱골프",
-   "vol": 350,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "준불연",
-   "vol": 350,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "연세키즈텐",
-   "vol": 350,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "자율신경기능검사",
-   "vol": 340,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "물칫솔",
-   "vol": 340,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "닥터파이토덴티백",
-   "vol": 340,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "단열재의종류",
-   "vol": 330,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "FMRI",
-   "vol": 330,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "치과마우스피스",
-   "vol": 330,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "심박변이도검사",
-   "vol": 320,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "단백미",
-   "vol": 320,
    "comp": "중간",
    "hint": true
   },
   {
-   "kw": "의치세정제",
+   "kw": "COMMONWEALTH",
+   "vol": 370,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "풍년제과센베",
+   "vol": 330,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "롱후드집업",
    "vol": 320,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "불연",
-   "vol": 310,
+   "kw": "누런이",
+   "vol": 320,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "단열재시공",
+   "kw": "풍년제과전병",
    "vol": 310,
-   "comp": "높음",
+   "comp": "중간",
    "hint": false
   },
   {
-   "kw": "펩타이드마스크팩",
+   "kw": "세한전동",
    "vol": 300,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "치아스플린트",
-   "vol": 300,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "치유농장",
+   "kw": "전주한옥마을풍년제과",
    "vol": 290,
-   "comp": "중간",
+   "comp": "낮음",
    "hint": false
   },
   {
-   "kw": "외벽단열",
+   "kw": "우리쌀전병",
    "vol": 290,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "수성연질폼",
-   "vol": 290,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "이갈이고치는법",
-   "vol": 290,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "단열재두께",
+   "kw": "전병선물세트",
    "vol": 280,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "AET",
+   "kw": "와이피엘",
    "vol": 280,
-   "comp": "낮음",
-   "hint": false
-  },
-  {
-   "kw": "벽단열",
-   "vol": 270,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "도박치료",
-   "vol": 260,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "단열우레탄폼",
-   "vol": 260,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "피부과팩",
-   "vol": 260,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "덴포밍",
-   "vol": 260,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "이갈이보톡스가격",
-   "vol": 260,
-   "comp": "높음",
+   "kw": "부산전병",
+   "vol": 250,
+   "comp": "중간",
    "hint": false
   },
   {
-   "kw": "경질우레탄폼단열재",
+   "kw": "NMB",
    "vol": 250,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "구강케어",
-   "vol": 250,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "글라스크로스",
-   "vol": 240,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "비드법",
-   "vol": 240,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "난연폼",
-   "vol": 240,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "발포우레탄폼",
-   "vol": 240,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "이악무는습관",
-   "vol": 240,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "불연단열재",
+   "kw": "강동오케익",
    "vol": 230,
-   "comp": "높음",
+   "comp": "낮음",
    "hint": false
   },
   {
-   "kw": "거품팩",
-   "vol": 230,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "모바일헬스케어",
-   "vol": 230,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "이갈이치과",
-   "vol": 230,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "샷시단열",
+   "kw": "풍년제과미니초코파이",
    "vol": 220,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "이를가는이유",
+   "kw": "샤피펜",
    "vol": 220,
-   "comp": "높음",
+   "comp": "중간",
    "hint": false
   },
   {
-   "kw": "비드법보온판",
-   "vol": 210,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "임산부팩",
-   "vol": 210,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "식당간판",
-   "vol": 210,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "오라틱스그린브레스",
+   "kw": "도부라이프텍",
    "vol": 210,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "옴니핏마인드케어",
+   "kw": "한신로보체인",
+   "vol": 205,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "백올",
    "vol": 200,
    "comp": "중간",
-   "hint": false
+   "hint": true
   },
   {
-   "kw": "발포폼",
+   "kw": "부산기공",
    "vol": 200,
-   "comp": "높음",
+   "comp": "낮음",
    "hint": false
   },
   {
-   "kw": "방수우레탄폼",
+   "kw": "유양",
    "vol": 200,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "BACKATONE",
-   "vol": 190,
    "comp": "낮음",
    "hint": false
   },
   {
-   "kw": "여성화장품브랜드",
+   "kw": "신포니아",
    "vol": 190,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "팩추천",
-   "vol": 190,
-   "comp": "높음",
+   "kw": "우리밀전병",
+   "vol": 180,
+   "comp": "중간",
    "hint": false
   },
   {
-   "kw": "무대미술",
-   "vol": 190,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "나비존모공레이저",
-   "vol": 190,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "연질우레탄폼",
-   "vol": 190,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "어린이이갈이",
-   "vol": 190,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "바르는마스크팩",
+   "kw": "친환경칫솔",
    "vol": 180,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "마스크팩브랜드",
+   "kw": "OLFA",
    "vol": 180,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "발포보온재",
-   "vol": 180,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "PC구조",
-   "vol": 180,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "치아청소",
-   "vol": 180,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "이갈이교정",
-   "vol": 180,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "뇌파측정기",
-   "vol": 170,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "하이코트",
+   "kw": "수제전병",
    "vol": 170,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "난연단열재",
+   "kw": "TESA",
    "vol": 170,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "졸업작품",
-   "vol": 170,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "흡음뿜칠",
-   "vol": 170,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "구강청소기",
-   "vol": 170,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "뉴바헤",
-   "vol": 170,
-   "comp": "중간",
-   "hint": true
-  },
-  {
-   "kw": "유리섬유보온재",
+   "kw": "어르신과자",
    "vol": 160,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "마스크팩순위",
+   "kw": "칫솔치약",
    "vol": 160,
-   "comp": "중간",
+   "comp": "높음",
    "hint": false
   },
   {
-   "kw": "유지장치세척기",
+   "kw": "보쉬매장",
    "vol": 160,
-   "comp": "중간",
+   "comp": "높음",
    "hint": false
   },
   {
-   "kw": "마우스피스제작",
+   "kw": "발터",
    "vol": 160,
-   "comp": "중간",
+   "comp": "낮음",
    "hint": false
   },
   {
-   "kw": "이갈이마우스피스가격",
-   "vol": 160,
-   "comp": "중간",
+   "kw": "여성맨투맨세트",
+   "vol": 150,
+   "comp": "높음",
    "hint": false
   },
   {
-   "kw": "모델로선크림",
-   "vol": 160,
-   "comp": "중간",
+   "kw": "우리밀수제초코파이",
+   "vol": 150,
+   "comp": "낮음",
    "hint": false
   },
   {
-   "kw": "메디큐온",
+   "kw": "딥퍼즈",
    "vol": 150,
    "comp": "낮음",
    "hint": true
   },
   {
-   "kw": "내벽단열재",
+   "kw": "TOHNICHI",
    "vol": 150,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "경질우레탄단열재",
-   "vol": 150,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "연세헬스케어",
-   "vol": 150,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "의치부착제",
-   "vol": 150,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "유지장치케이스",
-   "vol": 150,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "의치접착제",
-   "vol": 150,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "잘때이갈이",
-   "vol": 150,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "그린브레스",
-   "vol": 150,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "스트레스측정기",
-   "vol": 140,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "그라스울보온재",
-   "vol": 140,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "우레아방수",
-   "vol": 140,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "압출발포폴리스티렌",
-   "vol": 140,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "PC관",
-   "vol": 140,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "누잠토퍼커버",
+   "kw": "더조은컴퓨터아카데미",
    "vol": 140,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "구름토퍼",
-   "vol": 135,
+   "kw": "ORIX",
+   "vol": 140,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "DCFAN",
+   "vol": 140,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "디나미카",
+   "kw": "듀라카브",
+   "vol": 140,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "EXPOWER",
+   "vol": 140,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "SPAIR",
+   "vol": 140,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "TOWA",
+   "vol": 140,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "전주미니초코파이",
+   "vol": 130,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "수제전주초코파이",
+   "vol": 130,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "캠핑소품",
    "vol": 130,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "뇌기능검사",
+   "kw": "OTSUKA",
    "vol": 130,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "글씨간판",
-   "vol": 130,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "누잠매트",
-   "vol": 130,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "구강관리",
-   "vol": 130,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "구름매트리스",
-   "vol": 125,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "열교차단재",
-   "vol": 120,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "메노킨클렌저",
-   "vol": 120,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "화장실단열",
-   "vol": 120,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "복합단열재",
-   "vol": 120,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "천장단열",
-   "vol": 120,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "소음진동",
-   "vol": 120,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "가등급단열재",
-   "vol": 120,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "난연재",
-   "vol": 120,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "교정유지기세척",
+   "kw": "더좋은컴퓨터학원",
    "vol": 120,
    "comp": "낮음",
    "hint": false
   },
   {
-   "kw": "잘때이악물기",
-   "vol": 120,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "치아보호마우스피스",
+   "kw": "옥수수칫솔",
    "vol": 120,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "MODELO",
+   "kw": "묘미담",
    "vol": 120,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "천장단열재",
-   "vol": 110,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "REMED",
-   "vol": 110,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "목조주택단열재",
-   "vol": 110,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "수면뇌파검사",
-   "vol": 110,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "무대소품",
-   "vol": 110,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "물광화장품",
-   "vol": 110,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "맞춤마우스피스",
-   "vol": 110,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "로에네",
-   "vol": 110,
    "comp": "중간",
    "hint": true
   },
   {
-   "kw": "바르는콜라겐효과",
-   "vol": 105,
+   "kw": "파주컴퓨터학원",
+   "vol": 110,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "바닥단열",
-   "vol": 100,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "탄산팩",
-   "vol": 100,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "브레인올",
-   "vol": 100,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "전자약",
-   "vol": 100,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "데크지붕",
-   "vol": 100,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "우레탄폼가격",
-   "vol": 100,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "혈관나이측정기",
-   "vol": 100,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "피부진정마스크팩",
-   "vol": 100,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "데크플레이트단가",
-   "vol": 100,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "수압칫솔",
-   "vol": 100,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "이갈이방지장치",
-   "vol": 100,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "이를꽉무는습관",
-   "vol": 95,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "보온재종류",
-   "vol": 90,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "외단열",
-   "vol": 90,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "보온자재",
-   "vol": 90,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "리퀴드마스크",
-   "vol": 90,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "ATA검사",
-   "vol": 90,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "FNIRS",
-   "vol": 90,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "슬리핑마스크팩",
-   "vol": 90,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "HFO",
-   "vol": 90,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "우레탄발포기",
-   "vol": 90,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "누잠매트리스세탁",
-   "vol": 85,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "수분마스크팩추천",
-   "vol": 80,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "1일1팩추천",
-   "vol": 80,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "티르티르콜라겐",
-   "vol": 80,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "우레탄발포",
-   "vol": 80,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "불연우레탄폼",
-   "vol": 80,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "실리콘마우스피스",
-   "vol": 80,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "모델로자외선차단마스크",
-   "vol": 80,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "오라덴티",
-   "vol": 80,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "결로단열시공",
-   "vol": 75,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "티르티르콜라겐코어",
-   "vol": 75,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "주택외벽단열",
-   "vol": 75,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "외부단열재",
-   "vol": 70,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "질석뿜칠",
-   "vol": 70,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "VIKO",
-   "vol": 70,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "건기넷",
-   "vol": 70,
-   "comp": "낮음",
-   "hint": false
-  },
-  {
-   "kw": "냉동3PL",
-   "vol": 70,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "불연폼",
-   "vol": 70,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "비노출우레탄",
-   "vol": 70,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "우레탄폼방수",
-   "vol": 70,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "국산구강세정기",
-   "vol": 70,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "30초팩",
-   "vol": 65,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "천정단열",
-   "vol": 65,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "뉴로모듈레이션",
-   "vol": 65,
-   "comp": "낮음",
-   "hint": false
-  },
-  {
-   "kw": "교정기유지장치세척",
-   "vol": 65,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "구강위생용품",
-   "vol": 65,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "OMNIFIT",
-   "vol": 60,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "버블화장품",
-   "vol": 60,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "KCC단열재",
-   "vol": 60,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "단열바",
-   "vol": 60,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "세수팩",
-   "vol": 60,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "수성우레탄",
-   "vol": 60,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "단열재가등급",
-   "vol": 60,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "스튜디오소품",
-   "vol": 60,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "벽산미네랄울",
-   "vol": 60,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "교정장치세정제",
-   "vol": 60,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "틀니세정",
-   "vol": 60,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "이갈이용마우스피스",
-   "vol": 60,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "블랙서",
-   "vol": 60,
-   "comp": "낮음",
-   "hint": true
-  },
-  {
-   "kw": "구강유래유산균",
-   "vol": 60,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "3초팩",
-   "vol": 55,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "그라스울보온판",
-   "vol": 55,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "달바더블마스크팩",
-   "vol": 55,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "투명교정기세척",
-   "vol": 55,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "교정장치세척",
-   "vol": 55,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "치아보호",
-   "vol": 55,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "이를악무는습관",
-   "vol": 55,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "모델로UV차단마스크",
-   "vol": 55,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "외단열시스템",
-   "vol": 50,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "글라스울패널",
-   "vol": 50,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "건축단열재",
-   "vol": 50,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "글라스울보온재",
-   "vol": 50,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "폼제작",
-   "vol": 50,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "뿌리는마스크팩",
-   "vol": 50,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "아파트단열시공",
-   "vol": 50,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "QEEG",
-   "vol": 50,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "그라스울보드",
-   "vol": 50,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "공장지붕방수",
-   "vol": 50,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "우레아코팅",
-   "vol": 50,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "광고간판",
-   "vol": 50,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "컨테이너단열재",
-   "vol": 50,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "연질우레탄",
-   "vol": 50,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "경질폼",
-   "vol": 50,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "발코니단열",
-   "vol": 50,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "우레탄단열재",
-   "vol": 50,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "헬씨드",
-   "vol": 50,
-   "comp": "중간",
-   "hint": true
-  },
-  {
-   "kw": "누잠내돈내산",
-   "vol": 50,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "틀니관리",
-   "vol": 50,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "리브루틴",
-   "vol": 50,
-   "comp": "낮음",
-   "hint": true
-  },
-  {
-   "kw": "결로시공",
-   "vol": 45,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "유리단열재",
-   "vol": 45,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "대구TMS",
-   "vol": 45,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "뇌치료",
-   "vol": 45,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "티르티르콜라겐마스크",
-   "vol": 45,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "울긋불긋피부",
-   "vol": 45,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "욕실단열",
-   "vol": 45,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "대구우레탄폼",
-   "vol": 45,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "틀니소독",
-   "vol": 45,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "섬유단열재",
-   "vol": 40,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "벽체단열재",
-   "vol": 40,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "뇌파측정",
-   "vol": 40,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "외부단열",
-   "vol": 40,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "주택단열",
-   "vol": 40,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "창원판넬",
-   "vol": 40,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "노래방방음",
-   "vol": 40,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "내열우레탄폼",
-   "vol": 40,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "CNS검사",
-   "vol": 40,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "오브제제작",
-   "vol": 40,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "경질우레탄뿜칠",
-   "vol": 40,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "우레탄단열",
-   "vol": 40,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "헬스케어기업",
-   "vol": 40,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "연세대학교연세생활건강",
-   "vol": 40,
-   "comp": "낮음",
-   "hint": false
-  },
-  {
-   "kw": "누잠메트리스",
-   "vol": 40,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "이빨보호",
-   "vol": 40,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "닥터베리어",
-   "vol": 40,
+   "kw": "MAXIMUS",
+   "vol": 110,
    "comp": "높음",
    "hint": true
   },
   {
-   "kw": "옥상단열",
-   "vol": 35,
+   "kw": "올로린",
+   "vol": 110,
+   "comp": "낮음",
+   "hint": true
+  },
+  {
+   "kw": "MIDWEST",
+   "vol": 110,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "내쇼날클램프",
+   "vol": 110,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "무소음팬",
+   "vol": 110,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "주택단열재",
+   "kw": "더조은컴퓨터학원구로",
+   "vol": 100,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "IKURA",
+   "vol": 100,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "BURKERT",
+   "vol": 100,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "하니웰코리아",
+   "vol": 100,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "풍년제과택배",
+   "vol": 90,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "1회용치약",
+   "vol": 90,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "ADDA",
+   "vol": 90,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "KOMELON",
+   "vol": 90,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "일산캐드학원",
+   "vol": 80,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "하니웰대리점",
+   "vol": 80,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "GOOT",
+   "vol": 80,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "샐러디매장",
+   "vol": 70,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "해외여행용품",
+   "vol": 70,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "KAKU",
+   "vol": 70,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "남부슈퍼건",
+   "vol": 70,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "SEJIN",
+   "vol": 70,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "선베이과자",
+   "vol": 65,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "MIRAPRO",
+   "vol": 60,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "SINFONIA",
+   "vol": 60,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "샐러디창업",
+   "vol": 50,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "샐러디창업비용",
+   "vol": 50,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "가성비칫솔",
+   "vol": 50,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "VAUGHAN",
+   "vol": 50,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "부산센베이",
+   "vol": 45,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "흑임자전병",
+   "vol": 45,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "아임솔트",
+   "vol": 45,
+   "comp": "중간",
+   "hint": true
+  },
+  {
+   "kw": "친환경굿즈",
+   "vol": 40,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "아큐앵글",
+   "vol": 40,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "PFERD",
+   "vol": 40,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "PNB1951",
+   "vol": 35,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "명장전병",
    "vol": 35,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "내장단열재",
+   "kw": "고양시컴퓨터학원",
    "vol": 35,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "보톡스마스크팩",
+   "kw": "일산내일배움카드",
    "vol": 35,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "스트레스측정",
+   "kw": "물병정수기",
    "vol": 35,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "웨딩팩",
+   "kw": "이하얗게",
    "vol": 35,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "뇌파기계",
+   "kw": "바피드",
    "vol": 35,
-   "comp": "높음",
+   "comp": "낮음",
    "hint": false
   },
   {
-   "kw": "외장단열재",
-   "vol": 35,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "주택결로",
-   "vol": 35,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "곰팡이단열",
-   "vol": 35,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "펩타이드미스트",
-   "vol": 35,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "티르티르버블",
-   "vol": 35,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "유지장치통",
-   "vol": 35,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "티드클린",
-   "vol": 35,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "이갈이마우스",
-   "vol": 35,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "이갈이마우스피스추천",
-   "vol": 35,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "이갈이테이프",
-   "vol": 35,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "이갈이나이트가드",
-   "vol": 35,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "이갈이방지테이프",
-   "vol": 35,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "뇌파검사기",
-   "vol": 30,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "콜드체인박스",
-   "vol": 30,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "흡음단열재",
-   "vol": 30,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "(주)비코",
+   "kw": "일산더조은컴퓨터학원",
    "vol": 30,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "무기질계뿜칠",
-   "vol": 30,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "벽체단열",
-   "vol": 30,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "천정단열재",
-   "vol": 30,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "내부단열재",
-   "vol": 30,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "맥파측정기",
-   "vol": 30,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "세이프폼",
+   "kw": "SUNGIL",
    "vol": 30,
    "comp": "낮음",
    "hint": false
   },
   {
-   "kw": "지하주차장뿜칠",
-   "vol": 30,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "동맥경화진단기",
-   "vol": 30,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "STROOPTEST",
-   "vol": 30,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "뉴로브레인",
+   "kw": "트로이빌트",
    "vol": 30,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "단열재가격",
+   "kw": "본더스",
    "vol": 30,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "레하컴",
-   "vol": 30,
-   "comp": "낮음",
-   "hint": false
-  },
-  {
-   "kw": "수성연질폼시공가격",
-   "vol": 30,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "지붕단열",
-   "vol": 30,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "펄라이트뿜칠",
-   "vol": 30,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "천장뿜칠",
-   "vol": 30,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "방단열",
-   "vol": 30,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "친환경단열재",
-   "vol": 30,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "천정뿜칠",
-   "vol": 30,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "브레인코리아",
-   "vol": 30,
-   "comp": "낮음",
-   "hint": false
-  },
-  {
-   "kw": "에센스마스크팩",
-   "vol": 30,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "마스코트제작",
-   "vol": 30,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "불연성단열재",
-   "vol": 30,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "진공단열재시공",
-   "vol": 25,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "메노킨내돈내산",
+   "kw": "PNB풍년",
    "vol": 25,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "무기질뿜칠",
-   "vol": 25,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "알루미늄단열",
+   "kw": "풍년제과가격",
    "vol": 25,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "뇌파분석",
+   "kw": "어른들과자",
+   "vol": 25,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "IMAI",
    "vol": 25,
    "comp": "낮음",
    "hint": false
   },
   {
-   "kw": "내벽단열",
-   "vol": 25,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "일일마스크팩",
-   "vol": 25,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "바르는수분팩",
-   "vol": 25,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "티르티르마스크",
-   "vol": 25,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "평데크",
-   "vol": 25,
-   "comp": "낮음",
-   "hint": false
-  },
-  {
-   "kw": "E-GLASS",
-   "vol": 25,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "아쿠아폼",
-   "vol": 25,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "이명TMS",
+   "kw": "라스탄",
    "vol": 25,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "드라이비트자재",
-   "vol": 25,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "정량화뇌파검사",
-   "vol": 25,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "고성능단열재",
-   "vol": 25,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "바르는콜라겐마스크팩",
-   "vol": 25,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "단독주택단열",
-   "vol": 25,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "경질폴리우레탄폼",
-   "vol": 25,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "스프레이우레탄",
-   "vol": 25,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "DSM공법",
+   "kw": "스이코",
    "vol": 25,
    "comp": "낮음",
    "hint": false
   },
   {
-   "kw": "에이티이룸수",
-   "vol": 25,
-   "comp": "낮음",
-   "hint": false
-  },
-  {
-   "kw": "크라우즈",
-   "vol": 25,
-   "comp": "낮음",
-   "hint": false
-  },
-  {
-   "kw": "유지장치세척제",
-   "vol": 25,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "교정기살균기",
-   "vol": 25,
-   "comp": "낮음",
-   "hint": false
-  },
-  {
-   "kw": "교정기치약",
-   "vol": 25,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "덴포밍플러스",
+   "kw": "아톰F&B",
    "vol": 25,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "아딘폴거품치약",
+   "kw": "하기하라",
    "vol": 25,
    "comp": "낮음",
    "hint": false
   },
   {
-   "kw": "모델로골프마스크",
-   "vol": 25,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "모델로마스크팩",
-   "vol": 25,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "심짱샤프트",
-   "vol": 20,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "주차장뿜칠",
-   "vol": 20,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "각성뇌파검사",
+   "kw": "일산내일배움카드학원",
    "vol": 20,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "주식회사비코",
+   "kw": "밸브석",
    "vol": 20,
    "comp": "낮음",
    "hint": false
   },
   {
-   "kw": "내화피복재",
-   "vol": 20,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "지붕단열재",
-   "vol": 20,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "외단열재",
-   "vol": 20,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "CNSVS",
-   "vol": 20,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "뉴프렙",
-   "vol": 20,
-   "comp": "낮음",
-   "hint": false
-  },
-  {
-   "kw": "뇌파검사기계",
-   "vol": 20,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "건물단열재",
-   "vol": 20,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "결로보수",
-   "vol": 20,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "우레탄폼단열재",
-   "vol": 20,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "보온단열",
-   "vol": 20,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "질석계뿜칠",
+   "kw": "잣전병",
    "vol": 15,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "단열재단가",
-   "vol": 15,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "메노킨마스크팩",
-   "vol": 15,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "내단열재",
-   "vol": 15,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "하이세라코트",
+   "kw": "감태전병",
    "vol": 15,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "뿌리는마스크",
+   "kw": "슈데이",
+   "vol": 15,
+   "comp": "낮음",
+   "hint": true
+  },
+  {
+   "kw": "더좋은컴퓨터",
+   "vol": 15,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "일산국비지원",
+   "vol": 15,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "전주디자인학원",
+   "vol": 15,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "컴퓨터학원일산",
+   "vol": 15,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "풍동컴퓨터학원",
    "vol": 15,
    "comp": "낮음",
    "hint": false
   },
   {
-   "kw": "산소버블팩",
-   "vol": 15,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "폴리우레탄단열재",
-   "vol": 15,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "뿜칠단열",
-   "vol": 15,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "스트레스진단",
+   "kw": "에코닛시칫솔",
    "vol": 15,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "지붕단열공사",
+   "kw": "여행용정수필터",
    "vol": 15,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "콜라겐버블세럼",
+   "kw": "미백효과치약",
    "vol": 15,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "뇌파장비",
-   "vol": 15,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "스텐단열바",
+   "kw": "스파이럴모칫솔",
    "vol": 15,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "우레탄폼뿜칠",
+   "kw": "NMBFAN",
    "vol": 15,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "TMS이명",
-   "vol": 15,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "경두개직류자극",
-   "vol": 15,
-   "comp": "낮음",
-   "hint": false
-  },
-  {
-   "kw": "우레탄원료",
-   "vol": 15,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "광주TMS",
-   "vol": 15,
-   "comp": "낮음",
-   "hint": false
-  },
-  {
-   "kw": "우울증치료기",
-   "vol": 15,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "단열세이프",
-   "vol": 15,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "IBC통합뇌센터",
-   "vol": 15,
-   "comp": "낮음",
-   "hint": false
-  },
-  {
-   "kw": "REHACOM",
-   "vol": 15,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "뇌파기기",
-   "vol": 15,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "단열프레임",
+   "kw": "FP-108-1",
    "vol": 15,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "폼시공",
-   "vol": 15,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "필로티단열",
-   "vol": 15,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "뉴런스펙트럼",
-   "vol": 15,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "티르티르물광마스크",
-   "vol": 15,
-   "comp": "낮음",
-   "hint": false
-  },
-  {
-   "kw": "부산가벽설치",
-   "vol": 15,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "정량뇌파",
-   "vol": 15,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "뉴로가이드",
-   "vol": 15,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "시골집단열",
-   "vol": 15,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "대전단열공사",
-   "vol": 15,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "우레탄폼준불연",
-   "vol": 15,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "티르티르물광",
-   "vol": 15,
-   "comp": "낮음",
-   "hint": false
-  },
-  {
-   "kw": "준불연경질우레탄폼",
-   "vol": 15,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "목조주택단열",
-   "vol": 15,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "내단열",
-   "vol": 15,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "실내단열",
-   "vol": 15,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "뇌파젤",
-   "vol": 15,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "불상제작",
-   "vol": 15,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "그라스울단가",
-   "vol": 15,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "경질단열재",
-   "vol": 15,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "천장우레탄폼",
-   "vol": 15,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "SA-6000",
-   "vol": 15,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "우레탄폼업체",
-   "vol": 15,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "폼단열",
-   "vol": 15,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "뿌리는단열재",
+   "kw": "이쿠라세이키",
    "vol": 15,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "SA3000NEW",
+   "kw": "ALBRECHT",
    "vol": 15,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "SA-3000NEW",
-   "vol": 15,
-   "comp": "낮음",
-   "hint": false
-  },
-  {
-   "kw": "바디체커",
+   "kw": "ARTU",
    "vol": 15,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "SA3000",
-   "vol": 15,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "외장단열",
+   "kw": "TERAOKA",
    "vol": 15,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "수성연질폼단열",
-   "vol": 15,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "AFT-800",
-   "vol": 15,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "AFT800",
-   "vol": 15,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "맥스펄스",
-   "vol": 15,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "유지장치치약",
+   "kw": "사이마",
    "vol": 15,
    "comp": "낮음",
    "hint": false
   },
   {
-   "kw": "틀니살균기",
-   "vol": 15,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "잠잘때이갈이",
-   "vol": 15,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "오라팜구강유산균",
-   "vol": 15,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "구강유산균그린브레스",
-   "vol": 15,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "웨이셀라사이베리아",
+   "kw": "스테이넬",
    "vol": 15,
    "comp": "낮음",
    "hint": false
   },
   {
-   "kw": "BEACO",
-   "vol": 10,
+   "kw": "케이에스에스",
+   "vol": 15,
    "comp": "낮음",
    "hint": false
   },
   {
-   "kw": "비코진공단열재",
-   "vol": 10,
-   "comp": "낮음",
-   "hint": false
-  },
-  {
-   "kw": "내단열시공",
-   "vol": 10,
+   "kw": "화신지공사",
+   "vol": 15,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "2시간내화",
+   "kw": "샐러디가맹점",
+   "vol": 10,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "샐러디가맹",
    "vol": 10,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "EPS뿜칠",
+   "kw": "일산국비지원컴퓨터학원",
    "vol": 10,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "세라믹계뿜칠",
+   "kw": "구로더조은컴퓨터학원",
    "vol": 10,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "아존단열바",
-   "vol": 10,
-   "comp": "낮음",
-   "hint": false
-  },
-  {
-   "kw": "옥상단열공사",
-   "vol": 10,
-   "comp": "낮음",
-   "hint": false
-  },
-  {
-   "kw": "지하주차장천정",
-   "vol": 10,
-   "comp": "낮음",
-   "hint": false
-  },
-  {
-   "kw": "질석계흡음뿜칠",
-   "vol": 10,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "MINDCARE",
-   "vol": 10,
-   "comp": "낮음",
-   "hint": false
-  },
-  {
-   "kw": "뇌파맥파",
-   "vol": 10,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "뇌파분석기",
-   "vol": 10,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "뇌파스트레스",
-   "vol": 10,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "정신건강분석기",
-   "vol": 10,
-   "comp": "낮음",
-   "hint": false
-  },
-  {
-   "kw": "캐노피9",
+   "kw": "더조은일산",
    "vol": 10,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "한의원뇌파",
+   "kw": "여행용생수필터",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "치약솔",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "메종키토",
    "vol": 10,
    "comp": "낮음",
-   "hint": false
+   "hint": true
   },
   {
-   "kw": "뇌파계",
-   "vol": 10,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "실크추출물",
-   "vol": 10,
-   "comp": "낮음",
-   "hint": false
-  },
-  {
-   "kw": "뇌파진단기",
-   "vol": 10,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "맥파분석기",
-   "vol": 10,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "뉴로닉스",
+   "kw": "WEIGUANG",
    "vol": 10,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "뉴로닉스32",
+   "kw": "NMB냉각팬",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "6250MKG1",
    "vol": 10,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "심프라이즈",
+   "kw": "웨이강",
    "vol": 10,
    "comp": "낮음",
    "hint": false
   },
   {
-   "kw": "구조용열교차단재",
+   "kw": "MDS1225-24",
+   "vol": 10,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "BARTOP",
+   "vol": 10,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "FEDEK",
+   "vol": 10,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "BARFEEDER",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "FP-108EX",
    "vol": 10,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "열교차단제",
+   "kw": "FP-108EXM",
    "vol": 10,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "스트레스검사기",
+   "kw": "공정물류",
    "vol": 10,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "스트레스진단기",
-   "vol": 10,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "뇌파측정기대여",
+   "kw": "ASSAB",
    "vol": 10,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "EMG장비",
+   "kw": "HONGIA",
    "vol": 10,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "비비단열",
+   "kw": "MAFORD",
    "vol": 10,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "전원주택단열",
+   "kw": "MD마대",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "메가스테플",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "묘토쿠",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "미츠토요코리아",
    "vol": 10,
    "comp": "낮음",
    "hint": false
   },
   {
-   "kw": "수성경질폼",
+   "kw": "아사히다이아몬드",
+   "vol": 10,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "유한양행도매",
    "vol": 10,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "HRV검사기",
-   "vol": 10,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "경두개직류자극법",
-   "vol": 10,
-   "comp": "낮음",
-   "hint": false
-  },
-  {
-   "kw": "자율신경검사기",
-   "vol": 10,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "CNSVITALSIGNS",
-   "vol": 10,
-   "comp": "낮음",
-   "hint": false
-  },
-  {
-   "kw": "근전도기",
-   "vol": 10,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "뇌파연구",
-   "vol": 10,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "레아컴",
-   "vol": 10,
-   "comp": "낮음",
-   "hint": false
-  },
-  {
-   "kw": "바이오피드백장비",
-   "vol": 10,
-   "comp": "낮음",
-   "hint": false
-  },
-  {
-   "kw": "수면다원검사장비",
-   "vol": 10,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "한의원의료기",
+   "kw": "타카치전기공업",
    "vol": 10,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "뇌파검사기기",
-   "vol": 10,
-   "comp": "낮음",
-   "hint": false
-  },
-  {
-   "kw": "뿜칠단가",
-   "vol": 10,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "내화뿜칠단가",
-   "vol": 10,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "세라믹뿜칠",
-   "vol": 10,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "EEG장비",
-   "vol": 10,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "뇌파의료기기",
-   "vol": 10,
-   "comp": "낮음",
-   "hint": false
-  },
-  {
-   "kw": "정량화뇌파",
-   "vol": 10,
-   "comp": "낮음",
-   "hint": false
-  },
-  {
-   "kw": "중앙단열",
-   "vol": 10,
-   "comp": "낮음",
-   "hint": false
-  },
-  {
-   "kw": "SA-3000",
-   "vol": 10,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "혈관건강측정기",
-   "vol": 10,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "주택단열시공",
-   "vol": 10,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "뇌파캡",
-   "vol": 10,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "경질우레탄폼단가",
-   "vol": 10,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "단열뿜칠단가",
-   "vol": 10,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "녹는마스크",
-   "vol": 10,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "수성연질폼가격",
-   "vol": 10,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "BODYCHECKER",
-   "vol": 10,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "경질우레탄폼가격",
-   "vol": 10,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "노래방방음공사",
-   "vol": 10,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "방음전문",
-   "vol": 10,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "음악연습실시공",
-   "vol": 10,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "경질우레탄폼두께",
-   "vol": 10,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "대전단열시공",
-   "vol": 10,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "불연우레탄",
-   "vol": 10,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "우레탄준불연",
-   "vol": 10,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "전주단열재",
-   "vol": 10,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "준불연단열뿜칠",
-   "vol": 10,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "방열공사",
-   "vol": 10,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "음식물모형",
-   "vol": 10,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "우레탄단열뿜칠",
-   "vol": 10,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "뿜칠단열재",
-   "vol": 10,
-   "comp": "낮음",
-   "hint": false
-  },
-  {
-   "kw": "BRAINMAP",
-   "vol": 10,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "EEGCAP",
-   "vol": 10,
-   "comp": "낮음",
-   "hint": false
-  },
-  {
-   "kw": "뇌파측정기기",
-   "vol": 10,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "생체신호측정",
-   "vol": 10,
-   "comp": "낮음",
-   "hint": false
-  },
-  {
-   "kw": "경질폼단열",
+   "kw": "툴메이트",
    "vol": 10,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "지붕우레탄폼",
-   "vol": 10,
-   "comp": "낮음",
-   "hint": false
-  },
-  {
-   "kw": "SA3000P",
-   "vol": 10,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "MAXPULSE",
-   "vol": 10,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "뉴로스타TMS",
-   "vol": 10,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "불연뿜칠",
+   "kw": "COOLFAN",
    "vol": 10,
    "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "경질우레탄폼뿜칠",
-   "vol": 10,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "뿜칠시공",
-   "vol": 10,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "우레탄폼충진",
-   "vol": 10,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "대전우레탄폼",
-   "vol": 10,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "부산조립식판넬",
-   "vol": 10,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "창고지붕방수",
-   "vol": 10,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "판넬지붕수리",
-   "vol": 10,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "SA6000",
-   "vol": 10,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "SA-3000P",
-   "vol": 10,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "수성연질우레탄폼",
-   "vol": 10,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "단열폼시공",
-   "vol": 10,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "판넬단열",
-   "vol": 10,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "경질우레탄스프레이폼",
-   "vol": 10,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "농막단열",
-   "vol": 10,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "단열뿜칠두께",
-   "vol": 10,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "경질우레탄폼스프레이",
-   "vol": 10,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "준불연뿜칠",
-   "vol": 10,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "빌드잇엠",
-   "vol": 10,
-   "comp": "낮음",
-   "hint": false
-  },
-  {
-   "kw": "냉동창고단열",
-   "vol": 10,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "HRV스트레스",
-   "vol": 10,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "맥박수계",
-   "vol": 10,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "자율신경계검사장비",
-   "vol": 10,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "연세헬씨드",
-   "vol": 10,
-   "comp": "낮음",
-   "hint": false
-  },
-  {
-   "kw": "크라우즈마우스피스",
-   "vol": 10,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "누잠방수커버",
-   "vol": 10,
-   "comp": "낮음",
-   "hint": false
-  },
-  {
-   "kw": "그라인드가드",
-   "vol": 10,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "모델로UV마스크",
-   "vol": 10,
-   "comp": "낮음",
-   "hint": false
-  },
-  {
-   "kw": "모델로롱넥마스크",
-   "vol": 10,
-   "comp": "낮음",
-   "hint": false
-  },
-  {
-   "kw": "모델로자외선차단",
-   "vol": 10,
-   "comp": "낮음",
-   "hint": false
-  },
-  {
-   "kw": "ADP구강유산균",
-   "vol": 10,
-   "comp": "낮음",
    "hint": false
   }
  ]
