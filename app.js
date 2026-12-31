@@ -372,7 +372,7 @@ function kidsHot(){ setTimeout(kidsLoad,0); return '<div data-kids>'+(KIDS?kidsH
 function kPrice(x){ if(!(x.dp>0&&x.dp<x.p)) return '<span class="hdp"><b>'+esc(x.price)+'</b></span>'; var r=Math.round((1-x.dp/x.p)*100); return '<span class="hdp kdp"><s>'+esc(x.price)+'</s><b><em>'+r+'%</em>'+x.dp.toLocaleString("ko-KR")+'원</b></span>'; }
 function kidsHtml(L){
   if(!L||L.length<2) return "";
-  return '<section class="hdl kdl"><div class="hdh"><span class="hdk">👕 다꾸키즈</span><b>매일 신상 아동복</b><small>4만원 이상 무료배송</small></div>'+
+  return '<section class="hdl kdl"><div class="hdh"><span class="hdk">👕 다꾸키즈</span><b>1+1 · 기획 · 1만원 이하 아동복</b><small>5만원 이상 무료배송</small></div>'+
     '<div class="hdr">'+L.map(function(x){ return '<a class="hdi" data-gsec="kids" href="'+esc(kidsGo("/product/detail.html?product_no="+x.no))+'" target="_blank" rel="noopener"><span class="hdm"><img src="'+esc(x.img)+'" alt="" loading="lazy" referrerpolicy="no-referrer"></span><span class="hdn">'+esc(x.name)+'</span>'+kPrice(x)+'</a>'; }).join("")+
     '<a class="hdi kmore" href="'+esc(kidsGo("/"))+'" target="_blank" rel="noopener"><span class="hdm kmm">👕<br>전체 보기</span><span class="hdn">다꾸키즈 구경가기 ›</span></a></div></section>';
 }
@@ -389,9 +389,14 @@ function kCard(x){
 function kidsLoad(){
   var paint=function(){ [].forEach.call(document.querySelectorAll("[data-kids]"),function(el){ el.innerHTML=kidsHtml(KIDS); }); };
   if(KIDS){ paint(); return; } if(kidsLoad.busy) return; kidsLoad.busy=1;
-  fetch("https://dagguu.cafe24api.com/api/v2/products?display=T&selling=T&limit=12&sort=created_date&order=desc&fields=product_no,product_name,price,list_image,list_icon,discountprice&embed=discountprice",{headers:{"X-Cafe24-Client-Id":"JzTmuiBPItGvZ6KG8g3aPC"}})
-    .then(function(r){ return r.json(); }).then(function(j){
-      KIDS=(j.products||[]).filter(function(p){ return p.list_image&&+p.price>0; }).map(function(p){ var m=String(p.list_image).match(/\/(20\d{6})\//); return {no:p.product_no,name:p.product_name,img:safeUrl(p.list_image),price:(+p.price).toLocaleString("ko-KR")+"원",p:+p.price,dp:(function(){ var d=p.discountprice||{}, v=+(d.mobile_discount_price||d.pc_discount_price||0); return v>0&&v<+p.price?Math.floor(v):0; })(),d:m?m[1]:"",nw:!!(p.list_icon&&p.list_icon.new_icon)}; });
+  /* 2026-12-31 시온님 "다꾸체험단에 다꾸키즈 1+1·기획상품·1만원 상품 위주로 노출": 이름에 1+1·기획, 1만원 이하 분류(77) 판매 중 상품을 번갈아 18개 */
+  var KQ=["product_name="+encodeURIComponent("1+1"),"product_name="+encodeURIComponent("기획"),"category=77"];
+  Promise.all(KQ.map(function(q){ return fetch("https://dagguu.cafe24api.com/api/v2/products?display=T&selling=T&limit=60&"+q+"&fields=product_no,product_name,price,list_image,list_icon,sold_out,discountprice&embed=discountprice",{headers:{"X-Cafe24-Client-Id":"JzTmuiBPItGvZ6KG8g3aPC"}}).then(function(r){ return r.json(); }).catch(function(){ return {}; }); }))
+    .then(function(rs){
+      var G=rs.map(function(j){ return (j.products||[]).filter(function(p){ return p.sold_out!=="T"; }).sort(function(a,b){ return b.product_no-a.product_no; }); }), seen={}, out=[];
+      for(var i=0;out.length<18&&i<60;i++) G.forEach(function(g){ var p=g[i]; if(p&&!seen[p.product_no]&&out.length<18){ seen[p.product_no]=1; out.push(p); } });
+      var j={products:out};
+      KIDS=(j.products||[]).filter(function(p){ return p.list_image&&+p.price>0; }).map(function(p){ var m=String(p.list_image).match(/\/(20\d{6})\//); return {no:p.product_no,name:String(p.product_name).replace(/^\[[^\]]+\]\s*/,""),img:safeUrl(p.list_image),price:(+p.price).toLocaleString("ko-KR")+"원",p:+p.price,dp:(function(){ var d=p.discountprice||{}, v=+(d.mobile_discount_price||d.pc_discount_price||0); return v>0&&v<+p.price?Math.floor(v):0; })(),d:m?m[1]:"",nw:!!(p.list_icon&&p.list_icon.new_icon)}; });
       paint();
     }).catch(function(){});
 }
