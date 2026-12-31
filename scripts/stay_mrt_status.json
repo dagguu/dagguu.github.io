@@ -1,5 +1,5 @@
 {
- "at": "2026-12-31 10:59",
+ "at": "2026-12-31 17:34",
  "checkIn": "2027-01-09",
  "stays": {
   "boeun-school-glamping": {
@@ -385,7 +385,7 @@
       "page",
       "size"
      ],
-     "total": 683
+     "total": 679
     }
    ],
    "hit": "춘천 크라크라 낚시펜션",
@@ -419,7 +419,7 @@
       "page",
       "size"
      ],
-     "total": 683
+     "total": 679
     }
    ],
    "hit": "춘천 스테이 마이캐빈 펜션",
@@ -2165,6 +2165,40 @@
      ],
      "total": 231
     }
+   ]
+  },
+  "yeongdeok-exit-poolvilla": {
+   "name": "엑시트풀빌라",
+   "city": "영덕",
+   "auto": [],
+   "pages": 0,
+   "tried": [
+    {
+     "kw": "영덕",
+     "region": "영덕",
+     "type": "CITY",
+     "pages": 2,
+     "n": 97,
+     "keys": [
+      "totalCount",
+      "page",
+      "size"
+     ],
+     "total": 267
+    }
+   ],
+   "hit": "엑시트풀빌라",
+   "hitKeys": [
+    "deepLink",
+    "imageUrl",
+    "itemId",
+    "itemName",
+    "originalPrice",
+    "productUrl",
+    "reviewCount",
+    "reviewScore",
+    "salePrice",
+    "starRating"
    ]
   },
   "yeongdeok-poolmoon": {
