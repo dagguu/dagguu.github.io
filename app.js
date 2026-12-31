@@ -391,7 +391,8 @@ function kidsLoad(){
   if(KIDS){ paint(); return; } if(kidsLoad.busy) return; kidsLoad.busy=1;
   /* 2026-12-31 시온님 "다꾸체험단에 다꾸키즈 1+1·기획상품·1만원 상품 위주로 노출": 이름에 1+1·기획, 1만원 이하 분류(77) 판매 중 상품을 번갈아 18개 */
   var KQ=["product_name="+encodeURIComponent("1+1"),"product_name="+encodeURIComponent("기획"),"category=77"];
-  Promise.all(KQ.map(function(q){ return fetch("https://dagguu.cafe24api.com/api/v2/products?display=T&selling=T&limit=60&"+q+"&fields=product_no,product_name,price,list_image,list_icon,sold_out,discountprice&embed=discountprice",{headers:{"X-Cafe24-Client-Id":"JzTmuiBPItGvZ6KG8g3aPC"}}).then(function(r){ return r.json(); }).catch(function(){ return {}; }); }))
+  var kget=function(q,n){ return fetch("https://dagguu.cafe24api.com/api/v2/products?display=T&selling=T&limit=60&"+q+"&fields=product_no,product_name,price,list_image,list_icon,sold_out,discountprice&embed=discountprice",{headers:{"X-Cafe24-Client-Id":"JzTmuiBPItGvZ6KG8g3aPC"}}).then(function(r){ if(!r.ok) throw r.status; return r.json(); }).catch(function(){ return n?new Promise(function(ok){ setTimeout(function(){ ok(kget(q,n-1)); },1200); }):{}; }); }, krs=[];
+  KQ.reduce(function(pr,q){ return pr.then(function(){ return kget(q,2).then(function(j){ krs.push(j); }); }); },Promise.resolve()).then(function(){ return krs; })
     .then(function(rs){
       var G=rs.map(function(j){ return (j.products||[]).filter(function(p){ return p.sold_out!=="T"; }).sort(function(a,b){ return b.product_no-a.product_no; }); }), seen={}, out=[];
       for(var i=0;out.length<18&&i<60;i++) G.forEach(function(g){ var p=g[i]; if(p&&!seen[p.product_no]&&out.length<18){ seen[p.product_no]=1; out.push(p); } });
