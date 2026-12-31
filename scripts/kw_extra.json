@@ -1,1089 +1,7212 @@
 {
- "updated": "2026-12-31 11:21",
+ "updated": "2026-12-31 16:16",
  "hints": [
-  "디올트",
-  "환인제약",
-  "이플미",
-  "포리프",
-  "니콘",
-  "비욘드페이퍼",
-  "원웨이",
-  "리커버라인",
-  "비피유",
-  "클라뷰",
-  "이얍젤리",
-  "도피러스",
-  "깨끗한아이",
-  "세번티",
-  "이트이트",
-  "올그린코리아",
-  "존잘라스",
-  "릿빗",
-  "비타민7",
-  "서리백"
+  "가습기추천",
+  "제습기추천",
+  "샤워기필터",
+  "전기방석",
+  "텀블러추천"
  ],
  "rows": [
   {
-   "kw": "캐논",
-   "vol": 52200,
+   "kw": "가습기",
+   "vol": 268800,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "후지필름",
-   "vol": 32000,
+   "kw": "가열식가습기",
+   "vol": 99500,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "제습기",
+   "vol": 95100,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "소니",
-   "vol": 31700,
+   "kw": "스탠리텀블러",
+   "vol": 91100,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "전기장판",
+   "vol": 80300,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "탄소매트",
+   "vol": 75500,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "바디로션",
+   "vol": 61300,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "전기매트",
+   "vol": 52340,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "미니가습기",
+   "vol": 46200,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "대용량가습기",
+   "vol": 32910,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "샤워기헤드",
+   "vol": 30470,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "캐논카메라",
-   "vol": 16580,
+   "kw": "루메나가습기",
+   "vol": 29960,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "니콘",
-   "vol": 11170,
+   "kw": "슬라임",
+   "vol": 27230,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "카본매트",
+   "vol": 27050,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "에어메이드가습기",
+   "vol": 24540,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "흙침대",
+   "vol": 23750,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "전기요",
+   "vol": 23440,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "방석",
+   "vol": 23400,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "가습기추천",
+   "vol": 19150,
+   "comp": "중간",
+   "hint": true
+  },
+  {
+   "kw": "락앤락텀블러",
+   "vol": 18780,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "샤워기",
+   "vol": 18130,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "초음파가습기",
+   "vol": 17110,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "오아가습기",
+   "vol": 16110,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "전열교환기",
+   "vol": 15860,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "전기방석",
+   "vol": 14790,
+   "comp": "중간",
+   "hint": true
+  },
+  {
+   "kw": "샤워수전",
+   "vol": 14430,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "샤워기필터",
+   "vol": 14070,
    "comp": "높음",
    "hint": true
   },
   {
-   "kw": "환인제약",
-   "vol": 7150,
+   "kw": "리유저블컵",
+   "vol": 13510,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "LG가습기",
+   "vol": 13030,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "사무실가습기",
+   "vol": 12750,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "신일가열식가습기",
+   "vol": 12690,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "목욕바구니",
+   "vol": 12580,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "바디오일",
+   "vol": 12560,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "벤타가습기",
+   "vol": 12050,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "대형가습기",
+   "vol": 11470,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "욕실수전",
+   "vol": 10660,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "온열매트",
+   "vol": 10620,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "1인용전기장판",
+   "vol": 10610,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "미니텀블러",
+   "vol": 10330,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "샤워기수전",
+   "vol": 10010,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "온열방석",
+   "vol": 9810,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "산업용제습기",
+   "vol": 9500,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "보온텀블러",
+   "vol": 8890,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "탁상용가습기",
+   "vol": 8840,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "복합식가습기",
+   "vol": 8730,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "기화식가습기",
+   "vol": 8710,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "차량용가습기",
+   "vol": 8710,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "샤워기세트",
+   "vol": 8390,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "가열식가습기추천",
+   "vol": 8270,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "신일가습기",
+   "vol": 7860,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "욕실수전교체",
+   "vol": 7850,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "엘지가습기",
+   "vol": 7820,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "LG하이드로타워",
+   "vol": 7740,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "침대전기매트",
+   "vol": 7600,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "스텐텀블러",
+   "vol": 7590,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "휴대용가습기",
+   "vol": 7420,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "필터샤워기",
+   "vol": 7260,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "스텐가습기",
+   "vol": 6840,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "타투스티커",
+   "vol": 6830,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "천연가습기",
+   "vol": 6700,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "전기방석1인용",
+   "vol": 6650,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "자연기화식가습기",
+   "vol": 6560,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "삼성가습기",
+   "vol": 6360,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "신생아가습기",
+   "vol": 6350,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "미니제습기",
+   "vol": 6060,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "하이드로타워",
+   "vol": 5550,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "실내적정습도",
+   "vol": 5530,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "위닉스가습기",
+   "vol": 5320,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "쇼파전기매트",
+   "vol": 5230,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "탄소매트추천",
+   "vol": 5220,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "쿠쿠가열식가습기",
+   "vol": 4890,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "빨대텀블러",
+   "vol": 4630,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "습기제거제",
+   "vol": 4600,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "가열가습기",
+   "vol": 4550,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "거실가습기",
+   "vol": 4500,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "욕실샤워수전",
+   "vol": 4480,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "아기가습기",
+   "vol": 4460,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "샤워헤드",
+   "vol": 4330,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "아기바디워시",
+   "vol": 4330,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "대림바스샤워기",
+   "vol": 4330,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "카본탄소매트",
+   "vol": 4310,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "여행용전기매트",
+   "vol": 4250,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "결로방지",
+   "vol": 4240,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "보온보냉텀블러",
+   "vol": 4150,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "손잡이텀블러",
+   "vol": 4040,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "텀블러추천",
+   "vol": 3960,
+   "comp": "높음",
+   "hint": true
+  },
+  {
+   "kw": "무선가습기",
+   "vol": 3920,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "실리카겔제습제",
+   "vol": 3860,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "자전거안장",
+   "vol": 3770,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "아기샤워기",
+   "vol": 3760,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "대용량텀블러",
+   "vol": 3730,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "샤워필터",
+   "vol": 3720,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "가습기공기청정기",
+   "vol": 3610,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "아이닉가습기",
+   "vol": 3590,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "여행용샤워필터",
+   "vol": 3580,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "물병추천",
+   "vol": 3470,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "세척편한가습기",
+   "vol": 3450,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "전기장판추천",
+   "vol": 3450,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "미니전기장판",
+   "vol": 3390,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "소형가습기",
+   "vol": 3360,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "통세척가습기",
+   "vol": 3330,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "여행용전기장판",
+   "vol": 3320,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "위니아제습기",
+   "vol": 3190,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "엘지하이드로타워",
+   "vol": 3150,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "벤타에어워셔",
+   "vol": 3080,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "욕실샤워기수전교체",
+   "vol": 3070,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "올스텐가습기",
+   "vol": 2980,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "쇼파전기방석",
+   "vol": 2810,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "접이식빨래바구니",
+   "vol": 2740,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "타워형가습기",
+   "vol": 2720,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "거실전기매트",
+   "vol": 2710,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "여행용샤워기필터",
+   "vol": 2660,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "제습기공기청정기",
+   "vol": 2640,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "미니가열식가습기",
+   "vol": 2640,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "가습기필터",
+   "vol": 2520,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "자전거펌프",
+   "vol": 2510,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "고압샤워기헤드",
+   "vol": 2510,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "정수필터",
+   "vol": 2500,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "각인텀블러",
+   "vol": 2480,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "책상가습기",
+   "vol": 2450,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "텀블러제작",
+   "vol": 2400,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "생수병가습기",
+   "vol": 2380,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "원형방석",
+   "vol": 2350,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "샤워기교체",
+   "vol": 2330,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "가정용가습기",
+   "vol": 2250,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "CENTURY",
+   "vol": 2250,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "무릎찜질기",
+   "vol": 2240,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "수압샤워기",
+   "vol": 2230,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "침대전기장판",
+   "vol": 2180,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "무소음가습기",
+   "vol": 2180,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "제습기추천",
+   "vol": 2170,
    "comp": "중간",
    "hint": true
   },
   {
-   "kw": "후지카메라",
-   "vol": 6910,
+   "kw": "대림샤워수전",
+   "vol": 2170,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "루믹스S9",
-   "vol": 5560,
+   "kw": "전기매트1인용",
+   "vol": 2160,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "신일초음파가습기",
+   "vol": 2160,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "원룸제습기",
+   "vol": 2150,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "텀블러브랜드",
+   "vol": 2130,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "욕실샤워수전교체",
+   "vol": 2110,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "후지필름카메라",
-   "vol": 5030,
+   "kw": "욕실샤워기수전",
+   "vol": 2040,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "CANON",
-   "vol": 4940,
+   "kw": "자전거공기주입기",
+   "vol": 2010,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "SONY",
-   "vol": 4280,
+   "kw": "가습기물",
+   "vol": 1960,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "A380",
-   "vol": 3490,
+   "kw": "텀블러각인",
+   "vol": 1920,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "삼양렌즈",
-   "vol": 2930,
+   "kw": "가습기청소",
+   "vol": 1910,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "시그마렌즈",
-   "vol": 2140,
+   "kw": "방석쿠션",
+   "vol": 1900,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "캐논디카",
-   "vol": 2120,
+   "kw": "아기지루성두피염",
+   "vol": 1890,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "파나소닉S9",
-   "vol": 1830,
+   "kw": "에어워셔",
+   "vol": 1890,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "자전거가방",
+   "vol": 1810,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "가습기가열식",
+   "vol": 1810,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "가습기대형",
+   "vol": 1790,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "소니미러리스",
+   "kw": "쇼파전기장판",
+   "vol": 1780,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "제습기10리터",
+   "vol": 1770,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "원룸가습기",
    "vol": 1760,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "파나소닉카메라",
-   "vol": 1760,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "미러리스",
+   "kw": "초음파식가습기",
    "vol": 1740,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "FUJIFILM",
+   "kw": "샤워기헤드교체",
+   "vol": 1710,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "제습기순위",
+   "vol": 1710,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "선반형샤워수전",
+   "vol": 1700,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "무드등가습기",
+   "vol": 1680,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "스테인리스가습기",
+   "vol": 1670,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "게르마늄매트",
+   "vol": 1670,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "소형제습기",
+   "vol": 1650,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "신생아바디워시",
+   "vol": 1640,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "아기가습기추천",
+   "vol": 1640,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "가습기종류",
+   "vol": 1630,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "욕실샤워기",
+   "vol": 1580,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "캠핑가습기",
+   "vol": 1580,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "퓨리케어가습기",
+   "vol": 1560,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "신생아가습기추천",
+   "vol": 1550,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "엘지퓨리케어가습기",
    "vol": 1520,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "FUJI",
-   "vol": 1490,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "소니렌즈",
-   "vol": 1480,
+   "kw": "미니가습기추천",
+   "vol": 1510,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "탐론",
+   "kw": "온오프샤워기헤드",
+   "vol": 1510,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "차량용전기장판",
+   "vol": 1510,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "쇼파용전기매트",
    "vol": 1470,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "클라뷰",
-   "vol": 1400,
-   "comp": "중간",
-   "hint": true
+   "kw": "공기청정제습기",
+   "vol": 1460,
+   "comp": "높음",
+   "hint": false
   },
   {
-   "kw": "캐논미러리스",
+   "kw": "가습기세척",
+   "vol": 1430,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "블루필가습기",
+   "vol": 1420,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "제습기전기세",
+   "vol": 1400,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "미닫이문잠금장치",
    "vol": 1370,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "NIKON",
+   "kw": "전기방석2인용",
+   "vol": 1350,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "세척쉬운가습기",
+   "vol": 1350,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "거실대용량가습기",
+   "vol": 1350,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "아기방가습기",
    "vol": 1320,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "삼성카메라",
-   "vol": 1280,
+   "kw": "보냉텀블러",
+   "vol": 1310,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "원웨이",
-   "vol": 1280,
-   "comp": "낮음",
-   "hint": true
+   "kw": "국산텀블러",
+   "vol": 1310,
+   "comp": "높음",
+   "hint": false
   },
   {
-   "kw": "삼성디카",
+   "kw": "가습공기청정기",
+   "vol": 1310,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "가습기기화식",
+   "vol": 1300,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "유아가습기",
+   "vol": 1290,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "사무실용가습기",
+   "vol": 1280,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "가습기무소음",
+   "vol": 1270,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "자동습도조절가습기",
+   "vol": 1260,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "책상용가습기",
+   "vol": 1260,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "대림바스샤워수전",
    "vol": 1250,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "소니매장",
-   "vol": 1230,
+   "kw": "방습제",
+   "vol": 1250,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "파나소닉루믹스",
+   "kw": "가정용제습기",
+   "vol": 1240,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "대림샤워기헤드",
+   "vol": 1220,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "휴대용미니가습기",
+   "vol": 1220,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "통세척대용량가습기",
+   "vol": 1210,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "USB가습기",
+   "vol": 1200,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "가열식미니가습기",
+   "vol": 1180,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "공기청정기가습기",
+   "vol": 1170,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "화장실수전교체",
+   "vol": 1170,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "오아미니가습기",
+   "vol": 1170,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "곰팡이방지제",
    "vol": 1160,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "펜탁스",
+   "kw": "물멍가습기",
+   "vol": 1150,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "화장실습기제거",
+   "vol": 1150,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "아기샤워기헤드",
+   "vol": 1140,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "곰팡이방지페인트",
+   "vol": 1140,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "샤오미제습기",
+   "vol": 1140,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "온수매트추천",
+   "vol": 1120,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "대용량가열식가습기",
+   "vol": 1120,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "청소쉬운가습기",
+   "vol": 1120,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "탁상가습기",
+   "vol": 1110,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "온오프샤워기",
+   "vol": 1110,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "위닉스뽀송",
+   "vol": 1110,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "인버터제습기",
+   "vol": 1100,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "사무실가습기추천",
    "vol": 1090,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "캐논DSLR",
+   "kw": "차량가습기",
+   "vol": 1080,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "컵제작",
+   "vol": 1070,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "사무실미니가습기",
+   "vol": 1070,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "싱크대덮개",
+   "vol": 1070,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "화장실제습제",
+   "vol": 1060,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "욕실샤워기교체",
+   "vol": 1050,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "아기목욕",
+   "vol": 1050,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "황토찜질기",
+   "vol": 1040,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "필터없는가습기",
+   "vol": 1040,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "제습기1등급",
+   "vol": 1040,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "국산가습기",
+   "vol": 1030,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "여행용필터샤워기",
+   "vol": 1030,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "욕실수전세트",
+   "vol": 1030,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "대림바스샤워기필터",
+   "vol": 1020,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "대형방석",
+   "vol": 1010,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "전기방석3인용",
+   "vol": 1010,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "스텐가열가습기",
+   "vol": 1010,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "온열가습기",
+   "vol": 1000,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "대용량제습제",
+   "vol": 1000,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "지하수필터",
+   "vol": 1000,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "대림바스필터",
    "vol": 990,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "니콘코리아",
-   "vol": 930,
+   "kw": "저소음가습기",
+   "vol": 980,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "5DMARK4",
-   "vol": 920,
+   "kw": "무선미니가습기",
+   "vol": 980,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "샤오미기화식가습기",
+   "vol": 980,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "출산용품",
+   "vol": 970,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "보이그랜더",
+   "kw": "캠핑용전기매트",
+   "vol": 960,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "습기",
+   "vol": 960,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "한일의료기전기방석",
+   "vol": 950,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "샤워기헤드세트",
+   "vol": 950,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "캠핑용가습기",
+   "vol": 930,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "TUMBLER",
+   "vol": 920,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "스테인레스가습기",
+   "vol": 910,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "휴대용텀블러",
+   "vol": 910,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "결로곰팡이제거",
+   "vol": 910,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "샤워기헤드추천",
+   "vol": 900,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "욕실수전교체비용",
+   "vol": 900,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "제습",
+   "vol": 900,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "USB방석",
+   "vol": 890,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "타투스티커제작",
+   "vol": 890,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "쉐이크텀블러",
+   "vol": 880,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "현관문결로",
+   "vol": 870,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "가성비가습기",
+   "vol": 860,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "욕실샤워기세트",
+   "vol": 850,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "제습공기청정기",
+   "vol": 850,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "밥솥가습기",
+   "vol": 850,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "한일전기방석",
+   "vol": 840,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "차텀블러",
    "vol": 840,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "SIGMA",
+   "kw": "베란다제습기",
+   "vol": 840,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "산업용가습기",
+   "vol": 840,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "차량용텀블러",
+   "vol": 830,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "스테인리스텀블러",
+   "vol": 830,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "수도필터",
+   "vol": 830,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "대형제습기",
    "vol": 820,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "후지일렉트로닉",
-   "vol": 820,
-   "comp": "낮음",
+   "kw": "텀블러주문제작",
+   "vol": 810,
+   "comp": "높음",
    "hint": false
   },
   {
-   "kw": "루믹스카메라",
+   "kw": "수압상승샤워기",
+   "vol": 810,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "스탠드가습기",
+   "vol": 810,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "샤워겸용수전",
+   "vol": 810,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "절수기",
+   "vol": 810,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "원적외선매트",
+   "vol": 810,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "그래핀매트",
+   "vol": 800,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "실리콘텀블러",
+   "vol": 800,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "대용량가습기추천",
+   "vol": 790,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "거실온열매트",
+   "vol": 790,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "신생아샤워기",
+   "vol": 780,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "사무실책상가습기",
+   "vol": 780,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "1인용전기방석",
+   "vol": 770,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "대용량제습기",
+   "vol": 770,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "비염가습기",
+   "vol": 770,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "LG전자가습기",
+   "vol": 770,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "USB온열방석",
+   "vol": 760,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "엉뜨방석",
+   "vol": 760,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "사무실대형가습기",
+   "vol": 760,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "곰팡이균",
+   "vol": 760,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "유리가열식가습기",
+   "vol": 760,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "쇼파온열매트",
+   "vol": 750,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "생수가습기",
+   "vol": 750,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "대림샤워기",
+   "vol": 750,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "소파전기장판",
+   "vol": 740,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "USB전기방석",
+   "vol": 740,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "자연가습기",
+   "vol": 740,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "방석매트",
+   "vol": 720,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "샤워수전교체",
+   "vol": 720,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "공기청정가습기",
+   "vol": 720,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "가습기자동세척",
+   "vol": 720,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "레인샤워기",
+   "vol": 720,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "샤워기헤드필터",
+   "vol": 710,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "유리빨대",
+   "vol": 710,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "흙침대전자파",
+   "vol": 710,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "샤워기수전교체",
+   "vol": 710,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "저소음제습기",
+   "vol": 700,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "듀얼가습기",
+   "vol": 700,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "사무실전기방석",
+   "vol": 690,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "미니전기방석",
+   "vol": 690,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "올스텐가열식가습기",
+   "vol": 690,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "습기제거",
+   "vol": 680,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "가벼운텀블러",
+   "vol": 680,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "사무용가습기",
+   "vol": 680,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "명품텀블러",
+   "vol": 670,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "닥터피엘아토샤워헤드",
+   "vol": 670,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "거실가습기추천",
+   "vol": 670,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "신생아가열식가습기",
+   "vol": 670,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "발열방석",
+   "vol": 660,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "5L가습기",
+   "vol": 660,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "결로페인트",
+   "vol": 660,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "보아르제습기",
+   "vol": 660,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "찜질매트",
+   "vol": 650,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "텀블러선물",
+   "vol": 650,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "가정용가습기추천",
+   "vol": 650,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "의자전기매트",
+   "vol": 650,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "가습",
+   "vol": 650,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "쓰레기봉투걸이",
+   "vol": 640,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "살균가습기",
+   "vol": 640,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "대림샤워기수전",
+   "vol": 640,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "샤워기추천",
+   "vol": 630,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "곰팡이페인트",
+   "vol": 630,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "세면대필터수전",
+   "vol": 630,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "흙침대와돌침대",
    "vol": 620,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "후지필름디카",
+   "kw": "소형텀블러",
+   "vol": 620,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "1등급제습기",
+   "vol": 620,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "스텐가열식가습기",
+   "vol": 620,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "간편세척가습기",
+   "vol": 620,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "차량용전기매트",
+   "vol": 620,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "진공텀블러",
+   "vol": 610,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "수압상승샤워기헤드",
    "vol": 610,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "후지필름매장",
+   "kw": "복합가습기",
+   "vol": 610,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "밥통가습기",
+   "vol": 610,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "천연제습제",
+   "vol": 610,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "제습기20리터",
+   "vol": 610,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "기도방석",
+   "vol": 600,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "닥터피엘샤워기헤드",
+   "vol": 600,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "사무실대용량가습기",
+   "vol": 600,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "거실용가습기",
+   "vol": 600,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "전자파없는전기매트",
+   "vol": 600,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "사무실온열방석",
    "vol": 590,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "X100V",
+   "kw": "고양이가습기",
+   "vol": 590,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "아파트결로",
+   "vol": 590,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "드레스룸제습기",
+   "vol": 590,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "가열식스텐가습기",
    "vol": 580,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "후지필름렌즈",
-   "vol": 530,
+   "kw": "방석전기장판",
+   "vol": 580,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "대림욕실수전",
+   "vol": 580,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "6DMARK2",
+   "kw": "공업용제습기",
+   "vol": 570,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "미니온열매트",
+   "vol": 570,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "원룸제습기추천",
+   "vol": 570,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "안방가습기",
+   "vol": 570,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "대림샤워기필터",
+   "vol": 570,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "유리가습기",
+   "vol": 570,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "컴퓨터의자방석",
+   "vol": 560,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "물병가습기",
+   "vol": 560,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "소형가열식가습기",
+   "vol": 550,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "결로제습기",
+   "vol": 550,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "화장실샤워수전",
+   "vol": 550,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "대우가습기",
+   "vol": 550,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "오브제가습기",
+   "vol": 550,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "고급텀블러",
+   "vol": 540,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "석회수필터",
+   "vol": 540,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "가습기효능",
+   "vol": 540,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "업소용가습기",
+   "vol": 540,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "가열식가습기미니",
+   "vol": 540,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "비타민샤워기",
+   "vol": 530,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "사무실손난로",
+   "vol": 530,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "듀벨필터",
+   "vol": 530,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "벤타15",
+   "vol": 530,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "리유저블텀블러",
+   "vol": 520,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "남성용요실금팬티",
+   "vol": 520,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "청소편한가습기",
+   "vol": 520,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "무지가습기",
+   "vol": 520,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "페트병가습기",
+   "vol": 520,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "수전교체비용",
+   "vol": 520,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "1L텀블러",
+   "vol": 510,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "집건조할때",
+   "vol": 510,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "아로마가습기",
+   "vol": 510,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "재사용제습제",
+   "vol": 510,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "현관문결로방지",
+   "vol": 510,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "삼성가열식가습기",
+   "vol": 510,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "필터샤워기헤드",
+   "vol": 500,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "가습기복합식",
+   "vol": 500,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "오토바이가방",
+   "vol": 500,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "사무실가열식가습기",
+   "vol": 500,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "LG제습기13L",
+   "vol": 500,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "오쿠가습기",
+   "vol": 500,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "수전설비",
    "vol": 490,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "A7M2",
+   "kw": "아이방가습기",
+   "vol": 490,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "캐리보틀",
+   "vol": 480,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "무선전기방석",
+   "vol": 480,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "타워가습기",
+   "vol": 480,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "가습기대용량",
+   "vol": 480,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "윈세이제습기",
    "vol": 480,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "디올트",
-   "vol": 470,
+   "kw": "가습기무드등",
+   "vol": 480,
    "comp": "중간",
-   "hint": true
+   "hint": false
   },
   {
-   "kw": "니콘디카",
+   "kw": "UV살균가습기",
+   "vol": 470,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "스팀가습기",
+   "vol": 470,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "가습기진동자",
+   "vol": 470,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "자연기화가습기",
+   "vol": 470,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "습도조절가습기",
+   "vol": 470,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "단순생활가습기",
+   "vol": 470,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "녹물샤워기",
+   "vol": 465,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "텀블러사이트",
+   "vol": 460,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "샤워기호스세트",
+   "vol": 460,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "2인용전기방석",
+   "vol": 460,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "아파트환풍기",
+   "vol": 460,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "겨울방석",
+   "vol": 450,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "흙침대퀸",
+   "vol": 450,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "산소농도",
+   "vol": 450,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "스텐가마솥",
+   "vol": 450,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "업소용제습기",
+   "vol": 440,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "샤워필터기",
+   "vol": 440,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "비타샤워기",
+   "vol": 440,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "화장실샤워기수전",
+   "vol": 440,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "가열식가습기대용량",
+   "vol": 440,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "비타필터",
+   "vol": 440,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "물필터",
    "vol": 430,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "시그마카메라",
+   "kw": "수압샤워기헤드",
    "vol": 430,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "니콘미러리스",
+   "kw": "비타민필터",
+   "vol": 430,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "가습기초음파",
+   "vol": 430,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "캠핑온열매트",
+   "vol": 420,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "화장실샤워기",
+   "vol": 420,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "전기방석매트",
+   "vol": 420,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "AIRMADE",
+   "vol": 420,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "결로방지스프레이",
+   "vol": 420,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "창틀결로",
+   "vol": 420,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "보냉병",
    "vol": 410,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "D850",
+   "kw": "쇼파용전기장판",
+   "vol": 410,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "가습기생수",
+   "vol": 410,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "소형가습기추천",
+   "vol": 410,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "베란다습기제거",
+   "vol": 410,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "나우이엘제습기",
+   "vol": 400,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "유리컵제작",
+   "vol": 400,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "샤워기수압",
+   "vol": 400,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "절수형샤워기",
+   "vol": 400,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "끓이는가습기",
+   "vol": 400,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "필터없는미니가습기",
+   "vol": 400,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "쇼파용탄소매트",
+   "vol": 400,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "물기제거",
+   "vol": 400,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "친환경방향제",
+   "vol": 400,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "커스텀텀블러",
    "vol": 390,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "포리프",
-   "vol": 370,
-   "comp": "낮음",
-   "hint": true
+   "kw": "고압샤워기",
+   "vol": 390,
+   "comp": "높음",
+   "hint": false
   },
   {
-   "kw": "후지디카",
+   "kw": "가습기브랜드",
+   "vol": 390,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "대용량초음파가습기",
+   "vol": 390,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "JCL",
+   "vol": 390,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "흡습제",
+   "vol": 390,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "APRM833-JWK",
+   "vol": 390,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "헤어볼륨집게",
+   "vol": 380,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "스탠드형가습기",
+   "vol": 380,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "충전식가습기",
+   "vol": 380,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "UV가습기",
+   "vol": 380,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "생수통가습기",
+   "vol": 380,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "수능선물",
+   "vol": 380,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "베란다제습제",
+   "vol": 380,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "휴대용샤워기",
+   "vol": 380,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "녹물필터",
+   "vol": 370,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "의자전기장판",
+   "vol": 370,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "무중력가습기",
+   "vol": 370,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "차량용온열방석",
    "vol": 360,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "후지렌즈",
+   "kw": "가습기순위",
+   "vol": 360,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "가습기자연기화",
+   "vol": 360,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "샤워실수전",
+   "vol": 360,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "차량용온열매트",
+   "vol": 360,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "중공사막필터",
+   "vol": 350,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "의자전기방석",
+   "vol": 350,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "소파온열매트",
+   "vol": 350,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "엘지전자가습기",
+   "vol": 350,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "제습제만들기",
+   "vol": 350,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "친환경제습제",
+   "vol": 350,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "방건조할때",
+   "vol": 350,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "AS183HWWA",
+   "vol": 350,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "텀블러인쇄",
    "vol": 340,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "니콘DSLR",
-   "vol": 300,
+   "kw": "사무실제습기",
+   "vol": 340,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "1인전기방석",
+   "vol": 340,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "자전거휠라이트",
+   "vol": 340,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "절수샤워기헤드",
+   "vol": 340,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "전기방석추천",
+   "vol": 340,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "차량용전기방석",
+   "vol": 340,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "욕실수도꼭지교체",
+   "vol": 340,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "결로방지벽지",
+   "vol": 340,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "습도낮추는법",
+   "vol": 340,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "제습기LG",
+   "vol": 340,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "에어메이드복합식가습기",
+   "vol": 340,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "1인용온열매트",
+   "vol": 330,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "열선방석",
+   "vol": 330,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "캐논카메라렌즈",
+   "kw": "절수샤워기",
+   "vol": 330,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "벤타LW15",
+   "vol": 330,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "작은방가습기",
+   "vol": 330,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "대용량사무실가습기",
+   "vol": 330,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "침실가습기",
+   "vol": 330,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "주문제작텀블러",
+   "vol": 320,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "자전거용품쇼핑몰",
+   "vol": 320,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "강아지가습기",
+   "vol": 320,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "가습기가격",
+   "vol": 320,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "화장실샤워기교체",
+   "vol": 320,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "가습기비교",
+   "vol": 320,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "아기가열식가습기",
+   "vol": 320,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "보아르미니제습기",
+   "vol": 320,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "한일제습기",
+   "vol": 320,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "제습기위닉스",
+   "vol": 320,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "화이트가습기",
+   "vol": 315,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "비타민샤워필터",
+   "vol": 310,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "자연식가습기",
+   "vol": 310,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "엘지기화식가습기",
+   "vol": 310,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "차량용가습기추천",
+   "vol": 310,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "가열식대용량가습기",
+   "vol": 310,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "로엘가습기",
+   "vol": 310,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "제니퍼룸제습기",
+   "vol": 310,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "필터샤워기추천",
    "vol": 300,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "라이카렌즈",
+   "kw": "휴대용전기방석",
+   "vol": 300,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "아기샤워헤드",
+   "vol": 300,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "임산부가습기",
+   "vol": 300,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "가습기사무실",
+   "vol": 300,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "선반형샤워기",
+   "vol": 300,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "대림욕조수전",
+   "vol": 300,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "흙침대싱글",
    "vol": 290,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "캐논C70",
-   "vol": 280,
+   "kw": "수돗물필터",
+   "vol": 290,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "엉따방석",
+   "vol": 290,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "PENTAX",
+   "kw": "숯가습기",
+   "vol": 290,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "자동세척가습기",
+   "vol": 290,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "곰팡이방지코팅제",
+   "vol": 290,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "제습기대용량",
+   "vol": 290,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "LG가습기공기청정기",
+   "vol": 290,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "휴대용자전거펌프",
    "vol": 280,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "X100F",
+   "kw": "조용한가습기",
+   "vol": 280,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "거실용대용량가습기",
+   "vol": 280,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "벤타LW25",
+   "vol": 280,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "복합식가습기추천",
+   "vol": 280,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "염소제거",
+   "vol": 280,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "베란다습기",
+   "vol": 280,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "강아지겨울방석",
    "vol": 270,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "후지필름디지털카메라",
+   "kw": "방석전기매트",
+   "vol": 270,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "수도가압펌프",
+   "vol": 270,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "안방가습기추천",
+   "vol": 270,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "자연기화식",
+   "vol": 270,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "가습기대신",
+   "vol": 270,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "예쁜가습기",
+   "vol": 270,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "곰팡이제거방법",
+   "vol": 270,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "전열교환기교체",
+   "vol": 270,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "가정용제습기추천",
    "vol": 260,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "삼성미러리스카메라",
+   "kw": "샤워기필터추천",
    "vol": 260,
-   "comp": "중간",
+   "comp": "높음",
    "hint": false
   },
   {
-   "kw": "펜탁스카메라",
+   "kw": "세디먼트필터",
+   "vol": 260,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "수압펌프",
+   "vol": 260,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "습도조절기",
+   "vol": 260,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "제습기가격",
+   "vol": 260,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "회사가습기",
+   "vol": 260,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "따뜻한가습기",
+   "vol": 260,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "열가습기",
+   "vol": 260,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "무소음미니가습기",
+   "vol": 260,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "오토바이배달가방",
+   "vol": 260,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "보온방석",
+   "vol": 250,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "초음파가습기추천",
+   "vol": 250,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "노필터가습기",
+   "vol": 250,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "곰팡이방지실리콘",
+   "vol": 250,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "아파트베란다결로",
+   "vol": 250,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "화장실습기",
+   "vol": 250,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "커플텀블러",
    "vol": 240,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "KLAVUU",
+   "kw": "방가습기",
+   "vol": 240,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "초음파대용량가습기",
    "vol": 240,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "니콘망원렌즈",
+   "kw": "가열식가습기스텐",
+   "vol": 240,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "AMH-9000",
+   "vol": 240,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "텀블러가습기",
+   "vol": 240,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "대림샤워헤드",
+   "vol": 240,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "샤워기수도꼭지",
+   "vol": 240,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "차박탄소매트",
+   "vol": 240,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "마사지샤워기",
+   "vol": 235,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "이쁜텀블러",
+   "vol": 230,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "수압조절샤워기",
    "vol": 230,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "펜탁스렌즈",
+   "kw": "수압센샤워기",
+   "vol": 230,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "수돗물염소제거",
+   "vol": 230,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "인테리어가습기",
+   "vol": 230,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "대림바스디클린필터",
+   "vol": 230,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "차박온열매트",
+   "vol": 230,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "빨간곰팡이",
+   "vol": 230,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "휘센제습기",
+   "vol": 230,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "휴대용온열매트",
    "vol": 220,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "오막삼",
-   "vol": 200,
+   "kw": "쇼파전기요",
+   "vol": 220,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "분무량많은가습기",
+   "vol": 220,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "아로마디퓨저가습기",
+   "vol": 220,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "가성비제습기",
+   "vol": 220,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "샤워기겸용수전",
+   "vol": 220,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "스텐레스가습기",
+   "vol": 220,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "샤워기녹물제거",
+   "vol": 215,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "레자방석",
+   "vol": 210,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "오막포",
-   "vol": 200,
+   "kw": "샤워기필터교체",
+   "vol": 210,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "워터필터",
+   "vol": 210,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "탄소방석",
+   "vol": 210,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "수돗물염소",
+   "vol": 210,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "GFX100S",
-   "vol": 200,
+   "kw": "스마트가습기",
+   "vol": 210,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "가습기대용",
+   "vol": 210,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "캐논7D",
+   "kw": "대형초음파가습기",
+   "vol": 210,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "복합식대용량가습기",
+   "vol": 210,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "병원가습기",
+   "vol": 210,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "목욕탕수전",
+   "vol": 210,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "1인용가습기",
+   "vol": 210,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "공업용가습기",
+   "vol": 210,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "제올라이트제습제",
+   "vol": 210,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "미니가습기무소음",
+   "vol": 210,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "작은전기장판",
+   "vol": 210,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "LG제습기21L",
+   "vol": 210,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "빨래제습기",
+   "vol": 210,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "샤워기필터헤드",
    "vol": 200,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "비욘드페이퍼",
+   "kw": "텀블러판촉물",
+   "vol": 200,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "신생아필수품",
+   "vol": 200,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "친환경텀블러",
+   "vol": 200,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "전기쇼파매트",
+   "vol": 200,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "아기샤워기필터",
+   "vol": 200,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "전기장판방석",
+   "vol": 200,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "AX100DB990EDD",
+   "vol": 200,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "곰팡이방지",
+   "vol": 200,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "습도조절",
+   "vol": 200,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "저온가열가습기",
+   "vol": 200,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "물멍가열식가습기",
+   "vol": 200,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "샤워기정수",
+   "vol": 195,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "샤워헤드필터",
+   "vol": 190,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "샤워기헤드수압",
+   "vol": 190,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "캠핑방석",
+   "vol": 190,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "온열전기방석",
+   "vol": 190,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "고급가습기",
+   "vol": 190,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "마이크로버블",
+   "vol": 190,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "자동가습기",
+   "vol": 190,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "수전수리",
+   "vol": 190,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "원룸가습기추천",
    "vol": 190,
    "comp": "중간",
-   "hint": true
+   "hint": false
   },
   {
-   "kw": "GFX100",
+   "kw": "벽걸이가습기",
+   "vol": 190,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "샤워기부품",
+   "vol": 190,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "벽걸이제습기",
+   "vol": 190,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "세라믹매트",
+   "vol": 180,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "단체텀블러",
+   "vol": 180,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "텀블러굿즈",
+   "vol": 180,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "필터샤워헤드",
+   "vol": 180,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "샤워헤드추천",
+   "vol": 180,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "등받이전기방석",
+   "vol": 180,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "가습기자연기화식",
+   "vol": 180,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "국산미니가습기",
+   "vol": 180,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "대림필터",
    "vol": 180,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "CANON카메라",
+   "kw": "걸이형제습제",
+   "vol": 180,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "위닉스제습기10리터",
+   "vol": 180,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "제습기가습기",
+   "vol": 180,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "엘지공기청정기가습기",
+   "vol": 180,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "에어컨제습",
    "vol": 180,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "A7R2",
-   "vol": 170,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "디카구매",
+   "kw": "텀블러소량제작",
    "vol": 170,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "파나소닉렌즈",
-   "vol": 170,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "탐론17-50",
+   "kw": "3인용전기방석",
    "vol": 170,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "캐논카메라대여",
+   "kw": "1인가습기",
+   "vol": 170,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "무소음제습기",
+   "vol": 170,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "샤워기설치",
+   "vol": 170,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "습기제거기",
+   "vol": 170,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "엘지전열교환기",
+   "vol": 170,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "캠핑텀블러",
    "vol": 160,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "파나소닉S5",
+   "kw": "소형매트",
+   "vol": 160,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "스텐샤워기",
+   "vol": 160,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "1L가습기",
+   "vol": 160,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "종이가습기",
+   "vol": 160,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "필터가습기",
+   "vol": 160,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "목욕탕샤워기",
+   "vol": 160,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "국내산가습기",
+   "vol": 160,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "대림바스샤워호스",
+   "vol": 160,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "쇼파카본매트",
+   "vol": 160,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "통세척가열식가습기",
+   "vol": 160,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "윈세이",
+   "vol": 160,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "제습제추천",
+   "vol": 160,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "가습제습기",
+   "vol": 160,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "카페방석",
    "vol": 150,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "비피유",
+   "kw": "논슬립방석",
    "vol": 150,
    "comp": "높음",
-   "hint": true
+   "hint": false
   },
   {
-   "kw": "OLYMPUS카메라",
+   "kw": "탁상용가습기추천",
+   "vol": 150,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "따뜻한방석",
+   "vol": 150,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "욕실샤워기헤드",
+   "vol": 150,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "탄소전기방석",
+   "vol": 150,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "닥터퓨어",
+   "vol": 150,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "아이방가습기추천",
+   "vol": 150,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "가성비가습기추천",
+   "vol": 150,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "작은가습기",
+   "vol": 150,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "미니초음파가습기",
+   "vol": 150,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "오아제습기",
+   "vol": 150,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "미니가열가습기",
+   "vol": 150,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "LG전자하이드로타워",
+   "vol": 150,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "제습기용량",
+   "vol": 150,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "DQ203PECA",
    "vol": 140,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "니콘단렌즈",
+   "kw": "텀블러기념품",
    "vol": 140,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "디카파는곳",
+   "kw": "욕조샤워기",
+   "vol": 140,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "고수압샤워기",
+   "vol": 140,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "DN4M180-NYK",
+   "vol": 140,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "수압상승",
+   "vol": 140,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "아기필터샤워기",
+   "vol": 140,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "AX100DB990UDD",
+   "vol": 140,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "2L가습기",
+   "vol": 140,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "천연가습",
+   "vol": 140,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "1리터가습기",
+   "vol": 140,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "샤워기수전교체비용",
+   "vol": 140,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "스텐샤워기헤드",
+   "vol": 140,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "휴대용가습기추천",
+   "vol": 140,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "절수수전",
+   "vol": 140,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "샤오미가열식가습기",
+   "vol": 140,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "한일쇼파전기매트",
+   "vol": 135,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "자전거후사경",
+   "vol": 130,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "타투스티커주문제작",
+   "vol": 130,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "세라믹온열매트",
+   "vol": 130,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "녹물제거필터",
+   "vol": 130,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "유아샤워기",
+   "vol": 130,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "전자파없는전기방석",
+   "vol": 130,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "가열가습기추천",
+   "vol": 130,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "방석장판",
+   "vol": 130,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "가습기관리",
+   "vol": 130,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "올스텐초음파가습기",
+   "vol": 130,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "국산샤워기헤드",
+   "vol": 130,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "어메이징가습기",
+   "vol": 130,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "유아용가습기",
+   "vol": 130,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "큐브가습기",
+   "vol": 130,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "책상무드등",
+   "vol": 130,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "강력제습제",
+   "vol": 130,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "천연습기제거제",
+   "vol": 130,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "자취방제습기",
+   "vol": 130,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "아기방제습기",
+   "vol": 130,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "제습기삼성",
+   "vol": 130,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "흙침대매장",
    "vol": 125,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "A7S2",
-   "vol": 120,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "캐논1000D",
-   "vol": 120,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "니콘풀프레임",
+   "kw": "DQ132PWXC",
    "vol": 120,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "소니카메라추천",
-   "vol": 120,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "라이카SL",
+   "kw": "대용량스텐가습기",
    "vol": 120,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "5DSR",
+   "kw": "염소제거필터",
+   "vol": 120,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "안개분사샤워기",
+   "vol": 120,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "전기방석전자파",
+   "vol": 120,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "DXSM170-IWK",
+   "vol": 120,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "허지웅샤워기",
+   "vol": 120,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "바디샤워기",
+   "vol": 120,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "기화식가습기추천",
+   "vol": 120,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "자취방가습기",
+   "vol": 120,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "안전한가습기",
+   "vol": 120,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "10L가습기",
+   "vol": 120,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "관리쉬운가습기",
+   "vol": 120,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "수압쎈샤워기헤드",
+   "vol": 120,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "개인용가습기",
+   "vol": 120,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "곰팡이청소업체",
+   "vol": 120,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "펠티어제습기",
+   "vol": 120,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "가습기엘지",
+   "vol": 120,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "황토흙침대가격",
+   "vol": 115,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "텀블러만들기",
+   "vol": 110,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "황토전기방석",
+   "vol": 110,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "교회방석",
+   "vol": 110,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "미니제습기추천",
+   "vol": 110,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "수압상승샤워헤드",
+   "vol": 110,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "중공사막",
+   "vol": 110,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "연수필터",
+   "vol": 110,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "가습기1L",
+   "vol": 110,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "기화가습기",
+   "vol": 110,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "실내가습기",
+   "vol": 110,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "명품가습기",
+   "vol": 110,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "이쁜가습기",
+   "vol": 110,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "연수기필터",
+   "vol": 110,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "대림바스샤워필터",
+   "vol": 110,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "대림샤워필터",
+   "vol": 110,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "감성캠핑용품",
+   "vol": 110,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "LG가습청정기",
+   "vol": 110,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "캐릭터샤워기",
+   "vol": 105,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "라이딩가방",
    "vol": 100,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "시그마18-35",
+   "kw": "NAWOO",
+   "vol": 100,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "욕조필터",
+   "vol": 100,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "욕실필터",
    "vol": 100,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "캐논백사투",
+   "kw": "중공사막필터샤워기",
    "vol": 100,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "니콘카메라렌즈",
+   "kw": "소음없는가습기",
    "vol": 100,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "이플미",
+   "kw": "스텐리스가습기",
+   "vol": 100,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "온열방석1인용",
+   "vol": 100,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "일월전기방석",
+   "vol": 100,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "샤워기호스헤드",
+   "vol": 100,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "호텔샤워기",
+   "vol": 100,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "입식샤워기",
+   "vol": 100,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "대샤워기",
+   "vol": 100,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "열방석",
+   "vol": 100,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "대형제습제",
+   "vol": 100,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "대용량필터",
+   "vol": 100,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "초경량전기매트",
+   "vol": 100,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "베란다제습",
+   "vol": 100,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "건강매트",
+   "vol": 100,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "욕조샤워기수전",
+   "vol": 100,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "GSAM-300",
+   "vol": 100,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "아파트녹물",
+   "vol": 100,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "꽃텀블러",
+   "vol": 90,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "나우제습기",
+   "vol": 90,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "DQ202PBBC",
+   "vol": 90,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "판촉물텀블러",
+   "vol": 90,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "절수샤워헤드",
+   "vol": 90,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "샤워기종류",
+   "vol": 90,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "한일의료기방석",
+   "vol": 90,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "온가습기",
+   "vol": 90,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "샤워수전설치",
+   "vol": 90,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "무소음가습기추천",
+   "vol": 90,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "에어워셔가습기",
+   "vol": 90,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "국내생산가습기",
+   "vol": 90,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "아이가습기",
+   "vol": 90,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "디자인가습기",
+   "vol": 90,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "버블샤워기",
    "vol": 90,
    "comp": "중간",
-   "hint": true
+   "hint": false
   },
   {
-   "kw": "파나소닉미러리스",
+   "kw": "스텐가습기추천",
    "vol": 90,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "후지필름중고",
+   "kw": "스테인레스가열식가습기",
    "vol": 90,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "신계륵",
+   "kw": "꿉꿉한냄새",
+   "vol": 90,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "조용한제습기",
+   "vol": 90,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "가습기소형",
+   "vol": 90,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "가정용가열식가습기",
+   "vol": 90,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "LG하이드로타워가습기",
+   "vol": 90,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "아기용샤워기",
+   "vol": 85,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "보일러실결로",
+   "vol": 85,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "식당방석",
    "vol": 80,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "비타민7",
+   "kw": "아토피샤워기",
+   "vol": 80,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "국산샤워기",
+   "vol": 80,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "여행용샤워기헤드필터",
+   "vol": 80,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "난방방석",
+   "vol": 80,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "소형전기담요",
+   "vol": 80,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "화장실수압",
+   "vol": 80,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "비염가습기추천",
+   "vol": 80,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "3L가습기",
+   "vol": 80,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "절수형수전",
+   "vol": 80,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "일반샤워기",
+   "vol": 80,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "초대형가습기",
+   "vol": 80,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "물먹는하마제습제",
+   "vol": 80,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "소형온열매트",
+   "vol": 80,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "습기제거식물",
+   "vol": 80,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "조용한가열식가습기",
+   "vol": 80,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "LG대용량가습기",
+   "vol": 80,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "노인팬티",
+   "vol": 75,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "세디멘트필터",
    "vol": 75,
    "comp": "중간",
-   "hint": true
+   "hint": false
   },
   {
-   "kw": "D5600",
+   "kw": "샤워기수리",
+   "vol": 75,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "집안습기제거",
+   "vol": 75,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "보틀가습기",
    "vol": 70,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "X마운트렌즈",
+   "kw": "요양병원기저귀",
    "vol": 70,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "캐논R6MARK2대여",
+   "kw": "텀블러판촉",
    "vol": 70,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "니콘렌즈가격",
+   "kw": "녹물제거샤워기",
    "vol": 70,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "릿빗",
+   "kw": "샤워필터추천",
    "vol": 70,
-   "comp": "낮음",
-   "hint": true
+   "comp": "높음",
+   "hint": false
   },
   {
-   "kw": "니콘샵",
+   "kw": "어린이샤워기",
+   "vol": 70,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "DQ202PGUA",
+   "vol": 70,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "LD-159DPG",
+   "vol": 70,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "샤워헤드교체",
+   "vol": 70,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "DQ202PSUA",
+   "vol": 70,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "제습기비교",
+   "vol": 70,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "고급샤워기헤드",
+   "vol": 70,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "전기온열방석",
+   "vol": 70,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "온열방석추천",
+   "vol": 70,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "의자온열방석",
+   "vol": 70,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "가습기3L",
+   "vol": 70,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "세척간편가습기",
+   "vol": 70,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "일본공기청정기",
+   "vol": 70,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "자연기화식가습기추천",
+   "vol": 70,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "사무실용가습기추천",
+   "vol": 70,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "샤워기부속",
+   "vol": 70,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "AMH-9900UV",
+   "vol": 70,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "결로해결",
+   "vol": 70,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "결로현상방지",
+   "vol": 70,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "곰팡이탈취제",
+   "vol": 70,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "산업용대용량가습기",
+   "vol": 70,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "염소필터",
+   "vol": 70,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "경량전기장판",
+   "vol": 70,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "닥터피엘아토샤워",
+   "vol": 70,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "침실용가습기",
+   "vol": 70,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "아기용가습기",
+   "vol": 70,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "하이드로타워가습기",
+   "vol": 70,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "사무실소형가습기",
+   "vol": 70,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "팬티형성인기저귀",
+   "vol": 65,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "헤드필터",
+   "vol": 65,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "수압상승필터샤워기",
+   "vol": 65,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "곰팡이제거벽지",
+   "vol": 65,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "습기제거기계",
+   "vol": 65,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "습기제거숯",
+   "vol": 65,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "벽지습기제거",
+   "vol": 65,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "제습식물",
+   "vol": 65,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "빌트인제습기",
    "vol": 60,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "청풍디지털",
-   "vol": 60,
-   "comp": "낮음",
-   "hint": false
-  },
-  {
-   "kw": "니콘중고",
+   "kw": "스텐컵제작",
    "vol": 60,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "삼양줌렌즈",
+   "kw": "친환경가습기",
    "vol": 60,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "니콘중고렌즈",
+   "kw": "의자용전기방석",
    "vol": 60,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "펜탁스DSLR",
+   "kw": "노필터공기청정기",
    "vol": 60,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "루믹스미러리스",
+   "kw": "샤워필터기추천",
    "vol": 60,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "7DMARK2",
+   "kw": "아이오랩아이화이트가습기",
    "vol": 60,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "깨끗한아이",
+   "kw": "샤워기꼭지",
    "vol": 60,
-   "comp": "낮음",
-   "hint": true
+   "comp": "높음",
+   "hint": false
   },
   {
-   "kw": "올그린코리아",
+   "kw": "자연가습",
+   "vol": 60,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "회사용가습기",
+   "vol": 60,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "샤워장수전",
    "vol": 60,
    "comp": "중간",
-   "hint": true
+   "hint": false
   },
   {
-   "kw": "캐논렌즈추천",
+   "kw": "디클린필터",
+   "vol": 60,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "다용도실결로",
+   "vol": 60,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "신생아용가습기",
+   "vol": 60,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "원룸미니제습기",
+   "vol": 60,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "차박용온열매트",
+   "vol": 60,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "세면대정수필터",
+   "vol": 60,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "닥터피엘샤워기수압",
+   "vol": 55,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "예쁜샤워기",
    "vol": 55,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "도피러스",
+   "kw": "수압강한샤워기",
    "vol": 55,
    "comp": "높음",
-   "hint": true
+   "hint": false
   },
   {
-   "kw": "이얍젤리",
+   "kw": "온도계샤워기",
+   "vol": 55,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "고급샤워기",
+   "vol": 55,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "건조한방",
+   "vol": 55,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "곰팡이예방",
+   "vol": 55,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "방결로",
    "vol": 55,
    "comp": "중간",
-   "hint": true
+   "hint": false
   },
   {
-   "kw": "캐논중고",
+   "kw": "엘지하이드로타워구독",
+   "vol": 55,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "하이드로타워렌탈",
+   "vol": 55,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "듀라론원단",
    "vol": 50,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "보이그랜더렌즈",
+   "kw": "나우이엘산업용제습기",
+   "vol": 50,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "창고제습기",
+   "vol": 50,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "샤워기정수필터",
+   "vol": 50,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "수압쎈샤워기",
+   "vol": 50,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "괴물샤워기",
    "vol": 50,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "라이카TL",
+   "kw": "저소음제습기추천",
    "vol": 50,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "X100T",
+   "kw": "온돌방석",
    "vol": 50,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "후지매장",
+   "kw": "청소하기쉬운가습기",
+   "vol": 50,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "마이크로버블샤워기",
+   "vol": 50,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "뽀송제습기",
+   "vol": 50,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "산업용초음파가습기",
+   "vol": 50,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "자폐식수전",
+   "vol": 50,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "30평가습기",
+   "vol": 50,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "병원용가습기",
+   "vol": 50,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "LED가습기",
+   "vol": 50,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "소형제습기추천",
+   "vol": 50,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "10L제습기",
+   "vol": 50,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "경량전기매트",
+   "vol": 50,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "대용량가열가습기",
+   "vol": 50,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "소음적은가습기",
+   "vol": 50,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "황토흙침대추천",
    "vol": 45,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "니콘광각렌즈",
+   "kw": "녹물필터샤워기",
    "vol": 45,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "A99",
+   "kw": "욕실샤워기헤드교체",
+   "vol": 45,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "폭포수샤워기",
+   "vol": 45,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "저자극샤워기",
+   "vol": 45,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "강력샤워기",
+   "vol": 45,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "원테크탄소매트",
+   "vol": 45,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "전자파차단전기방석",
+   "vol": 45,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "애견전기방석",
+   "vol": 45,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "샤워기가격",
+   "vol": 45,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "샤워기브랜드",
+   "vol": 45,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "이온수샤워기",
+   "vol": 45,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "결로해결방법",
+   "vol": 45,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "습한집",
+   "vol": 45,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "국산제습기",
+   "vol": 45,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "초경량매트",
+   "vol": 45,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "초소형전기장판",
+   "vol": 45,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "발코니결로",
+   "vol": 45,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "집습기제거",
+   "vol": 45,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "습기제거제추천",
+   "vol": 45,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "돌침대와흙침대",
+   "vol": 45,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "DQ163PECA",
    "vol": 40,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "구계륵",
-   "vol": 40,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "니콘미러리스렌즈",
-   "vol": 40,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "형아백통",
-   "vol": 40,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "니콘카메라가격",
+   "kw": "공장용제습기",
    "vol": 40,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "이트이트",
+   "kw": "텀블러로고",
    "vol": 40,
-   "comp": "낮음",
-   "hint": true
+   "comp": "높음",
+   "hint": false
   },
   {
-   "kw": "백사투중고",
+   "kw": "이동식제습기",
+   "vol": 40,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "NED-285P",
+   "vol": 40,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "황토방석",
+   "vol": 40,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "판박이제작",
+   "vol": 40,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "염소제거샤워기",
+   "vol": 40,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "LG제습기추천",
+   "vol": 40,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "폭포샤워기",
+   "vol": 40,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "1인용온열방석",
+   "vol": 40,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "소형전기방석",
+   "vol": 40,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "전자파차단방석",
+   "vol": 40,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "대용량기화식가습기",
+   "vol": 40,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "천연가습제",
+   "vol": 40,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "홈쇼핑가습기",
+   "vol": 40,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "사우나샤워기",
+   "vol": 40,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "가성비좋은가습기",
+   "vol": 40,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "중형가습기",
+   "vol": 40,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "헬스장샤워기",
+   "vol": 40,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "야외샤워기",
+   "vol": 40,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "식물용가습기",
+   "vol": 40,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "건전지가습기",
+   "vol": 40,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "사무실용",
+   "vol": 40,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "카본매트쇼파",
+   "vol": 40,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "사무실미니가습기추천",
+   "vol": 40,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "실내제습기",
+   "vol": 40,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "건조한사무실",
+   "vol": 40,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "제습기12리터",
+   "vol": 40,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "가정용미니가습기",
+   "vol": 40,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "수돗물정수필터",
+   "vol": 40,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "공장용가습기",
+   "vol": 40,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "수도정수필터",
+   "vol": 40,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "가정용전열교환기",
    "vol": 35,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "토키나렌즈",
+   "kw": "NED-053C",
+   "vol": 35,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "아파트실내환풍기",
+   "vol": 35,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "정수샤워기",
+   "vol": 35,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "수돗물녹물",
+   "vol": 35,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "필터샤워",
+   "vol": 35,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "DQ162PBBC",
+   "vol": 35,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "추천가습기",
+   "vol": 35,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "비타민필터샤워기",
+   "vol": 35,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "닥터퓨어샤워기",
+   "vol": 35,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "캠핑온열방석",
+   "vol": 35,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "엘지퓨리케어하이드로타워",
+   "vol": 35,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "좋은가습기",
+   "vol": 35,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "화장실용공기청정기",
+   "vol": 35,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "연수샤워기",
+   "vol": 35,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "프렐샤워기",
+   "vol": 35,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "샤워기수전설치",
+   "vol": 35,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "침대용탄소매트",
+   "vol": 35,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "다용도실곰팡이",
+   "vol": 35,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "초강력제습제",
+   "vol": 35,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "가습기물멍",
+   "vol": 35,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "베란다결로공사",
+   "vol": 35,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "집안곰팡이",
+   "vol": 35,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "신생아대용량가습기",
+   "vol": 35,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "제습기할인",
+   "vol": 35,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "스텐텀블러제작",
    "vol": 30,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "후지필름대리점",
-   "vol": 30,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "소니단렌즈추천",
+   "kw": "텀블러주문",
    "vol": 30,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "캐논미러리스추천",
+   "kw": "리유저블텀블러제작",
    "vol": 30,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "보이그랜더35MM",
+   "kw": "텀블러맞춤제작",
+   "vol": 30,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "DQ203PCCA",
+   "vol": 30,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "CDHC-140AYLWWYH",
+   "vol": 30,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "가정용샤워기",
+   "vol": 30,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "통세척가습기추천",
+   "vol": 30,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "청소필요없는가습기",
    "vol": 30,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "디카사이트",
+   "kw": "제습기브랜드",
+   "vol": 30,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "자폐식샤워기",
+   "vol": 30,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "바이오숨",
+   "vol": 30,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "매장용가습기",
+   "vol": 30,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "건식제습기",
+   "vol": 30,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "책상용가습기추천",
+   "vol": 30,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "랜턴무드등",
+   "vol": 30,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "제습숯",
+   "vol": 30,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "소음적은제습기",
+   "vol": 30,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "아파트결로방지",
+   "vol": 30,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "제습기16리터",
+   "vol": 30,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "나노버블샤워기",
+   "vol": 30,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "전열교환기업체",
+   "vol": 30,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "제습건조기",
+   "vol": 30,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "건식타투스티커",
    "vol": 25,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "소니중고",
-   "vol": 25,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "미러리스렌즈",
-   "vol": 25,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "새형아백통",
+   "kw": "위드마",
    "vol": 25,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "오막포중고",
+   "kw": "각인텀블러제작",
    "vol": 25,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "보이그랜더X마운트",
+   "kw": "텀블러프린팅",
    "vol": 25,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "보이그랜더니콘",
+   "kw": "대용량텀블러제작",
    "vol": 25,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "K100D",
+   "kw": "페이스스티커제작",
+   "vol": 25,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "샤워기비타민필터",
+   "vol": 25,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "투명비닐옷커버",
+   "vol": 25,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "유아용샤워기",
+   "vol": 25,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "LD-159DQV",
+   "vol": 25,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "아토샤워기",
+   "vol": 25,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "수압상승헤드",
+   "vol": 25,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "샤워기녹물필터",
+   "vol": 25,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "샤워기파는곳",
+   "vol": 25,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "방석전기요",
+   "vol": 25,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "일월방석",
+   "vol": 25,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "향기샤워필터",
+   "vol": 25,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "강력제습기",
+   "vol": 25,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "이온샤워기",
+   "vol": 25,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "에어메이드가습기9900",
+   "vol": 25,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "에어메이드바이오숨",
+   "vol": 25,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "곰팡이시공",
+   "vol": 25,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "곰팡이항균제",
+   "vol": 25,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "습도관리",
+   "vol": 25,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "습도올리기",
+   "vol": 25,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "제습기만들기",
+   "vol": 25,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "천연제습",
+   "vol": 25,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "반지하제습기",
+   "vol": 25,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "한일방석",
+   "vol": 25,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "가벼운전기장판",
+   "vol": 25,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "방습기제거",
+   "vol": 25,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "가습공기청정기추천",
+   "vol": 25,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "방안습기제거",
+   "vol": 25,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "LG열교환기",
+   "vol": 25,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "라인프렌즈샤워기",
+   "vol": 25,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "텀블러제작업체",
+   "vol": 20,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "퓨어샤워기",
    "vol": 20,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "파나소닉풀프레임",
+   "kw": "제습기공기청정기추천",
    "vol": 20,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "D850중고",
+   "kw": "강력수압샤워기",
    "vol": 20,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "VOIGTLANDER",
+   "kw": "사무실용전기방석",
+   "vol": 20,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "10평가습기",
    "vol": 20,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "보이그랜더40MM",
+   "kw": "결로방지시공",
    "vol": 20,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "645Z",
+   "kw": "산업용기화식가습기",
+   "vol": 20,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "주택환기시스템",
+   "vol": 15,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "자전거용품몰",
+   "vol": 15,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "텀블러공장",
+   "vol": 15,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "듀라론쿨",
    "vol": 15,
    "comp": "낮음",
    "hint": false
   },
   {
-   "kw": "시그마디카",
+   "kw": "고급샤워헤드",
    "vol": 15,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "시그마매장",
+   "kw": "목욕샤워기",
    "vol": 15,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "탐론매장",
+   "kw": "DQ162PGUA",
    "vol": 15,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "CANONDSLR",
-   "vol": 15,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "A7M2중고",
+   "kw": "LD-179DRC",
    "vol": 15,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "소니렌즈중고",
+   "kw": "엘지제습기가격",
+   "vol": 15,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "제습기특가",
+   "vol": 15,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "파워샤워기",
+   "vol": 15,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "강력샤워기헤드",
+   "vol": 15,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "중공사막샤워기",
+   "vol": 15,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "아토피샤워필터",
+   "vol": 15,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "샤워기필터대용량",
+   "vol": 15,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "샤워기필터브랜드",
+   "vol": 15,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "향기나는샤워기",
+   "vol": 15,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "제습기단기렌탈",
+   "vol": 15,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "사무용전기방석",
+   "vol": 15,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "가습기할인",
+   "vol": 15,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "상업용공기청정기",
+   "vol": 15,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "프렐클링",
+   "vol": 15,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "엘지제습기공기청정기",
+   "vol": 15,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "샤워실샤워기",
+   "vol": 15,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "안개샤워기",
+   "vol": 15,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "VB-MH100",
    "vol": 15,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "후지필름구매",
+   "kw": "기능성샤워기",
    "vol": 15,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "캐논카메라렌탈",
+   "kw": "정수가습기",
    "vol": 15,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "리커버라인",
-   "vol": 15,
-   "comp": "낮음",
-   "hint": true
-  },
-  {
-   "kw": "세번티",
+   "kw": "수영장샤워기",
    "vol": 15,
    "comp": "높음",
-   "hint": true
+   "hint": false
   },
   {
-   "kw": "서리백",
+   "kw": "물절약샤워기",
+   "vol": 15,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "자취방가습기추천",
+   "vol": 15,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "습도조절장치",
+   "vol": 15,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "베니스샤워헤드",
    "vol": 15,
    "comp": "낮음",
-   "hint": true
+   "hint": false
   },
   {
-   "kw": "D2XS",
-   "vol": 10,
+   "kw": "업소용샤워기",
+   "vol": 15,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "D800E",
-   "vol": 10,
+   "kw": "복합식가습기대용량",
+   "vol": 15,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "K10D",
-   "vol": 10,
+   "kw": "저렴한제습기",
+   "vol": 15,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "펜탁스중고",
-   "vol": 10,
+   "kw": "스파샤워기",
+   "vol": 15,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "후지중고",
-   "vol": 10,
+   "kw": "랜턴가습기",
+   "vol": 15,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "EOSR8대여",
-   "vol": 10,
+   "kw": "습기많은집",
+   "vol": 15,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "오디마크투",
+   "kw": "온습도조절",
+   "vol": 15,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "의자곰팡이제거",
+   "vol": 15,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "사무용미니가습기",
+   "vol": 15,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "녹제거필터",
+   "vol": 15,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "경량전기요",
+   "vol": 15,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "경량탄소매트",
+   "vol": 15,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "반지하습기",
+   "vol": 15,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "실내제습제",
+   "vol": 15,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "주택환풍기",
+   "vol": 15,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "홈쇼핑제습기",
+   "vol": 15,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "수전도매",
+   "vol": 15,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "공기탈취",
+   "vol": 15,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "아이미스트가습기",
+   "vol": 15,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "지하수녹물",
+   "vol": 15,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "LG환기청정기",
+   "vol": 15,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "엘지열교환기",
+   "vol": 15,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "열교환기설치",
+   "vol": 15,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "전열교환기설치업체",
+   "vol": 15,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "LG퓨리케어하이드로",
+   "vol": 15,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "안막히는양변기",
+   "vol": 15,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "대용량제습기추천",
+   "vol": 15,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "가습기공기청정기렌탈",
+   "vol": 15,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "15평제습기",
+   "vol": 15,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "5평제습기",
+   "vol": 15,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "아파트제습기",
+   "vol": 15,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "지하실습기제거",
    "vol": 10,
    "comp": "낮음",
    "hint": false
   },
   {
-   "kw": "캐논EOSRA",
+   "kw": "습식타투스티커",
    "vol": 10,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "라이카S",
+   "kw": "전열교환기브랜드",
    "vol": 10,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "삼양씬렌즈",
+   "kw": "성인용기저귀도매",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "산업용제습기추천",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "건식타투스티커제작",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "지하제습기",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "손잡이텀블러제작",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "텀블러업체",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "지하습기제거",
    "vol": 10,
    "comp": "낮음",
    "hint": false
   },
   {
-   "kw": "800D중고",
+   "kw": "머그텀블러제작",
    "vol": 10,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "A7S2중고",
+   "kw": "텀블러제작주문",
    "vol": 10,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "EOS1DS",
+   "kw": "DQ202PPBC",
    "vol": 10,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "시그마렌즈중고",
+   "kw": "미니가습기제작",
    "vol": 10,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "중고렌즈구매",
+   "kw": "미니자전거펌프",
    "vol": 10,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "파나소닉중고",
+   "kw": "자전거용품도매",
    "vol": 10,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "펜탁스중고렌즈",
+   "kw": "정수필터샤워기",
    "vol": 10,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "후지중고카메라",
+   "kw": "DQ171PBS",
+   "vol": 10,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "LD-159DPV",
    "vol": 10,
    "comp": "낮음",
    "hint": false
   },
   {
-   "kw": "보이그랜더90MM",
+   "kw": "아토피샤워기필터",
    "vol": 10,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "파나소닉카메라렌즈",
-   "vol": 10,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "존잘라스",
+   "kw": "샤워기환경호르몬",
    "vol": 10,
    "comp": "낮음",
-   "hint": true
+   "hint": false
+  },
+  {
+   "kw": "필터교환",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "닥터피엘중공사막",
+   "vol": 10,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "공부방가습기",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "제습기구입",
+   "vol": 10,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "완벽세척가습기",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "샤워기비타필터",
+   "vol": 10,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "듀얼클린제습공기청정기",
+   "vol": 10,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "자연기화식공기청정기",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "공기청정제습기추천",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "미스트프로",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "대중목욕탕샤워기",
+   "vol": 10,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "조용한가습기추천",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "아이편한가습기타워",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "자동습도조절장치",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "콘데어가습기",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "자폐수도꼭지",
+   "vol": 10,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "케어미스트",
+   "vol": 10,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "보스가습기",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "곰팡이억제",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "세균제거",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "습기관리",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "장마용품",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "제주도곰팡이",
+   "vol": 10,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "중형제습기",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "소형연수기",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "초경량온열매트",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "초경량전기장판",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "황토침대추천",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "침대용카본매트",
+   "vol": 10,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "원룸소형제습기",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "반지하습기제거",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "방안제습",
+   "vol": 10,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "실내습기제거",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "곰팡이제거기",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "장마대비",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "녹물제거기",
+   "vol": 10,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "아이닉대용량공기청정자연기화식가습기IAH01",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "냉각식제습기",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "LG대형공기청정기",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "엘지공기순환기",
+   "vol": 10,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "전열교환기견적",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "전열교환기시스템",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "전열교환기종류",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "제습용품",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "제로웨이스트빨대",
+   "vol": 10,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "제습탈취",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "농막변기",
+   "vol": 10,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "단비랑샤워기",
+   "vol": 10,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "변기분출현상",
+   "vol": 10,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "초절수형변기",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "21평제습기",
+   "vol": 10,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "7평제습기",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "9평제습기",
+   "vol": 10,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "공기제습기",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "제습기30평형",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "장마철제습",
+   "vol": 10,
+   "comp": "낮음",
+   "hint": false
   }
  ]
 }
