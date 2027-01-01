@@ -1,42 +1,438 @@
 {
- "updated": "2027-01-01 18:58",
+ "updated": "2027-01-01 19:00",
  "hints": [
-  "프로라소",
-  "그로우셀",
-  "세렌티카",
-  "에몬트",
-  "낫띵베럴"
+  "리쎄덤",
+  "비타젠",
+  "떡불킹",
+  "리얼타민",
+  "덴티바"
  ],
  "rows": [
   {
-   "kw": "낫띵베럴",
-   "vol": 1340,
+   "kw": "엽떡",
+   "vol": 112500,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "동대문엽기떡볶이",
+   "vol": 52990,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "싸다김밥",
+   "vol": 36700,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "생어거스틴",
+   "vol": 21370,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "로니로티",
+   "vol": 21040,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "바른치킨",
+   "vol": 16010,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "림스치킨",
+   "vol": 11160,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "153구포국수",
+   "vol": 8470,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "라밥",
+   "vol": 6770,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "박군치킨",
+   "vol": 5040,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "월화고기",
+   "vol": 4850,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "용성통닭",
+   "vol": 4180,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "영동족발",
+   "vol": 3680,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "오다헤어",
+   "vol": 3100,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "대손관",
+   "vol": 2970,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "칠칠켄터키",
+   "vol": 2810,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "전원숯불",
+   "vol": 2790,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "유천냉면",
+   "vol": 2790,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "대동국수",
+   "vol": 2420,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "그램그램",
+   "vol": 2340,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "생생돈까스",
+   "vol": 1510,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "플라잉볼",
+   "vol": 1510,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "다이닝센",
+   "vol": 1460,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "948키친",
+   "vol": 1360,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "미정국수0410",
+   "vol": 910,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "단풍애김밥",
+   "vol": 910,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "베나레스",
+   "vol": 680,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "불땡국수",
+   "vol": 630,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "여우애",
+   "vol": 570,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "장상궁김밥",
+   "vol": 500,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "리쎄덤",
+   "vol": 470,
+   "comp": "중간",
+   "hint": true
+  },
+  {
+   "kw": "달테이블",
+   "vol": 470,
    "comp": "높음",
-   "hint": true
+   "hint": false
   },
   {
-   "kw": "세렌티카",
-   "vol": 250,
+   "kw": "꼬꼬순이",
+   "vol": 370,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "밀크밥버거",
+   "vol": 370,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "비타젠",
+   "vol": 360,
    "comp": "낮음",
    "hint": true
   },
   {
-   "kw": "프로라소",
-   "vol": 240,
+   "kw": "마신떡볶이",
+   "vol": 310,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "최가네크레이지떡볶이",
+   "vol": 290,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "떡불킹",
+   "vol": 260,
    "comp": "중간",
    "hint": true
   },
   {
-   "kw": "그로우셀",
-   "vol": 180,
+   "kw": "청키면가",
+   "vol": 260,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "덴티바",
+   "vol": 230,
    "comp": "낮음",
    "hint": true
   },
   {
-   "kw": "에몬트",
-   "vol": 140,
+   "kw": "크앙분식",
+   "vol": 220,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "닭권브이",
+   "vol": 220,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "짬뽕9단",
+   "vol": 210,
    "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "놀란곱창",
+   "vol": 155,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "화르화르",
+   "vol": 150,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "신떡순신천할매떡볶이",
+   "vol": 80,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "청년다방창업비용",
+   "vol": 75,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "카페디아떼",
+   "vol": 75,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "두끼양도양수",
+   "vol": 50,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "커피식스",
+   "vol": 45,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "선비꼬마김밥창업비용",
+   "vol": 35,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "청년다방창업",
+   "vol": 30,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "한끼야끼",
+   "vol": 25,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "쿠로배트맨",
+   "vol": 25,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "애플꼬마김밥창업",
+   "vol": 15,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "선비꼬마김밥창업",
+   "vol": 15,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "죠스떡볶이창업",
+   "vol": 15,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "수유리우동집창업비용",
+   "vol": 15,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "크레이지떡",
+   "vol": 15,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "프레쉬윌",
+   "vol": 15,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "떡보의하루창업",
+   "vol": 15,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "리얼타민",
+   "vol": 10,
+   "comp": "낮음",
    "hint": true
+  },
+  {
+   "kw": "보영만두창업",
+   "vol": 10,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "정직유부창업",
+   "vol": 10,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "탄탄면공방창업",
+   "vol": 10,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "생생제면소",
+   "vol": 10,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "아궁감자탕",
+   "vol": 10,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "대칠성포차",
+   "vol": 10,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "고봉민김밥매출",
+   "vol": 10,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "신전떡볶이가맹",
+   "vol": 10,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "두끼프랜차이즈",
+   "vol": 10,
+   "comp": "중간",
+   "hint": false
   }
  ]
 }
