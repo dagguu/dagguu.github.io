@@ -1,5 +1,5 @@
 {
- "at": "2027-01-01 11:14",
+ "at": "2027-01-01 17:30",
  "checkIn": "2027-01-09",
  "stays": {
   "boeun-school-glamping": {
@@ -514,8 +514,8 @@
      "kw": "강화",
      "region": "강화",
      "type": "CITY",
-     "pages": 12,
-     "n": 600,
+     "pages": 4,
+     "n": 200,
      "keys": [
       "totalCount",
       "page",
@@ -524,19 +524,8 @@
      "total": 751
     }
    ],
-   "hit": "강화도펜션AND",
-   "hitKeys": [
-    "deepLink",
-    "imageUrl",
-    "itemId",
-    "itemName",
-    "originalPrice",
-    "productUrl",
-    "reviewCount",
-    "reviewScore",
-    "salePrice",
-    "starRating"
-   ]
+   "err": "The read operation timed out",
+   "kept": true
   },
   "gangneung-dione": {
    "name": "디오네스파펜션",
@@ -927,6 +916,66 @@
   },
   "goseong-stage-poolvilla": {
    "name": "스테이지풀빌라",
+   "city": "고성",
+   "auto": [],
+   "pages": 0,
+   "tried": [
+    {
+     "kw": "고성",
+     "region": "고성",
+     "type": "CITY",
+     "pages": 9,
+     "n": 367,
+     "keys": [
+      "totalCount",
+      "page",
+      "size"
+     ],
+     "total": 376
+    },
+    {
+     "kw": "고성",
+     "region": "고성",
+     "type": "CITY",
+     "pages": 4,
+     "n": 98,
+     "keys": [
+      "totalCount",
+      "page",
+      "size"
+     ],
+     "total": 101
+    },
+    {
+     "kw": "강원",
+     "region": "강릉",
+     "type": "CITY",
+     "pages": 28,
+     "n": 1313,
+     "keys": [
+      "totalCount",
+      "page",
+      "size"
+     ],
+     "total": 1336
+    },
+    {
+     "kw": "강원",
+     "region": "평창",
+     "type": "CITY",
+     "pages": 10,
+     "n": 397,
+     "keys": [
+      "totalCount",
+      "page",
+      "size"
+     ],
+     "total": 410
+    }
+   ]
+  },
+  "goseong-wyndham-gangwon": {
+   "name": "윈덤 강원 고성",
    "city": "고성",
    "auto": [],
    "pages": 0,
@@ -1584,32 +1633,6 @@
    "tried": [
     {
      "kw": "포항",
-     "region": "포항",
-     "type": "CITY",
-     "pages": 12,
-     "n": 531,
-     "keys": [
-      "totalCount",
-      "page",
-      "size"
-     ],
-     "total": 845
-    },
-    {
-     "kw": "경북",
-     "region": "경주",
-     "type": "CITY",
-     "pages": 35,
-     "n": 1666,
-     "keys": [
-      "totalCount",
-      "page",
-      "size"
-     ],
-     "total": 1692
-    },
-    {
-     "kw": "경북",
      "region": "포항",
      "type": "CITY",
      "pages": 14,
