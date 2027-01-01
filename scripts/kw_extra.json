@@ -1,252 +1,42 @@
 {
- "updated": "2027-01-01 18:55",
+ "updated": "2027-01-01 18:58",
  "hints": [
-  "헤인즈",
-  "한솔식품",
-  "글램쿡",
-  "센텔라모어",
-  "나노클린"
+  "프로라소",
+  "그로우셀",
+  "세렌티카",
+  "에몬트",
+  "낫띵베럴"
  ],
  "rows": [
   {
-   "kw": "듀록목살",
-   "vol": 4980,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "듀록",
-   "vol": 3540,
+   "kw": "낫띵베럴",
+   "vol": 1340,
    "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "헤인즈",
-   "vol": 3170,
-   "comp": "중간",
    "hint": true
   },
   {
-   "kw": "학센",
-   "vol": 2260,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "CARPENTER",
-   "vol": 2230,
+   "kw": "세렌티카",
+   "vol": 250,
    "comp": "낮음",
-   "hint": false
-  },
-  {
-   "kw": "지르코늄",
-   "vol": 2220,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "스텔라이트",
-   "vol": 1300,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "양극재",
-   "vol": 660,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "소특양",
-   "vol": 590,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "나노클린",
-   "vol": 290,
-   "comp": "중간",
    "hint": true
   },
   {
-   "kw": "인바",
+   "kw": "프로라소",
    "vol": 240,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "한솔식품",
-   "vol": 210,
    "comp": "중간",
    "hint": true
   },
   {
-   "kw": "글램쿡",
-   "vol": 200,
-   "comp": "중간",
-   "hint": true
-  },
-  {
-   "kw": "모넬",
-   "vol": 200,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "청소매니아후기",
-   "vol": 200,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "바베큐용고기",
+   "kw": "그로우셀",
    "vol": 180,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "센텔라모어",
-   "vol": 150,
-   "comp": "중간",
+   "comp": "낮음",
    "hint": true
   },
   {
-   "kw": "HASTELLOY",
-   "vol": 100,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "제주청소",
-   "vol": 100,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "INVAR",
-   "vol": 70,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "S32750",
-   "vol": 50,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "HAYNES",
-   "vol": 30,
-   "comp": "낮음",
-   "hint": false
-  },
-  {
-   "kw": "나노크린",
-   "vol": 30,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "904L",
-   "vol": 30,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "KOVAR",
-   "vol": 30,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "440C",
-   "vol": 30,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "7075",
-   "vol": 25,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "부산돼지수육",
-   "vol": 15,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "ALLOY20",
-   "vol": 15,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "청소하는호랑이",
-   "vol": 15,
-   "comp": "낮음",
-   "hint": false
-  },
-  {
-   "kw": "먼지줍는털보",
-   "vol": 15,
-   "comp": "낮음",
-   "hint": false
-  },
-  {
-   "kw": "행사수육",
-   "vol": 10,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "부산한솔수육",
-   "vol": 10,
-   "comp": "낮음",
-   "hint": false
-  },
-  {
-   "kw": "PERMALLOY",
-   "vol": 10,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "A286",
-   "vol": 10,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "나노클린홈케어",
-   "vol": 10,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "나노클린코팅",
-   "vol": 10,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "나노클린입주청소",
-   "vol": 10,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "시체냄새제거",
-   "vol": 10,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "BUHLMANN",
-   "vol": 10,
-   "comp": "낮음",
-   "hint": false
+   "kw": "에몬트",
+   "vol": 140,
+   "comp": "중간",
+   "hint": true
   }
  ]
 }
