@@ -464,6 +464,8 @@
   /* ---------- ⑤ 무료배송까지 남은 금액 + 비슷한 상품 (2026-11-12 시온님, 알파업셀 참고·직접 만듦, "AI" 라고 부르지 않음) ---------- */
   var FREE = 50000,  /* 2026-12-11 시온님 다시 5만원 */ CID = "JzTmuiBPItGvZ6KG8g3aPC";
   function num(t){ return parseInt(String(t || "").replace(/[^0-9]/g, ""), 10) || 0; }
+  /* 2027-01-01: 판매가 칸에 "20,200원 30%" 처럼 할인율이 붙으면 숫자가 이어 붙어 1,919,030원이 됨 → 첫 금액만 */
+  function num1(t){ var m = String(t || "").match(/[0-9][0-9,]*/); return m ? parseInt(m[0].replace(/,/g, ""), 10) || 0 : 0; }
   function myNo(){ var m = location.search.match(/product_no=([0-9]+)/) || location.pathname.match(/\/([0-9]+)\/(category|display|$)/); return m ? m[1] : ""; }
   function shipBar(){
     var act = document.querySelector(".infoArea .productAction"); if (!act) return;
@@ -471,7 +473,7 @@
     if (window.__dkSBno) return; /* 공구는 5만원 무료배송에서 빠지니 무료배송 막대를 안 보임(2026-12-13) */
     var bp = document.getElementById("xans_myshop_basket_price");
     var cart = bp ? num(bp.textContent) : 0;
-    var sp = document.getElementById("span_product_price_text"); var me = sp ? num(sp.textContent) : 0;
+    var sp = document.getElementById("span_product_price_text"); var me = sp ? num1(sp.textContent) : 0;
     var low = document.getElementById("dk-low"); if (!low || !low.parentNode) return;
     /* 2026-11-12: id 를 dk-freebar 로(배송 안내 칸 shipnotice 가 dk-ship 을 써서 겹쳐 덮어쓰던 것 고침), 최저가 보장제 바로 위에 작게 */
     var d = document.getElementById("dk-freebar");
@@ -523,7 +525,7 @@
       var me = l.filter(function(x){ return String(x.n) === no; })[0];
       var sp = document.getElementById("span_product_price_text");
       var nm = me ? me.nm : ((document.querySelector('meta[property="og:title"]') || {}).content || "");
-      var p = me ? me.p : (sp ? num(sp.textContent) : 0), t = typ(nm), mm = isMom();
+      var p = me ? me.p : (sp ? num1(sp.textContent) : 0), t = typ(nm), mm = isMom();
       var c = l.filter(function(x){ return String(x.n) !== no && x.so !== "T" && x.p > 0 && typ(x.nm) === t && (momSet.indexOf(String(x.n)) >= 0) === mm; });
       c.sort(function(a, b){ return Math.abs(a.p - p) - Math.abs(b.p - p); });
       c = c.slice(0, 8); if (c.length < 2) { holder.parentNode.removeChild(holder); return; }
@@ -818,7 +820,7 @@
     if (saleRow() || document.querySelector(".dk-nsd")) { if (old) old.parentNode.removeChild(old); return; }
     if (old) return;
     if (isLogged() && noCp()) return;
-    var p = num(sp.textContent); if (!p) return;
+    var p = num1(sp.textContent); if (!p) return;
     var an = document.getElementById("dk-low") || sp.closest("table"); if (!an || !an.parentNode) return;
     var box = document.createElement("div"); box.id = "dk-cpd";
     box.style.cssText = "margin:12px 0;padding:14px 16px;border:1px solid #f1d4d2;border-radius:12px;background:#fff;font-size:13px;color:#333;line-height:1.6";
