@@ -1,5 +1,5 @@
 {
- "at": "2027-01-02 11:17",
+ "at": "2027-01-02 17:22",
  "checkIn": "2027-01-09",
  "stays": {
   "boeun-school-glamping": {
@@ -195,29 +195,43 @@
      "kw": "청도",
      "region": "청도",
      "type": "CITY",
-     "pages": 4,
-     "n": 189,
+     "pages": 1,
+     "n": 0,
      "keys": [
       "totalCount",
       "page",
       "size"
      ],
      "total": 193
+    },
+    {
+     "kw": "경북",
+     "region": "경주",
+     "type": "CITY",
+     "pages": 35,
+     "n": 1667,
+     "keys": [
+      "totalCount",
+      "page",
+      "size"
+     ],
+     "total": 1693
+    },
+    {
+     "kw": "경북",
+     "region": "포항",
+     "type": "CITY",
+     "pages": 18,
+     "n": 824,
+     "keys": [
+      "totalCount",
+      "page",
+      "size"
+     ],
+     "total": 846
     }
    ],
-   "hit": "청도 477풀빌라",
-   "hitKeys": [
-    "deepLink",
-    "imageUrl",
-    "itemId",
-    "itemName",
-    "originalPrice",
-    "productUrl",
-    "reviewCount",
-    "reviewScore",
-    "salePrice",
-    "starRating"
-   ]
+   "kept": true
   },
   "cheongdo-goodspa-kids-poolvilla": {
    "name": "청도 굿스파키즈풀빌라",
@@ -514,30 +528,17 @@
      "kw": "강화",
      "region": "강화",
      "type": "CITY",
-     "pages": 5,
-     "n": 200,
+     "pages": 12,
+     "n": 600,
      "keys": [
       "totalCount",
       "page",
       "size"
      ],
      "total": 751
-    },
-    {
-     "kw": "인천",
-     "region": "인천",
-     "type": "CITY",
-     "pages": 33,
-     "n": 1650,
-     "keys": [
-      "totalCount",
-      "page",
-      "size"
-     ],
-     "total": 2105
     }
    ],
-   "hit": "화이트 펜션",
+   "hit": "강화도펜션AND",
    "hitKeys": [
     "deepLink",
     "imageUrl",
@@ -1034,17 +1035,29 @@
      "kw": "강원",
      "region": "강릉",
      "type": "CITY",
-     "pages": 24,
-     "n": 1177,
+     "pages": 28,
+     "n": 1313,
      "keys": [
       "totalCount",
       "page",
       "size"
      ],
      "total": 1336
+    },
+    {
+     "kw": "강원",
+     "region": "평창",
+     "type": "CITY",
+     "pages": 10,
+     "n": 397,
+     "keys": [
+      "totalCount",
+      "page",
+      "size"
+     ],
+     "total": 410
     }
-   ],
-   "err": "The read operation timed out"
+   ]
   },
   "gurye-dohwa-onsen": {
    "name": "도화온천풀빌라",
@@ -1397,6 +1410,40 @@
      ],
      "total": 410
     }
+   ]
+  },
+  "jeju-stay-hwium": {
+   "name": "제주 스테이휘움",
+   "city": "한경",
+   "auto": [],
+   "pages": 0,
+   "tried": [
+    {
+     "kw": "제주",
+     "region": "제주시",
+     "type": "CITY",
+     "pages": 33,
+     "n": 1642,
+     "keys": [
+      "totalCount",
+      "page",
+      "size"
+     ],
+     "total": 2350
+    }
+   ],
+   "hit": "제주 스테이휘움",
+   "hitKeys": [
+    "deepLink",
+    "imageUrl",
+    "itemId",
+    "itemName",
+    "originalPrice",
+    "productUrl",
+    "reviewCount",
+    "reviewScore",
+    "salePrice",
+    "starRating"
    ]
   },
   "jeongseon-momo-forest": {
