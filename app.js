@@ -186,7 +186,16 @@ function shell(){
 function paintLogo(){ var l=document.getElementById("logo"); if(l) l.innerHTML=logoSvg(30)+'<b class="wm">'+(PMODE?'다꾸파트너스':'다꾸체험단')+'</b><span class="sr">'+SITE+'</span>'+(LOGO.name?'<em class="logo-ev">'+esc(LOGO.name)+'</em>':''); }
 
 /* 구글 애널리틱스 GA4(2026-10-18, 측정 ID G-NK2TCS1QHH, index.html head): 화면 이동은 page_view 를 직접 보내고, 주요 버튼은 이벤트로 */
-function ga(ev,p){ try{ if(window.gtag) window.gtag("event",ev,p||{}); }catch(e){} }
+function ga(ev,p){ try{ if(window.gtag) window.gtag("event",ev,p||{}); }catch(e){} ttEv(ev,p); }
+/* 틱톡 픽셀(2027-01-02 시온님, 픽셀 ID 는 index.html·edu.html·gen_share.py 머리 GA 줄에): GA 이벤트를 틱톡 표준 이벤트로도 보냄. 시온님 기기(dakku-me)는 픽셀을 안 불러 ttq 가 없음 */
+var TT_FIRST=1;
+function ttEv(ev,p){ try{ var t=window.ttq; if(!t) return; p=p||{};
+  if(ev==="page_view"){ if(TT_FIRST){ TT_FIRST=0; return; } t.page(); return; }
+  if(ev==="view_item_detail"){ t.track("ViewContent",{content_id:String(p.item_id||p.id||""),content_type:"product",content_name:String(p.item_name||p.name||"").slice(0,80),content_category:String(p.item_category||p.cat||"")}); return; }
+  if(ev==="search"){ t.track("Search",{query:String(p.search_term||p.q||"").slice(0,60)}); return; }
+  if(/^(apply_go|coupang_click|kids_click|deal_click|site_go|promo_click|mrt_click|yeogi_click)$/.test(ev)){ t.track("ClickButton",{content_name:ev}); return; }
+  if(/^(edu_apply|edu_pay_click|press_apply|my_channel_add)$/.test(ev)){ t.track("SubmitForm",{content_name:ev}); }
+}catch(e){} }
 var GA_LAST="";
 function gaPage(){ var h=location.hash||"#/"; if(h===GA_LAST) return; GA_LAST=h; ga("page_view",{page_location:location.origin+"/"+h, page_path:"/"+h.replace(/^#\/?/,""), page_title:document.title});
   if(state.tab==="item"){ var it=seed.items.filter(function(x){ return String(x.id)===String(state.itemId); })[0]; if(it) ga("view_item_detail",{item_id:it.id, item_name:it.name, item_category:catOf(it), source:it.source||"", closed:statusOf(it).key==="closed"}); }
@@ -3370,7 +3379,7 @@ function privacyView(){
   '<h2>4. 처리 위탁과 국외 이전</h2><ul><li>회원 정보 저장: Supabase Inc.(데이터베이스·로그인 서비스). 저장 위치는 서비스 설정 지역에 따라요.</li><li>로그인: 주식회사 카카오(카카오 로그인)</li></ul>'+
   '<h2>5. 제3자 제공</h2><p>회원 정보를 다른 곳에 제공하지 않아요. 체험단 신청은 각 모집처 사이트에서 회원이 직접 해요.</p>'+
   '<h2>6. 회원의 권리</h2><p>언제든 내 정보를 보고, 고치고, 알림 동의를 끄고, 탈퇴할 수 있어요. 마이 다꾸에서 직접 하거나 아래 연락처로 요청해 주세요.</p>'+
-  '<h2>7. 쿠키와 브라우저 저장소, 이용 분석</h2><p>로그인 유지와 찜·최근 본 기록을 위해 브라우저 저장소를 써요. 서비스 개선을 위해 Google LLC의 Google 애널리틱스와 Microsoft Corporation의 Microsoft Clarity로 방문 화면·버튼 이용·스크롤 같은 이용 기록을 개인을 알아볼 수 없는 형태로 분석해요(쿠키 사용, 국외 이전: 미국 등 Google·Microsoft 서버). 브라우저 설정에서 쿠키를 지우거나 막을 수 있고, <a href="https://tools.google.com/dlpage/gaoptout" target="_blank" rel="noopener">Google 애널리틱스 차단 부가기능</a>으로 거부할 수 있어요.</p>'+
+  '<h2>7. 쿠키와 브라우저 저장소, 이용 분석</h2><p>로그인 유지와 찜·최근 본 기록을 위해 브라우저 저장소를 써요. 서비스 개선을 위해 Google LLC의 Google 애널리틱스와 Microsoft Corporation의 Microsoft Clarity로 방문 화면·버튼 이용·스크롤 같은 이용 기록을 개인을 알아볼 수 없는 형태로 분석해요(쿠키 사용, 국외 이전: 미국 등 Google·Microsoft 서버). 브라우저 설정에서 쿠키를 지우거나 막을 수 있고, <a href="https://tools.google.com/dlpage/gaoptout" target="_blank" rel="noopener">Google 애널리틱스 차단 부가기능</a>으로 거부할 수 있어요. 광고 효과 측정을 위해 TikTok 픽셀(TikTok Pte. Ltd. 등 TikTok 계열사)로 방문 화면·체험단 보기·버튼 누름 기록을 보내요(쿠키 사용, 국외 이전: 싱가포르·미국 등 TikTok 서버, 이름·연락처는 보내지 않음). 브라우저에서 제3자 쿠키를 막으면 거부할 수 있어요.</p>'+
   '<h2>8. 개인정보 보호책임자</h2><p>'+owner+(mail?' · '+mail:'')+' · 카카오톡 채널 ‘다꾸체험단’</p>'+
   '<p class="pdate">시행일: '+day+'</p></div>';
 }
