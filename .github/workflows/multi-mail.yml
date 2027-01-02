@@ -1,0 +1,16 @@
+name: 여러 통 메일 보내기
+on:
+  workflow_dispatch:
+    inputs:
+      mails: { description: "base64 JSON [{subject, body}]", required: true }
+permissions: { contents: read }
+jobs:
+  m:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - env:
+          NAVER_MAIL_ID: ${{ secrets.NAVER_MAIL_ID }}
+          NAVER_MAIL_PW: ${{ secrets.NAVER_MAIL_PW }}
+          MAILS: ${{ inputs.mails }}
+        run: python3 scripts/mail_multi.py
