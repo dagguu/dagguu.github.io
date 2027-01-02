@@ -1,988 +1,587 @@
 {
- "updated": "2027-01-02 11:13",
+ "updated": "2027-01-02 11:16",
  "hints": [
-  "센텔라모어",
-  "리쎄덤",
-  "쎄라",
-  "그로우셀",
-  "프로라소",
-  "퓨어턴28",
-  "에몬트",
-  "비온타임",
-  "숨달",
-  "키샌드",
-  "세렌티카",
-  "포어시그널",
-  "비타터닝",
-  "루솔브",
-  "닥터나인틴",
-  "셀비에",
-  "이소랩",
-  "베베스킨",
-  "포티니",
-  "홈린",
-  "마스테인",
-  "한솔식품",
-  "LKB유산균",
-  "리메디센",
-  "하우크",
-  "낫띵베럴",
-  "케온",
-  "떡불킹",
-  "메타웰",
-  "카시미르",
-  "셀루미",
-  "타닛",
-  "프로라미",
-  "하루올데이",
-  "덴티바",
-  "무밍",
-  "워크온바디오프",
-  "바이오셀",
-  "슈퍼레이어",
-  "메라블"
+  "하르떼",
+  "라로에",
+  "쓰리엠맘",
+  "클렌오",
+  "깨끗한아이",
+  "정직한하루",
+  "에스지데일리",
+  "에어포드",
+  "때미고",
+  "수월경화",
+  "먼치로",
+  "마스코타",
+  "덴탈싹싹",
+  "한솔",
+  "LKB",
+  "올로린",
+  "홍강청"
  ],
  "rows": [
   {
-   "kw": "엽떡",
-   "vol": 112900,
-   "comp": "낮음",
-   "hint": false
-  },
-  {
-   "kw": "동대문엽기떡볶이",
-   "vol": 53580,
-   "comp": "낮음",
-   "hint": false
-  },
-  {
-   "kw": "비이커",
-   "vol": 39040,
+   "kw": "생강청",
+   "vol": 28110,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "싸다김밥",
-   "vol": 36450,
-   "comp": "낮음",
-   "hint": false
-  },
-  {
-   "kw": "로니로티",
-   "vol": 21300,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "생어거스틴",
-   "vol": 20610,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "바른치킨",
-   "vol": 16280,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "림스치킨",
-   "vol": 11250,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "메라블",
-   "vol": 9230,
-   "comp": "중간",
-   "hint": true
-  },
-  {
-   "kw": "153구포국수",
-   "vol": 8580,
-   "comp": "낮음",
-   "hint": false
-  },
-  {
-   "kw": "라밥",
-   "vol": 6660,
-   "comp": "낮음",
-   "hint": false
-  },
-  {
-   "kw": "박군치킨",
-   "vol": 5140,
-   "comp": "낮음",
-   "hint": false
-  },
-  {
-   "kw": "월화고기",
-   "vol": 4880,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "용성통닭",
-   "vol": 4320,
-   "comp": "낮음",
-   "hint": false
-  },
-  {
-   "kw": "영동족발",
-   "vol": 3710,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "오다헤어",
-   "vol": 3100,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "대손관",
-   "vol": 2980,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "전원숯불",
-   "vol": 2870,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "유천냉면",
-   "vol": 2870,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "칠칠켄터키",
-   "vol": 2840,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "비커",
-   "vol": 2810,
+   "kw": "생강효능",
+   "vol": 22820,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "RESERVOIR",
-   "vol": 2640,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "대동국수",
-   "vol": 2540,
-   "comp": "낮음",
-   "hint": false
-  },
-  {
-   "kw": "그램그램",
-   "vol": 2410,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "루솔브",
-   "vol": 1920,
-   "comp": "중간",
-   "hint": true
-  },
-  {
-   "kw": "생생돈까스",
-   "vol": 1490,
-   "comp": "낮음",
-   "hint": false
-  },
-  {
-   "kw": "다이닝센",
-   "vol": 1490,
-   "comp": "낮음",
-   "hint": false
-  },
-  {
-   "kw": "플라잉볼",
-   "vol": 1470,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "948키친",
-   "vol": 1410,
-   "comp": "낮음",
-   "hint": false
-  },
-  {
-   "kw": "무밍",
-   "vol": 1350,
-   "comp": "중간",
-   "hint": true
-  },
-  {
-   "kw": "낫띵베럴",
-   "vol": 1320,
-   "comp": "높음",
-   "hint": true
-  },
-  {
-   "kw": "과학실험",
-   "vol": 1170,
+   "kw": "생강청만들기",
+   "vol": 20440,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "단풍애김밥",
-   "vol": 920,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "유쎄라블아이크림",
-   "vol": 910,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "메타웰",
-   "vol": 900,
-   "comp": "중간",
-   "hint": true
-  },
-  {
-   "kw": "미정국수0410",
-   "vol": 900,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "워크온바디오프",
-   "vol": 860,
-   "comp": "낮음",
-   "hint": true
-  },
-  {
-   "kw": "베나레스",
-   "vol": 680,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "불땡국수",
-   "vol": 670,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "삼각플라스크",
-   "vol": 660,
+   "kw": "생강차만들기",
+   "vol": 11660,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "퓨어턴28",
-   "vol": 590,
+   "kw": "한솔",
+   "vol": 10510,
+   "comp": "높음",
+   "hint": true
+  },
+  {
+   "kw": "셰익스피어",
+   "vol": 6850,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "프뢰벨영아다중",
+   "vol": 6360,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "수월경화",
+   "vol": 3890,
+   "comp": "낮음",
+   "hint": true
+  },
+  {
+   "kw": "단꿈아이",
+   "vol": 2020,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "한국몬테소리",
+   "vol": 1340,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "생강의효능",
+   "vol": 1260,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "시공주니어",
+   "vol": 1060,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "레몬생강청만들기",
+   "vol": 980,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "맛군",
+   "vol": 850,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "웅진주니어",
+   "vol": 780,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "에스지데일리",
+   "vol": 730,
    "comp": "중간",
    "hint": true
   },
   {
-   "kw": "쎄라",
+   "kw": "안동생강청",
+   "vol": 630,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "LKB",
    "vol": 580,
-   "comp": "낮음",
-   "hint": true
-  },
-  {
-   "kw": "여우애",
-   "vol": 570,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "셀루미",
-   "vol": 570,
    "comp": "중간",
    "hint": true
   },
   {
-   "kw": "장상궁김밥",
-   "vol": 490,
-   "comp": "낮음",
-   "hint": false
-  },
-  {
-   "kw": "리쎄덤",
-   "vol": 470,
-   "comp": "중간",
-   "hint": true
-  },
-  {
-   "kw": "달테이블",
-   "vol": 470,
+   "kw": "생강고",
+   "vol": 580,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "비온타임",
+   "kw": "안동생강",
+   "vol": 550,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "홍강차",
+   "vol": 530,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "안동생강진액",
+   "vol": 500,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "유기농생강청",
+   "vol": 480,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "주니어김영사",
+   "vol": 460,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "생강차만드는법",
+   "vol": 450,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "제이와이북스",
    "vol": 430,
    "comp": "중간",
-   "hint": true
+   "hint": false
   },
   {
-   "kw": "포티니",
+   "kw": "다산어린이",
+   "vol": 420,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "홍강청",
    "vol": 410,
-   "comp": "중간",
+   "comp": "높음",
    "hint": true
   },
   {
-   "kw": "꼬꼬순이",
-   "vol": 390,
+   "kw": "생강즙만들기",
+   "vol": 410,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "아울북",
+   "vol": 400,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "이소랩",
-   "vol": 370,
-   "comp": "중간",
-   "hint": true
-  },
-  {
-   "kw": "초자",
+   "kw": "한솔학습지",
    "vol": 360,
-   "comp": "높음",
+   "comp": "중간",
    "hint": false
   },
   {
-   "kw": "밀크밥버거",
-   "vol": 360,
-   "comp": "낮음",
-   "hint": false
-  },
-  {
-   "kw": "부피플라스크",
-   "vol": 350,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "하루올데이",
-   "vol": 350,
-   "comp": "높음",
-   "hint": true
-  },
-  {
-   "kw": "마신떡볶이",
+   "kw": "펭귄북스",
    "vol": 320,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "바이오셀",
-   "vol": 320,
-   "comp": "중간",
-   "hint": true
-  },
-  {
-   "kw": "유리관",
+   "kw": "생강착즙",
    "vol": 310,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "한솔제빙기",
+   "vol": 300,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "닥터나인틴",
-   "vol": 300,
-   "comp": "낮음",
+   "kw": "마스코타",
+   "vol": 280,
+   "comp": "높음",
    "hint": true
   },
   {
-   "kw": "메디아",
-   "vol": 300,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "최가네크레이지떡볶이",
-   "vol": 290,
-   "comp": "낮음",
-   "hint": false
-  },
-  {
-   "kw": "베베스킨",
-   "vol": 270,
-   "comp": "중간",
-   "hint": true
-  },
-  {
-   "kw": "플라스틱비커",
-   "vol": 270,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "하우크",
-   "vol": 270,
-   "comp": "낮음",
-   "hint": true
-  },
-  {
-   "kw": "청키면가",
+   "kw": "한솔수북",
    "vol": 260,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "무밍젤리쿠션",
-   "vol": 260,
-   "comp": "낮음",
-   "hint": false
-  },
-  {
-   "kw": "시약병",
-   "vol": 250,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "떡불킹",
-   "vol": 250,
-   "comp": "중간",
-   "hint": true
-  },
-  {
-   "kw": "프로라소",
+   "kw": "무지개출판사",
    "vol": 240,
    "comp": "중간",
-   "hint": true
-  },
-  {
-   "kw": "덴티바",
-   "vol": 240,
-   "comp": "낮음",
-   "hint": true
-  },
-  {
-   "kw": "세렌티카",
-   "vol": 230,
-   "comp": "낮음",
-   "hint": true
-  },
-  {
-   "kw": "닭권브이",
-   "vol": 230,
-   "comp": "낮음",
    "hint": false
   },
   {
-   "kw": "메스플라스크",
-   "vol": 220,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "모세관",
-   "vol": 220,
+   "kw": "성우주니어",
+   "vol": 230,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "짬뽕9단",
-   "vol": 220,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "크앙분식",
-   "vol": 210,
+   "kw": "한솔국어",
+   "vol": 200,
    "comp": "낮음",
    "hint": false
   },
   {
-   "kw": "눈금유리병",
+   "kw": "고담촌",
    "vol": 200,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "한솔식품",
-   "vol": 200,
-   "comp": "중간",
-   "hint": true
-  },
-  {
-   "kw": "유리막대",
+   "kw": "생강스틱",
    "vol": 180,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "카시미르",
+   "kw": "쇼가올",
    "vol": 180,
    "comp": "중간",
-   "hint": true
+   "hint": false
   },
   {
-   "kw": "그로우셀",
+   "kw": "에스지데일리멀티팩",
    "vol": 170,
-   "comp": "낮음",
-   "hint": true
+   "comp": "중간",
+   "hint": false
   },
   {
-   "kw": "실험도구",
+   "kw": "한국톨스토이",
+   "vol": 170,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "키즈엠책",
+   "vol": 170,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "액상스틱",
    "vol": 170,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "리메디센",
-   "vol": 160,
+   "kw": "클렌오",
+   "vol": 150,
    "comp": "낮음",
    "hint": true
   },
   {
-   "kw": "놀란곱창",
-   "vol": 155,
+   "kw": "엉클베리하우스",
+   "vol": 150,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "생강엑기스",
+   "vol": 150,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "NEXKO",
+   "vol": 140,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "신기한나라",
+   "vol": 130,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "키움북스",
+   "vol": 120,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "퍼킨스",
+   "vol": 110,
    "comp": "낮음",
    "hint": false
   },
   {
-   "kw": "센텔라모어",
-   "vol": 150,
-   "comp": "중간",
+   "kw": "올로린",
+   "vol": 110,
+   "comp": "낮음",
    "hint": true
   },
   {
-   "kw": "에몬트",
-   "vol": 150,
-   "comp": "중간",
-   "hint": true
-  },
-  {
-   "kw": "메디아병",
-   "vol": 150,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "화르화르",
-   "vol": 150,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "포어시그널",
-   "vol": 135,
-   "comp": "중간",
-   "hint": true
-  },
-  {
-   "kw": "퓨어턴",
+   "kw": "달지않은생강차",
    "vol": 110,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "실험기자재",
+   "kw": "생강농축액",
+   "vol": 110,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "에어포드",
    "vol": 100,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "유리비이커",
-   "vol": 100,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "실험기구",
-   "vol": 90,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "SAMPLER",
-   "vol": 90,
-   "comp": "낮음",
-   "hint": false
-  },
-  {
-   "kw": "WORKONBODYOFF",
-   "vol": 90,
-   "comp": "낮음",
-   "hint": false
-  },
-  {
-   "kw": "비타터닝",
-   "vol": 85,
-   "comp": "낮음",
-   "hint": true
-  },
-  {
-   "kw": "비중병",
-   "vol": 80,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "신떡순신천할매떡볶이",
-   "vol": 80,
-   "comp": "낮음",
-   "hint": false
-  },
-  {
-   "kw": "청년다방창업비용",
-   "vol": 75,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "카페디아떼",
-   "vol": 75,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "실험용품",
-   "vol": 70,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "실험실용품",
-   "vol": 70,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "숨달",
-   "vol": 60,
    "comp": "중간",
    "hint": true
   },
   {
-   "kw": "케온",
+   "kw": "블루앤트리",
+   "vol": 100,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "목건강",
+   "vol": 100,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "찐생강",
+   "vol": 100,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "한솔넥스코",
+   "vol": 80,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "하르떼",
+   "vol": 70,
+   "comp": "중간",
+   "hint": true
+  },
+  {
+   "kw": "정직한하루",
+   "vol": 70,
+   "comp": "낮음",
+   "hint": true
+  },
+  {
+   "kw": "랜덤하우스",
+   "vol": 70,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "깨끗한아이",
    "vol": 60,
    "comp": "낮음",
    "hint": true
   },
   {
-   "kw": "키샌드",
+   "kw": "문진미디어",
+   "vol": 60,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "대추생강즙",
+   "vol": 60,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "키즈스콜레책",
+   "vol": 55,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "프뢰벨동화책",
+   "vol": 55,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "예선아빠",
+   "vol": 55,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "때미고",
    "vol": 50,
    "comp": "낮음",
    "hint": true
   },
   {
-   "kw": "스텐비이커",
+   "kw": "아이휴먼",
    "vol": 50,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "커피식스",
+   "kw": "때올비",
    "vol": 45,
    "comp": "중간",
    "hint": false
   },
   {
-   "kw": "메디라보",
+   "kw": "키즈엠동화책",
    "vol": 45,
-   "comp": "낮음",
+   "comp": "중간",
    "hint": false
   },
   {
-   "kw": "엑소좀레이저",
-   "vol": 45,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "테스트튜브",
+   "kw": "먼치로",
    "vol": 40,
-   "comp": "중간",
-   "hint": false
+   "comp": "높음",
+   "hint": true
   },
   {
-   "kw": "두끼양도양수",
+   "kw": "한솔말공",
    "vol": 40,
-   "comp": "중간",
+   "comp": "낮음",
    "hint": false
   },
   {
-   "kw": "모리콘몰",
+   "kw": "한국슈타이너",
+   "vol": 40,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "한솔교육전집",
    "vol": 35,
-   "comp": "낮음",
+   "comp": "중간",
    "hint": false
   },
   {
-   "kw": "선비꼬마김밥창업비용",
+   "kw": "한솔전집",
+   "vol": 35,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "터구농부",
+   "vol": 35,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "설탕없는생강진액",
    "vol": 35,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "셀비에",
-   "vol": 30,
-   "comp": "낮음",
-   "hint": true
-  },
-  {
-   "kw": "실험기기",
-   "vol": 30,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "용량플라스크",
-   "vol": 30,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "실험실스탠드",
-   "vol": 30,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "10090",
-   "vol": 30,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "마스테인",
-   "vol": 30,
-   "comp": "낮음",
-   "hint": true
-  },
-  {
-   "kw": "청년다방창업",
-   "vol": 30,
+   "kw": "덴탈싹싹",
+   "vol": 25,
    "comp": "중간",
-   "hint": false
+   "hint": true
   },
   {
-   "kw": "50015",
+   "kw": "신기한한글",
    "vol": 25,
    "comp": "높음",
    "hint": false
   },
   {
-   "kw": "LKB유산균",
+   "kw": "이수출판사",
    "vol": 25,
    "comp": "높음",
-   "hint": true
+   "hint": false
   },
   {
-   "kw": "한끼야끼",
+   "kw": "한국가드너",
    "vol": 25,
    "comp": "낮음",
    "hint": false
   },
   {
-   "kw": "쿠로배트맨",
-   "vol": 25,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "ISOLAB",
-   "vol": 15,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "멸균병",
-   "vol": 15,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "부산돼지수육",
-   "vol": 15,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "애플꼬마김밥창업",
-   "vol": 15,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "선비꼬마김밥창업",
-   "vol": 15,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "죠스떡볶이창업",
-   "vol": 15,
-   "comp": "낮음",
-   "hint": false
-  },
-  {
-   "kw": "수유리우동집창업비용",
-   "vol": 15,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "프레쉬윌",
-   "vol": 15,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "크레이지떡",
-   "vol": 15,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "떡보의하루창업",
-   "vol": 15,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "홈린",
-   "vol": 10,
-   "comp": "낮음",
-   "hint": true
-  },
-  {
-   "kw": "유리메디아병",
-   "vol": 10,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "컬럼보관함",
-   "vol": 10,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "유리데시게이터",
-   "vol": 10,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "행사수육",
-   "vol": 10,
-   "comp": "높음",
-   "hint": false
-  },
-  {
-   "kw": "부산한솔수육",
-   "vol": 10,
-   "comp": "낮음",
-   "hint": false
-  },
-  {
-   "kw": "정직유부창업",
-   "vol": 10,
-   "comp": "낮음",
-   "hint": false
-  },
-  {
-   "kw": "탄탄면공방창업",
-   "vol": 10,
-   "comp": "낮음",
-   "hint": false
-  },
-  {
-   "kw": "보영만두창업",
-   "vol": 10,
-   "comp": "낮음",
-   "hint": false
-  },
-  {
-   "kw": "생생제면소",
-   "vol": 10,
-   "comp": "낮음",
-   "hint": false
-  },
-  {
-   "kw": "대칠성포차",
-   "vol": 10,
-   "comp": "낮음",
-   "hint": false
-  },
-  {
-   "kw": "아궁감자탕",
-   "vol": 10,
-   "comp": "낮음",
-   "hint": false
-  },
-  {
-   "kw": "고봉민김밥매출",
-   "vol": 10,
-   "comp": "낮음",
-   "hint": false
-  },
-  {
-   "kw": "신전떡볶이가맹",
-   "vol": 10,
-   "comp": "낮음",
-   "hint": false
-  },
-  {
-   "kw": "두끼프랜차이즈",
-   "vol": 10,
-   "comp": "중간",
-   "hint": false
-  },
-  {
-   "kw": "타닛",
-   "vol": 10,
-   "comp": "낮음",
-   "hint": true
-  },
-  {
-   "kw": "프로라미",
-   "vol": 10,
+   "kw": "라로에",
+   "vol": 20,
    "comp": "중간",
    "hint": true
   },
   {
-   "kw": "슈퍼레이어",
-   "vol": 10,
-   "comp": "낮음",
+   "kw": "쓰리엠맘",
+   "vol": 15,
+   "comp": "중간",
    "hint": true
   },
   {
-   "kw": "메디라보엑소좀",
+   "kw": "한솔신기한나라",
+   "vol": 15,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "월드김영사",
+   "vol": 15,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "돌핀북",
+   "vol": 15,
+   "comp": "중간",
+   "hint": false
+  },
+  {
+   "kw": "안동종가",
+   "vol": 15,
+   "comp": "낮음",
+   "hint": false
+  },
+  {
+   "kw": "창원아동도서",
+   "vol": 10,
+   "comp": "높음",
+   "hint": false
+  },
+  {
+   "kw": "신기한나라라이브러리",
    "vol": 10,
    "comp": "낮음",
    "hint": false
   },
   {
-   "kw": "메디라보내돈내산",
+   "kw": "브레인고",
    "vol": 10,
-   "comp": "낮음",
-   "hint": false
-  },
-  {
-   "kw": "메디라보아크엑소좀레이저크림",
-   "vol": 10,
-   "comp": "낮음",
-   "hint": false
-  },
-  {
-   "kw": "메디라보엑소좀크림",
-   "vol": 10,
-   "comp": "낮음",
-   "hint": false
-  },
-  {
-   "kw": "아크엑소좀",
-   "vol": 10,
-   "comp": "낮음",
+   "comp": "중간",
    "hint": false
   }
  ]
