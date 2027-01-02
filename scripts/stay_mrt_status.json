@@ -1,5 +1,5 @@
 {
- "at": "2027-01-01 17:30",
+ "at": "2027-01-02 11:17",
  "checkIn": "2027-01-09",
  "stays": {
   "boeun-school-glamping": {
@@ -47,13 +47,13 @@
      "region": "보령",
      "type": "CITY",
      "pages": 11,
-     "n": 433,
+     "n": 432,
      "keys": [
       "totalCount",
       "page",
       "size"
      ],
-     "total": 457
+     "total": 456
     },
     {
      "kw": "충남",
@@ -134,7 +134,7 @@
       "page",
       "size"
      ],
-     "total": 1918
+     "total": 1919
     }
    ],
    "hit": "마티에 부산하버시티",
@@ -168,7 +168,7 @@
       "page",
       "size"
      ],
-     "total": 475
+     "total": 474
     }
    ],
    "hit": "창원 상남동 헤리티지 호텔",
@@ -514,7 +514,7 @@
      "kw": "강화",
      "region": "강화",
      "type": "CITY",
-     "pages": 4,
+     "pages": 5,
      "n": 200,
      "keys": [
       "totalCount",
@@ -522,10 +522,34 @@
       "size"
      ],
      "total": 751
+    },
+    {
+     "kw": "인천",
+     "region": "인천",
+     "type": "CITY",
+     "pages": 33,
+     "n": 1650,
+     "keys": [
+      "totalCount",
+      "page",
+      "size"
+     ],
+     "total": 2105
     }
    ],
-   "err": "The read operation timed out",
-   "kept": true
+   "hit": "화이트 펜션",
+   "hitKeys": [
+    "deepLink",
+    "imageUrl",
+    "itemId",
+    "itemName",
+    "originalPrice",
+    "productUrl",
+    "reviewCount",
+    "reviewScore",
+    "salePrice",
+    "starRating"
+   ]
   },
   "gangneung-dione": {
    "name": "디오네스파펜션",
@@ -612,7 +636,7 @@
       "page",
       "size"
      ],
-     "total": 1699
+     "total": 1700
     }
    ],
    "hit": "플로팅웨일 가평풀빌라 스파리조트",
@@ -646,7 +670,7 @@
       "page",
       "size"
      ],
-     "total": 1699
+     "total": 1700
     }
    ],
    "hit": "가평 글램하바나",
@@ -680,7 +704,7 @@
       "page",
       "size"
      ],
-     "total": 1699
+     "total": 1700
     }
    ],
    "hit": "가평 골드문 풀빌라&글램핑",
@@ -714,7 +738,7 @@
       "page",
       "size"
      ],
-     "total": 1699
+     "total": 1700
     }
    ],
    "hit": "가평 하녹타케 펜션",
@@ -761,7 +785,7 @@
       "page",
       "size"
      ],
-     "total": 1699
+     "total": 1700
     }
    ],
    "hit": "가평 슈가풀빌라&스파글램핑",
@@ -829,7 +853,7 @@
       "page",
       "size"
      ],
-     "total": 932
+     "total": 931
     }
    ],
    "hit": "거제도 까사델문도펜션",
@@ -863,7 +887,7 @@
       "page",
       "size"
      ],
-     "total": 932
+     "total": 931
     }
    ],
    "hit": "거제 루셀로",
@@ -1010,29 +1034,17 @@
      "kw": "강원",
      "region": "강릉",
      "type": "CITY",
-     "pages": 28,
-     "n": 1313,
+     "pages": 24,
+     "n": 1177,
      "keys": [
       "totalCount",
       "page",
       "size"
      ],
      "total": 1336
-    },
-    {
-     "kw": "강원",
-     "region": "평창",
-     "type": "CITY",
-     "pages": 10,
-     "n": 397,
-     "keys": [
-      "totalCount",
-      "page",
-      "size"
-     ],
-     "total": 410
     }
-   ]
+   ],
+   "err": "The read operation timed out"
   },
   "gurye-dohwa-onsen": {
    "name": "도화온천풀빌라",
@@ -1085,7 +1097,7 @@
       "page",
       "size"
      ],
-     "total": 1692
+     "total": 1693
     }
    ],
    "hit": "경주 데메테르풀빌라",
@@ -1119,7 +1131,7 @@
       "page",
       "size"
      ],
-     "total": 1692
+     "total": 1693
     }
    ],
    "hit": "경주 헤이브리즈 풀빌라펜션",
@@ -1153,7 +1165,7 @@
       "page",
       "size"
      ],
-     "total": 1692
+     "total": 1693
     }
    ],
    "hit": "경주 지은정스테이",
@@ -1187,7 +1199,7 @@
       "page",
       "size"
      ],
-     "total": 1692
+     "total": 1693
     }
    ],
    "hit": "경주 늘해랑 풀빌라",
@@ -1221,7 +1233,7 @@
       "page",
       "size"
      ],
-     "total": 1692
+     "total": 1693
     }
    ],
    "hit": "경주 포에티스풀빌라",
@@ -1255,7 +1267,7 @@
       "page",
       "size"
      ],
-     "total": 1692
+     "total": 1693
     }
    ],
    "hit": "경주 에스앤비풀빌라",
@@ -1289,7 +1301,7 @@
       "page",
       "size"
      ],
-     "total": 1692
+     "total": 1693
     }
    ],
    "hit": "경주 풀빌라 스테이태평",
@@ -1323,7 +1335,7 @@
       "page",
       "size"
      ],
-     "total": 1692
+     "total": 1693
     }
    ],
    "hit": "토모노야 호텔 & 료칸 경주",
@@ -1574,7 +1586,7 @@
       "page",
       "size"
      ],
-     "total": 955
+     "total": 956
     }
    ],
    "hit": "인천 캠프노마드",
@@ -1608,7 +1620,7 @@
       "page",
       "size"
      ],
-     "total": 845
+     "total": 846
     }
    ],
    "hit": "포항 안도 by 네이처",
@@ -1642,7 +1654,7 @@
       "page",
       "size"
      ],
-     "total": 845
+     "total": 846
     }
    ],
    "hit": "포항 바이더씨 풀빌라",
@@ -1676,7 +1688,7 @@
       "page",
       "size"
      ],
-     "total": 845
+     "total": 846
     }
    ],
    "hit": "데이토나 풀 빌라",
@@ -1710,7 +1722,7 @@
       "page",
       "size"
      ],
-     "total": 845
+     "total": 846
     }
    ],
    "hit": "포항 제주인포항풀빌라",
@@ -1737,14 +1749,14 @@
      "kw": "포항",
      "region": "포항",
      "type": "CITY",
-     "pages": 11,
-     "n": 531,
+     "pages": 12,
+     "n": 580,
      "keys": [
       "totalCount",
       "page",
       "size"
      ],
-     "total": 845
+     "total": 846
     }
    ],
    "hit": "포항 모딜레풀빌라",
@@ -1778,7 +1790,7 @@
       "page",
       "size"
      ],
-     "total": 845
+     "total": 846
     }
    ],
    "hit": "스타스케이프 풀 빌라",
@@ -1914,7 +1926,7 @@
       "page",
       "size"
      ],
-     "total": 1400
+     "total": 1401
     }
    ],
    "hit": "담앤루리조트",
@@ -2016,7 +2028,7 @@
       "page",
       "size"
      ],
-     "total": 2995
+     "total": 2993
     }
    ],
    "hit": "케이브 료칸 호텔 by 아늑 성신여대점",
@@ -2050,7 +2062,7 @@
       "page",
       "size"
      ],
-     "total": 2995
+     "total": 2993
     }
    ],
    "hit": "프레이저 플레이스 센트럴 서울",
@@ -2084,7 +2096,7 @@
       "page",
       "size"
      ],
-     "total": 2995
+     "total": 2993
     }
    ],
    "hit": "구도 컬렉티브 강남",
@@ -2301,7 +2313,7 @@
       "page",
       "size"
      ],
-     "total": 923
+     "total": 922
     }
    ],
    "hit": "여수 별하 키즈풀빌라펜션",
@@ -2335,7 +2347,7 @@
       "page",
       "size"
      ],
-     "total": 923
+     "total": 922
     }
    ],
    "hit": "호텔JCS여수",
