@@ -90,14 +90,37 @@ def prop_txt(p, k):
             " Copy its shape, colors and packaging from that image as closely as possible; do not invent extra text, logos or labels, and do not add any other products."
             f" Use the {k} image only for this product; keep the place, furniture and view from the first image exactly unchanged.")
 WHOS = {int(x["n"]): [w.strip() for w in str(x["who"]).split(",") if w.strip() in WHO] for x in PL if x.get("who")}
+# 2027-01-02 시온님 "숙소릴스에 여자가 주인공인거 말고 엄마랑 아이가 주인공으로, 아이가 쓰고 있는 모자·벙어리장갑·외투로 (다꾸키즈) 제품 선택할게":
+# 사람 장면(woman)은 늘 엄마 + 아이(4~5살) 뒷모습. 아이 옷은 장면 "kidwear": [{"no": 다꾸키즈 상품번호, "img": 상품 사진, "what": "영어 한 줄"}] (최대 3개) 를 참고 이미지로 보내 그 옷을 입힘.
+# 장면에 kidwear 가 없으면 파일 맨 앞 항목(n 0)의 kidwear 또는 기본 겨울옷. "solo": true 인 장면만 예전처럼 여자 혼자.
+MOMKID = (" People (always): the woman is a Korean mother in her early 30s, together with her own Korean child about 4 to 5 years old with short black hair;"
+          " they are seen from behind, walking side by side or holding hands, both faces completely hidden and never facing the camera; the child is small, natural child proportions, standing (not climbing furniture, not near hot objects or deep water edges).")
+KID_DEF = " The child wears a warm winter padded coat, a knit beanie and mittens."
+KIDW0 = next((x.get("kidwear") for x in PL if x.get("kidwear")), None)
+KIDW = {int(x["n"]): x["kidwear"] for x in PL if x.get("kidwear")}
+SOLO = {int(x["n"]) for x in PL if x.get("solo")}
+def kid_txt(items, k0):
+    ks = ["second", "third", "fourth", "fifth"]; out = ""
+    for i, w in enumerate(items[:3]):
+        out += (f" The child wears the {w.get('what') or 'clothing item'} shown in the {ks[k0 + i]} reference image, copying its shape, color, pattern and material as closely as possible"
+                " (no extra logos or text; do not change the item).")
+    return out + " Use those reference images only for the child's clothes; keep the place from the first image exactly unchanged."
 def body(prompt, src, tm="day", n=0):
     if "woman" in prompt.lower(): prompt = prompt + HUMAN + ((" Outfit: " + OUTF[n]) if n in OUTF else OUTFIT)  # 사람 없는 프롬프트(바다 채우기 등)엔 안 붙임
     refs = []
+    mk = "woman" in prompt.lower() and n not in SOLO
+    if mk:
+        prompt += MOMKID
+        kw = KIDW.get(n) or KIDW0 or []
+        kw = [w for w in kw if w.get("img")][:3]
+        if kw: prompt += kid_txt(kw, len(refs)); refs += [w["img"] for w in kw]
+        else: prompt += KID_DEF
     for w in WHOS.get(n, []):
+        if mk and w == "kid": continue  # 엄마+아이 장면이면 아이를 또 넣지 않음
         prompt += WHO[w]
         if w in REF: refs.append(REF[w])
     if n in PROPS:
-        refs.append(PROPS[n]["img"]); prompt += prop_txt(PROPS[n], ["second", "third", "fourth"][len(refs) - 1])
+        refs.append(PROPS[n]["img"]); prompt += prop_txt(PROPS[n], ["second", "third", "fourth", "fifth", "sixth"][len(refs) - 1])
     if "winter tone" not in prompt: prompt = prompt + TONE_T.get(tm, TONE) + SNAP
     if XMAS_ON and TODAY[5:7] == "12" and "Christmas" not in prompt: prompt = prompt + XMAS  # 2026-12-29 시온님 "크리스마스 분위기 빼줘" → XMAS_ON False
     if "9:16" not in prompt: prompt = prompt + SIZE
