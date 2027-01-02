@@ -3402,7 +3402,10 @@
     fetch("https://www.dagguu.com/kids/reel_wear.json?t=" + Math.floor(Date.now() / 6e5)).then(function(r){ return r.ok ? r.json() : {}; }).then(function(j){
       var x = j && j[no]; if (!x || !x.slug) return;
       var el = document.getElementById("dk-trip-stay"); if (!el) return;
-      el.innerHTML = '<a style="display:block;margin-top:8px;padding:10px 12px;border-radius:10px;background:#6a3fc8;color:#fff;font-weight:700;text-decoration:none" target="_blank" rel="noopener" href="' + U("m/" + x.slug + ".html", "reelstay") + '">🎬 영상 속 아이가 이 옷 입고 간 숙소 보기' + (x.no ? ' · 감성숙소 ' + x.no + '번' : '') + ' ›</a>';
+      var cp = (j._cp === true && /^https:\/\/link\.coupang\.com\//.test(x.cp || "")) ? x.cp : "";  /* 2027-01-02 시온님 "다꾸키즈 파트너스에 등록해둘테니 파트너스 링크도": 등록 확인 뒤 reel_wear.json "_cp": true 일 때만 */
+      el.innerHTML = '<a style="display:block;margin-top:8px;padding:10px 12px;border-radius:10px;background:#6a3fc8;color:#fff;font-weight:700;text-decoration:none" target="_blank" rel="noopener" href="' + U("m/" + x.slug + ".html", "reelstay") + '">🎬 영상 속 아이가 이 옷 입고 간 숙소 보기' + (x.no ? ' · 감성숙소 ' + x.no + '번' : '') + ' ›</a>' +
+        (cp ? '<a style="display:block;margin-top:6px;padding:10px 12px;border-radius:10px;background:#fff;border:1px solid #d9ccff;color:#4b2a9e;font-weight:700;text-decoration:none" target="_blank" rel="noopener sponsored" href="' + cp + '">🏡 그 숙소 객실·가격 보기 (쿠팡트래블) ↗</a>' +
+          '<small style="display:block;margin-top:6px;color:#999;font-size:11.5px">이 링크는 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다. 가격은 날짜·객실마다 달라요.</small>' : '');
     }).catch(function(){});
   }
   function kpayBtn(){
