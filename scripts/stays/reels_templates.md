@@ -421,3 +421,10 @@ json 의 type·theme·points·fit·tags 글자로 판단, 여러 개면 시온�
 ## 해돋이 말 빼기 · 끝 멘트 (2027-01-01 시온님, 위 "새해 해돋이" 훅 예시보다 우선)
 - 대본·자막·영어 자막·썸네일·캡션 첫 줄에 해돋이·일출·"새해 첫 해" 말을 쓰지 않는다.
 - 대본 맨 끝 장면 = "숙소가 궁금하신 분들은 프로필 링크에서 N번 꼭 확인해 보세요."(N = 감성숙소 글 no, 앞 0 없이 읽음). 맺는 문장("멀리 안 가도 ~ 쉬기 좋은 곳이에요") 다음에 붙이고, 사진은 앞 장면 영상을 이어 쓴다.
+
+## 엄마 + 아이 주인공 · 아이 옷 = 다꾸키즈 상품 (2027-01-02 시온님, 위 "AI 한국인 여성 혼자" 규칙보다 우선)
+- 사람 장면("people": true, 프롬프트에 woman)은 늘 엄마(30대 초) + 아이(4~5살)가 함께 있는 뒷모습이다. kie_image.py MOMKID 가 자동으로 붙인다. 여자 혼자 장면은 "solo": true 일 때만.
+- 아이 옷은 다꾸키즈(dagguukids.com) 판매 중 상품 3개 = 외투 1(패딩·점퍼) + 모자 1(비니·귀달이·방한모·바라클라바) + 벙어리장갑 1. 카페24 공개 API(헤더 X-Cafe24-Client-Id JzTmuiBPItGvZ6KG8g3aPC, https://dagguu.cafe24api.com/api/v2/products?display=T&selling=T&product_name=검색어&fields=product_no,product_name,price,list_image,detail_image,sold_out)로 품절 아닌 것 중 숙소 색감에 어울리고 옷만 또렷하게 나온 사진인 것을 고른다. 7일 안에 쓴 상품은 다시 쓰지 않는다(reels_done.json "kidwear": [번호]).
+- kie_prompts 첫 항목(또는 사람 장면마다)에 "kidwear": [{"no": 번호, "img": 사진 주소, "what": "영어로 옷 한 줄(예: cream padded winter coat)"}] 를 넣으면 스크립트가 그 사진을 참고 이미지로 보내 아이에게 입힌다.
+- 결과 사진을 볼 때 아이 옷 색·모양이 상품과 크게 다르면 그 장면을 다시 만들거나 풍경으로 바꾼다(실제와 다른 모습으로 상품을 태그하지 않게).
+- 메일·알림 캡션 위에 "🧒 영상 속 아이 착용 다꾸키즈 상품 (인스타 제품 태그용)" + 줄마다 "[번호] 상품명 · 가격 · https://dagguukids.com/product/detail.html?product_no=번호". 캡션에는 "영상 속 아이 옷은 다꾸키즈(운영 쇼핑몰) 상품이에요 · AI 연출 장면이에요" 한 줄.
