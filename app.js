@@ -401,6 +401,28 @@ function kidsLoad(){
       paint();
     }).catch(function(){});
 }
+/* 다꾸키즈 한복(2027-01-02 시온님 "다꾸체험단에 다꾸키즈 한복 나오게"): 카페24 공개 API 한복 분류(78) 판매 중 상품, 최신 순 18개 */
+var KHB=null;
+function kidsHanbok(){ setTimeout(khbLoad,0); return '<div data-khb>'+(KHB?khbHtml(KHB):'')+'</div>'; }
+function khbHtml(L){
+  if(!L||L.length<2) return "";
+  return '<section class="hdl kdl"><div class="hdh"><span class="hdk">🎎 다꾸키즈 한복</span><b>설날·명절 아동 한복</b><small>5만원 이상 무료배송</small></div>'+
+    '<div class="hdr">'+L.map(function(x){ return '<a class="hdi" data-gsec="kids_hanbok" href="'+esc(kidsGo("/product/detail.html?product_no="+x.no))+'" target="_blank" rel="noopener"><span class="hdm"><img src="'+esc(x.img)+'" alt="" loading="lazy" referrerpolicy="no-referrer"></span><span class="hdn">'+esc(x.name)+'</span>'+kPrice(x)+'</a>'; }).join("")+
+    '<a class="hdi kmore" href="'+esc(kidsGo("/product/list.html?cate_no=78"))+'" target="_blank" rel="noopener"><span class="hdm kmm">🎎<br>한복 전체</span><span class="hdn">다꾸키즈 한복 보기 ›</span></a></div></section>';
+}
+function khbLoad(){
+  var paint=function(){ [].forEach.call(document.querySelectorAll("[data-khb]"),function(el){ el.innerHTML=khbHtml(KHB); }); };
+  if(KHB){ paint(); return; } if(khbLoad.busy) return; khbLoad.busy=1;
+  var H={headers:{"X-Cafe24-Client-Id":"JzTmuiBPItGvZ6KG8g3aPC"}};
+  fetch("https://dagguu.cafe24api.com/api/v2/categories/78/products?display_group=1&limit=100",H).then(function(r){ return r.json(); }).then(function(j){
+    var nos=(j.products||[]).map(function(p){ return p.product_no; }).sort(function(a,b){ return b-a; }).slice(0,60);
+    if(!nos.length) return {products:[]};
+    return fetch("https://dagguu.cafe24api.com/api/v2/products?display=T&selling=T&limit=100&product_no="+nos.join(",")+"&fields=product_no,product_name,price,list_image,sold_out,discountprice&embed=discountprice",H).then(function(r){ return r.json(); });
+  }).then(function(j){
+    KHB=(j.products||[]).filter(function(p){ return p.sold_out!=="T"&&p.list_image&&+p.price>0; }).sort(function(a,b){ return b.product_no-a.product_no; }).slice(0,18).map(function(p){ return {no:p.product_no,name:String(p.product_name).replace(/^\[[^\]]+\]\s*/,"").replace(/\s*국내제작$/,""),img:safeUrl(p.list_image),price:(+p.price).toLocaleString("ko-KR")+"원",p:+p.price,dp:(function(){ var d=p.discountprice||{}, v=+(d.mobile_discount_price||d.pc_discount_price||0); return v>0&&v<+p.price?Math.floor(v):0; })()}; });
+    paint();
+  }).catch(function(){ khbLoad.busy=0; });
+}
 /* 쿠팡 유아동 패션(2026-11-11 시온님 "유아동복·유아양말·유아신발 카테고리별 쿠팡 수익링크"): data.json kidsCp {검색어:[상품]} — coupang.yml 매일 11:42 공식 검색 API */
 var KCP_ORDER=["유아동복","유아양말","유아신발","아기내복","유아패딩","유아모자"], KCP_SEL=0;
 function kidsCpHot(){
@@ -602,7 +624,7 @@ function homeView(){
   if(!PMODE){ var ta=travelAds(); if(ta) h+=ta; } if(!PMODE){ h+='<div class="hpad" id="hreels"></div>'; setTimeout(homeReels,0); var tdh=tdHtml(4); if(tdh) h+='<div class="hpad">'+tdh+'</div>'; }
   var gd=groceryDeal(); if(gd) h+='<div class="hpad">'+gd+'</div>';
   var wx=wxSection(); if(wx) h+='<div class="hpad">'+wx+'</div>';
-  var hd=hotDeal(); if(hd) h+='<div class="hpad">'+hd+'</div>'; var lh=lifeHot(); if(lh) h+='<div class="hpad">'+lh+'</div>'; h+='<div class="hpad">'+kidsHot()+'</div>'; var kc=kidsCpHot(); if(kc) h+='<div class="hpad">'+kc+'</div>';  // 오늘의 특가(골드박스)는 홈에서 숨김 (2026-10-14 시온님 요청)
+  var hd=hotDeal(); if(hd) h+='<div class="hpad">'+hd+'</div>'; var lh=lifeHot(); if(lh) h+='<div class="hpad">'+lh+'</div>'; h+='<div class="hpad">'+kidsHot()+'</div>'; h+='<div class="hpad">'+kidsHanbok()+'</div>'; var kc=kidsCpHot(); if(kc) h+='<div class="hpad">'+kc+'</div>';  // 오늘의 특가(골드박스)는 홈에서 숨김 (2026-10-14 시온님 요청)
   var up=CAT_ORDER.filter(function(m){ return !isOpenCat(m.k) && UPCOMING.some(function(u){ return u.k===m.k||u.t===m.t; }); });
   if(up.length) h+='<a class="upbox" '+ext(kakaoUrl())+'><span class="ul"><small>곧 열려요 ✨</small><b>'+up.map(function(m){ return m.em+' '+esc(m.t); }).join(" · ")+' 체험단</b></span><span class="ug">🔔 오픈 알림</span></a>';
   if(!pushOn()) h+=pushBox().replace('class="pushbox"','class="pushbox hpb"');
@@ -2725,6 +2747,7 @@ function dealsView(){
   h+='<div id="babyhd">'+hotDeal()+'</div>';
   h+='<div id="lifehd">'+lifeHot()+'</div>';
   h+=kidsHot();
+  h+=kidsHanbok();
   h+=kidsCpHot();
   if(TOSS.length) h+='<section class="sec tossec" id="toss"><div class="sh"><h2>🛒 오늘의 하루특가</h2>'+(seed.tossUpdated?'<span class="upd">'+esc(String(seed.tossUpdated).slice(11))+' 기준</span>':'')+'</div><p class="cd tcdh">⏳ 밤 12시 교체까지 <b id="tossd">'+hms(msToMidnight())+'</b> 남음</p><div class="tgrid">'+TOSS.slice(0,10).sort(byPrice).map(tossCard).join("")+'</div></section>';
   /* 오늘 많이 사는 쿠팡 인기템(moreDealsSec)은 2026-10-22 시온님 요청으로 뺌 → 골드박스 전체가 끝없이 이어짐 */
