@@ -414,11 +414,7 @@ function khbLoad(){
   var paint=function(){ [].forEach.call(document.querySelectorAll("[data-khb]"),function(el){ el.innerHTML=khbHtml(KHB); }); };
   if(KHB){ paint(); return; } if(khbLoad.busy) return; khbLoad.busy=1;
   var H={headers:{"X-Cafe24-Client-Id":"JzTmuiBPItGvZ6KG8g3aPC"}};
-  fetch("https://dagguu.cafe24api.com/api/v2/categories/78/products?display_group=1&limit=100",H).then(function(r){ return r.json(); }).then(function(j){
-    var nos=(j.products||[]).map(function(p){ return p.product_no; }).sort(function(a,b){ return b-a; }).slice(0,60);
-    if(!nos.length) return {products:[]};
-    return fetch("https://dagguu.cafe24api.com/api/v2/products?display=T&selling=T&limit=100&product_no="+nos.join(",")+"&fields=product_no,product_name,price,list_image,sold_out,discountprice&embed=discountprice",H).then(function(r){ return r.json(); });
-  }).then(function(j){
+  fetch("https://dagguu.cafe24api.com/api/v2/products?category=78&display=T&selling=T&limit=40&sort=created_date&order=desc&fields=product_no,product_name,price,list_image,sold_out,discountprice&embed=discountprice",H).then(function(r){ return r.json(); }).then(function(j){
     KHB=(j.products||[]).filter(function(p){ return p.sold_out!=="T"&&p.list_image&&+p.price>0; }).sort(function(a,b){ return b.product_no-a.product_no; }).slice(0,18).map(function(p){ return {no:p.product_no,name:String(p.product_name).replace(/^\[[^\]]+\]\s*/,"").replace(/\s*국내제작$/,""),img:safeUrl(p.list_image),price:(+p.price).toLocaleString("ko-KR")+"원",p:+p.price,dp:(function(){ var d=p.discountprice||{}, v=+(d.mobile_discount_price||d.pc_discount_price||0); return v>0&&v<+p.price?Math.floor(v):0; })()}; });
     paint();
   }).catch(function(){ khbLoad.busy=0; });
